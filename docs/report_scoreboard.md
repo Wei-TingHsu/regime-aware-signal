@@ -1,6 +1,6 @@
 # Report-level scoreboard — forward
 
-*Generated 2026-11-27 15:12:30 +0800. Registered in `docs/prereg_report_scoreboard.md`. Primary horizon h*=2; minimum 30 non-overlap rows before any figure is printed. Only the primary cell is tested; every other cell and every breakdown is reported, not tested.*
+*Generated 2026-11-30 18:28:56 +0800. Registered in `docs/prereg_report_scoreboard.md`. Primary horizon h*=2; minimum 30 non-overlap rows before any figure is printed. Only the primary cell is tested; every other cell and every breakdown is reported, not tested.*
 
 ## Coverage — before any metric
 
@@ -31,8 +31,8 @@
 | h3_tradeable | 7 / 5 | too few to report | — | — | — | — | — | — |
 | h5_primary | 19 / 5 | too few to report | — | — | — | — | — | — |
 | h5_tradeable | 8 / 5 | too few to report | — | — | — | — | — | — |
-| h20_primary | 10 / 5 | too few to report | — | — | — | — | — | — |
-| h20_tradeable | 5 / 4 | too few to report | — | — | — | — | — | — |
+| h20_primary | 13 / 5 | too few to report | — | — | — | — | — | — |
+| h20_tradeable | 8 / 5 | too few to report | — | — | — | — | — | — |
 
 ## Breakdowns at h*=2 (close-to-close, non-overlap) — reported, not tested
 
