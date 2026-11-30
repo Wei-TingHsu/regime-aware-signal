@@ -5,7 +5,7 @@ Cost, as an assumption: one price step is roughly 0.4 bp for S&P 500 futures, 0.
 
 ## Signal A, the first move (go the way the 10-year note future went in the first 5 minutes)
 
-**Whole grid (240 cells): the strongest cell would be matched by luck in 10.3% of draws -> not more than luck.**
+**Whole grid (560 cells): the strongest cell would be matched by luck in 23.9% of draws -> not more than luck.**
 
 ### S&P 500 futures, all auctions: average bp by entry minute (down) and holding time (across)
 
@@ -47,6 +47,10 @@ Cost, as an assumption: one price step is roughly 0.4 bp for S&P 500 futures, 0.
 | 30 | -0.2 (chance 0.323) | -0.1 (chance 0.413) | -0.4 (chance 0.270) | -0.4 (chance 0.709) |
 | 60 | -0.2 (chance 0.461) | -0.2 (chance 0.482) | +0.0 (chance 0.475) | -0.3 (chance 0.376) |
 
+### Cells that pass on their own after counting all 560 cells tried: 0
+
+A cell is listed when it is stronger than the strongest cell of 95% of the draws. Every other cell, however small its own chance, could be the luck of trying many cells.
+
 ### The 15 strongest cells of this signal (any future, any situation)
 
 | future | situation | entry | hold | auctions | average bp | ordinary bp | right, % | chance (this cell alone) |
@@ -60,16 +64,16 @@ Cost, as an assumption: one price step is roughly 0.4 bp for S&P 500 futures, 0.
 | S&P 500 futures | all auctions | 30 | 15 minutes | 683 | +1.7 | +0.0 | 53% | 0.0034 |
 | gold futures | all auctions | 10 | 15 minutes | 683 | -0.2 | +1.0 | 49% | 0.0032 |
 | S&P 500 futures | long terms (10 to 30 years) | 15 | 30 minutes | 315 | +4.5 | +1.0 | 58% | 0.0044 |
+| gold futures | market condition: Low long-term rates, low or negative real rates | 30 | 60 minutes | 127 | +3.5 | -2.0 | 57% | 0.0066 |
 | S&P 500 futures | all auctions | 30 | 30 minutes | 683 | +2.3 | -0.0 | 53% | 0.0054 |
+| gold futures | market condition: Low long-term rates, low or negative real rates | 60 | 30 minutes | 127 | +2.6 | -1.1 | 54% | 0.0076 |
 | S&P 500 futures | long terms (10 to 30 years) | 10 | 60 minutes | 315 | +6.0 | +0.8 | 56% | 0.0064 |
+| Nasdaq-100 futures | market condition: Rapid money growth, a high policy rate | 30 | 60 minutes | 200 | +4.6 | -1.9 | 53% | 0.0078 |
 | S&P 500 futures | long terms (10 to 30 years) | 30 | 60 minutes | 315 | +4.1 | -1.0 | 56% | 0.0056 |
-| Nasdaq-100 futures | long terms (10 to 30 years) | 30 | 30 minutes | 315 | +3.8 | -0.5 | 53% | 0.0066 |
-| Nasdaq-100 futures | all auctions | 30 | 30 minutes | 683 | +2.6 | -0.2 | 53% | 0.0078 |
-| Nasdaq-100 futures | long terms (10 to 30 years) | 30 | 60 minutes | 315 | +4.4 | -1.5 | 53% | 0.0092 |
 
 ## Signal B, demand (buy when bid-to-cover is above the average of the last six auctions of that term, sell when below)
 
-**Whole grid (336 cells): the strongest cell would be matched by luck in 0.0% of draws -> MORE THAN LUCK.**
+**Whole grid (784 cells): the strongest cell would be matched by luck in 0.0% of draws -> MORE THAN LUCK.**
 
 ### S&P 500 futures, all auctions: average bp by entry minute (down) and holding time (across)
 
@@ -119,25 +123,42 @@ Cost, as an assumption: one price step is roughly 0.4 bp for S&P 500 futures, 0.
 | 30 | -0.1 (chance 0.716) | +0.1 (chance 0.706) | -0.1 (chance 0.669) | +0.3 (chance 0.414) |
 | 60 | -0.2 (chance 0.125) | -0.2 (chance 0.312) | -0.0 (chance 0.830) | +0.3 (chance 0.449) |
 
+### Cells that pass on their own after counting all 784 cells tried: 10
+
+A cell is listed when it is stronger than the strongest cell of 95% of the draws. Every other cell, however small its own chance, could be the luck of trying many cells.
+
+| future | situation | entry | hold | auctions | average bp | ordinary bp | right, % |
+|---|---|---|---|---|---|---|---|
+| 10-year Treasury note futures | all auctions | 1 | 15 minutes | 746 | +1.5 | -0.0 | 53% |
+| 10-year Treasury note futures | market condition: Rapid money growth, a high policy rate | 1 | 15 minutes | 232 | +2.4 | -0.0 | 59% |
+| 10-year Treasury note futures | all auctions | 1 | 30 minutes | 745 | +1.3 | -0.0 | 54% |
+| 10-year Treasury note futures | short terms (2 to 7 years) | 1 | 15 minutes | 413 | +1.4 | -0.0 | 54% |
+| 10-year Treasury note futures | long terms (10 to 30 years) | 1 | 15 minutes | 333 | +1.7 | -0.0 | 53% |
+| 10-year Treasury note futures | market condition: Rapid money growth, a high policy rate | 1 | 30 minutes | 232 | +2.1 | -0.0 | 61% |
+| 10-year Treasury note futures | all auctions | 1 | 60 minutes | 745 | +1.3 | -0.0 | 53% |
+| 10-year Treasury note futures | short terms (2 to 7 years) | 1 | 30 minutes | 412 | +1.3 | -0.0 | 53% |
+| 10-year Treasury note futures | market condition: Rapid money growth, a high policy rate | 1 | 60 minutes | 232 | +2.2 | -0.0 | 60% |
+| gold futures | market condition: A steep curve, low short-term rates | 1 | 15 minutes | 80 | +3.2 | -0.0 | 68% |
+
 ### The 15 strongest cells of this signal (any future, any situation)
 
 | future | situation | entry | hold | auctions | average bp | ordinary bp | right, % | chance (this cell alone) |
 |---|---|---|---|---|---|---|---|---|
 | 10-year Treasury note futures | all auctions | 1 | 15 minutes | 746 | +1.5 | -0.0 | 53% | 0.0002 |
+| 10-year Treasury note futures | market condition: Rapid money growth, a high policy rate | 1 | 15 minutes | 232 | +2.4 | -0.0 | 59% | 0.0002 |
 | 10-year Treasury note futures | all auctions | 1 | 30 minutes | 745 | +1.3 | -0.0 | 54% | 0.0002 |
 | 10-year Treasury note futures | short terms (2 to 7 years) | 1 | 15 minutes | 413 | +1.4 | -0.0 | 54% | 0.0002 |
 | 10-year Treasury note futures | long terms (10 to 30 years) | 1 | 15 minutes | 333 | +1.7 | -0.0 | 53% | 0.0002 |
+| 10-year Treasury note futures | market condition: Rapid money growth, a high policy rate | 1 | 30 minutes | 232 | +2.1 | -0.0 | 61% | 0.0002 |
 | 10-year Treasury note futures | all auctions | 1 | 60 minutes | 745 | +1.3 | -0.0 | 53% | 0.0002 |
 | 10-year Treasury note futures | short terms (2 to 7 years) | 1 | 30 minutes | 412 | +1.3 | -0.0 | 53% | 0.0002 |
+| 10-year Treasury note futures | market condition: Rapid money growth, a high policy rate | 1 | 60 minutes | 232 | +2.2 | -0.0 | 60% | 0.0002 |
+| gold futures | market condition: A steep curve, low short-term rates | 1 | 15 minutes | 80 | +3.2 | -0.0 | 68% | 0.0008 |
+| 10-year Treasury note futures | market condition: A steep curve, low short-term rates | 1 | 15 minutes | 80 | +2.3 | -0.0 | 65% | 0.0002 |
 | 10-year Treasury note futures | all auctions | 1 | until 15:59 | 741 | +1.7 | -0.0 | 52% | 0.0002 |
+| Nasdaq-100 futures | market condition: A flat or inverted curve, a strong dollar | 30 | 15 minutes | 320 | +4.0 | +0.1 | 54% | 0.0010 |
 | 10-year Treasury note futures | short terms (2 to 7 years) | 1 | 60 minutes | 412 | +1.2 | -0.0 | 53% | 0.0016 |
 | Nasdaq-100 futures | all auctions | 30 | 15 minutes | 746 | +2.2 | +0.0 | 54% | 0.0014 |
-| 10-year Treasury note futures | long terms (10 to 30 years) | 1 | 30 minutes | 333 | +1.3 | -0.0 | 56% | 0.0038 |
-| Nasdaq-100 futures | short terms (2 to 7 years) | 30 | 15 minutes | 413 | +2.4 | -0.0 | 53% | 0.0052 |
-| 10-year Treasury note futures | long terms (10 to 30 years) | 1 | 60 minutes | 333 | +1.4 | -0.0 | 54% | 0.0064 |
-| S&P 500 futures | all auctions | 30 | 15 minutes | 746 | +1.6 | +0.0 | 51% | 0.0058 |
-| gold futures | short terms (2 to 7 years) | 5 | 15 minutes | 411 | -1.4 | -0.0 | 48% | 0.0064 |
-| Nasdaq-100 futures | all auctions | 1 | 60 minutes | 746 | +4.6 | +0.0 | 51% | 0.0070 |
 
 What this cannot say: the true surprise of an auction is its yield against the yield traded just before it closed, which is not in the public list; signal A uses the market's own first move instead, and signal B uses bid-to-cover. Prices are 1-minute closes of the most-traded contract; a real order pays the step assumed above and can slip in the first minute. Every cell is in `docs/mw_direction.csv`.
 Sources: US Treasury, Fiscal Data (auction list, public); Databento GLBX.MDP3 1-minute futures prices (licensed, not uploaded).
