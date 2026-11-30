@@ -1,0 +1,14 @@
+"""record_30nov_seen_delay.py -- TRACK 3.150: the probe of the slow companies' own feeds and the listener's heartbeat. Idempotent."""
+from pathlib import Path
+t = Path("docs/TRACK.md"); s = t.read_text()
+A = """
+
+### 3.150 Two measurements of 'seen late': the slow companies' own feeds probed; a heartbeat in the listener (30 Nov 22:00)
+**Why.** SP-1 (3.149): an entry at minute 3 keeps under half, at minute 10 a seventh. The log: reading takes 6 seconds, seeing takes a middle of about 170 minutes. Founder's decision (2) of 30 Nov: use the first source for each kind of news. Two things were unknown and are now measured, not guessed.
+**(a) `python -m src.seen_delay probe`.** For Intel, Amazon, CrowdStrike, SanDisk, Micron, NVIDIA, Alphabet and TSMC it asks each company's OWN investor-relations feed at the addresses such sites commonly use (four patterns per site, 40 addresses; from Claude's memory, unverified until run). For each: answers or not, items, time of day printed, newest item, and for a results release found both in the feed and on disk, how many minutes the feed's time is before the SEC's stamp. USABLE = answers as a feed, time of day on at least half of its items, newest item under 120 days old. Read-only; nothing is connected by the probe. A usable feed is then added to the listener the way AMD's and Meta's are. No news wire is asked: GlobeNewswire's and Business Wire's terms are not settled (3.149).
+**(b) The heartbeat.** The listener now notes the time of every pass (`data_provenance/live/heartbeat.json`); a pause of more than 120 seconds between two passes closes a running stretch into `data_provenance/live/uptime.csv`. `python -m src.seen_delay uptime` -> `docs/listener_uptime.md`: the share of time the listener was running, and for every live item published since the heartbeat began, whether the listener was running at that minute. Items published while it ran show the SOURCE's delay; the others show OURS. This decides, with numbers, what the founder's 'no' to a machine that never sleeps costs. It starts from the next restart of the listener; nothing is known about the time before.
+**Checked on made-up data before sending** (and compiled with Python 3.11, the founder's version): three hours running, five asleep, one running -> '4.0 of 9.0 hours (44%)', one item published while running (seen after 1 minute) and one while not (181 minutes); a made-up Intel feed with a results release 8 minutes before its SEC stamp -> USABLE, 'feed earlier by 8 minutes'.
+**Priors.** #266: at least three of the eight companies have a usable own feed. #267: after a week of heartbeat, the listener was running for less than 80% of the time. #268: items published while it was running are seen within a middle of 5 minutes.
+"""
+if "### 3.150 Two measurements of 'seen late'" not in s: t.write_text(s.rstrip("\n") + A); print("  TRACK.md: 3.150 added")
+else: print("  TRACK.md: 3.150 already there -- skipped")
