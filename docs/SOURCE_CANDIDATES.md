@@ -18,3 +18,4 @@ New source addresses found later by the discovery search are added to this table
 
 | Google News search feed: DROPPED 28 Nov 2026 | named in the plan of 20 Nov as the free discovery search | none | its terms allow personal, non-commercial display only and forbid robots; replaced by the GDELT Project's index (TRACK 3.145) |
 | Treasury auction results: TESTED 28 Nov 2026 (MW-1) | market-wide headline, first kind | 11 of 16 tests pass: the note future moves 2.8 times the ordinary in the first 5 minutes; shares and gold 1.2 to 1.3 times | moves prices, no direction; MW-2 (direction and the cost of a late source) registered in TRACK 3.146 |
+| Jin10 (金十数据), https://www.jin10.com/ : proposed by the founder 30 Nov 2026 | fast market flashes across markets, in Chinese; commercial service, much of it relayed from other agencies | terms NOT read; no robot until they are | candidate; if allowed, MW-1 on its timed flashes (TRACK 3.148); claims unverified |
