@@ -31,6 +31,12 @@ FEEDS = [dict(name="PR Newswire: all releases", kind="wire", url="https://www.pr
          dict(name="NVIDIA newsroom", kind="company", ticker="NVDA", url="https://nvidianews.nvidia.com/releases.xml"),
          dict(name="AMD investor page", kind="company", ticker="AMD", url="https://ir.amd.com/rss/news-releases.xml"),
          dict(name="Meta investor page", kind="company", ticker="META", url="https://investor.atmeta.com/rss/pressrelease.aspx"),
+         # 30 Nov 2026 (TRACK 3.150-3.151): the companies' own investor feeds found usable by `python -m src.seen_delay probe`; their time is ahead of the SEC's stamp (Intel 8, Amazon 18, Micron 1 minute in the probe)
+         dict(name="Intel investor page", kind="company", ticker="INTC", url="https://www.intc.com/news-events/press-releases/rss"),
+         dict(name="Amazon investor page", kind="company", ticker="AMZN", url="https://ir.aboutamazon.com/rss/pressrelease.aspx"),
+         dict(name="Micron investor page", kind="company", ticker="MU", url="https://investors.micron.com/rss/pressrelease.aspx"),
+         dict(name="NVIDIA investor page", kind="company", ticker="NVDA", url="https://investor.nvidia.com/rss/pressrelease.aspx"),
+         dict(name="Alphabet investor page", kind="company", ticker="GOOG", url="https://abc.xyz/rss/pressrelease.aspx"),
          dict(name="SK Hynix newsroom", kind="company", ticker="SKHY", url="https://news.skhynix.com/feed/"),
          dict(name="Federal Reserve: monetary policy press releases", kind="fed", url="https://www.federalreserve.gov/feeds/press_monetary.xml")]
 RESEARCH = [      # founder, 20 Nov: research publishers and funds that publish their reports. THIRD PARTIES: their claims are theirs, they may hold a position.
