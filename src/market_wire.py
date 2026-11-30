@@ -51,7 +51,7 @@ ADMITTED = ["Federal Reserve: all press releases", "Federal Reserve: speeches", 
 # No rule has passed a test on it (DN-1 to DN-3, TRACK 3.138-3.140): it is not scored, not coloured, not a signal.
 DEBT_FORMS = ["424B5", "424B2", "424B3", "FWP"]; DEBT_WATCH = ["ORCL", "META", "GOOGL", "GOOG", "AMZN", "MSFT", "CRWV", "NVDA", "AVGO", "AMD", "INTC", "MU", "IBM", "CSCO", "AAPL", "DELL", "QCOM", "TXN"]; _cik: dict = {}
 LIVE = Path("data_provenance/live"); OUT = LIVE / "market_wire.jsonl"; STATE = LIVE / "market_wire_seen.json"; EVERY = 60.0; SLOW = {"Federal Register: documents filed for the next issues": 180.0}
-_last: dict = {}
+_last: dict = {}; _warned: dict = {}
 
 
 def collect(quiet=False) -> int:
@@ -63,7 +63,9 @@ def collect(quiet=False) -> int:
         _last[c["name"]] = time.time()
         try: I = items(c)
         except SystemExit: raise
-        except Exception: continue
+        except Exception as ex:
+            if not quiet and time.time() - _warned.get(c["name"], 0) > 1800: _warned[c["name"]] = time.time(); print(f"   .. market-wide source NOT answering: {c['name']} ({type(ex).__name__}: {str(ex)[:70]}); tried again every minute, said again in 30 minutes")
+            continue
         first = c["name"] not in warmed
         for it in I:
             uid = f"{c['name']}|{it['id']}"
@@ -110,7 +112,12 @@ def items(c: dict) -> list:
         return out
     if c["fmt"] == "fiscal":
         from datetime import timedelta
-        J = json.loads(N.fetch(c["url"].format(since=(datetime.now(NY) - timedelta(days=10)).strftime("%Y-%m-%d")), timeout=40)); out = []
+        since = (datetime.now(NY) - timedelta(days=10)).strftime("%Y-%m-%d"); J = None; err = None
+        for u in (c["url"].format(since=since), c["url"].replace("auction_date", "record_date").format(since=since)):      # 30 Nov 2026: a second spelling of the date field, in case the first is refused
+            try: J = json.loads(N.fetch(u, timeout=40)); break
+            except Exception as ex: err = ex
+        if J is None: raise err
+        out = []
         for a in J.get("data", []):
             y = next((v for k, v in a.items() if k.startswith("high_") and ("yield" in k or "rate" in k) and v not in (None, "", "null")), "")
             if not y: continue      # announced, not yet auctioned
@@ -178,6 +185,13 @@ def cmd_lag():
     if lags:
         z = sorted(lags); L.append(f"**Fiscal Data later by: smallest {z[0]:.0f}, middle {z[len(z) // 2]:.0f}, largest {z[-1]:.0f} minutes ({len(z)} results).**")
     else: L.append("**No result has been seen live on both sources yet. Auctions of bills are held on most Mondays to Thursdays at 11:30 New York; run this again after the listener has been on through one.**")
+    print("  asking both sources now:")
+    for nm in (TD, FD):
+        c = next(x for x in CANDIDATES if x["name"] == nm)
+        try: I = items(c); print(f"    ANSWERS | {nm}: {len(I)} auction results in its list" + (f"; for example: {I[0]['title'][:80]}" if I else " -- an empty list"))
+        except Exception as ex: print(f"    NO      | {nm}: {type(ex).__name__}: {str(ex)[:90]}")
+    st = json.loads(STATE.read_text()) if STATE.exists() else dict(warmed=[])
+    print(f"    the running listener has connected: TreasuryDirect {'yes' if TD in st.get('warmed', []) else 'NO'}, Fiscal Data {'yes' if FD in st.get('warmed', []) else 'NO -- restart the listener in Window 1 so that it loads the new source'}")
     DOCS.mkdir(exist_ok=True); (DOCS / "treasury_lag.md").write_text("\n".join(L) + "\n")
     print(f"  results seen live: TreasuryDirect {nTD}, Fiscal Data {nFD}, on both {len(pairs)} (stored on first connection and not counted: {first[TD]} and {first[FD]})")
     for (t, name, f), g in zip(pairs, lags): print(f"    Fiscal Data later by {g:.0f} minutes | {name} | TreasuryDirect {t.astimezone(NY):%d %b %H:%M} New York")

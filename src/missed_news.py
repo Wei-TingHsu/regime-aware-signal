@@ -16,7 +16,7 @@ did have as a filing can still be listed -- the column 'what the listener had' s
 Why GDELT and not Google News or Gemini: Google News' terms allow personal, non-commercial display only and forbid robots (read 28 Nov 2026), so the plan of
 20 Nov to use its search feed is dropped. Gemini needs a paid key. GDELT's terms: free 'for any academic, commercial, or governmental use', with credit.
 
-    python -m src.missed_news run              # free; about 2 minutes (one question every 6 seconds, as GDELT asks); the last 30 hours
+    python -m src.missed_news run              # free; 3 to about 20 minutes (it slows down when the index says 'too many requests'); the last 30 hours
     python -m src.missed_news run --hours 72   # a longer look back (at most 72)
 """
 from __future__ import annotations
@@ -29,7 +29,7 @@ NY = ZoneInfo("America/New_York"); MD = Path("docs/MISSED_NEWS.md"); LOG = Path(
 MIN_PUBLISHERS = 5      # chosen, not tested: a story needs this many different publishers
 SHARE = 0.5             # chosen, not tested: a headline joins a story when at least this share of its words are the story's words (and at least 2 words)
 NEAR_H = 36             # the listener's items of the company within this many hours of the story are compared with it
-PAUSE = 6.0             # GDELT asks for at most one question every 5 seconds
+PAUSE = 10.0            # seconds between questions at the start; raised by 5 after every 'too many requests'
 API = "https://api.gdeltproject.org/api/v2/doc/doc?query={q}&mode=artlist&maxrecords=250&timespan={h}h&sort=datedesc&format=json"
 # the words asked for, and the words a headline must hold to count as being ABOUT the company
 ASK = {"NVDA": ["Nvidia"], "AMD": ["AMD"], "MU": ["Micron"], "INTC": ["Intel"], "AVGO": ["Broadcom"], "SNDK": ["SanDisk"], "SKHY": ["SK Hynix"], "ORCL": ["Oracle"], "TSM": ["TSMC"], "CRWD": ["CrowdStrike"],
@@ -100,14 +100,19 @@ def _had(s: dict, L: list, names: list):
 
 
 def cmd_run(hours: int):
-    hours = max(6, min(int(hours), 72)); OUTDIR.mkdir(parents=True, exist_ok=True); seen = set(json.loads(SEEN.read_text())) if SEEN.exists() else set(); now = datetime.now(timezone.utc); rows = []; nart = 0; bad = []
-    print(f"Looking for news of the last {hours} hours about {len(ASK)} watched companies that the listener did not record. Free (the GDELT Project's news index); about {len(ASK) * PAUSE / 60:.0f} minutes; "
+    hours = max(6, min(int(hours), 72)); OUTDIR.mkdir(parents=True, exist_ok=True); seen = set(json.loads(SEEN.read_text())) if SEEN.exists() else set(); now = datetime.now(timezone.utc); rows = []; nart = 0; bad = []; pause = PAUSE
+    print(f"Looking for news of the last {hours} hours about {len(ASK)} watched companies that the listener did not record. Free (the GDELT Project's news index); from 3 minutes to about 20 if the index asks us to slow down; "
           f"a story needs {MIN_PUBLISHERS} different publishers. Nothing is sent to a paid model. Safe to stop with Ctrl+C and run again.")
     for i, (tk, names) in enumerate(ASK.items()):
-        if i: time.sleep(PAUSE)
-        try: A = _ask(names, hours)
-        except SystemExit: raise
-        except Exception as ex: bad.append(tk); print(f"  {tk}: no answer ({type(ex).__name__}: {str(ex)[:80]})"); continue
+        if i: time.sleep(pause)
+        A = None
+        for wait in (0, 30, 60, 120):      # 30 Nov 2026: the index answered 'too many requests' (error 429) to 12 of 14 questions at one question every 6 seconds; now it waits and asks again, and slows down for the rest of the run
+            if wait: print(f"  {tk}: the index says 'too many requests'; waiting {wait} seconds and asking again"); time.sleep(wait); pause = min(pause + 5, 40)
+            try: A = _ask(names, hours); break
+            except SystemExit: raise
+            except Exception as ex:
+                if "429" not in str(ex): print(f"  {tk}: no answer ({type(ex).__name__}: {str(ex)[:80]})"); break
+        if A is None: bad.append(tk); print(f"  {tk}: given up for this run; the next run asks again"); continue
         nart += len(A); S = [s for s in stories(A, names) if len(s["domains"]) >= MIN_PUBLISHERS]; L = _listener(tk); k = 0
         for s in sorted(S, key=lambda x: -len(x["domains"])):
             key = tk + "|" + hashlib.md5(" ".join(sorted(s["core"])).encode()).hexdigest()[:12]; verdict, what = _had(s, L, names)

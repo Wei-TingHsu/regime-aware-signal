@@ -54,7 +54,8 @@ def cmd_run(ndraw=NDRAW):
     nd, nG, npos = grids[NOTE]
     try:
         from src.leading import _conditions
-        lab, names = _conditions(pd.DatetimeIndex(ev.day) - pd.Timedelta(days=1))      # the condition known the day before
+        prevday = pd.DatetimeIndex(ev.day) - pd.Timedelta(days=1); u = pd.DatetimeIndex(sorted(set(prevday)))      # 30 Nov 2026: two auctions on one day gave the same date twice and the loader refused it; each date is now asked once
+        lab_u, names = _conditions(u); lab = None if lab_u is None else lab_u.reindex(prevday).to_numpy()      # the condition known the day before
     except Exception as e: print(f"  (market conditions not loaded: {type(e).__name__}: {str(e)[:80]})"); lab, names = None, {}
     n = len(ev); SUB = {"all auctions": np.ones(n, bool), "short terms (2 to 7 years)": (ev.years <= 7).to_numpy(), "long terms (10 to 30 years)": (ev.years >= 10).to_numpy()}
     if lab is not None:
@@ -95,13 +96,14 @@ def cmd_run(ndraw=NDRAW):
                         z = (mean - mu) / sd; zd = (dm - mu) / sd; p = float((np.sum(np.abs(zd) >= abs(z)) + 1) / (ndraw + 1))
                         rows.append(dict(signal=sig, future=name, entry=E, hold=H, situation=sname, n=k, bp=mean * 1e4, ordinary_bp=mu * 1e4, right=float(np.nanmean(xs[np.isfinite(xs)] > 0)), z=z, chance=p)); (ZA if sig == "A" else ZB).append(zd)
         print(f"  {name}: done")
-    R = pd.DataFrame(rows)
+    R = pd.DataFrame(rows); R["passes_grid_limit"] = False
     if R.empty: print("no cell had 30 auctions with prices"); return
     verdict = {}
     for sig, Z in (("A", ZA), ("B", ZB)):
         g = R[R.signal == sig]
         if g.empty: continue
-        mx = np.nanmax(np.abs(np.vstack(Z)), axis=0); top = float(g.z.abs().max()); verdict[sig] = (float((np.sum(mx >= top) + 1) / (ndraw + 1)), len(g), top)
+        mx = np.nanmax(np.abs(np.vstack(Z)), axis=0); top = float(g.z.abs().max()); lim = float(np.quantile(mx, 0.95)); verdict[sig] = (float((np.sum(mx >= top) + 1) / (ndraw + 1)), len(g), top, lim)
+        R.loc[R.signal == sig, "passes_grid_limit"] = R.loc[R.signal == sig, "z"].abs() >= lim      # a cell stronger than 95% of the draws' STRONGEST cells: it passes even after counting every cell tried
     R.to_csv(MA.DOCS / "mw_direction.csv", index=False); f1 = lambda v: f"{v:+.1f}"; hl = lambda h: "until 15:59" if h == "close" else f"{h} minutes"
     SN = {"A": "Signal A, the first move (go the way the 10-year note future went in the first 5 minutes)", "B": "Signal B, demand (buy when bid-to-cover is above the average of the last six auctions of that term, sell when below)"}
     L = ["# Test MW-2: can a Treasury auction result be traded, and what does a late source cost?", "", f"Fixed in TRACK 3.146 before running. {n} auction closings of notes and bonds since {MA.START}. All results are averages per trade in basis points (1 bp = 0.01%), BEFORE cost. "
@@ -110,7 +112,7 @@ def cmd_run(ndraw=NDRAW):
          "Cost, as an assumption: one price step is roughly " + ", ".join(f"{v} bp for {k}" for k, v in STEP_BP.items()) + ". A trade pays about one step in and one out, so an average smaller than two steps is not tradable.", ""]
     for sig in ("A", "B"):
         if sig not in verdict: continue
-        p, k, top = verdict[sig]; g = R[R.signal == sig]
+        p, k, top, lim = verdict[sig]; g = R[R.signal == sig]
         L += [f"## {SN[sig]}", "", f"**Whole grid ({k} cells): the strongest cell would be matched by luck in {p:.1%} of draws -> {'MORE THAN LUCK' if p < 0.05 else 'not more than luck'}.**", ""]
         for name in grids:
             a = g[(g.future == name) & (g.situation == "all auctions")]
@@ -121,6 +123,9 @@ def cmd_run(ndraw=NDRAW):
                 if all(x.empty for x in c): continue
                 L.append(f"| {E} | " + " | ".join("" if x.empty else f"{f1(x.bp.iloc[0])} (chance {x.chance.iloc[0]:.3f})" for x in c) + " |")
             L.append("")
+        ok = g[g.passes_grid_limit == True]; ok = ok.reindex(ok.z.abs().sort_values(ascending=False).index)
+        L += [f"### Cells that pass on their own after counting all {k} cells tried: {len(ok)}", "", "A cell is listed when it is stronger than the strongest cell of 95% of the draws. Every other cell, however small its own chance, could be the luck of trying many cells.", ""]
+        if len(ok): L += ["| future | situation | entry | hold | auctions | average bp | ordinary bp | right, % |", "|---|---|---|---|---|---|---|---|"] + [f"| {x.future} | {x.situation} | {x.entry} | {hl(x.hold)} | {x.n} | {f1(x.bp)} | {f1(x.ordinary_bp)} | {x.right:.0%} |" for x in ok.itertuples()] + [""]
         b = g.reindex(g.z.abs().sort_values(ascending=False).index).head(15)
         L += ["### The 15 strongest cells of this signal (any future, any situation)", "", "| future | situation | entry | hold | auctions | average bp | ordinary bp | right, % | chance (this cell alone) |", "|---|---|---|---|---|---|---|---|---|"]
         L += [f"| {x.future} | {x.situation} | {x.entry} | {hl(x.hold)} | {x.n} | {f1(x.bp)} | {f1(x.ordinary_bp)} | {x.right:.0%} | {x.chance:.4f} |" for x in b.itertuples()] + [""]
@@ -130,12 +135,14 @@ def cmd_run(ndraw=NDRAW):
     (MA.DOCS / "mw_direction.md").write_text("\n".join(L) + "\n")
     for sig in ("A", "B"):
         if sig not in verdict: continue
-        p, k, top = verdict[sig]; g = R[R.signal == sig]; print(f"{SN[sig]}"); print(f"  WHOLE GRID, {k} cells: chance {p:.4f} -> {'MORE THAN LUCK' if p < 0.05 else 'not more than luck'}")
+        p, k, top, lim = verdict[sig]; g = R[R.signal == sig]; print(f"{SN[sig]}"); print(f"  WHOLE GRID, {k} cells: chance {p:.4f} -> {'MORE THAN LUCK' if p < 0.05 else 'not more than luck'}")
         for name in grids:
             a = g[(g.future == name) & (g.situation == "all auctions")]
             for H in HOLD:
                 c = a[a.hold == H].sort_values("entry")
                 if len(c): print(f"    {name}, hold {hl(H)}: " + " | ".join(f"entry {x.entry}: {f1(x.bp)} bp ({x.chance:.3f})" for x in c.itertuples()))
+        ok = g[g.passes_grid_limit == True]; print(f"  cells that pass on their own after counting all {k} cells: {len(ok)}" + (" -- by future: " + ", ".join(f"{a}: {b}" for a, b in ok.groupby("future").size().items()) + "; by entry minute: " + ", ".join(f"{a}: {b}" for a, b in ok.groupby("entry").size().items()) if len(ok) else ""))
+        for x in ok.reindex(ok.z.abs().sort_values(ascending=False).index).head(12).itertuples(): print(f"    passes: {f1(x.bp)} bp (ordinary {f1(x.ordinary_bp)}), right {x.right:.0%}, {x.n} auctions | {x.future} | {x.situation} | entry {x.entry} | hold {hl(x.hold)}")
         for x in g.reindex(g.z.abs().sort_values(ascending=False).index).head(6).itertuples(): print(f"    strongest: {f1(x.bp)} bp (ordinary {f1(x.ordinary_bp)}), right {x.right:.0%}, chance {x.chance:.4f}, {x.n} auctions | {x.future} | {x.situation} | entry {x.entry} | hold {hl(x.hold)}")
     print("-> docs/mw_direction.md, docs/mw_direction.csv")
 
