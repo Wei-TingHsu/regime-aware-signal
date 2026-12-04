@@ -29,11 +29,13 @@ NY = ZoneInfo("America/New_York"); MD = Path("docs/MISSED_NEWS.md"); LOG = Path(
 MIN_PUBLISHERS = 5      # chosen, not tested: a story needs this many different publishers
 SHARE = 0.5             # chosen, not tested: a headline joins a story when at least this share of its words are the story's words (and at least 2 words)
 NEAR_H = 36             # the listener's items of the company within this many hours of the story are compared with it
-PAUSE = 10.0            # seconds between questions at the start; raised by 5 after every 'too many requests'
+PAUSE = 45.0            # seconds between two questions
 API = "https://api.gdeltproject.org/api/v2/doc/doc?query={q}&mode=artlist&maxrecords=250&timespan={h}h&sort=datedesc&format=json"
 # the words asked for, and the words a headline must hold to count as being ABOUT the company
-ASK = {"NVDA": ["Nvidia"], "AMD": ["AMD"], "MU": ["Micron"], "INTC": ["Intel"], "AVGO": ["Broadcom"], "SNDK": ["SanDisk"], "SKHY": ["SK Hynix"], "ORCL": ["Oracle"], "TSM": ["TSMC"], "CRWD": ["CrowdStrike"],
-       "GOOG": ["Alphabet", "Google"], "META": ["Meta Platforms", "Meta"], "AMZN": ["Amazon"], "MSFT": ["Microsoft"]}
+ASK = {"NVDA": ["Nvidia"], "AMD": ["Advanced Micro Devices", "AMD"], "MU": ["Micron"], "INTC": ["Intel"], "AVGO": ["Broadcom"], "SNDK": ["SanDisk"], "SKHY": ["SK Hynix"], "ORCL": ["Oracle"], "TSM": ["Taiwan Semiconductor", "TSMC"], "CRWD": ["CrowdStrike"],
+       "GOOG": ["Alphabet", "Google"], "META": ["Meta Platforms", "Meta"], "AMZN": ["Amazon"], "MSFT": ["Microsoft"],
+       "OPENAI": ["OpenAI"], "ANTHROPIC": ["Anthropic"]}      # 4 Dec 2026: two private companies whose news moves the whole AI group (the OpenAI revenue report of 3 Dec); the listener has no source for them at all
+GROUPS = [["NVDA", "OPENAI", "ANTHROPIC"], ["AMD", "MU", "INTC", "AVGO"], ["SNDK", "SKHY", "ORCL", "TSM", "CRWD"], ["GOOG", "META"], ["AMZN", "MSFT"]]      # 4 Dec 2026: names asked for in ONE question; 5 questions instead of 16 (the index refused most single questions on 30 Nov). The much-written-about names are kept apart, because one question returns at most 250 articles
 STOP = set("""about after again against amid also and are been before being below between both but can could does down during each for from had has have her here his how into its just more most new not now off one only other our out over own
 said says say same she should some such than that the their them then there these they this those through too under until very was were what when where which while who why will with would you your
 stock stocks share shares price prices market markets today week news report reports reported analyst analysts buy sell hold rating target inc corp company companies nasdaq nyse ticker here's heres what's whats""".split())
@@ -45,10 +47,9 @@ def _words(title: str, names: list) -> set:
     return {w for w in re.findall(r"[a-z][a-z0-9\-']{2,}", t) if w not in STOP}
 
 
-def _ask(names: list, hours: int) -> list:
+def _get(url: str) -> list:
     from src import news_listener as N
-    q = "(" + " OR ".join(f'"{n}"' for n in names) + ")" if len(names) > 1 else f'"{names[0]}"'
-    body = N.fetch(API.format(q=urllib.parse.quote(q + " sourcelang:english"), h=hours), timeout=60)
+    body = N.fetch(url, timeout=60)
     try: J = json.loads(body)
     except Exception: raise ValueError("GDELT answered with text, not a list: " + body[:90].decode("utf-8", "replace").replace("\n", " "))
     out = []
@@ -57,6 +58,23 @@ def _ask(names: list, hours: int) -> list:
         except Exception: continue
         out.append(dict(title=str(a.get("title", "")).strip(), domain=str(a.get("domain", "")), url=str(a.get("url", "")), when=when))
     return out
+
+
+def _ask(names: list, hours: int) -> list:
+    """one question for several names; a name under 5 letters is left out of the question (the index refuses short phrases) and still counts in a headline"""
+    q = [n for n in names if len(n) >= 5]; phrase = "(" + " OR ".join('"%s"' % n for n in q) + ")" if len(q) > 1 else '"%s"' % q[0]
+    return _get(API.format(q=urllib.parse.quote(phrase + " sourcelang:english"), h=hours))
+
+
+def _patient(fn, label: str):
+    """ask; on 'too many requests' wait 60, 120, 180 seconds and ask again. -> the answer, or None"""
+    for wait in (0, 60, 120, 180):
+        if wait: print(f"  {label}: the index says 'too many requests'; waiting {wait} seconds and asking again"); time.sleep(wait)
+        try: return fn()
+        except SystemExit: raise
+        except Exception as ex:
+            if "429" not in str(ex): print(f"  {label}: no answer ({type(ex).__name__}: {str(ex)[:80]})"); return None
+    print(f"  {label}: given up for this run; the next run asks again"); return None
 
 
 def stories(arts: list, names: list) -> list:
@@ -101,25 +119,24 @@ def _had(s: dict, L: list, names: list):
 
 def cmd_run(hours: int):
     hours = max(6, min(int(hours), 72)); OUTDIR.mkdir(parents=True, exist_ok=True); seen = set(json.loads(SEEN.read_text())) if SEEN.exists() else set(); now = datetime.now(timezone.utc); rows = []; nart = 0; bad = []; pause = PAUSE
-    print(f"Looking for news of the last {hours} hours about {len(ASK)} watched companies that the listener did not record. Free (the GDELT Project's news index); from 3 minutes to about 20 if the index asks us to slow down; "
+    print(f"Looking for news of the last {hours} hours about {len(ASK)} watched names (14 listed companies, OpenAI and Anthropic) that the listener did not record. Free (the GDELT Project's news index); five questions, 45 seconds apart: about 4 minutes, up to about 30 if the index asks us to slow down; "
           f"a story needs {MIN_PUBLISHERS} different publishers. Nothing is sent to a paid model. Safe to stop with Ctrl+C and run again.")
-    for i, (tk, names) in enumerate(ASK.items()):
-        if i: time.sleep(pause)
-        A = None
-        for wait in (0, 30, 60, 120):      # 30 Nov 2026: the index answered 'too many requests' (error 429) to 12 of 14 questions at one question every 6 seconds; now it waits and asks again, and slows down for the rest of the run
-            if wait: print(f"  {tk}: the index says 'too many requests'; waiting {wait} seconds and asking again"); time.sleep(wait); pause = min(pause + 5, 40)
-            try: A = _ask(names, hours); break
-            except SystemExit: raise
-            except Exception as ex:
-                if "429" not in str(ex): print(f"  {tk}: no answer ({type(ex).__name__}: {str(ex)[:80]})"); break
-        if A is None: bad.append(tk); print(f"  {tk}: given up for this run; the next run asks again"); continue
-        nart += len(A); S = [s for s in stories(A, names) if len(s["domains"]) >= MIN_PUBLISHERS]; L = _listener(tk); k = 0
+    got = {}
+    for g, grp in enumerate(GROUPS):
+        if g: time.sleep(PAUSE)
+        A = _patient(lambda: _ask([n for t in grp for n in ASK[t]], hours), ", ".join(grp))
+        for t in grp: got[t] = A
+        if A is not None: nart += len(A); print(f"  {', '.join(grp)}: {len(A)} articles" + (" (the index gives at most 250 a question: the oldest of these hours may be cut off)" if len(A) >= 250 else ""))
+    for tk, names in ASK.items():
+        A = got.get(tk)
+        if A is None: bad.append(tk); continue
+        S = [s for s in stories(A, names) if len(s["domains"]) >= MIN_PUBLISHERS]; L = _listener(tk); k = 0
         for s in sorted(S, key=lambda x: -len(x["domains"])):
             key = tk + "|" + hashlib.md5(" ".join(sorted(s["core"])).encode()).hexdigest()[:12]; verdict, what = _had(s, L, names)
             if key in seen or any(r["ticker"] == tk and len(r["core"] & s["core"]) >= 3 for r in rows): continue      # already listed, or the same story in other words
             seen.add(key); first = min(s["arts"], key=lambda a: a["when"]); k += 1
             rows.append(dict(ticker=tk, core=s["core"], headline=first["title"][:160], publishers=len(s["domains"]), domains=s["domains"][:4], first=s["first"], url=first["url"], verdict=verdict, what=what))
-        print(f"  {tk}: {len(A)} articles, {len(S)} stories carried by {MIN_PUBLISHERS}+ publishers, {k} new")
+        if S: print(f"  {tk}: {len(S)} stories carried by {MIN_PUBLISHERS}+ publishers, {k} new")
     miss = [r for r in rows if r["verdict"] == "MISSED"]
     with FOUND.open("a") as f:
         for r in rows: f.write(json.dumps(dict(found=now.isoformat(), ticker=r["ticker"], headline=r["headline"], publishers=r["publishers"], domains=r["domains"], first_seen_by_gdelt=r["first"].isoformat(), url=r["url"], verdict=r["verdict"], listener=r["what"]), ensure_ascii=False) + "\n")
@@ -137,5 +154,30 @@ def cmd_run(hours: int):
     for r in sorted(miss, key=lambda x: -x["publishers"])[:12]: print(f"    MISSED | {r['ticker']} | {r['publishers']} publishers | first seen {r['first'].astimezone(NY):%d %b %H:%M} New York | {r['headline'][:100]}")
 
 
+def cmd_story(words: str, start: str, end: str):
+    """WHO CARRIED ONE STORY FIRST. Asks the index for the articles whose text holds all the words, between two days, oldest first, and lists the first sighting of every publisher."""
+    a = datetime.strptime(start, "%Y-%m-%d"); b = datetime.strptime(end, "%Y-%m-%d") + timedelta(days=1)
+    url = "https://api.gdeltproject.org/api/v2/doc/doc?query=" + urllib.parse.quote(words + " sourcelang:english") + f"&mode=artlist&maxrecords=250&startdatetime={a:%Y%m%d}000000&enddatetime={b:%Y%m%d}000000&sort=dateasc&format=json"
+    print(f"Who carried it first: articles with the words [{words}] from {start} to {end} (UTC days), oldest first. One question to the GDELT index; free.")
+    A = _patient(lambda: _get(url), "the story")
+    if A is None: return
+    if not A: print("  the index holds no article with these words in these days; try fewer words or more days"); return
+    first = {}
+    for x in sorted(A, key=lambda x: x["when"]): first.setdefault(x["domain"], x)
+    R = sorted(first.values(), key=lambda x: x["when"]); t0 = R[0]["when"]
+    L = [f"## [{words}], {start} to {end}", "", f"Asked {datetime.now(NY):%Y-%m-%d %H:%M} New York. {len(A)} articles of {len(R)} publishers (the index gives at most 250). 'First seen' is the minute the GDELT index saw the publisher's first article, in steps of 15 minutes; it is NOT the minute of publication, "
+         "and the index does not read every site (paid sites such as the Wall Street Journal are often missing or late). Read it as the ORDER of the free sites, not as exact times. Index: the GDELT Project, https://www.gdeltproject.org/.", "",
+         "| order | publisher | first seen (New York) | minutes after the first | headline |", "|---|---|---|---|---|"]
+    for k, x in enumerate(R[:40], 1): L.append(f"| {k} | {x['domain']} | {x['when'].astimezone(NY):%Y-%m-%d %H:%M} | {(x['when'] - t0).total_seconds() / 60:.0f} | {x['title'][:110].replace('|', '/')} |")
+    f = Path("docs/press_race.md"); old = f.read_text() if f.exists() else "# Who carried a press story first\n\nOne section per story, added by `python -m src.missed_news story` (TRACK 3.152). Information for choosing sources; nothing here is a signal.\n"
+    f.write_text(old.rstrip("\n") + "\n\n" + "\n".join(L) + "\n")
+    print(f"  {len(A)} articles of {len(R)} publishers. The first 15 publishers, by the time the index first saw them:")
+    for k, x in enumerate(R[:15], 1): print(f"    {k:2d}. {x['when'].astimezone(NY):%d %b %H:%M} New York (+{(x['when'] - t0).total_seconds() / 60:.0f} min) | {x['domain']} | {x['title'][:80]}")
+    print("-> docs/press_race.md")
+
+
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["run"]); ap.add_argument("--hours", type=int, default=30); a = ap.parse_args(); cmd_run(a.hours)
+    ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["run", "story"]); ap.add_argument("--hours", type=int, default=30); ap.add_argument("--words", default=""); ap.add_argument("--start", default=""); ap.add_argument("--end", default=""); a = ap.parse_args()
+    if a.cmd == "run": cmd_run(a.hours)
+    elif not (a.words and a.start and a.end): print('give the words and the days, for example: python -m src.missed_news story --words "OpenAI revenue target" --start 2026-12-03 --end 2026-12-05')
+    else: cmd_story(a.words, a.start, a.end)
