@@ -1,6 +1,6 @@
 # The addition and subtraction pool of NVIDIA (NVDA): forward log, first version
 
-Run 2026-12-05 07:03 New York. Method fixed in TRACK 3.155. Each news item enters the moment it is released. Its effect is the market's own measure: NVDA's move from the last close before the item to the first close after it, minus the chip-sector fund SMH over the same days. Sides come from the engine's own-stock score (or, for press stories the listener cannot see, from the direction entered by hand). 'Forward: yes' = the row was written before its effect could be measured. Nothing here is a tested rule or a trade suggestion.
+Run 2026-12-05 07:20 New York. Method fixed in TRACK 3.155. Each news item enters the moment it is released. Its effect is the market's own measure: NVDA's move from the last close before the item to the first close after it, minus the chip-sector fund SMH over the same days. Sides come from the engine's own-stock score (or, for press stories the listener cannot see, from the direction entered by hand). 'Forward: yes' = the row was written before its effect could be measured. Nothing here is a tested rule or a trade suggestion.
 
 **Highest close ever: 238.86 on 2026-10-06. Last close: 138.81 (-41.9% from the high).** News archive of this pool starts 2026-10-01: older information is not in it.
 
