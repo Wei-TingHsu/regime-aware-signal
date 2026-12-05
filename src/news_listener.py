@@ -123,6 +123,29 @@ PERIODIC_FORMS = {"10-Q": "quarterly report (10-Q) filed", "10-K": "annual repor
 MORE_FORMS = {**LATE_FORMS, **PERIODIC_FORMS}
 
 
+# 5 Dec 2026 (TRACK 3.154), the founder's decision: a company telling the market that a report will be late is flagged AT ONCE, by rule, with no test and no model
+# ('this sort of situation is very uncommon to use ML to learn the test, so we should just decide straight away').
+RX_TROUBLE = (r"(?:unable|not\s+(?:be\s+)?able|does\s+not\s+expect|do\s+not\s+expect|will\s+not\s+be\s+able)\s+to\s+(?:timely\s+)?file|delay(?:ed|ing|s)?\s+(?:in\s+|the\s+|its\s+|our\s+)?filing|12b-25|"
+              r"(?:plan|expect|intend)s?\s+to\s+file\s+(?:our|its|the)\s+(?:quarterly\s+report\s+on\s+)?(?:form\s+)?10-[QK]\s+(?:in\s+the\s+coming|at\s+a\s+later|by\s+|within|as\s+soon)|"
+              r"additional\s+time\s+(?:is\s+needed\s+)?to\s+complete|should\s+no\s+longer\s+be\s+relied\s+upon|non-reliance\s+on\s+previously|restate(?:ment)?\s+(?:of\s+)?(?:its|our|the\s+company's|previously)\s+(?:previously\s+)?(?:issued\s+)?financial")
+
+
+def filing_flag(form: str, items: str, text: str):
+    """-> a plain sentence when a filing or a release says a report is late or earlier figures are in doubt, else None. A rule, not a reading: no model, no test."""
+    f = (form or "").upper()
+    if f in LATE_FORMS: return "LATE-FILING NOTICE: the company has told the SEC that its " + ("quarterly" if "10-Q" in f else "annual") + " report will be late (Form 12b-25)"
+    if f.startswith("8-K") and "4.02" in (items or ""): return "EARLIER FIGURES IN DOUBT: the company says financial statements it issued before can no longer be relied on (8-K item 4.02)"
+    if f.startswith("8-K") and "4.01" in (items or ""): return "AUDITOR CHANGED: the company reports a change of its auditor (8-K item 4.01)"
+    if f in PERIODIC_FORMS: return None      # every annual and quarterly report holds such words in its standard risk text; those are left to the reader
+    m = None
+    for x in re.finditer(RX_TROUBLE, text or "", re.I):
+        near = (text or "")[max(0, x.start() - 60):x.end() + 140]
+        if re.search(r"10-[QK]|quarterly\s+report|annual\s+report|periodic\s+report|12b-25|relied\s+upon|non-reliance|restate", near, re.I): m = x; break      # 'unable to file patents' is not a late report
+    if not m: return None
+    a = max(0, m.start() - 140); snip = re.sub(r"\s+", " ", (text or "")[a:m.end() + 160]).strip()
+    return "FILING DELAY OR DOUBT IN THE TEXT: '..." + snip + "...'"
+
+
 def _sec_title(form: str, items: str) -> str: return MORE_FORMS.get(form.upper()) or f"{form} items {items or 'n/a'}"
 
 
@@ -304,6 +327,8 @@ def handle(src: dict, it: dict, tk: str, kind: str, state: dict, drill=False, do
         else: text = sec_text(src["cik"], it["accession"], it["primary"]) if src["kind"] == "sec" else text_of(fetch(it["link"]))
         if src["kind"] == "sec" and str(it.get("form", "")).upper() in PERIODIC_FORMS: text = "[" + PERIODIC_FORMS[it["form"].upper()] + "; only the parts on controls, legal proceedings, risk factors, contingencies and later events are given]\n" + periodic_focus(text)
         if src["kind"] == "sec" and str(it.get("form", "")).upper() in LATE_FORMS: text = "[" + LATE_FORMS[it["form"].upper()] + ". The company states below why it cannot file on time and whether results will change.]\n" + text
+        fl = filing_flag(str(it.get("form", "")), str(it.get("items", "")), text) if src["kind"] in ("sec", "company", "wire") else None
+        if fl: row["flag"] = fl; print("\a!!! FLAG (set by rule, no test): " + fl[:300])
         if len(text.split()) < (25 if src["kind"] == "research" else 80): raise ValueError(f"only {len(text.split())} words fetched")
         import hashlib
         stem = f"{tk}_{day}_{re.sub(r'[^A-Za-z0-9]+', '', src['name'])[:14]}" + ("" if kind in ("results", "fed") else "_" + hashlib.md5(str(it["id"]).encode()).hexdigest()[:6]); d = score(tk, f"research|{src['name']}|{src.get('position', '')}" if kind == "research" else kind, text, stem, pub or now); row.update(score_s=round((datetime.now(timezone.utc) - now).total_seconds()), words=len(text.split()), read=d, line=_line(d, kind))

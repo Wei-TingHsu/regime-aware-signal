@@ -35,7 +35,7 @@ def load(now=None) -> dict:
         seen = _ts(r.get("seen")); pub = _ts(r.get("published"))
         if seen is None: continue
         rel = min(pub, seen) if pub is not None else seen; kind = str(r.get("kind", "")); d = r.get("read") if isinstance(r.get("read"), dict) else None
-        base = dict(ticker=r.get("ticker"), kind=kind, title=str(r.get("title", ""))[:140], source=str(r.get("source", "")), release=rel, seen=seen, lag_s=r.get("lag_published_s"), score_s=r.get("score_s"), drill=bool(r.get("drill")), rescored=bool(r.get("rescored")), read=d, link=r.get("link", ""))
+        base = dict(ticker=r.get("ticker"), kind=kind, title=str(r.get("title", ""))[:140], source=str(r.get("source", "")), release=rel, seen=seen, lag_s=r.get("lag_published_s"), score_s=r.get("score_s"), drill=bool(r.get("drill")), rescored=bool(r.get("rescored")), read=d, link=r.get("link", ""), flag=r.get("flag"))
         base["stale"] = (seen - rel).total_seconds() > 86400      # already more than a day old when first seen: read when a source was first connected, not live news
         if d is None or r.get("empty") or "(again)" in kind or kind == "other": other.append(base); continue
         if kind == "results" and (d.get("facts") or {}).get("revenue") in (None, "", "null") and not any(d.get(k) for k in ("own_stock", "market", "results_vs_prior_guidance")): other.append(base); continue
@@ -44,6 +44,8 @@ def load(now=None) -> dict:
     for b in S: b["action"] = action(b, now)
     beat = (now - datetime.fromtimestamp(SEEN.stat().st_mtime, timezone.utc)).total_seconds() if SEEN.exists() else None
     dup = sum("(again)" in b["kind"] for b in other); alerts = [b for b in S if b["action"]["state"] == "none" and not b["drill"] and (now - b["release"]).total_seconds() < 86400 and (abs(_num((b["read"] or {}).get("own_stock"))) >= 0.3 or _num((b["read"] or {}).get("material")) >= 0.5)]
+    flagged = [b for b in S + other if b.get("flag") and not b["drill"] and (now - b["release"]).total_seconds() < 5 * 86400]      # 5 Dec 2026 (TRACK 3.154): a late-filing flag is shown for five days whatever its score, also when the reading failed
+    alerts = flagged + [b for b in alerts if not b.get("flag")]
     return dict(now=now, scored=S, alerts=alerts, duplicates=dup, old_hidden=n_old, heartbeat_s=beat, record=record(), untested=untested(S))
 
 

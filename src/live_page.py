@@ -112,7 +112,10 @@ def _body(tz: str):
 
     cards = []
     for b in D["alerts"][:6]:
-        d = b["read"] or {}; cards.append(f"<div class='sig sshut'><b>{b['ticker']}: reads as {V.direction(b)}</b> (own-stock score {V._num(d.get('own_stock')):+.2f}) · released {b['release'].astimezone(Z):%Y-%m-%d %H:%M} local time<br>{b['source']}: {b['title']} — {V.kind_label(b)}<br><span class='smut'>Information only: no tested trading rule exists yet for this kind of news.</span></div>")
+        d = b["read"] or {}
+        if b.get("flag"):
+            cards.append(f"<div class='sig sshut'><b>{b['ticker']}: {_html.escape(str(b['flag'])[:420])}</b><br>{b['source']}: {b['title']} · released {b['release'].astimezone(Z):%Y-%m-%d %H:%M} local time<br><span class='smut'>Flag set by a fixed rule the moment the document was seen (founder's decision of 5 Dec 2026): not tested, not a trade suggestion. Shown for five days.</span></div>"); continue
+        cards.append(f"<div class='sig sshut'><b>{b['ticker']}: reads as {V.direction(b)}</b> (own-stock score {V._num(d.get('own_stock')):+.2f}) · released {b['release'].astimezone(Z):%Y-%m-%d %H:%M} local time<br>{b['source']}: {b['title']} — {V.kind_label(b)}<br><span class='smut'>Information only: no tested trading rule exists yet for this kind of news.</span></div>")
     if not cards: cards = ["<div class='sig sshut'><span class='smut'>No alert in the last 24 hours.</span></div>"]
     block("Current Low-Confidence Alerts (no tested rule)", "News from the last 24 hours that reads strongly but has no tested trading rule. Information, not a trade suggestion: the kinds tested so far (short-seller reports, well-known investors' calls) moved the price before a user could act.", cards)
 
