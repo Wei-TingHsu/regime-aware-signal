@@ -66,7 +66,7 @@ Return STRICT JSON, no preamble:
  "main_claims": [up to three short sentences stating the report's main claims in neutral words],
  "evidence": one quoted clause that best supports own_stock}"""
 RX_RESULTS = r"\b(reports?|announces?|posts?|delivers?)\b.*\b(quarter(ly)?|results|earnings)\b"
-RX_NOT = r"\b(to (report|announce|host|release|webcast|present)|sets? (date|conference)|conference call|date for|schedules?|will (report|announce|host)|timing of|investor (day|conference))\b"
+RX_NOT = r"\b(to (report|announce|host|release|webcast|present)|sets? (date|conference)|conference call|date for|schedules?|will (report|announce|host)|timing of|investor (day|conference)|dividend|repurchase|buyback)\b"
 RX_EVENT = r"\$\s?\d[\d.,]*\s?(billion|million)|\b(acquir\w*|acquisition|merger|merge[sd]?|divest\w*|to sell|completes?|definitive agreement|strategic (partnership|collaboration|investment)|multi-?year|invest(s|ment)? (of )?\$|\$\s?\d[\d.,]*\s?(billion|million)|chief executive|\bCEO\b|\bCFO\b|chief financial|appoints?|names? new|resign\w*|retire\w*|steps? down|succession|guidance|outlook|preliminary|offering|notes due|buyback|repurchase|dividend|stock split|restructur\w*|layoffs?|workforce reduction|investigation|settle\w*|lawsuit|export (control|licen[cs]e)|breach|outage|recall)\b"      # a company-feed title that looks like a material event (17 Nov: the acquisition AMD announced on its own page was only logged)
 EVENT_ITEMS = {"1.01", "1.02", "1.03", "1.05", "2.01", "2.03", "2.04", "2.05", "2.06", "3.01", "4.01", "4.02", "5.01", "5.02", "7.01", "8.01"}
 
@@ -111,11 +111,32 @@ def sec_ciks() -> dict:
 def sec_recent(cik: str, n=6) -> list:
     r = json.loads(fetch(f"https://data.sec.gov/submissions/CIK{cik}.json"))["filings"]["recent"]; out = []
     for i in range(min(n, len(r.get("form", [])))):
-        out.append(dict(id=r["accessionNumber"][i], form=r["form"][i], items=(r.get("items") or [""] * 99)[i] or "", accession=r["accessionNumber"][i], primary=(r.get("primaryDocument") or [""] * 99)[i], published=_when(str(r["acceptanceDateTime"][i])), title=f"{r['form'][i]} items {(r.get('items') or [''] * 99)[i] or 'n/a'}"))
+        out.append(dict(id=r["accessionNumber"][i], form=r["form"][i], items=(r.get("items") or [""] * 99)[i] or "", accession=r["accessionNumber"][i], primary=(r.get("primaryDocument") or [""] * 99)[i], published=_when(str(r["acceptanceDateTime"][i])), title=_sec_title(r["form"][i], (r.get("items") or [""] * 99)[i] or "")))
     return out
 
 
 SEC_CURRENT = "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type={form}&company=&dateb=&owner=include&count=100&output=atom"
+# 5 Dec 2026 (TRACK 3.153): the listener kept only 8-K and 6-K. A notice that a quarterly or annual report will be LATE (Form 12b-25, listed as 'NT 10-Q' / 'NT 10-K')
+# and the report itself were dropped unread -- found when NVIDIA's 10-Q for the quarter to 25 Oct 2026 was not filed by its due date of 4 Dec.
+LATE_FORMS = {"NT 10-Q": "NOTICE THAT THE QUARTERLY REPORT WILL BE LATE (Form 12b-25)", "NT 10-K": "NOTICE THAT THE ANNUAL REPORT WILL BE LATE (Form 12b-25)"}
+PERIODIC_FORMS = {"10-Q": "quarterly report (10-Q) filed", "10-K": "annual report (10-K) filed", "10-Q/A": "quarterly report AMENDED (10-Q/A)", "10-K/A": "annual report AMENDED (10-K/A)"}
+MORE_FORMS = {**LATE_FORMS, **PERIODIC_FORMS}
+
+
+def _sec_title(form: str, items: str) -> str: return MORE_FORMS.get(form.upper()) or f"{form} items {items or 'n/a'}"
+
+
+def periodic_focus(text: str, cap: int = 14000) -> str:
+    """a 10-Q or 10-K is far longer than the reader takes. Keep the parts where trouble is written down: controls and procedures, legal proceedings, risk factors,
+    contingencies, later events, restatements. For each heading the LAST place it stands is used (the first is the table of contents)."""
+    heads = [("CONTROLS AND PROCEDURES", r"Controls\s+and\s+Procedures"), ("LEGAL PROCEEDINGS", r"Legal\s+Proceedings"), ("RISK FACTORS", r"Item\s+1A\.?\s*Risk\s+Factors"),
+             ("COMMITMENTS AND CONTINGENCIES", r"Commitments\s+and\s+Contingencies"), ("SUBSEQUENT EVENTS", r"Subsequent\s+Events?"), ("RESTATEMENT", r"Restate(ment|d)")]
+    parts = []; each = cap // (len(heads) + 1)
+    for name, rx in heads:
+        m = list(re.finditer(rx, text, re.I))
+        if m: parts.append(f"[{name}]\n" + text[m[-1].start():m[-1].start() + each])
+    return (text[:each] + "\n\n" + "\n\n".join(parts)) if parts else text[:cap]
+
 
 
 def sec_current(by_cik: dict) -> dict:
@@ -123,14 +144,18 @@ def sec_current(by_cik: dict) -> dict:
     (middle 36 s against 73 s after acceptance). -> {source name: [items]} for the companies of the list, in the shape sec_recent gives; the company's own list
     stays as the backup, and a filing seen on both is taken once (same accession number)."""
     out = {}
-    for form in ("8-K", "6-K"):
-        for it in feed_items(fetch(SEC_CURRENT.format(form=form))):
+    for form in ("8-K", "6-K", "NT 10-Q", "NT 10-K", "10-Q", "10-K"):
+        try: cur = feed_items(fetch(SEC_CURRENT.format(form=form.replace(" ", "+"))))
+        except Exception:
+            if form in ("8-K", "6-K"): raise
+            continue      # one of the added lists not answering must not stop the two that were there before
+        for it in cur:
             m = re.search(r"/data/(\d+)/", it.get("link", "")); a = re.search(r"(\d{10})-?(\d{2})-?(\d{6})", it.get("link", "").split("/data/")[-1])
             if not m or not a or it["title"].split(" - ")[0].strip().upper() != form or it.get("published") is None: continue
             src = by_cik.get(m.group(1).zfill(10))
             if src is None: continue
             acc = f"{a.group(1)}-{a.group(2)}-{a.group(3)}"; items = ",".join(re.findall(r"Item (\d+\.\d+)", it.get("summary", "")))
-            out.setdefault(src, []).append(dict(id=acc, form=form, items=items, accession=acc, primary="", published=it["published"], title=f"{form} items {items or 'n/a'}"))
+            out.setdefault(src, []).append(dict(id=acc, form=form, items=items, accession=acc, primary="", published=it["published"], title=_sec_title(form, items)))
     return out
 
 
@@ -167,7 +192,7 @@ def classify(src: dict, it: dict):
     if src["kind"] == "sec":
         items = {x.strip() for x in it["items"].split(",")}
         if it["form"] == "8-K": return src["ticker"], ("results" if "2.02" in items else "event")
-        return (src["ticker"], "event") if it["form"] == "6-K" else (None, None)
+        return (src["ticker"], "event") if it["form"] == "6-K" or it["form"].upper() in MORE_FORMS else (None, None)
     if src["kind"] == "research":
         tk = companies_in(it["title"]) or companies_in(it.get("summary", "")[:1500]); it["companies"] = tk; return (tk[0], "research") if tk else (("?", "short report") if src.get("short") else (None, None))      # a short-report publisher writing about a company outside the list: an alert all the same
     if src["kind"] == "short": return "?", "short report"
@@ -277,6 +302,8 @@ def handle(src: dict, it: dict, tk: str, kind: str, state: dict, drill=False, do
             if len(text.split()) < 150 or len(it.get("summary", "").split()) > len(text.split()): text = it["title"] + "\n\n" + it.get("summary", "")      # paywalled page: use what the feed itself carries
             row.update(publisher=src["name"], companies=it.get("companies"))
         else: text = sec_text(src["cik"], it["accession"], it["primary"]) if src["kind"] == "sec" else text_of(fetch(it["link"]))
+        if src["kind"] == "sec" and str(it.get("form", "")).upper() in PERIODIC_FORMS: text = "[" + PERIODIC_FORMS[it["form"].upper()] + "; only the parts on controls, legal proceedings, risk factors, contingencies and later events are given]\n" + periodic_focus(text)
+        if src["kind"] == "sec" and str(it.get("form", "")).upper() in LATE_FORMS: text = "[" + LATE_FORMS[it["form"].upper()] + ". The company states below why it cannot file on time and whether results will change.]\n" + text
         if len(text.split()) < (25 if src["kind"] == "research" else 80): raise ValueError(f"only {len(text.split())} words fetched")
         import hashlib
         stem = f"{tk}_{day}_{re.sub(r'[^A-Za-z0-9]+', '', src['name'])[:14]}" + ("" if kind in ("results", "fed") else "_" + hashlib.md5(str(it["id"]).encode()).hexdigest()[:6]); d = score(tk, f"research|{src['name']}|{src.get('position', '')}" if kind == "research" else kind, text, stem, pub or now); row.update(score_s=round((datetime.now(timezone.utc) - now).total_seconds()), words=len(text.split()), read=d, line=_line(d, kind))

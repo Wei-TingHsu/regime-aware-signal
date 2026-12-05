@@ -39,6 +39,11 @@ CANDIDATES = [
     dict(name="Bank of England: news", owner="Bank of England", fmt="feed", rights=CHECK, url="https://www.bankofengland.co.uk/rss/news"),
     dict(name="SEC: new debt filed by a watched company", owner="US Securities and Exchange Commission (EDGAR)", fmt="secdebt", rights=US, url="https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type={form}&company=&dateb=&owner=include&count=100&output=atom"),
     dict(name="Treasury: auction results, Fiscal Data copy (lag measurement)", owner="US Treasury (Fiscal Data)", fmt="fiscal", rights=US, url="https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?format=json&sort=-auction_date&page%5Bsize%5D=60&filter=auction_date:gte:{since}"),
+    # 5 Dec 2026 (TRACK 3.153): the first free press-headline source admitted, COLLECT-ONLY. Its terms (read 5 Dec): the site offers these feeds 'for your RSS reader'; its content
+    # 'must not be copied, transmitted and/or published' without consent. So: headline, time and link are kept on this computer only (a folder that is never uploaded),
+    # nothing is shown on the page, nothing is sold, nothing is sent to a paid model. Used to MEASURE how many minutes after a story breaks this source carries it.
+    dict(name="investingLive: news", owner="investingLive (the former ForexLive)", fmt="feed", rights="private: kept on this computer only, never uploaded or shown", private=True, url="https://investinglive.com/feed/news/"),
+    dict(name="investingLive: central banks", owner="investingLive (the former ForexLive)", fmt="feed", rights="private: kept on this computer only, never uploaded or shown", private=True, url="https://investinglive.com/feed/centralbank/"),
     dict(name="Bank of Japan: what's new", owner="Bank of Japan", fmt="feed", rights=CHECK, url="https://www.boj.or.jp/en/rss/whatsnew.xml"),
 ]
 
@@ -46,10 +51,11 @@ CANDIDATES = [
 # Admitted 26 Nov 2026 after the probe (docs/market_wire_probe.md, TRACK 3.126): they answer, give a time of day, and are US federal government works.
 ADMITTED = ["Federal Reserve: all press releases", "Federal Reserve: speeches", "Federal Reserve: testimony", "Treasury: auction results", "White House: presidential actions", "White House: briefings and statements",
             "Federal Register: documents filed for the next issues", "US Trade Representative: press releases", "SEC: press releases", "Bureau of Economic Analysis: releases", "Energy Information Administration: press", "SEC: new debt filed by a watched company",
-            "Treasury: auction results, Fiscal Data copy (lag measurement)"]      # 28 Nov 2026 (TRACK 3.146): collected NEXT TO the TreasuryDirect source, only to measure how much later it shows a result
+            "investingLive: news", "investingLive: central banks"]      # 5 Dec 2026: the Fiscal Data copy of the auction list is no longer asked (weeks behind, TRACK 3.148); the press relay is added      # 28 Nov 2026 (TRACK 3.146): collected NEXT TO the TreasuryDirect source, only to measure how much later it shows a result
 # Founder's YES of 26 Nov 2026 (TRACK 3.142): the minute a watched company files for new debt (prospectus and pricing forms for notes), the listener says so -- INFORMATION ONLY.
 # No rule has passed a test on it (DN-1 to DN-3, TRACK 3.138-3.140): it is not scored, not coloured, not a signal.
 DEBT_FORMS = ["424B5", "424B2", "424B3", "FWP"]; DEBT_WATCH = ["ORCL", "META", "GOOGL", "GOOG", "AMZN", "MSFT", "CRWV", "NVDA", "AVGO", "AMD", "INTC", "MU", "IBM", "CSCO", "AAPL", "DELL", "QCOM", "TXN"]; _cik: dict = {}
+PRESS = Path("data_provenance/press_wire/raw/press.jsonl")      # every folder named raw/ is ignored by git: this file is never uploaded
 LIVE = Path("data_provenance/live"); OUT = LIVE / "market_wire.jsonl"; STATE = LIVE / "market_wire_seen.json"; EVERY = 60.0; SLOW = {"Federal Register: documents filed for the next issues": 180.0}
 _last: dict = {}; _warned: dict = {}
 
@@ -71,17 +77,23 @@ def collect(quiet=False) -> int:
             uid = f"{c['name']}|{it['id']}"
             if uid in seen: continue
             seen.add(uid); pub = it.get("published")
-            rows.append(dict(source=c["name"], owner=c["owner"], title=it["title"][:400], link=it.get("link", ""), published=pub.astimezone(timezone.utc).isoformat() if pub else None, seen=now.isoformat(), first_pass=first))
+            rows.append(dict(source=c["name"], owner=c["owner"], title=it["title"][:400], link=it.get("link", ""), published=pub.astimezone(timezone.utc).isoformat() if pub else None, seen=now.isoformat(), first_pass=first, private=bool(c.get("private"))))
             if not first:
                 new += 1
-                if not quiet: print(f"   [market] {(pub or now).astimezone(NY):%H:%M} New York | {c['name']} | {it['title'][:110]}")
+                if not quiet: print(f"   [{'press' if c.get('private') else 'market'}] {(pub or now).astimezone(NY):%H:%M} New York | {c['name']} | {it['title'][:110]}")
         if first:
             warmed.add(c["name"])
             if not quiet: print(f"   .. market-wide source connected: {c['name']} ({len(I)} existing items stored with their own times)")
     if rows:
         LIVE.mkdir(parents=True, exist_ok=True)
-        with OUT.open("a") as f:
-            for r in rows: f.write(json.dumps(r, ensure_ascii=False) + "\n")
+        pub_rows = [r for r in rows if not r.get("private")]; prv = [r for r in rows if r.get("private")]
+        if pub_rows:
+            with OUT.open("a") as f:
+                for r in pub_rows: r.pop("private", None); f.write(json.dumps(r, ensure_ascii=False) + "\n")
+        if prv:
+            PRESS.parent.mkdir(parents=True, exist_ok=True)
+            with PRESS.open("a") as f:
+                for r in prv: f.write(json.dumps(r, ensure_ascii=False) + "\n")
     if rows or not STATE.exists(): st = dict(ids=sorted(seen)[-60000:], warmed=sorted(warmed)); tmp = STATE.with_suffix(".tmp"); tmp.write_text(json.dumps(st)); tmp.replace(STATE)
     return new
 
@@ -199,8 +211,25 @@ def cmd_lag():
     print(L[-1].replace("**", "") + " -> docs/treasury_lag.md")
 
 
+def cmd_press(words: str, hours: int):
+    """what the press relay carried, from the file kept on this computer: the items of the last hours (or those holding all the given words), with the source's own minute and the minute we saw it"""
+    if not PRESS.exists(): print(f"{PRESS} does not exist yet: the listener has to run with the new source first (restart it in Window 1)"); return
+    now = datetime.now(timezone.utc); W = [w.lower() for w in words.split()] if words else []; rows = []
+    for ln in PRESS.read_text().splitlines():
+        try: d = json.loads(ln)
+        except Exception: continue
+        t = datetime.fromisoformat(d.get("published") or d["seen"]); t = t if t.tzinfo else t.replace(tzinfo=timezone.utc)
+        if (now - t).total_seconds() > hours * 3600 or any(w not in d["title"].lower() for w in W): continue
+        rows.append((t, d))
+    print(f"{len(rows)} items of the press relay in the last {hours} hours" + (f" with the words [{words}]" if W else "") + ". Kept on this computer only; not uploaded.")
+    for t, d in sorted(rows, key=lambda x: x[0])[-60:]:
+        sn = datetime.fromisoformat(d["seen"]); late = "" if d.get("first_pass") or not d.get("published") else f" | we saw it {(sn - t).total_seconds() / 60:.0f} min after its own time"
+        print(f"  {t.astimezone(NY):%d %b %H:%M} New York | {d['source']} | {d['title'][:110]}{late}")
+
+
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["probe", "once", "lag"]); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["probe", "once", "lag", "press"]); ap.add_argument("--words", default=""); ap.add_argument("--hours", type=int, default=48); a = ap.parse_args()
     if a.cmd == "probe": cmd_probe()
+    elif a.cmd == "press": cmd_press(a.words, a.hours)
     elif a.cmd == "lag": cmd_lag()
     else: print(f"{collect()} new live items -> {OUT}")
