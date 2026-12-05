@@ -418,15 +418,17 @@ def cmd_run(minutes: float | None, every: float, max_scores: int):
     try:
         while t_end is None or time.time() < t_end:
             t0 = time.time(); bad = []; now = datetime.now(timezone.utc); day = now.astimezone(NY).strftime("%Y-%m-%d")
+            took = {}; _t = time.time()      # 5 Dec 2026 (TRACK 3.156): how long each step of a pass takes; a pass of minutes is minutes of not seeing
             try: fast = sec_current({x["cik"]: x["name"] for x in S if x["kind"] == "sec"})      # 25 Nov: the SEC's single list first; about half a minute earlier than each company's own list
             except SystemExit: raise
             except Exception: fast = {}
+            took["the SEC's fast lists"] = time.time() - _t
             for src in S:
                 if src["kind"] in ("research", "short") and time.time() - src.get("_last", 0) < 120: continue      # 25 Nov: these sites publish a few times a day and one refused a look every 15 s
-                src["_last"] = time.time()
+                src["_last"] = time.time(); _t = time.time(); took[src["name"]] = 0.0
                 try: items = fast.get(src["name"], []) + poll(src)
                 except SystemExit: raise
-                except Exception: bad.append(src["name"]); continue
+                except Exception: bad.append(src["name"]); took[src["name"]] = time.time() - _t; continue
                 first_time = src["name"] not in known; old = 0
                 for it in items:
                     uid = f"{src['name']}|{it['id']}"; tid = f"{src['name']}|title|{re.sub(r'[^a-z0-9]+', ' ', it['title'].lower()).strip()}"; lid = f"{src['name']}|link|{str(it.get('link') or it['id']).split('#')[0].split('?')[0].rstrip('/')}"
@@ -441,13 +443,16 @@ def cmd_run(minutes: float | None, every: float, max_scores: int):
                         used = int(budget.get(day, 0)); handle(src, it, tk, kind, state, do_score=used < max_scores); budget = {day: used + 1}
                 if first_time: known.add(src["name"]); print(f"   .. {src['name']}: connected for the first time; {len(items)} existing items memorised, none scored")
                 elif old: print(f"   .. {src['name']}: {old} item(s) older than a day skipped")
+                took[src["name"]] = time.time() - _t
                 if src["kind"] == "sec": time.sleep(0.12)
+            _t = time.time()
             try:      # 26 Nov 2026 (TRACK 3.126): market-wide headlines (Fed, Treasury auctions, White House, Federal Register ...) are collected on every pass; free, never scored here
                 from src import market_wire as _MW; _MW.collect()
             except SystemExit: raise
             except Exception: pass
+            took["market-wide headlines and press relay"] = time.time() - _t
             try:      # 30 Nov 2026 (TRACK 3.150): a heartbeat on every pass, so that 'the source was slow' can be told from 'the listener was not running'
-                from src import seen_delay as _SD; _SD.beat()
+                from src import seen_delay as _SD; _SD.beat(time.time() - t0, took)
             except SystemExit: raise
             except Exception: pass
             n += 1; state["ids"] = sorted(seen)[-20000:]; state["warmed"] = sorted(known); state["budget"] = budget; SEEN.write_text(json.dumps(state))

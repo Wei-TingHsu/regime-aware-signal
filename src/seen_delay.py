@@ -28,13 +28,26 @@ RX_RESULTS = r"quarter|results|earnings|\bQ[1-4]\b|fiscal"
 
 
 # ------------------------------------------------------------------------------------------------ heartbeat (called by the listener on every pass)
-def beat():
+SLOW = LIVE / "slow_passes.csv"; SLOW_S = 60.0      # a pass longer than this is written down with its slowest step
+
+
+def beat(seconds: float = 0.0, took: dict | None = None):
     """one call per pass. Keeps the current running stretch in heartbeat.json; when a pass comes more than GAP seconds after the one before
     (the laptop slept, or the listener was stopped and started), the finished stretch is added to uptime.csv and a new one begins."""
     now = datetime.now(timezone.utc); LIVE.mkdir(parents=True, exist_ok=True); st = None
     if BEAT.exists():
         try: st = json.loads(BEAT.read_text())
         except Exception: st = None
+    if seconds and seconds > SLOW_S:      # 5 Dec 2026: the heartbeat showed pauses of 6 to 25 minutes every hour while the listener ran; this names the step that took the time
+        try:
+            top = sorted((took or {}).items(), key=lambda kv: -kv[1])[:3]; new = not SLOW.exists()
+            with SLOW.open("a", newline="") as f:
+                w = csv.writer(f)
+                if new: w.writerow(["pass_ended_utc", "pass_seconds", "slowest_step", "its_seconds", "second", "its_seconds_2", "third", "its_seconds_3"])
+                w.writerow([now.isoformat(), round(seconds)] + [x for k, v in top for x in (k, round(v))])
+            print(f"   .. SLOW PASS: {seconds:.0f} seconds; slowest: " + "; ".join(f"{k} {v:.0f} s" for k, v in top))
+        except Exception: pass
+    if st: st["passes"] = int(st.get("passes", 0)) + 1; st["pass_seconds"] = float(st.get("pass_seconds", 0)) + float(seconds or 0)
     if st and (now - datetime.fromisoformat(st["last"])).total_seconds() <= GAP: st["last"] = now.isoformat()
     else:
         if st:
@@ -63,9 +76,17 @@ def cmd_uptime():
     S = _stretches()
     if not S: print("no heartbeat yet: restart the listener in Window 1 (it writes one from the next pass), then run this again after some hours"); return
     first, last = S[0][0], S[-1][1]; span = (last - first).total_seconds(); up = sum((b - a).total_seconds() for a, b in S)
-    L = ["# Was the listener running?", "", f"From the heartbeat the listener writes on every pass (TRACK 3.150). A pause of more than {GAP} seconds between two passes counts as 'not running' (the laptop asleep, or the listener stopped).", "",
+    gaps = [(S[i + 1][0] - S[i][1]).total_seconds() / 60 for i in range(len(S) - 1)]; short = [g for g in gaps if g <= 30]; long_ = [g for g in gaps if g > 30]
+    print(f"  pauses between passes of more than {GAP // 60} minutes: {len(gaps)}. Up to 30 minutes (most likely ONE SLOW PASS while the listener ran): {len(short)}, {sum(short) / 60:.1f} hours in all, middle {sorted(short)[len(short) // 2] if short else 0:.0f} minutes. Longer (asleep or stopped): {len(long_)}, {sum(long_) / 60:.1f} hours in all.")
+    if SLOW.exists():
+        try:
+            import collections
+            R = list(csv.DictReader(SLOW.open())); c = collections.Counter(r["slowest_step"] for r in R); secs = sorted(float(r["pass_seconds"]) for r in R)
+            print(f"  slow passes written down (over {SLOW_S:.0f} seconds): {len(R)}; middle {secs[len(secs) // 2]:.0f} seconds, longest {secs[-1]:.0f}; the slowest step was: " + "; ".join(f"{k} ({v} times)" for k, v in c.most_common(5)))
+        except Exception: pass
+    L = ["# Was the listener running?", "", f"From the heartbeat the listener writes on every pass (TRACK 3.150). A pause of more than {GAP} seconds between two passes ends a stretch. A pause of some minutes is most likely one slow pass while the listener ran (see `data_provenance/live/slow_passes.csv`); a pause of hours is the laptop asleep or the listener stopped.", "",
          f"**Heartbeat on record from {first.astimezone(NY):%Y-%m-%d %H:%M} to {last.astimezone(NY):%Y-%m-%d %H:%M} New York: running for {up / 3600:.1f} of {span / 3600:.1f} hours ({up / span:.0%}).**" if span > 0 else "**The heartbeat has only just started.**", "",
-         "| running from (New York) | to (New York) | hours | then not running for, hours |", "|---|---|---|---|"]
+         "| passes following each other from (New York) | to (New York) | hours | then no pass for, hours |", "|---|---|---|---|"]
     for i, (a, b) in enumerate(S):
         off = "" if i + 1 == len(S) else "%.1f" % ((S[i + 1][0] - b).total_seconds() / 3600)
         L.append(f"| {a.astimezone(NY):%Y-%m-%d %H:%M} | {b.astimezone(NY):%Y-%m-%d %H:%M} | {(b - a).total_seconds() / 3600:.1f} | {off} |")
