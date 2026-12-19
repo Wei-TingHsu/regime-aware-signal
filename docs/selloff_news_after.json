@@ -1,0 +1,584 @@
+{
+ "SS-2a": {
+  "A. own good news": {
+   "trades": 0,
+   "days": 0,
+   "vs": NaN,
+   "vs_new": NaN,
+   "alone": NaN,
+   "gain": NaN
+  },
+  "C. a peer's results read as good, none of its own": {
+   "trades": 29,
+   "days": 29,
+   "vs": 64.79804888450958,
+   "vs_new": 20.51847469786017,
+   "alone": 97.16676175381414,
+   "gain": 0.6206896551724138
+  },
+  "D. Fed statement or large release in the window, neither of the above": {
+   "trades": 36,
+   "days": 36,
+   "vs": 45.41291001435857,
+   "vs_new": 99.5007342467771,
+   "alone": 25.685607916701006,
+   "gain": 0.5555555555555556
+  },
+  "any dated bounce-back news (A, C or D)": {
+   "trades": 65,
+   "days": 65,
+   "vs": 54.06166427950287,
+   "vs_new": 57.254409371775026,
+   "alone": 57.57719962864379,
+   "gain": 0.5846153846153846
+  },
+  "B. own bad news only": {
+   "trades": 5,
+   "days": 5,
+   "vs": 175.69528575666962,
+   "vs_new": 417.924070562716,
+   "alone": 116.55902936960152,
+   "gain": 0.8
+  },
+  "U. own filing, direction not read": {
+   "trades": 11,
+   "days": 11,
+   "vs": 19.986115571597793,
+   "vs_new": 151.0508522321308,
+   "alone": -42.39718771709495,
+   "gain": 0.6363636363636364
+  },
+  "E. nothing dated on file": {
+   "trades": 104,
+   "days": 100,
+   "vs": 110.03992346211508,
+   "vs_new": 194.61296990342015,
+   "alone": 119.5923927140591,
+   "gain": 0.6442307692307693
+  },
+  "no positive item at all (B, U and E together)": {
+   "trades": 120,
+   "days": 114,
+   "vs": 104.52063116775744,
+   "vs_new": 210.4192476935104,
+   "alone": 104.61695770185091,
+   "gain": 0.65
+  },
+  "sector fund up 2% or more on a day": {
+   "trades": 45,
+   "days": 45,
+   "vs": 93.23003308730404,
+   "vs_new": 162.313138785111,
+   "alone": 28.467745715914063,
+   "gain": 0.6222222222222222
+  },
+  "sector fund not": {
+   "trades": 140,
+   "days": 134,
+   "vs": 84.72237449549928,
+   "vs_new": 130.55754170134063,
+   "alone": 107.25360244905589,
+   "gain": 0.6285714285714286
+  },
+  "S&P 500 up 1.5% or more on a day": {
+   "trades": 22,
+   "days": 22,
+   "vs": -167.484246477508,
+   "vs_new": -92.63226664861854,
+   "alone": -307.6675040600818,
+   "gain": 0.4090909090909091
+  },
+  "S&P 500 not": {
+   "trades": 163,
+   "days": 157,
+   "vs": 121.11127202947088,
+   "vs_new": 174.45010286754612,
+   "alone": 141.50452754236662,
+   "gain": 0.656441717791411
+  },
+  "no dated news and no strong up day": {
+   "trades": 91,
+   "days": 85,
+   "vs": 120.50034415959223,
+   "vs_new": 207.3209084494368,
+   "alone": 145.10724072693733,
+   "gain": 0.6593406593406593
+  },
+  "chance": {
+   "gap_z": 0.7566308789714512,
+   "share_of_mixes": 0.5222388805597201,
+   "enough_days": true,
+   "losses_in_bounce_news": 0.3727210586819508,
+   "losses_in_strong_up_days": 0.370898858873577
+  },
+  "F1 skip scheduled news: no results of its own or of a peer, no Fed day, no large release in the window (the trades kept)": {
+   "trades": 101,
+   "days": 97,
+   "vs": 119.18454601316809,
+   "vs_new": 205.1059929631024,
+   "alone": 117.5985537093922,
+   "gain": 0.6732673267326733
+  },
+  "F1: one of them in the window (the trades skipped)": {
+   "trades": 84,
+   "days": 82,
+   "vs": 47.843390130578584,
+   "vs_new": 83.37315089957706,
+   "alone": 52.60832113613502,
+   "gain": 0.5714285714285714
+  },
+  "F2 the news before the open: no filing of its own between the close and the next open": {
+   "trades": 174,
+   "days": 169,
+   "vs": 86.10398252490556,
+   "vs_new": 143.6693676120991,
+   "alone": 89.08159422730634,
+   "gain": 0.6206896551724138
+  },
+  "F2: a filing of its own overnight, read as good": {
+   "trades": 0,
+   "days": 0,
+   "vs": NaN,
+   "vs_new": NaN,
+   "alone": NaN,
+   "gain": NaN
+  },
+  "F2: a filing of its own overnight, read as bad": {
+   "trades": 1,
+   "days": 1,
+   "vs": 134.41155972568234,
+   "vs_new": 134.41155972568234,
+   "alone": 374.4299609528812,
+   "gain": 1.0
+  },
+  "F2: a filing of its own overnight, direction not read": {
+   "trades": 10,
+   "days": 10,
+   "vs": 93.99793992393272,
+   "vs_new": 68.0839895382135,
+   "alone": 42.192554357977215,
+   "gain": 0.7
+  },
+  "F4 peers that fell 3% or more on the fall day: none": {
+   "trades": 108,
+   "days": 108,
+   "vs": 27.593559797048247,
+   "vs_new": 19.918009223748918,
+   "alone": 28.08707861909389,
+   "gain": 0.5462962962962963
+  },
+  "F4: one or two": {
+   "trades": 53,
+   "days": 49,
+   "vs": 69.77777051621143,
+   "vs_new": 180.76556078925324,
+   "alone": 77.65102214481878,
+   "gain": 0.6981132075471698
+  },
+  "F4: three or more": {
+   "trades": 24,
+   "days": 22,
+   "vs": 390.75656761909016,
+   "vs_new": 425.12187607439273,
+   "alone": 381.1518431477675,
+   "gain": 0.8333333333333334
+  },
+  "F3": {
+   "news_0.2": 94.56192135683513,
+   "news_0.3": 94.56192135683513,
+   "news_0.5": 94.56192135683513,
+   "fund_1.5": 78.25032874574396,
+   "fund_2.0": 78.00240814498443,
+   "fund_3.0": 90.57297300783931,
+   "own_exit": 88.08947513558896
+  }
+ },
+ "SS-2b": {
+  "A. own good news": {
+   "trades": 1,
+   "days": 1,
+   "vs": -93.65285283034261,
+   "vs_new": NaN,
+   "alone": -151.8017467367738,
+   "gain": 0.0
+  },
+  "C. a peer's results read as good, none of its own": {
+   "trades": 15,
+   "days": 15,
+   "vs": 100.57175016085608,
+   "vs_new": 70.28754919976012,
+   "alone": 146.49070594595625,
+   "gain": 0.6
+  },
+  "D. Fed statement or large release in the window, neither of the above": {
+   "trades": 98,
+   "days": 83,
+   "vs": -7.612168456944114,
+   "vs_new": 31.68598338486755,
+   "alone": 0.8925848132220997,
+   "gain": 0.4897959183673469
+  },
+  "any dated bounce-back news (A, C or D)": {
+   "trades": 114,
+   "days": 95,
+   "vs": 5.867814831596278,
+   "vs_new": 37.57435783120709,
+   "alone": 18.710808369722237,
+   "gain": 0.5
+  },
+  "B. own bad news only": {
+   "trades": 0,
+   "days": 0,
+   "vs": NaN,
+   "vs_new": NaN,
+   "alone": NaN,
+   "gain": NaN
+  },
+  "U. own filing, direction not read": {
+   "trades": 40,
+   "days": 40,
+   "vs": 15.92262890331025,
+   "vs_new": 56.714889873320686,
+   "alone": 9.663066565375573,
+   "gain": 0.475
+  },
+  "E. nothing dated on file": {
+   "trades": 218,
+   "days": 195,
+   "vs": 57.072311362741715,
+   "vs_new": 81.92951729091075,
+   "alone": 64.2737335395261,
+   "gain": 0.5871559633027523
+  },
+  "no positive item at all (B, U and E together)": {
+   "trades": 258,
+   "days": 229,
+   "vs": 50.692515632597306,
+   "vs_new": 78.45961443527908,
+   "alone": 55.80696346601439,
+   "gain": 0.5697674418604651
+  },
+  "sector fund up 2% or more on a day": {
+   "trades": 30,
+   "days": 25,
+   "vs": 78.794226967825,
+   "vs_new": 151.35379311089528,
+   "alone": 4.753735650186089,
+   "gain": 0.5
+  },
+  "sector fund not": {
+   "trades": 342,
+   "days": 304,
+   "vs": 33.2858863011033,
+   "vs_new": 52.974919573017644,
+   "alone": 47.91993175109492,
+   "gain": 0.5526315789473685
+  },
+  "S&P 500 up 1.5% or more on a day": {
+   "trades": 22,
+   "days": 17,
+   "vs": 192.20572430103795,
+   "vs_new": 198.3498400265644,
+   "alone": 102.56492841415566,
+   "gain": 0.6363636363636364
+  },
+  "S&P 500 not": {
+   "trades": 350,
+   "days": 306,
+   "vs": 27.197354255397844,
+   "vs_new": 48.9870053313579,
+   "alone": 40.78514372362463,
+   "gain": 0.5428571428571428
+  },
+  "no dated news and no strong up day": {
+   "trades": 237,
+   "days": 213,
+   "vs": 54.69383046491522,
+   "vs_new": 81.26907146204907,
+   "alone": 66.84904409059176,
+   "gain": 0.5738396624472574
+  },
+  "chance": {
+   "gap_z": 1.2439987372137378,
+   "share_of_mixes": 0.22488755622188905,
+   "enough_days": true,
+   "losses_in_bounce_news": 0.37317036103744194,
+   "losses_in_strong_up_days": 0.13714374421511968
+  },
+  "F1 skip scheduled news: no results of its own or of a peer, no Fed day, no large release in the window (the trades kept)": {
+   "trades": 199,
+   "days": 179,
+   "vs": 66.61983437994708,
+   "vs_new": 89.30606718714782,
+   "alone": 69.83309155276682,
+   "gain": 0.592964824120603
+  },
+  "F1: one of them in the window (the trades skipped)": {
+   "trades": 173,
+   "days": 152,
+   "vs": 2.8338316901885214,
+   "vs_new": 38.89613621150264,
+   "alone": 15.22799716404307,
+   "gain": 0.49710982658959535
+  },
+  "F2 the news before the open: no filing of its own between the close and the next open": {
+   "trades": 339,
+   "days": 296,
+   "vs": 41.089292583862736,
+   "vs_new": 66.88314462423898,
+   "alone": 50.88888686117015,
+   "gain": 0.5545722713864307
+  },
+  "F2: a filing of its own overnight, read as good": {
+   "trades": 1,
+   "days": 1,
+   "vs": -93.65285283034261,
+   "vs_new": NaN,
+   "alone": -151.8017467367738,
+   "gain": 0.0
+  },
+  "F2: a filing of its own overnight, read as bad": {
+   "trades": 0,
+   "days": 0,
+   "vs": NaN,
+   "vs_new": NaN,
+   "alone": NaN,
+   "gain": NaN
+  },
+  "F2: a filing of its own overnight, direction not read": {
+   "trades": 33,
+   "days": 33,
+   "vs": -5.505159452042008,
+   "vs_new": 33.498629525273905,
+   "alone": -21.821330835049512,
+   "gain": 0.48484848484848486
+  },
+  "F4 peers that fell 3% or more on the fall day: none": {
+   "trades": 260,
+   "days": 241,
+   "vs": 22.939657667912865,
+   "vs_new": 11.82399904833782,
+   "alone": 28.23946657763228,
+   "gain": 0.5346153846153846
+  },
+  "F4: one or two": {
+   "trades": 83,
+   "days": 79,
+   "vs": 50.79950056630604,
+   "vs_new": 129.1240896978547,
+   "alone": 64.99346068857564,
+   "gain": 0.6385542168674698
+  },
+  "F4: three or more": {
+   "trades": 29,
+   "days": 23,
+   "vs": 122.99759942590805,
+   "vs_new": 212.19779476427715,
+   "alone": 130.8451786566854,
+   "gain": 0.41379310344827586
+  },
+  "F3": {
+   "news_0.2": 43.03563616638692,
+   "news_0.3": 43.03563616638692,
+   "news_0.5": 43.03563616638692,
+   "fund_1.5": 40.82664437806745,
+   "fund_2.0": 38.52781598023831,
+   "fund_3.0": 43.04640769991101,
+   "own_exit": 44.438786904247436
+  }
+ },
+ "SS-2c": {
+  "A. own good news": {
+   "trades": 0,
+   "days": 0,
+   "vs": NaN,
+   "vs_new": NaN,
+   "alone": NaN,
+   "gain": NaN
+  },
+  "C. a peer's results read as good, none of its own": {
+   "trades": 48,
+   "days": 46,
+   "vs": 104.33294453178513,
+   "vs_new": 66.32028670656676,
+   "alone": 80.8210467267157,
+   "gain": 0.6041666666666666
+  },
+  "D. Fed statement or large release in the window, neither of the above": {
+   "trades": 120,
+   "days": 110,
+   "vs": 75.94762315873793,
+   "vs_new": 38.693839175972435,
+   "alone": 28.773836843827162,
+   "gain": 0.5916666666666667
+  },
+  "any dated bounce-back news (A, C or D)": {
+   "trades": 168,
+   "days": 154,
+   "vs": 84.05771497960856,
+   "vs_new": 50.06943521798188,
+   "alone": 43.64446823893817,
+   "gain": 0.5952380952380952
+  },
+  "B. own bad news only": {
+   "trades": 0,
+   "days": 0,
+   "vs": NaN,
+   "vs_new": NaN,
+   "alone": NaN,
+   "gain": NaN
+  },
+  "U. own filing, direction not read": {
+   "trades": 27,
+   "days": 27,
+   "vs": -306.59603875568837,
+   "vs_new": -237.59758296777875,
+   "alone": -322.55640271417724,
+   "gain": 0.5185185185185185
+  },
+  "E. nothing dated on file": {
+   "trades": 185,
+   "days": 175,
+   "vs": 99.61867938934931,
+   "vs_new": 88.35088442442122,
+   "alone": 89.2255879604493,
+   "gain": 0.5891891891891892
+  },
+  "no positive item at all (B, U and E together)": {
+   "trades": 212,
+   "days": 199,
+   "vs": 47.88378604068884,
+   "vs_new": 62.15859686611943,
+   "alone": 36.781655185850646,
+   "gain": 0.5801886792452831
+  },
+  "sector fund up 2% or more on a day": {
+   "trades": 109,
+   "days": 101,
+   "vs": 19.23160333835974,
+   "vs_new": 24.646837511168656,
+   "alone": -107.93486178065176,
+   "gain": 0.5412844036697247
+  },
+  "sector fund not": {
+   "trades": 271,
+   "days": 253,
+   "vs": 81.833261967967,
+   "vs_new": 71.18397459232918,
+   "alone": 99.2431051573173,
+   "gain": 0.6051660516605166
+  },
+  "S&P 500 up 1.5% or more on a day": {
+   "trades": 92,
+   "days": 83,
+   "vs": 21.333847425250234,
+   "vs_new": -5.2004487311167,
+   "alone": -139.9141349685899,
+   "gain": 0.5
+  },
+  "S&P 500 not": {
+   "trades": 288,
+   "days": 268,
+   "vs": 77.46647497943488,
+   "vs_new": 76.67372064589263,
+   "alone": 97.2294513217091,
+   "gain": 0.6145833333333334
+  },
+  "no dated news and no strong up day": {
+   "trades": 146,
+   "days": 136,
+   "vs": 78.20228114403619,
+   "vs_new": 84.84391221766332,
+   "alone": 108.97086393729879,
+   "gain": 0.6027397260273972
+  },
+  "chance": {
+   "gap_z": -0.7678905658083441,
+   "share_of_mixes": 0.37631184407796103,
+   "enough_days": true,
+   "losses_in_bounce_news": 0.4057258473447423,
+   "losses_in_strong_up_days": 0.4916627908664399
+  },
+  "F1 skip scheduled news: no results of its own or of a peer, no Fed day, no large release in the window (the trades kept)": {
+   "trades": 128,
+   "days": 123,
+   "vs": 26.382074522405045,
+   "vs_new": 40.57161978757103,
+   "alone": 21.42285828701808,
+   "gain": 0.5625
+  },
+  "F1: one of them in the window (the trades skipped)": {
+   "trades": 252,
+   "days": 230,
+   "vs": 82.92124292989057,
+   "vs_new": 64.93506300123526,
+   "alone": 49.15815755080808,
+   "gain": 0.5992063492063492
+  },
+  "F2 the news before the open: no filing of its own between the close and the next open": {
+   "trades": 363,
+   "days": 336,
+   "vs": 75.40338526479087,
+   "vs_new": 62.070771811187406,
+   "alone": 49.734710231841056,
+   "gain": 0.5895316804407713
+  },
+  "F2: a filing of its own overnight, read as good": {
+   "trades": 0,
+   "days": 0,
+   "vs": NaN,
+   "vs_new": NaN,
+   "alone": NaN,
+   "gain": NaN
+  },
+  "F2: a filing of its own overnight, read as bad": {
+   "trades": 0,
+   "days": 0,
+   "vs": NaN,
+   "vs_new": NaN,
+   "alone": NaN,
+   "gain": NaN
+  },
+  "F2: a filing of its own overnight, direction not read": {
+   "trades": 17,
+   "days": 17,
+   "vs": -182.25706434816553,
+   "vs_new": -111.40064623946658,
+   "alone": -171.98342650684432,
+   "gain": 0.5294117647058824
+  },
+  "F4 peers that fell 3% or more on the fall day: none": {
+   "trades": 195,
+   "days": 192,
+   "vs": 51.625302926312415,
+   "vs_new": 35.76752863556048,
+   "alone": 23.791585970600803,
+   "gain": 0.5641025641025641
+  },
+  "F4: one or two": {
+   "trades": 98,
+   "days": 93,
+   "vs": 89.62248834415072,
+   "vs_new": 101.8626880183472,
+   "alone": 89.56001546332162,
+   "gain": 0.6428571428571429
+  },
+  "F4: three or more": {
+   "trades": 87,
+   "days": 77,
+   "vs": 62.334722170604365,
+   "vs_new": 46.33252625425057,
+   "alone": 19.69816992953186,
+   "gain": 0.5747126436781609
+  },
+  "F3": {
+   "news_0.2": 36.65880384040861,
+   "news_0.3": 36.713615746474765,
+   "news_0.5": 36.713615746474765,
+   "fund_1.5": 27.344201369364793,
+   "fund_2.0": 25.38988075006897,
+   "fund_3.0": 23.695223586465822,
+   "own_exit": 39.81574095668934
+  }
+ }
+}

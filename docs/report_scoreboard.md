@@ -1,21 +1,21 @@
 # Report-level scoreboard — forward
 
-*Generated 2026-12-04 16:59:24 +0800. Registered in `docs/prereg_report_scoreboard.md`. Primary horizon h*=2; minimum 30 non-overlap rows before any figure is printed. Only the primary cell is tested; every other cell and every breakdown is reported, not tested.*
+*Generated 2026-12-19 18:40:40 +0800. Registered in `docs/prereg_report_scoreboard.md`. Primary horizon h*=2; minimum 30 non-overlap rows before any figure is printed. Only the primary cell is tested; every other cell and every breakdown is reported, not tested.*
 
 ## Coverage — before any metric
 
-- report dates scored: **31**
+- report dates scored: **36**
 - dates with ≥1 document: 5
 - dates with ≥1 net view (a call): 5
-- per (date, asset): call 14, divergence 2, no_document 139
+- per (date, asset): call 14, divergence 2, no_document 164
 
 | asset | call | no_document | abstain | divergence | zero_direction | tiers (1/2/3) |
 |---|---|---|---|---|---|---|
-| GLD | 4 | 27 | 0 | 0 | 0 | 0/2/2 |
-| SPY | 4 | 26 | 0 | 1 | 0 | 0/2/2 |
-| TLT | 3 | 28 | 0 | 0 | 0 | 0/2/1 |
-| USO | 1 | 29 | 0 | 1 | 0 | 0/0/1 |
-| UUP | 2 | 29 | 0 | 0 | 0 | 0/0/2 |
+| GLD | 4 | 32 | 0 | 0 | 0 | 0/2/2 |
+| SPY | 4 | 31 | 0 | 1 | 0 | 0/2/2 |
+| TLT | 3 | 33 | 0 | 0 | 0 | 0/2/1 |
+| USO | 1 | 34 | 0 | 1 | 0 | 0/0/1 |
+| UUP | 2 | 34 | 0 | 0 | 0 | 0/0/2 |
 
 ## Verdict (primary cell, h*=2, close-to-close, non-overlap)
 

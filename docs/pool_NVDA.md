@@ -1,10 +1,10 @@
 # The addition and subtraction pool of NVIDIA (NVDA): forward log, first version
 
-Run 2026-12-05 08:23 New York. Method fixed in TRACK 3.155. Each news item enters the moment it is released. Its effect is the market's own measure: NVDA's move from the last close before the item to the first close after it, minus the chip-sector fund SMH over the same days. Sides come from the engine's own-stock score (or, for press stories the listener cannot see, from the direction entered by hand). 'Forward: yes' = the row was written before its effect could be measured. Nothing here is a tested rule or a trade suggestion.
+Run 2026-12-19 06:25 New York. Method fixed in TRACK 3.155. Each news item enters the moment it is released. Its effect is the market's own measure: NVDA's move from the last close before the item to the first close after it, minus the chip-sector fund SMH over the same days. Sides come from the engine's own-stock score (or, for press stories the listener cannot see, from the direction entered by hand). 'Forward: yes' = the row was written before its effect could be measured. Nothing here is a tested rule or a trade suggestion.
 
-**Highest close ever: 238.86 on 2026-10-06. Last close: 138.81 (-41.9% from the high).** News archive of this pool starts 2026-10-01: older information is not in it.
+**Highest close ever: 238.86 on 2026-10-06. Last close: 141.22 (-40.9% from the high).** News archive of this pool starts 2026-10-01: older information is not in it.
 
-## SUBTRACTION pool: taken away since the high (6 items; first hours add up to +1.3% against the chip fund over 6 items with minute prices; whole sessions -12.2%)
+## SUBTRACTION pool: taken away since the high (7 items; first hours add up to +1.3% against the chip fund over 6 items with minute prices; whole sessions -12.5%)
 
 | released (New York) | item | source | engine's score | FIRST HOUR: stock minus chip fund, % | first hour: stock alone, % | first hour measured from ... to (New York) | session | whole session: stock minus chip fund, % | whole session: stock alone, % | other items that session | forward? |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -14,6 +14,7 @@ Run 2026-12-05 08:23 New York. Method fixed in TRACK 3.155. Each news item enter
 | 2026-11-26 12:00 | Report: NVIDIA told partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia (Wall St | press | by hand | -0.35 | +2.55 | 2026-11-25 19:59 to 2026-11-27 05:00 | 2026-11-27 | -3.37 | +0.80 | 0 | no (looked back) |
 | 2026-12-03 21:15 | Report: OpenAI's revenue is about 20% below its internal target (Wall Street Journal) -- news for the whole AI | press | by hand | +1.49 | -3.45 | 2026-12-03 19:59 to 2026-12-04 05:00 | 2026-12-04 | -1.76 | -7.81 | 1 | no (looked back) |
 | 2026-12-04 08:00 | NVIDIA's 10-Q was not filed by its due date and no late notice had been seen (press of 4 Dec) | press; nothing was filed | by hand | -1.65 | -2.91 | 2026-12-04 08:00 to 2026-12-04 09:01 | 2026-12-04 | -1.76 | -7.81 | 1 | no (looked back) |
+| 2026-12-09 16:39 | 8-K items 5.02 | SEC filings: NVDA | -0.60 | no minute prices yet |  |  | 2026-12-10 | -0.35 | -5.46 | 0 | no (looked back) |
 
 ## Added back since the high (5 items; first hours +3.2% against the chip fund over 5 items; whole sessions +11.2%)
 
@@ -29,9 +30,9 @@ Run 2026-12-05 08:23 New York. Method fixed in TRACK 3.155. Each news item enter
 
 Nothing in the archive: it starts after the high, or no valued item falls before it.
 
-## In neither pool (50 items)
+## In neither pool (54 items)
 
-Items the engine scored under 0.25 in size or did not read (49), and second arrivals of a story already in a pool (1). Listed in `data_provenance/live/pool_NVDA.csv`.
+Items the engine scored under 0.25 in size or did not read (53), and second arrivals of a story already in a pool (1). Listed in `data_provenance/live/pool_NVDA.csv`.
 
 ## How to read it, and what it cannot say
 

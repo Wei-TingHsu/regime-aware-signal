@@ -4,12 +4,15 @@ Registered in TRACK 3.110 (24 Nov 2026) before any case. Every sell-off of 5% or
 
 | rule | trade that passed the test | history 2018-2026, per day with a trade | days so far with a known result | average so far, the stock alone | against the S&P 500 | waiting for their sessions |
 |---|---|---|---|---|---|---|
-| SS-2a | sell the stock; exit +2 | +166 bp (91 days) | 2 of 30 | -1388 bp | -1166 bp | 0 |
+| SS-2a | sell the stock; exit +2 | +166 bp (91 days) | 3 of 30 | -1044 bp | -889 bp | 1 |
 | SS-2b | sell the stock; exit +2 | +102 bp (142 days) | 0 of 30 |  |  | 0 |
-| SS-2c | sell the stock and buy the S&P 500 fund; exit +3 | +82 bp (194 days) | 0 of 30 |  |  | 0 |
+| SS-2c | sell the stock and buy the S&P 500 fund; exit +3 | +82 bp (194 days) | 0 of 30 |  |  | 1 |
 
 | sell-off day | rule | stock | move that day % | sold at the open of | closed at the close of | the stock alone, bp after cost | against the S&P 500, bp after cost | the founder's way | its result, US$ |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-12-18 | SS-2a | MU | -6.2 |  |  |  |  | buy the inverse fund MUD (1x) with US$70,000; no short sale, nothing borrowed |  |
+| 2026-12-18 | SS-2c | MU | -6.2 |  |  |  |  | NO TRADE: a position in MU is still open |  |
+| 2026-12-07 | SS-2a | SNDK | -11.3 | 2026-12-08 | 2026-12-09 | -356 | -333 | sell SNDK short with US$35,000 (it has no inverse fund) | -1,246 |
 | 2026-11-25 | SS-2a | ORCL | -5.1 | 2026-11-27 | 2026-11-30 | -350 | -258 | buy the inverse fund ORCS (1x) with US$35,000; no short sale, nothing borrowed (reduced: the account already holds US$35,000 of its US$70,000) | -1,501 |
 | 2026-11-25 | SS-2a | SNDK | -5.6 | 2026-11-27 | 2026-11-30 | -1248 | -1156 | NO TRADE: a position in SNDK is still open | -0 |
 | 2026-11-24 | SS-2a | SNDK | -11.1 | 2026-11-25 | 2026-11-27 | -1976 | -1626 | sell SNDK short with US$35,000 (it has no inverse fund) | -6,912 |
@@ -20,7 +23,10 @@ Registered in TRACK 3.110 (24 Nov 2026) before any case. Every sell-off of 5% or
 
 | sell-off day | rule | stock | size A | size B | size C | size D | result A | result B | result C | result D |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-18 | SS-2a | MU | 70,000 | 70,000 | 70,000 | 70,000 |  |  |  |  |
+| 2026-12-18 | SS-2c | MU | no trade | no trade | no trade | 35,000 |  |  |  |  |
+| 2026-12-07 | SS-2a | SNDK | 35,000 | 35,000 | 35,000 | 35,000 | -1,246 | -1,246 | -1,246 | -1,246 |
 | 2026-11-25 | SS-2a | ORCL | 70,000 | 35,000 | 35,000 | 70,000 | -3,002 | -1,501 | -1,501 | -3,002 |
 | 2026-11-25 | SS-2a | SNDK | no trade | no trade | no trade | 35,000 | -0 | -0 | -0 | -4,365 |
 | 2026-11-24 | SS-2a | SNDK | 35,000 | 35,000 | 35,000 | 35,000 | -6,912 | -6,912 | -6,912 | -6,912 |
-| **total of the finished trades** | | | | | | | **-9,914** | **-8,413** | **-8,413** | **-14,279** |
+| **total of the finished trades** | | | | | | | **-11,160** | **-9,659** | **-9,659** | **-15,525** |

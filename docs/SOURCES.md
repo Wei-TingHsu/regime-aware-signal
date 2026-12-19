@@ -62,3 +62,10 @@ company news, and has no trading rule until one is tested. (3) Anonymous posts a
 | SEC EDGAR submissions: debt filings (forms 424B2, 424B3, 424B5, FWP; 8-K item 2.03) of 17 large technology companies | test DN-1, new debt of the AI spenders against shares (TRACK 3.137); `data_provenance/debt_news/filings.csv` | primary, public domain |
 | US Treasury: list of past auctions of notes and bonds (TreasuryDirect web service; Fiscal Data 'Treasury Securities Auctions Data') | test MW-1, first kind (TRACK 3.143); `data_provenance/market_wire/auctions.csv` | primary, US federal government work |
 | GDELT Project: news index (DOC 2.0 API), https://www.gdeltproject.org/ | the missed-news detector `src/missed_news.py` (TRACK 3.145) -> `docs/MISSED_NEWS.md`; headlines belong to their publishers | index of third-party press; free for commercial use with credit (terms read 28 Nov 2026); times are when GDELT saw the article; claims unverified |
+| OpenTimestamps (https://opentimestamps.org) and its Python client | the seal of the forward records, `src/forward_seal.py` (TRACK 3.157) | open standard; free calendar servers; proof anchored in the Bitcoin block chain |
+| Micron: results release, deck and prepared remarks of 17 Dec 2026 (SEC 8-K exhibit 99.1; investors.micron.com) | the read-across example, TRACK 3.157 | primary, company |
+| NVIDIA: Form 10-Q filed 9 Dec 2026 (sec.gov) | TRACK 3.157 | primary, SEC filing |
+| Oracle: second-quarter fiscal 2027 results, 14 Dec 2026 (investor.oracle.com) | TRACK 3.157 | primary, company |
+| CNBC and Yahoo Finance, 10 Dec 2026, on Nscale; several market sites of 17 and 18 Dec on NVIDIA's rise; articles on the rental model citing Bernstein | the missed stories of TRACK 3.157 | press; claims unverified |
+| Google: Gemini API pricing page (ai.google.dev/gemini-api/docs/pricing), read 19 Dec 2026 | the cost of detector GM-1, TRACK 3.157 | primary, vendor price list; may change |
+| Brav and Lehavy, 'An Empirical Analysis of Analysts' Target Prices', Journal of Finance 58(5), 2003 | test TP-1, TRACK 3.157 | peer-reviewed; abstract read |
