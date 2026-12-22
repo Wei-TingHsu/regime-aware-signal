@@ -2,7 +2,7 @@
 
 From the heartbeat the listener writes on every pass (TRACK 3.150). A pause of more than 120 seconds between two passes ends a stretch. A pause of some minutes is most likely one slow pass while the listener ran (see `data_provenance/live/slow_passes.csv`); a pause of hours is the laptop asleep or the listener stopped.
 
-**Heartbeat on record from 2026-11-30 07:35 to 2026-12-19 06:25 New York: running for 231.2 of 454.8 hours (51%).**
+**Heartbeat on record from 2026-11-30 07:35 to 2026-12-22 09:59 New York: running for 306.4 of 530.4 hours (58%).**
 
 | passes following each other from (New York) | to (New York) | hours | then no pass for, hours |
 |---|---|---|---|
@@ -902,7 +902,14 @@ From the heartbeat the listener writes on every pass (TRACK 3.150). A pause of m
 | 2026-12-11 10:01 | 2026-12-11 10:01 | 0.0 | 0.1 |
 | 2026-12-11 10:05 | 2026-12-15 04:30 | 90.4 | 0.0 |
 | 2026-12-15 04:32 | 2026-12-15 09:24 | 4.9 | 92.4 |
-| 2026-12-19 05:50 | 2026-12-19 06:25 | 0.6 |  |
+| 2026-12-19 05:50 | 2026-12-19 07:09 | 1.3 | 0.1 |
+| 2026-12-19 07:12 | 2026-12-19 07:12 | 0.0 | 0.0 |
+| 2026-12-19 07:15 | 2026-12-19 07:15 | 0.0 | 0.1 |
+| 2026-12-19 07:21 | 2026-12-19 07:42 | 0.4 | 0.0 |
+| 2026-12-19 07:44 | 2026-12-22 09:35 | 73.8 | 0.1 |
+| 2026-12-22 09:38 | 2026-12-22 09:40 | 0.0 | 0.0 |
+| 2026-12-22 09:42 | 2026-12-22 09:55 | 0.2 | 0.1 |
+| 2026-12-22 09:59 | 2026-12-22 09:59 | 0.0 |  |
 
 ## Items published since the heartbeat began: 58
 

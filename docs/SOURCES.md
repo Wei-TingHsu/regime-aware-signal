@@ -69,3 +69,9 @@ company news, and has no trading rule until one is tested. (3) Anonymous posts a
 | CNBC and Yahoo Finance, 10 Dec 2026, on Nscale; several market sites of 17 and 18 Dec on NVIDIA's rise; articles on the rental model citing Bernstein | the missed stories of TRACK 3.157 | press; claims unverified |
 | Google: Gemini API pricing page (ai.google.dev/gemini-api/docs/pricing), read 19 Dec 2026 | the cost of detector GM-1, TRACK 3.157 | primary, vendor price list; may change |
 | Brav and Lehavy, 'An Empirical Analysis of Analysts' Target Prices', Journal of Finance 58(5), 2003 | test TP-1, TRACK 3.157 | peer-reviewed; abstract read |
+| CFA Institute, GIPS Standards for Verifiers (gipsstandards.org) | what institutions use to check a record, TRACK 3.158 | primary, standard setter; the verifier's requirements read |
+| Regulation (EU) No 910/2014 (eIDAS), Article 41(2): the legal effect of a qualified electronic time stamp | what a time-stamp proves, TRACK 3.158 | primary, law; the article's text read (eidas.pt) |
+| AIMA, 'Casting the Net: How Hedge Funds are Using Alternative Data' | how buyers of data check a seller, TRACK 3.158 | industry association report; part read |
+| GitHub Docs, 'GitHub Actions billing' (docs.github.com), read 19 Dec 2026 | the option to run the daily block on GitHub's machines, TRACK 3.158 | primary, vendor documentation; may change |
+| Bloomberg, 'Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers', 17 Dec 2026 18:40 UTC (exclusive); Investing.com's relay of 13:51 New York | the rental terms and test PR-2, TRACK 3.158 | press, people familiar; claims unverified; headline and first lines read |
+| algotrader.ch, 'How to Check a Verified Track Record' (5 Nov 2026); sempersignum.com on the steps of a data buyer's evaluation; mosaiccpa.com and fintegrity.com on GIPS verification | TRACK 3.158 | third parties, vendors' own pages; claims unverified |
