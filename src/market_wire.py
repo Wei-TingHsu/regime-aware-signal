@@ -62,28 +62,50 @@ _last: dict = {}; _warned: dict = {}
 
 def collect(quiet=False) -> int:
     """called by the listener on every pass; asks each admitted source at most once a minute (the Federal Register list every three minutes) and stores what is new:
-    source, headline, link, the minute the source gives, the minute we saw it. No headline is sent to a paid model. Returns the number of new live items."""
-    st = json.loads(STATE.read_text()) if STATE.exists() else dict(ids=[], warmed=[]); seen = set(st["ids"]); warmed = set(st["warmed"]); new = 0; rows = []; now = datetime.now(timezone.utc)
+    source, headline, link, the minute the source gives, the minute we saw it. No headline is sent to a paid model. Returns the number of new live items.
+
+    23 Dec 2026 (TRACK 3.162). Two faults repaired. (1) One item that could not be read (no title, no id, a time in an unknown form) stopped this whole step: nothing of ANY source was written on that pass,
+    and the listener hid the error, so the wire and the press file stayed empty for hours while the heartbeat went on ('alive but blind', 9 to 10 Dec, 21 to 22 Dec, 23 Dec). Such an item is now skipped,
+    counted and named. (2) The sources were asked one after the other (44 seconds of a pass on 23 Dec); the sources that are due are now asked side by side."""
+    import concurrent.futures as _cf
+    st = json.loads(STATE.read_text()) if STATE.exists() else dict(ids=[], warmed=[]); seen = set(st["ids"]); warmed = set(st["warmed"]); new = 0; rows = []; now = datetime.now(timezone.utc); due = []; skipped = {}
     for c in CANDIDATES:
         if c["name"] not in ADMITTED or time.time() - _last.get(c["name"], 0) < SLOW.get(c["name"], EVERY): continue
-        _last[c["name"]] = time.time()
-        try: I = items(c)
+        _last[c["name"]] = time.time(); due.append(c)
+
+    def _one(c):
+        try: return c, items(c), None
         except SystemExit: raise
-        except Exception as ex:
+        except Exception as ex: return c, None, ex
+    got = []
+    if due:
+        with _cf.ThreadPoolExecutor(max_workers=min(8, len(due))) as pool:
+            futs = [pool.submit(_one, c) for c in due]
+            for c, f in zip(due, futs):
+                try: got.append(f.result(timeout=120))
+                except SystemExit: raise
+                except Exception as ex: got.append((c, None, ex))
+    for c, I, ex in got:
+        if ex is not None or I is None:
             if not quiet and time.time() - _warned.get(c["name"], 0) > 1800: _warned[c["name"]] = time.time(); print(f"   .. market-wide source NOT answering: {c['name']} ({type(ex).__name__}: {str(ex)[:70]}); tried again every minute, said again in 30 minutes")
             continue
         first = c["name"] not in warmed
         for it in I:
-            uid = f"{c['name']}|{it['id']}"
-            if uid in seen: continue
-            seen.add(uid); pub = it.get("published")
-            rows.append(dict(source=c["name"], owner=c["owner"], title=it["title"][:400], link=it.get("link", ""), published=pub.astimezone(timezone.utc).isoformat() if pub else None, seen=now.isoformat(), first_pass=first, private=bool(c.get("private"))))
+            try:
+                uid = f"{c['name']}|{it['id']}"
+                if uid in seen: continue
+                pub = it.get("published"); row = dict(source=c["name"], owner=c["owner"], title=str(it.get("title") or "")[:400], link=str(it.get("link") or ""), published=pub.astimezone(timezone.utc).isoformat() if pub else None, seen=now.isoformat(), first_pass=first, private=bool(c.get("private")))
+            except Exception as bad:
+                skipped[c["name"]] = f"{type(bad).__name__}: {str(bad)[:60]}"; continue
+            seen.add(uid); rows.append(row)
             if not first:
                 new += 1
-                if not quiet: print(f"   [{'press' if c.get('private') else 'market'}] {(pub or now).astimezone(NY):%H:%M} New York | {c['name']} | {it['title'][:110]}")
+                if not quiet: print(f"   [{'press' if c.get('private') else 'market'}] {(pub or now).astimezone(NY):%H:%M} New York | {c['name']} | {row['title'][:110]}")
         if first:
             warmed.add(c["name"])
             if not quiet: print(f"   .. market-wide source connected: {c['name']} ({len(I)} existing items stored with their own times)")
+    for name, why in skipped.items():
+        if not quiet and time.time() - _warned.get("skip|" + name, 0) > 1800: _warned["skip|" + name] = time.time(); print(f"   .. an item of {name} could not be read and was skipped ({why}); the other items and sources were stored; said again in 30 minutes")
     if rows:
         LIVE.mkdir(parents=True, exist_ok=True)
         pub_rows = [r for r in rows if not r.get("private")]; prv = [r for r in rows if r.get("private")]

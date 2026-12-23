@@ -5,7 +5,7 @@ Made by `python -m src.forward_seal seal` (TRACK 3.157; version 2 in TRACK 3.158
 | seal | made (UTC) | repository state (git commit) | files sealed | files changed since the seal before | new cases | fingerprint of the seal | outside stamp |
 |---|---|---|---|---|---|---|---|
 | 1 | 2026-12-19 11:37 | 4906a824c0 (sealed from the disk, before version 2; 3 files not as in the commit) | 32 | first seal | 2212 already there | `304a7a73912bbb0e` | OpenTimestamps, complete: Bitcoin block 980792 |
-| 2 | 2026-12-22 15:23 | 96317e7f04 | 32 | 9 | 65 | `e7d72c06e2658fdd` | OpenTimestamps, waiting for its Bitcoin block |
+| 2 | 2026-12-22 15:23 | 96317e7f04 | 32 | 9 | 65 | `e7d72c06e2658fdd` | OpenTimestamps, complete: Bitcoin block 981196 |
 
 ## The sell-off rules, case by case: when was each case first sealed
 

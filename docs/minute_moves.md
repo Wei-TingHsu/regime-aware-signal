@@ -1,25 +1,25 @@
 # Sharp moves within minutes: how many questions the Gemini detector GM-1 would send
 
-Made 2026-12-22 23:23 Taipei. Registered in TRACK 3.158 before the first run. 20 pool stocks, 19 weekdays of 1-minute prices (2026-11-25 to 2026-12-22; Yahoo, regular and extended hours). A trigger = the price is the limit or more above or below the price of the window earlier; after a trigger the stock is quiet for 30 minutes. 'A month' = the count per weekday times 21. The founder's setting (19 Dec) is 2% within 5 minutes.
+Made 2026-12-23 23:46 Taipei. Registered in TRACK 3.158 before the first run. 20 pool stocks, 20 weekdays of 1-minute prices (2026-11-25 to 2026-12-23; Yahoo, regular and extended hours). A trigger = the price is the limit or more above or below the price of the window earlier; after a trigger the stock is quiet for 30 minutes. 'A month' = the count per weekday times 21. The founder's setting (19 Dec) is 2% within 5 minutes.
 
 | limit % | window, minutes | triggers, regular session after 09:35 | first 5 minutes after the open | before and after the session | all, a month | regular session only, a month |
 |---|---|---|---|---|---|---|
-| 1 | 5 | 387 | 120 | 256 | 843 | 428 |
-| 1 | 10 | 683 | 108 | 386 | 1,301 | 755 |
-| 1 | 30 | 1254 | 130 | 831 | 2,448 | 1,386 |
-| 1.5 | 5 | 129 | 81 | 110 | 354 | 143 |
-| 1.5 | 10 | 278 | 82 | 154 | 568 | 307 |
-| 1.5 | 30 | 601 | 98 | 320 | 1,126 | 664 |
-| 2 (founder) | 5 | 46 | 51 | 69 | 183 | 51 |
-| 2 | 10 | 123 | 56 | 92 | 300 | 136 |
-| 2 | 30 | 321 | 71 | 178 | 630 | 355 |
-| 3 | 5 | 9 | 14 | 42 | 72 | 10 |
-| 3 | 10 | 38 | 22 | 51 | 123 | 42 |
-| 3 | 30 | 134 | 22 | 80 | 261 | 148 |
+| 1 | 5 | 399 | 120 | 258 | 816 | 419 |
+| 1 | 10 | 694 | 110 | 389 | 1,253 | 729 |
+| 1 | 30 | 1294 | 133 | 839 | 2,379 | 1,359 |
+| 1.5 | 5 | 129 | 81 | 112 | 338 | 135 |
+| 1.5 | 10 | 285 | 82 | 156 | 549 | 299 |
+| 1.5 | 30 | 614 | 98 | 322 | 1,086 | 645 |
+| 2 (founder) | 5 | 46 | 51 | 71 | 176 | 48 |
+| 2 | 10 | 124 | 56 | 94 | 288 | 130 |
+| 2 | 30 | 326 | 71 | 180 | 606 | 342 |
+| 3 | 5 | 9 | 14 | 44 | 70 | 9 |
+| 3 | 10 | 38 | 22 | 53 | 119 | 40 |
+| 3 | 30 | 135 | 22 | 82 | 251 | 142 |
 
-## The founder's setting, every trigger (2% within 5 minutes): 166 in 19 weekdays
+## The founder's setting, every trigger (2% within 5 minutes): 168 in 20 weekdays
 
-A question goes to Gemini only when the listener holds no item of that company published in the 60 minutes before. Questions: 162 of 166 triggers, about 179 a month. Google lists 5,000 grounded questions a month free and US$14 per 1,000 after that: about US$0 a month at this rate. Only the listener's own items are compared here (not the market-wide wire).
+A question goes to Gemini only when the listener holds no item of that company published in the 60 minutes before. Questions: 164 of 168 triggers, about 172 a month. Google lists 5,000 grounded questions a month free and US$14 per 1,000 after that: about US$0 a month at this rate. Only the listener's own items are compared here (not the market-wide wire).
 
 | time (New York) | stock | move % | part of the day | item on file in the 60 minutes before |
 |---|---|---|---|---|
@@ -189,3 +189,5 @@ A question goes to Gemini only when the listener holds no item of that company p
 | 2026-12-22 09:31 | AMD | -2.2 | open | no -> a question to Gemini |
 | 2026-12-22 09:31 | INTC | -2.4 | open | no -> a question to Gemini |
 | 2026-12-22 09:36 | MU | +2.1 | regular | no -> a question to Gemini |
+| 2026-12-22 16:47 | TSM | +4.1 | extended | no -> a question to Gemini |
+| 2026-12-22 17:18 | TSM | -3.5 | extended | no -> a question to Gemini |

@@ -2,7 +2,7 @@
 
 From the heartbeat the listener writes on every pass (TRACK 3.150). A pause of more than 120 seconds between two passes ends a stretch. A pause of some minutes is most likely one slow pass while the listener ran (see `data_provenance/live/slow_passes.csv`); a pause of hours is the laptop asleep or the listener stopped.
 
-**Heartbeat on record from 2026-11-30 07:35 to 2026-12-22 09:59 New York: running for 306.4 of 530.4 hours (58%).**
+**Heartbeat on record from 2026-11-30 07:35 to 2026-12-23 10:21 New York: running for 330.7 of 554.8 hours (60%).**
 
 | passes following each other from (New York) | to (New York) | hours | then no pass for, hours |
 |---|---|---|---|
@@ -909,11 +909,12 @@ From the heartbeat the listener writes on every pass (TRACK 3.150). A pause of m
 | 2026-12-19 07:44 | 2026-12-22 09:35 | 73.8 | 0.1 |
 | 2026-12-22 09:38 | 2026-12-22 09:40 | 0.0 | 0.0 |
 | 2026-12-22 09:42 | 2026-12-22 09:55 | 0.2 | 0.1 |
-| 2026-12-22 09:59 | 2026-12-22 09:59 | 0.0 |  |
+| 2026-12-22 09:59 | 2026-12-22 09:59 | 0.0 | 0.0 |
+| 2026-12-22 10:01 | 2026-12-23 10:21 | 24.3 |  |
 
-## Items published since the heartbeat began: 58
+## Items published since the heartbeat began: 59
 
-- published while the listener WAS running: 24; from publication to seeing it, middle 52 minutes -- this part is the source's own delay
+- published while the listener WAS running: 25; from publication to seeing it, middle 52 minutes -- this part is the source's own delay
 - published while it was NOT running: 34; middle 20 minutes -- this part is ours
 
 | published (New York) | who | first source | listener running then | minutes until seen | title |
@@ -976,3 +977,4 @@ From the heartbeat the listener writes on every pass (TRACK 3.150). A pause of m
 | 2026-12-15 03:09 | PGHN.SW | Grizzly Research | yes | 0 | Partners Group: Where “Fully Realized Above Marks” Becomes a |
 | 2026-12-15 05:00 | ORCL | PR Newswire | yes | 2 | Oracle Introduces Oracle Cloud Universal Credits to Help Cus |
 | 2026-12-15 06:02 | SKHY | SEC filings | yes | 5 | 6-K items n/a |
+| 2026-12-23 06:00 | TSM | SEC filings | yes | 223 | 6-K items n/a |

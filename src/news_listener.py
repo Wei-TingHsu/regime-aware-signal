@@ -449,7 +449,8 @@ def cmd_run(minutes: float | None, every: float, max_scores: int):
             try:      # 26 Nov 2026 (TRACK 3.126): market-wide headlines (Fed, Treasury auctions, White House, Federal Register ...) are collected on every pass; free, never scored here
                 from src import market_wire as _MW; _MW.collect()
             except SystemExit: raise
-            except Exception: pass
+            except Exception as _ex:      # 23 Dec 2026 (TRACK 3.162): this error used to be hidden; a failing wire step looked like a quiet market
+                if n < 3 or n % 20 == 0: print(f"   .. the market-wide wire and press step FAILED on this pass and stored nothing: {type(_ex).__name__}: {str(_ex)[:140]}")
             took["market-wide headlines and press relay"] = time.time() - _t
             try:      # 30 Nov 2026 (TRACK 3.150): a heartbeat on every pass, so that 'the source was slow' can be told from 'the listener was not running'
                 from src import seen_delay as _SD; _SD.beat(time.time() - t0, took)

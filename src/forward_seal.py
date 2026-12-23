@@ -36,7 +36,8 @@ from zoneinfo import ZoneInfo
 
 NY = ZoneInfo("America/New_York"); LIVE = Path("data_provenance/live"); CHAIN = LIVE / "seal_chain.jsonl"; SEALS = LIVE / "seals"; REPORT = Path("docs/forward_seal.md"); DONE = SEALS / "complete.json"
 SEALED = ["docs/selloff_rules.json", "config/models.yaml", "docs/TRACK.md", "docs/CONNECTED_RETESTS.md", "docs/*forward*.md", "docs/pool_*.md", "docs/forward_scoreboard.md", "docs/report_scoreboard.md",
-          "data_provenance/live/*.csv", "data_provenance/live/events.jsonl", "data_provenance/live/market_wire.jsonl", "data_provenance/debt_news/filings.csv", "logs/*.json", "logs/*.jsonl", "processed/report_ledger.csv"]
+          "data_provenance/live/*.csv", "data_provenance/live/events.jsonl", "data_provenance/live/market_wire.jsonl", "data_provenance/debt_news/filings.csv", "logs/*.json", "logs/*.jsonl", "processed/report_ledger.csv",
+          "data_provenance/gemini/*.jsonl", "data_provenance/gemini/pool.json"]      # 22 Dec 2026 (TRACK 3.159): what Gemini told the watcher and when, and the key-word pool
 KEYS = {"selloff_rules_forward.csv": ["code", "ticker", "day"], "outcomes.csv": ["date", "who", "rule"], "pool_": ["id"], "selloff_forward.csv": ["day", "ticker"]}      # what identifies one case in each record
 RULE_FILE = "data_provenance/live/selloff_rules_forward.csv"
 OLD = "there before sealing began (the repository's own history is the only record)"
