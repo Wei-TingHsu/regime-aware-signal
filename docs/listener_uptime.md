@@ -2,7 +2,7 @@
 
 From the heartbeat the listener writes on every pass (TRACK 3.150). A pause of more than 120 seconds between two passes ends a stretch. A pause of some minutes is most likely one slow pass while the listener ran (see `data_provenance/live/slow_passes.csv`); a pause of hours is the laptop asleep or the listener stopped.
 
-**Heartbeat on record from 2026-11-30 07:35 to 2026-12-23 10:21 New York: running for 330.7 of 554.8 hours (60%).**
+**Heartbeat on record from 2026-11-30 07:35 to 2026-12-28 10:57 New York: running for 451.1 of 675.4 hours (67%).**
 
 | passes following each other from (New York) | to (New York) | hours | then no pass for, hours |
 |---|---|---|---|
@@ -910,11 +910,16 @@ From the heartbeat the listener writes on every pass (TRACK 3.150). A pause of m
 | 2026-12-22 09:38 | 2026-12-22 09:40 | 0.0 | 0.0 |
 | 2026-12-22 09:42 | 2026-12-22 09:55 | 0.2 | 0.1 |
 | 2026-12-22 09:59 | 2026-12-22 09:59 | 0.0 | 0.0 |
-| 2026-12-22 10:01 | 2026-12-23 10:21 | 24.3 |  |
+| 2026-12-22 10:01 | 2026-12-26 07:19 | 93.3 | 0.0 |
+| 2026-12-26 07:21 | 2026-12-26 07:26 | 0.1 | 0.0 |
+| 2026-12-26 07:28 | 2026-12-26 08:24 | 0.9 | 0.0 |
+| 2026-12-26 08:27 | 2026-12-27 07:43 | 23.3 | 0.0 |
+| 2026-12-27 07:45 | 2026-12-27 11:08 | 3.4 | 0.0 |
+| 2026-12-27 11:10 | 2026-12-28 10:57 | 23.8 |  |
 
-## Items published since the heartbeat began: 59
+## Items published since the heartbeat began: 64
 
-- published while the listener WAS running: 25; from publication to seeing it, middle 52 minutes -- this part is the source's own delay
+- published while the listener WAS running: 30; from publication to seeing it, middle 52 minutes -- this part is the source's own delay
 - published while it was NOT running: 34; middle 20 minutes -- this part is ours
 
 | published (New York) | who | first source | listener running then | minutes until seen | title |
@@ -978,3 +983,8 @@ From the heartbeat the listener writes on every pass (TRACK 3.150). A pause of m
 | 2026-12-15 05:00 | ORCL | PR Newswire | yes | 2 | Oracle Introduces Oracle Cloud Universal Credits to Help Cus |
 | 2026-12-15 06:02 | SKHY | SEC filings | yes | 5 | 6-K items n/a |
 | 2026-12-23 06:00 | TSM | SEC filings | yes | 223 | 6-K items n/a |
+| 2026-12-23 16:08 | CRWD | SEC filings | yes | 1 | 8-K items 5.02,9.01 |
+| 2026-12-24 01:00 | SKHY | TrendForce | yes | 610 | Samsung Poised to Reclaim HBM Revenue Leadership in 2027 as  |
+| 2026-12-26 18:30 | SKHY | SK Hynix newsroom | yes | 0 | SK hynix Completes Development and Begins Mass Production of |
+| 2026-12-26 18:31 | SKHY | PR Newswire | yes | 3 | SK hynix Completes Development and Begins Mass Production of |
+| 2026-12-28 10:15 | NVDA | PR Newswire | yes | 1 | NVIDIA (NASDAQ: NVDA) INVESTOR ALERT: JANUARY 8, 2027 DEADLI |

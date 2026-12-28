@@ -16,6 +16,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 NY = ZoneInfo("America/New_York"); TPE = ZoneInfo("Asia/Taipei"); LIVE = Path("data_provenance/live"); G = Path("data_provenance/gemini"); DOC = Path("docs/SUPERVISOR.md")
+BAD = ("OFF", "LATE", "NOT SET", "possibly BLIND", "REFUSED", "NO NETWORK", "BEHIND")
 KEYS = [("FRED_API_KEY", "rule SS-2b cannot be checked without it"), ("GEMINI_API_KEY", "the Gemini watcher cannot ask without it"), ("SEC_CONTACT", "SEC filings cannot be read without it"), ("ANTHROPIC_API_KEY", "the reader cannot score without it")]
 
 
@@ -82,10 +83,21 @@ def status(now=None) -> list:
     try: gb = _t(json.loads((G / "beat.json").read_text()).get("last"))
     except Exception: pass
     gok = gb is not None and (now - gb).total_seconds() <= 600; R.append(("Gemini watcher (Window 4)", _ago(gb, now), "OK" if gok else "OFF", "" if gok else "not started yet" if gb is None else "no pass since " + f"{gb.astimezone(TPE):%d %b %H:%M} Taipei"))
-    ga = _newest(G / "asks.jsonl", "at"); R.append(("  its newest question to Gemini", _ago(ga, now), "", ""))
+    ga = _newest(G / "asks.jsonl", "at"); A = []
+    if (G / "asks.jsonl").exists():
+        for ln in (G / "asks.jsonl").read_text(encoding="utf-8", errors="replace").splitlines()[-400:]:
+            try: A.append(json.loads(ln))
+            except Exception: pass
+    good = [a for a in A if not a.get("error")]; tail = A[-10:]; allbad = bool(tail) and all(a.get("error") for a in tail); refused = allbad and any("429" in str(a.get("error")) or "403" in str(a.get("error")) for a in tail)
+    R.append(("  its newest question to Gemini", _ago(ga, now), "REFUSED" if refused else "NO NETWORK" if allbad else "", (f"Google refused its last {len(tail)} questions (the key's plan or spend cap does not allow the search tool): run python -m src.gemini_watch diagnose" if refused else f"its last {len(tail)} questions could not reach Google" if allbad else "")))
+    R.append(("  its newest ANSWER from Gemini", _ago(_t(good[-1].get("at")) if good else None, now), "", f"{len(good)} of its last {len(A)} questions were answered" if A else ""))
     try: c = subprocess.run(["git", "log", "-1", "--format=%cI|%s"], capture_output=True, text=True, timeout=30).stdout.strip().split("|", 1); ct = _t(c[0]); subj = c[1] if len(c) > 1 else ""
     except Exception: ct = None; subj = ""
     late = ct is None or (now - ct).total_seconds() > 26 * 3600; R.append(("Daily block (last commit)", _ago(ct, now), "LATE" if late else "OK", ("the block has not run for more than a day; last: " if late else "") + subj[:60]))
+    try:      # 24 Dec 2026 (TRACK 3.165): the sell-off check says which session its prices reached and which one the calendar expected
+        C = json.loads(Path("processed/selloff_rules_card.json").read_text()); lc = str(C.get("last_close", "")); ec = str(C.get("expected_close", "")); cb = bool(ec) and lc < ec
+        R.append(("Sell-off check: newest session in its prices", lc, "BEHIND" if cb else "OK" if ec else "", f"the last finished session at that check was {ec}: the days after {lc} were not tested; run python -m src.selloff_live daily" if cb else ""))
+    except Exception: pass
     sl = None; ch = LIVE / "seal_chain.jsonl"
     if ch.exists():
         try: sl = _t(json.loads(ch.read_text().strip().splitlines()[-1]).get("utc"))
@@ -121,6 +133,19 @@ def blind_spells(now, days: int = 7, hours: float = 6.0) -> list:
     return sorted(out, key=lambda z: -z[2])[:5]
 
 
+def net_down(now, days: int = 7) -> list:
+    """stretches without a network, as the Gemini watcher wrote them down (it tries to find an internet address on every pass)"""
+    p = G / "network.csv"; out = []; start = None
+    if not p.exists(): return out
+    for ln in p.read_text().splitlines():
+        x = ln.split(","); t = _t(x[0]) if x else None
+        if t is None or len(x) < 2: continue
+        if x[1].strip() == "down" and start is None: start = t
+        elif x[1].strip() == "up" and start is not None: out.append((start, t)); start = None
+    if start is not None: out.append((start, now))
+    return [(a, b, (b - a).total_seconds() / 3600.0) for a, b in out if (now - b).days <= days and (b - a).total_seconds() >= 120]
+
+
 def alarm() -> list:
     """for the Gemini watcher: the problems worth a notice on the screen right now"""
     now = datetime.now(timezone.utc); ny = now.astimezone(NY); out = []
@@ -132,20 +157,24 @@ def alarm() -> list:
 
 
 def cmd_report():
-    now = datetime.now(timezone.utc); R = status(now); C = _coverage(now); bad = [r for r in R if r[2] in ("OFF", "LATE", "NOT SET", "possibly BLIND")]
+    now = datetime.now(timezone.utc); R = status(now); C = _coverage(now); bad = [r for r in R if r[2] in BAD]
     L = ["# The supervisor's report: is every part of the engine alive and on time?", "", f"Made {now.astimezone(TPE):%Y-%m-%d %H:%M} Taipei ({now.astimezone(NY):%Y-%m-%d %H:%M} New York) by `python -m src.supervisor report` (TRACK 3.161; role 11 of `docs/ROLES.md`).", "",
-         f"**{len(bad)} problem(s).**" if bad else "**No problem found.**", "", "| part | last sign of life | state | note |", "|---|---|---|---|"] + [f"| {a} | {b} | {'**' + c + '**' if c in ('OFF', 'LATE', 'NOT SET', 'possibly BLIND') else c} | {d} |" for a, b, c, d in R]
+         f"**{len(bad)} problem(s).**" if bad else "**No problem found.**", "", "| part | last sign of life | state | note |", "|---|---|---|---|"] + [f"| {a} | {b} | {'**' + c + '**' if c in BAD else c} | {d} |" for a, b, c, d in R]
     L += ["", "## Did the listener run during New York's trading hours? (09:30 to 16:00, the last five weekdays; holidays are not known to this report)", "", "| session | share of the session with the listener running |", "|---|---|"]
     L += [f"| {d:%a %d %b %Y}{' (still open)' if part else ''} | {p:.0f}% |" for d, p, part in C]
     B = blind_spells(now)
     L += ["", "## Alive but blind: the listener was passing and collected nothing (last 7 days; gaps of 6 hours or more that began on a working day)", "", "| nothing collected from (New York) | to (New York) | hours | share of that time the listener was passing |", "|---|---|---|---|"]
     L += [f"| {x.astimezone(NY):%a %d %b %H:%M} | {y.astimezone(NY):%a %d %b %H:%M} | {h:.0f} | {r:.0f}% |" for x, y, h, r in B] or ["| (none found) | | | |"]
+    D = net_down(now)
+    L += ["", "## No network: the computer could not find an internet address (last 7 days; written down by the Gemini watcher while it runs)", "", "| from (Taipei) | to (Taipei) | hours |", "|---|---|---|"]
+    L += [f"| {x.astimezone(TPE):%a %d %b %H:%M} | {y.astimezone(TPE):%a %d %b %H:%M} | {h:.1f} |" for x, y, h in D] or ["| (none written down) | | |"]
     DOC.parent.mkdir(exist_ok=True); DOC.write_text("\n".join(L) + "\n")
     print(f"Supervisor, {now.astimezone(TPE):%d %b %H:%M} Taipei: " + (f"{len(bad)} PROBLEM(S)" if bad else "no problem found") + ".")
     for a, b, c, d in R:
-        if c in ("OFF", "LATE", "NOT SET", "possibly BLIND"): print(f"  {c:8s} | {a.strip()} | last: {b or 'n/a'} | {d}")
+        if c in BAD: print(f"  {c:8s} | {a.strip()} | last: {b or 'n/a'} | {d}")
     print("  listener during the last five sessions' trading hours: " + ", ".join(f"{d:%d %b} {p:.0f}%" for d, p, _x in C))
     for x, y, h, r in B: print(f"  ALIVE BUT BLIND for {h:.0f} hours: nothing collected from {x.astimezone(NY):%a %d %b %H:%M} to {y.astimezone(NY):%a %d %b %H:%M} New York, while the listener was passing {r:.0f}% of that time")
+    for x, y, h in D: print(f"  NO NETWORK for {h:.1f} hours: {x.astimezone(TPE):%a %d %b %H:%M} to {y.astimezone(TPE):%a %d %b %H:%M} Taipei")
     print(f"-> {DOC}")
 
 

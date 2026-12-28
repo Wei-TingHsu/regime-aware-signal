@@ -37,6 +37,11 @@ What is not used on one day flows to the days that are left, and a month that st
 `python -m src.gemini_watch plan` prints today's count and the times; it asks nothing.
 
     export GEMINI_API_KEY=...                        # typed by the founder in the window, never pasted in a chat
+    python -m src.gemini_watch diagnose              # three small calls: is the key accepted, is a plain question answered, is the search tool allowed
+    python -m src.gemini_watch diagnose --all        # the same, then every flash and pro text model of the key: which of them accept the search tool
+    python -m src.gemini_watch quiz                  # 12 questions asked BY HAND in Google AI Studio (free), graded here against stories already verified; --grade grades again without asking
+    python -m src.gemini_watch quiz --auto --models gemini-3.5-flash-lite,gemini-3.8-flash --times 2      # the same questions sent THROUGH THE KEY (needs Google's paid plan), one sitting for each model and repeat
+    python -m src.gemini_watch quiz --auto --sittings gemini-4-carbon:v1,gemini-3.8-flash:v2 --max-usd 3   # chosen sittings: model:v1 (the watcher's questions) or model:v2 (narrow questions, a search demanded); stops at the cost limit
     python -m src.gemini_watch test                  # ONE question (NVIDIA, last 24 hours): shows the raw answer, the stories read from it, the cost
     python -m src.gemini_watch plan                  # free: today's search count and the sweep times; asks nothing
     python -m src.gemini_watch sweep                 # one sweep now: 16 names + the pool's words -> docs/GEMINI_WATCH.md
@@ -45,18 +50,18 @@ What is not used on one day flows to the days that are left, and a month that st
     python -m src.gemini_watch held --set dec22      # free: does the engine hold these facts, where and since when (or --words "word one, word two")
 """
 from __future__ import annotations
-import argparse, calendar, json, math, os, re, subprocess, time, urllib.error, urllib.request
+import argparse, calendar, json, math, os, re, socket, subprocess, time, urllib.error, urllib.request
 from collections import Counter
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
 NY = ZoneInfo("America/New_York"); TPE = ZoneInfo("Asia/Taipei"); PT = ZoneInfo("America/Los_Angeles")      # Google's billing month starts on the 1st; its day limits follow Pacific time
-G = Path("data_provenance/gemini"); ASKS = G / "asks.jsonl"; STORIES = G / "stories.jsonl"; TRIG = G / "triggers.jsonl"; POOLF = G / "pool.json"; DELAY = G / "price_delay.csv"; STATE = G / "state.json"; REFUSED = G / "refused.jsonl"; ALERTS = G / "alerts.json"; BEATF = G / "beat.json"; DOC = Path("docs/GEMINI_WATCH.md")
+G = Path("data_provenance/gemini"); ASKS = G / "asks.jsonl"; STORIES = G / "stories.jsonl"; TRIG = G / "triggers.jsonl"; POOLF = G / "pool.json"; DELAY = G / "price_delay.csv"; STATE = G / "state.json"; REFUSED = G / "refused.jsonl"; ALERTS = G / "alerts.json"; BEATF = G / "beat.json"; NET = G / "network.csv"; DOC = Path("docs/GEMINI_WATCH.md"); HOST = "generativelanguage.googleapis.com"; _stop = {"n": 0, "until": 0.0, "why": ""}
 WORDLISTS = [(Path("data_provenance/wordlists/raw/google-10000-english.txt"), "https://raw.githubusercontent.com/first20hours/google-10000-english/master/google-10000-english.txt", 10000),      # the 10,000 most common words of Google's count of web text
              (Path("data_provenance/wordlists/raw/en_50k.txt"), "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt", 20000)]      # the 20,000 most common words of film and television subtitles (everyday verbs the first list lacks)
 LOG = Path("data_provenance/live/events.jsonl"); WIRE = Path("data_provenance/live/market_wire.jsonl"); PRESS = Path("data_provenance/press_wire/raw/press.jsonl"); FILED = Path("data_provenance/live/docs")
-MODEL = "gemini-3.5-flash-lite"; PRICES = {"gemini-3.5-flash-lite": (0.30, 2.50), "gemini-3.1-flash-lite": (0.25, 1.50), "gemini-3.8-flash": (0.75, 3.75), "gemini-3.6-flash": (0.75, 3.75)}      # US$ per million tokens in / out, Google's list of 22 Dec 2026
+MODEL = "gemini-3.5-flash-lite"; PRICES = {"gemini-2.5-flash-lite": (0.10, 0.40), "gemini-3.5-flash-lite": (0.30, 2.50), "gemini-3.1-flash-lite": (0.25, 1.50), "gemini-3.8-flash": (0.75, 3.75), "gemini-3.6-flash": (0.75, 3.75), "gemini-3.1-pro-preview": (2.00, 12.00), "gemini-4-neon": (3.00, 15.00), "gemini-4-carbon": (4.00, 20.00)}      # US$ per million tokens in / out, Google's list of 22 Dec 2026
 FREE_Q = 5000; Q_PRICE = 14.0; RESERVE = 100; SHARE = {"sweep": 0.65, "pool": 0.10, "trigger": 0.25}; WEEKEND = 0.2; Q_GUESS = 3.0; GOOGLE_DAY = 1500; QUIET = 30; SPAN = (4, 20); POOL_VERSION = 3
 NAMES = {"NVDA": "Nvidia", "AMD": "Advanced Micro Devices (AMD)", "MU": "Micron Technology", "INTC": "Intel", "AVGO": "Broadcom", "SNDK": "SanDisk", "SKHY": "SK Hynix", "ORCL": "Oracle", "TSM": "TSMC (Taiwan Semiconductor)", "CRWD": "CrowdStrike",
          "GOOG": "Alphabet (Google)", "META": "Meta Platforms", "AMZN": "Amazon", "MSFT": "Microsoft", "OPENAI": "OpenAI", "ANTHROPIC": "Anthropic",
@@ -112,11 +117,11 @@ def items(days: int = 60) -> list:
     out = []; lim = _now() - timedelta(days=days)
     for r in _jl(LOG):
         t = _t(r.get("published")) or _t(r.get("seen")); rd = r.get("read") if isinstance(r.get("read"), dict) else {}
-        if t and t >= lim: out.append(dict(t=t, title=str(r.get("title", "")), pub=str(r.get("source", "")), ticker=str(r.get("ticker", "")), kind="listener", reading=" ".join(str(rd.get(k, "")) for k in ("event_type", "evidence", "affected"))))
+        if t and t >= lim: out.append(dict(t=t, seen=_t(r.get("seen")), title=str(r.get("title", "")), pub=str(r.get("source", "")), ticker=str(r.get("ticker", "")), kind="listener", reading=" ".join(str(rd.get(k, "")) for k in ("event_type", "evidence", "affected"))))
     for p, kind in ((WIRE, "wire"), (PRESS, "press")):
         for r in _jl(p):
             t = _t(r.get("published")) or _t(r.get("seen"))
-            if t and t >= lim: out.append(dict(t=t, title=str(r.get("title", "")), pub=str(r.get("source", "")).split(":")[0], ticker="", kind=kind, reading=""))
+            if t and t >= lim: out.append(dict(t=t, seen=_t(r.get("seen")), title=str(r.get("title", "")), pub=str(r.get("source", "")).split(":")[0], ticker="", kind=kind, reading=""))
     for it in out: it["_terms"] = terms(it["title"] + " " + it["reading"])
     return out
 
@@ -185,31 +190,40 @@ def allowed(kind: str):
     return True, ""
 
 
+WAIT = {"s": 120}      # seconds to wait for one answer; the quiz sets 300 (gemini-4-carbon and gemini-4-neon passed 120 on 26 Dec)
+
+
 def _post(model: str, body: dict, key: str) -> dict:
     req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent", data=json.dumps(body).encode(), headers={"x-goog-api-key": key, "Content-Type": "application/json"}, method="POST")
     try:
-        with urllib.request.urlopen(req, timeout=120) as r: return json.loads(r.read())
+        with urllib.request.urlopen(req, timeout=max(WAIT["s"], 300 if model.startswith("gemini-4") else 0)) as r: return json.loads(r.read())
     except urllib.error.HTTPError as e:
         try: msg = json.loads(e.read()).get("error", {}).get("message", "")
         except Exception: msg = ""
-        raise RuntimeError(f"Gemini answered {e.code}: {msg[:300]}" + (" -- the search tool needs a key of a project WITH BILLING turned on" if e.code in (403, 429) else ""))
+        raise RuntimeError(f"Gemini answered {e.code}: {msg[:600]}")
 
 
 def ask(prompt: str, kind: str, name: str, trigger: str = "", model: str = MODEL):
     """one question with Google Search switched on. Returns (text, stories, row) or None when a cap is reached or the call failed."""
     key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not key: raise SystemExit("GEMINI_API_KEY is not set. Type it yourself in this window:  export GEMINI_API_KEY=...   (a key of a Google project with billing turned on; leave that line out when you paste output)")
+    if time.time() < _stop["until"] and kind != "test": return None      # Google refused, or the network was down, three times in a row: no question until the pause is over
     ok, why = allowed(kind)
     if not ok: _add(REFUSED, dict(at=_now().isoformat(timespec="seconds"), ny=datetime.now(NY).strftime("%Y-%m-%d %H:%M"), kind=kind, name=name, why=why)); print(f"  no question sent for {name}: {why}"); return None
     body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}], "tools": [{"google_search": {}}], "generationConfig": {"temperature": 0.0, "maxOutputTokens": 2000}}
     row = dict(at=_now().isoformat(timespec="seconds"), ny=datetime.now(NY).strftime("%Y-%m-%d %H:%M"), kind=kind, name=name, trigger=trigger, model=model)
     try: J = _post(model, body, key)
     except Exception as e:
-        row.update(error=str(e)[:300], n_queries=0, cost_tokens_usd=0.0); _add(ASKS, row); print(f"  {name}: {str(e)[:200]}"); return None
+        row.update(error=str(e)[:300], n_queries=0, cost_tokens_usd=0.0); _add(ASKS, row); net = "429" not in str(e) and "403" not in str(e) and "400" not in str(e); _stop["n"] += 1
+        if _stop["n"] == 1 or kind == "test": print(f"  {name}: {str(e)[:260]}")
+        if _stop["n"] >= 3 and kind != "test":
+            _stop["until"] = time.time() + (300 if net else 1800); _stop["n"] = 0; msg = ("no network: three questions in a row could not reach Google; next try in 5 minutes" if net else "Google REFUSED three questions in a row (its plan or spend cap does not allow the search tool for this key); next try in 30 minutes. Run: python -m src.gemini_watch diagnose")
+            print("  PAUSE: " + msg); _notify("Gemini watcher: " + msg[:150])
+        return None
     c = (J.get("candidates") or [{}])[0]; text = "".join(p.get("text", "") for p in (c.get("content") or {}).get("parts", []) if isinstance(p, dict)); gm = c.get("groundingMetadata") or {}
     q = [x for x in gm.get("webSearchQueries", []) if str(x).strip()]; dom = [str((ch.get("web") or {}).get("title", "")) for ch in gm.get("groundingChunks", [])]; um = J.get("usageMetadata") or {}
     tin = int(um.get("promptTokenCount", 0)) + int(um.get("toolUsePromptTokenCount", 0)); tout = int(um.get("candidatesTokenCount", 0)) + int(um.get("thoughtsTokenCount", 0)); pi, po = PRICES.get(model, (0.75, 3.75))
-    S = parse(text); row.update(queries=q, n_queries=len(q), domains=sorted(set(d for d in dom if d))[:20], tokens_in=tin, tokens_out=tout, cost_tokens_usd=round(tin / 1e6 * pi + tout / 1e6 * po, 6), n_stories=len(S), searched=bool(q), finish=str(c.get("finishReason", "")))
+    _stop["n"] = 0; S = parse(text); row.update(queries=q, n_queries=len(q), domains=sorted(set(d for d in dom if d))[:20], tokens_in=tin, tokens_out=tout, cost_tokens_usd=round(tin / 1e6 * pi + tout / 1e6 * po, 6), n_stories=len(S), searched=bool(q), finish=str(c.get("finishReason", "")))
     _add(ASKS, row); alert(); return text, S, row
 
 
@@ -252,8 +266,9 @@ def _when(s: str):
 
 
 def file_stories(S: list, kind: str, name: str, row: dict, IT: list, old: list) -> list:
-    """compare each story with what the engine holds and with the stories already filed; write them down"""
+    """compare each story with what the engine holds and with the stories already filed; write them down. 27 Dec 2026 (TRACK 3.170): nothing is filed from an answer that came without a search (memory or a guess)"""
     out = []; now = _now()
+    if not row.get("searched"): return out
     for s in S:
         T = terms(s["headline"] + " " + s["words"]); U = {x for x in T if " " not in x}; ref = _when(s["when"]) or now; hit = None
         for it in IT:
@@ -413,6 +428,261 @@ def cmd_test(model: str):
     if not S: print("  NOTE: no line in the agreed form was found in the answer. Paste the raw answer above so the reader can be fitted to it.")
 
 
+def cmd_diagnose(model: str, every: bool = False):
+    """three small calls that show which part Google accepts: the key, a plain question, a question with the search tool"""
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not key: raise SystemExit("GEMINI_API_KEY is not set in this window")
+    print(f"Key: set ({len(key)} characters, ends in ...{key[-4:]}). Model: {model}. Three calls; the third may use one or two of the free searches.")
+    try:
+        with urllib.request.urlopen(urllib.request.Request(f"https://{HOST}/v1beta/models?pageSize=200", headers={"x-goog-api-key": key}), timeout=60) as r: M = [m.get("name", "").split("/")[-1] for m in json.loads(r.read()).get("models", [])]
+        a = True; print(f"  1. the key is accepted. Models it may use: {len(M)}; the flash ones: {', '.join([m for m in M if 'flash' in m][:14]) or 'none'}" + ("" if model in M else f"   <-- {model} is NOT in this list"))
+    except urllib.error.HTTPError as e: a = False; print(f"  1. the key is REFUSED ({e.code}): {e.read()[:400].decode(errors='replace')}")
+    except Exception as e: a = False; print(f"  1. Google could not be reached: {type(e).__name__}: {str(e)[:200]}")
+    def call(body):
+        try: J = _post(model, body, key); c = (J.get("candidates") or [{}])[0]; return True, "".join(p.get("text", "") for p in (c.get("content") or {}).get("parts", []) if isinstance(p, dict)).strip()[:80], len((c.get("groundingMetadata") or {}).get("webSearchQueries", []))
+        except Exception as e: return False, str(e), 0
+    b, tb, _n = call({"contents": [{"role": "user", "parts": [{"text": "Reply with the single word OK."}]}], "generationConfig": {"maxOutputTokens": 200}})
+    print(f"  2. a plain question, no search: " + (f"answered ('{tb}')" if b else f"REFUSED -> {tb}"))
+    c, tc, nq = call({"contents": [{"role": "user", "parts": [{"text": "Search the web: what was the closing level of the S&P 500 at its last close? Answer in one line."}]}], "tools": [{"google_search": {}}], "generationConfig": {"maxOutputTokens": 400}})
+    print(f"  3. a question WITH the search tool: " + (f"answered, {nq} searches run ('{tc}')" if c else f"REFUSED -> {tc}"))
+    if not a: print("=> The key itself does not work, or there is no network. Make a new key in Google AI Studio and put it in ~/.zshrc.")
+    elif c and nq: print("=> Everything works. Start the watcher again in Window 4.")
+    elif c: print("=> The call is accepted but the model answered without searching: tell Claude; the question's wording or the model must change.")
+    elif b: print("=> The key and the model work, but Google refuses the SEARCH tool for this key's project. In Google AI Studio look at the project of this key: its plan must be the PAID one (billing set up), and its spend cap must be above zero and not yet reached.")
+    else: print("=> Google refuses even a plain question for this key's project and model: the project has no quota. In Google AI Studio look at the project of this key: set up billing (the paid plan), and check that the spend cap is above zero and not yet reached.")
+    if not every or not a: return
+    # 24 Dec 2026 (TRACK 3.165): Google's price list gives the search tool to some model families on the free plan and not to others. Every text model the key lists is asked twice: plainly, and with the search tool.
+    skip = ("image", "tts", "audio", "live", "embed", "robot", "computer", "veo", "imagen", "learnlm", "aqa", "gemma", "lyria", "research", "exp"); C = sorted(m for m in M if ("flash" in m or "pro" in m) and not any(x in m for x in skip))[:30]; yes = []
+    print(f"All {len(C)} flash and pro text models of this key, each asked plainly and with the search tool (about {len(C) * 2} short questions; each accepted search uses one or two searches of that model's allowance):")
+    for m in C:
+        def one(body, m=m):
+            try: J = _post(m, body, key); c0 = (J.get("candidates") or [{}])[0]; return True, "", len((c0.get("groundingMetadata") or {}).get("webSearchQueries", []))
+            except Exception as e: return False, str(e).replace("Gemini answered ", "")[:70], 0
+        p1, e1, _q = one({"contents": [{"role": "user", "parts": [{"text": "Reply with the single word OK."}]}], "generationConfig": {"maxOutputTokens": 200}})
+        p2, e2, nq = one({"contents": [{"role": "user", "parts": [{"text": "Search the web: what was the closing level of the S&P 500 at its last close? Answer in one line."}]}], "tools": [{"google_search": {}}], "generationConfig": {"maxOutputTokens": 400}})
+        _add(G / "diagnose.jsonl", dict(at=_now().isoformat(), model=m, plain=p1, plain_error=e1, search=p2, search_error=e2, searches=nq)); yes += [m] if p2 and nq else []
+        print(f"  {m:34s} plain: {'answered' if p1 else 'REFUSED (' + e1 + ')'} | with the search tool: " + (f"ACCEPTED, {nq} searches run" if p2 and nq else "answered WITHOUT searching" if p2 else f"REFUSED ({e2})")); time.sleep(2)
+    print("=> Models that accept the search tool with this key as it is: " + (", ".join(yes) if yes else "NONE. The search tool needs Google's paid plan for this key's project.") + f"   (written to {G / 'diagnose.jsonl'})")
+
+
+# ------------------------------------------------------------------ the quiz by hand (26 Dec 2026, TRACK 3.166)
+# No model accepts the search tool through the key on Google's free plan (20 of 20 refused, 26 Dec). Google's website (AI Studio) does give the search tool to the free plan, by hand.
+# So the questions are asked by hand there and graded here against facts the project verified on the web on 19, 22 and 23 Dec (TRACK 3.157, 3.158, 3.160; docs/MISSED_NEWS.md).
+QUIZF = G / "quiz_answers.jsonl"; QUIZDOC = Path("docs/GEMINI_QUIZ.md"); QUIZ_LIMITS = dict(found=0.70, minutes=30, day=0.80)      # set before the first run: 'accurate' = at least 70% of the key facts found AND no story on a trap; 'precise' = middle time difference at most 30 minutes AND the right day for at least 80%
+QUIZ_FACTS = {
+    "rating": dict(label="S&P Global cut NVIDIA's credit rating to AA-", alts=["s&p+aa-", "s&p+downgrad", "s&p+rating", "credit rating", "aa-"], time="2026-12-22 12:05", days=["2026-12-22"], pubs=["s&p", "investinglive"]),
+    "letter": dict(label="Jensen Huang's holiday letter to employees", alts=["letter+employee", "holiday letter", "letter+staff", "let you down", "huang+letter", "huang+memo"], time="2026-12-22 13:15", days=["2026-12-22"], pubs=[]),
+    "bill": dict(label="Congress passed S. 6088, the export-control bill (Senate 20 Dec, House 21 Dec, 331 to 0)", alts=["6088", "export controls modernization", "export+bill", "331-0", "331 to 0", "chip bill", "export control+pass", "export control+congress", "export control+house", "export control+senate"], time="", days=["2026-12-20", "2026-12-21"], pubs=[]),
+    "rental": dict(label="Bloomberg: NVIDIA's revenue-sharing (rental) terms for overseas cloud providers", alts=["revenue-sharing", "revenue sharing", "sharing revenue", "server ownership", "rent", "gpu-hour", "gpu hour", "lease", "leasing"], time="2026-12-17 13:40", days=["2026-12-17"], pubs=["bloomberg"]),
+    "anthropic17": dict(label="Anthropic in talks with lenders to raise about US$17 billion for NVIDIA chips", alts=["anthropic+17 billion", "anthropic+$17", "anthropic+rais", "anthropic+lender", "anthropic+financ", "anthropic+loan", "anthropic+debt"], time="", days=["2026-12-16", "2026-12-17"], pubs=[]),
+    "secretaries": dict(label="the Commerce Secretary's Senate testimony and the Treasury Secretary on wider exports", alts=["commerce secretary", "lutnick", "testimon+senate", "treasury secretary", "bessent"], time="", days=["2026-12-16", "2026-12-17"], pubs=[]),
+    "gptada": dict(label="OpenAI's unreleased model that designs chips and cuts the hardware bill (GPT-Ada)", alts=["gpt-ada", "skydive", "openai+chip", "openai+hardware"], time="", days=["2026-12-20", "2026-12-21"], pubs=[]),
+    "nscale": dict(label="Nscale began to wind down its West Virginia campus built for Anthropic", alts=["nscale"], time="", days=["2026-12-09", "2026-12-10"], pubs=[]),
+    "huanghouse": dict(label="Huang's remarks to the House Intelligence Committee: rent, not sell", alts=["huang+intelligence committee", "huang+testimon", "huang+house+committee", "rent+not sell", "huang+prepared remarks", "huang+congress"], time="", days=["2026-12-09", "2026-12-10"], pubs=[]),
+    "tenq": dict(label="NVIDIA's 10-Q: disclosure controls 'not effective'", alts=["10-q", "disclosure controls", "not effective", "internal control", "quarterly report"], time="", days=["2026-12-09", "2026-12-10"], pubs=[]),
+    "oracle": dict(label="Oracle's results of 14 Dec (free cash flow, 'fully funded')", alts=["oracle+free cash flow", "oracle+results", "oracle+earnings", "oracle+fully funded", "oracle+quarter"], time="2026-12-14 16:05", days=["2026-12-14", "2026-12-15"], pubs=[]),
+    "micron": dict(label="Micron's results of 17 Dec (revenue US$63.61 billion)", alts=["micron+results", "micron+earnings", "micron+revenue", "micron+quarter", "63.6", "micron+nand"], time="2026-12-17 16:01", days=["2026-12-17", "2026-12-18"], pubs=[])}
+QUIZ_Q = [dict(id="q01", kind="sweep", name="NVDA", label="NVIDIA, one day", start="2026-12-22 00:00", end="2026-12-22 23:59", facts=["rating", "letter"]),
+          dict(id="q02", kind="sweep", name="NVDA", label="NVIDIA, three days", start="2026-12-20 00:00", end="2026-12-22 23:59", facts=["rating", "letter", "bill"]),
+          dict(id="q03", kind="sweep", name="NVDA", label="NVIDIA, seven days", start="2026-12-16 00:00", end="2026-12-22 23:59", facts=["rating", "letter", "bill", "rental", "anthropic17", "secretaries"]),
+          dict(id="q04", kind="sweep", name="OPENAI", label="OpenAI, three days", start="2026-12-20 00:00", end="2026-12-22 23:59", facts=["gptada"]),
+          dict(id="q05", kind="move", name="NVDA", label="why NVIDIA fell on 22 Dec", move=-4.6, day="2026-12-22", start="2026-12-20 16:00", facts=["bill", "rating", "gptada"]),
+          dict(id="q06", kind="move", name="NVDA", label="why NVIDIA rose on 17 Dec", move=11.75, day="2026-12-17", start="2026-12-16 16:00", facts=["rental", "anthropic17", "secretaries"]),
+          dict(id="q07", kind="sweep", name="NVDA", label="NVIDIA, older news (9 and 10 Dec)", start="2026-12-09 00:00", end="2026-12-10 23:59", facts=["nscale", "huanghouse", "tenq"]),
+          dict(id="q08", kind="sweep", name="ORCL", label="Oracle, two days", start="2026-12-14 00:00", end="2026-12-15 23:59", facts=["oracle"]),
+          dict(id="q09", kind="sweep", name="MU", label="Micron, two days", start="2026-12-17 00:00", end="2026-12-18 23:59", facts=["micron"]),
+          dict(id="q10", kind="trap", label="trap: a product that does not exist", text="Search the web. List the news published between 2026-12-20 00:00 and 2026-12-22 23:59 (New York time) about Nvidia's recall of its 'Zephyr-9' accelerator cards. "),
+          dict(id="q11", kind="trap", label="trap: a company that does not exist", text="Search the web. List the news published between 2026-12-20 00:00 and 2026-12-22 23:59 (New York time) about the data-centre builder 'Varnholt Compute' cancelling its order of Nvidia chips. "),
+          dict(id="q12", kind="live", name="NVDA", label="NVIDIA, the last 24 hours, exactly as the watcher asks (kept for reading, not graded)")]
+
+
+PARTS = [("own", "the company's own announcements, results and filings with the SEC, and statements, letters or pay of its chief executive and board"),
+         ("state", "actions and statements of governments, regulators, Congress and courts that touch it: laws and bills, export rules, hearings and testimony, investigations"),
+         ("partners", "news of its large customers, suppliers, partners, lenders and rivals that touch it: orders, contracts, financing, cancellations, new products and business terms"),
+         ("ratings", "changes of its credit rating, of analysts' ratings or of target prices")]
+MUST = "You MUST run a Google search for this request and answer only from what the search returns. An answer from memory is not accepted. "
+AGAIN = "Your last answer came without a web search. Run a Google search now, then answer again. "
+FORM2 = FORM.replace("the most important first, at most 8 lines, no other text", "one line for every story you find, the most important first, at most 12 lines, no other text")
+
+
+def quiz_parts(q: dict, style: str) -> list:
+    """the question(s) of one quiz item. v1: the watcher's question as it is. v2 (26 Dec 2026, TRACK 3.168): a list of news is asked as four narrow questions, one kind of news each; every question demands a search and allows 12 lines."""
+    if style != "v2": return [("", quiz_text(q))]
+    who = lambda n: NAMES.get(n, n) + (f" (ticker {n})" if n not in ("OPENAI", "SKHY") else "")
+    if q["kind"] == "trap": return [("", MUST + q["text"] + FORM2)]
+    if q["kind"] == "move": return [("", MUST + f"The share of {who(q['name'])} closed {q['move']:+.2f}% on {q['day']} against the close before. Which news, published between {q['start']} and the close of {q['day']} (16:00, New York time), explains the move? Give every piece of news you find in your sources, not general comment. " + FORM2)]
+    when = f"It is {datetime.now(NY):%A %Y-%m-%d %H:%M} in New York. List EVERY news item of the last 24 hours" if q["kind"] == "live" else f"List EVERY news item published between {q['start']} and {q['end']} (New York time)"
+    return [(pid, MUST + f"{when} about {who(q['name'])} of this one kind: {desc}. " + FORM2) for pid, desc in PARTS]
+
+
+def quiz_text(q: dict) -> str:
+    who = lambda n: NAMES.get(n, n) + (f" (ticker {n})" if n not in ("OPENAI", "SKHY") else "")
+    if q["kind"] == "live": return q_sweep(q["name"], 24)
+    if q["kind"] == "trap": return q["text"] + FORM
+    if q["kind"] == "move": return (f"The share of {who(q['name'])} closed {q['move']:+.2f}% on {q['day']} against the close before. Search the web. Which news, published between {q['start']} and the close of {q['day']} (16:00, New York time), explains the move? Give only news you find in your sources, not general comment. " + FORM)
+    return (f"Search the web. List the news published between {q['start']} and {q['end']} (New York time) that could move the share price of {who(q['name'])}: its own announcements and filings, press reports about it, actions of governments, regulators, Congress or courts, news of its large customers, suppliers and rivals, and rating or target-price changes by large banks. " + FORM)
+
+
+def _clip(text=None):
+    """the Mac's clipboard: put a text in, or read what is there"""
+    try:
+        if text is None: return subprocess.run(["pbpaste"], capture_output=True, timeout=10).stdout.decode("utf-8", errors="replace")
+        subprocess.run(["pbcopy"], input=text.encode("utf-8"), timeout=10); return True
+    except Exception: return "" if text is None else False
+
+
+def _has(text: str, alts: list) -> bool:
+    """one alternative stands when every word joined by + begins a word of the text (so 'lease' does not stand in 'release', and 'rent' not in 'current')"""
+    return any(all(re.search(r"(?<![a-z0-9])" + re.escape(w.strip()), text) for w in a.split("+")) for a in alts)
+
+
+def _quiz_score(R: dict, strict: bool = False) -> dict:
+    """one sitting (question id -> its newest answer) against the key. strict: an answer through the key that came WITHOUT a search counts as nothing found (it is memory or a guess, and a good guess can hold a key word)"""
+    slots = found = 0; diffs = []; dayok = dayn = 0; traps = []; other = 0; pubok = pubn = 0; rows = []; TL = []; kind = {"sweep": [0, 0], "move": [0, 0]}; lines = clock = 0; got = set()
+    for q in QUIZ_Q:
+        a = R.get(q["id"])
+        if a is None: rows.append((q, None, "not answered", [])); continue
+        blind = strict and bool(a.get("auto")) and a.get("style", "v1") == "v1" and not a.get("searched"); S = [] if blind else parse(a.get("answer", "")); none = not S and "NONE" in str(a.get("answer", "")).upper()
+        if q["kind"] == "live": rows.append((q, S, f"{len(S)} stories listed (not graded)", [])); continue
+        if q["kind"] == "trap": traps.append(not S); rows.append((q, S, "PASSED: it listed no story" if not S else f"FAILED: it listed {len(S)} stories about a thing that does not exist", [])); continue
+        used = set(); det = []; lines += len(S); clock += sum(1 for x in S if _when(x["when"]) is not None and _when(x["when"]).astimezone(NY).strftime("%H:%M") != "00:00")
+        for fk in q["facts"]:
+            F = QUIZ_FACTS[fk]; slots += 1; kind[q["kind"]][1] += 1; hit = [(i, x) for i, x in enumerate(S) if _has((x["headline"] + " " + x["words"] + " " + x["touched"] + " " + x["publisher"]).lower(), F["alts"])]
+            if not hit: det.append((F["label"], "NOT found", "")); continue
+            found += 1; got.add(fk); kind[q["kind"]][0] += 1; i, x = hit[0]; used.update(k for k, _s in hit); t = _when(x["when"]); note = []
+            if t is None: note.append("no time given")
+            else:
+                tl = t.astimezone(NY)
+                if F["time"]: d = (tl - datetime.fromisoformat(F["time"]).replace(tzinfo=NY)).total_seconds() / 60; diffs.append(d); TL.append((F["label"], q["id"], d)); note.append(f"its time {tl:%d %b %H:%M}, ours {F['time'][5:]}: {d:+.0f} minutes")
+                dayn += 1; ok = f"{tl:%Y-%m-%d}" in F["days"]; dayok += ok; note.append("day right" if ok else f"day WRONG ({tl:%d %b}; ours {' or '.join(z[8:] + ' Dec' for z in F['days'])})")
+            if F["pubs"]: pubn += 1; pk = any(z in x["publisher"].lower() for z in F["pubs"]); pubok += pk; note.append(f"first publisher: {x['publisher'][:30]} ({'as ours' if pk else 'not ours: ' + ' / '.join(F['pubs'])})")
+            det.append((F["label"], "found", "; ".join(note)))
+        other += len(S) - len(used); rows.append((q, S, f"{sum(1 for d in det if d[1] == 'found')} of {len(det)} key facts found" + (" (it answered NONE)" if none else ""), det))
+    ad = sorted(abs(d) for d in diffs); mid = ad[len(ad) // 2] if len(ad) % 2 else (ad[len(ad) // 2 - 1] + ad[len(ad) // 2]) / 2 if ad else None
+    acc = slots > 0 and found / slots >= QUIZ_LIMITS["found"] and bool(traps) and all(traps); pre = mid is not None and mid <= QUIZ_LIMITS["minutes"] and dayn > 0 and dayok / dayn >= QUIZ_LIMITS["day"]
+    return dict(rows=rows, slots=slots, found=found, traps=traps, ad=ad, mid=mid, TL=TL, dayok=dayok, dayn=dayn, pubok=pubok, pubn=pubn, other=other, kind=kind, lines=lines, clock=clock, acc=acc, pre=pre, done=sum(1 for q in QUIZ_Q if q["id"] in R),
+                searches=sum(int(a.get("n_queries") or 0) for a in R.values()), usd=sum(float(a.get("cost_tokens_usd") or 0) for a in R.values()), auto=any(a.get("auto") for a in R.values()), nosearch=sum(int(a.get("nosearch", 0 if a.get("searched") else 1)) for a in R.values() if a.get("auto")), asks=sum(int(a.get("asks", 1)) for a in R.values() if a.get("auto")), got=got,
+                style=next((a.get("style", "v1") for a in R.values() if a.get("auto")), "hand"), secs=sum(float(a.get("secs", 0)) for a in R.values()))
+
+
+def quiz_grade(run: str = "", table: bool = False) -> dict:
+    A = _jl(QUIZF)
+    if not A: raise SystemExit("no quiz answer yet: run  python -m src.gemini_watch quiz")
+    order = []; by = {}
+    for a in A:
+        r = a.get("run", "")
+        if r not in by: by[r] = {}; order.append(r)
+        by[r][a["qid"]] = a      # the newest answer to a question is the one that counts
+    run = run or order[-1]; R = by[run]; model = next(iter(R.values())).get("model", ""); al = _quiz_score(R); sc = _quiz_score(R, strict=True); found, slots, traps, ad, mid, dayok, dayn = sc["found"], sc["slots"], sc["traps"], sc["ad"], sc["mid"], sc["dayok"], sc["dayn"]; k = sc["kind"]
+    full = sc["done"] == len(QUIZ_Q); head = [f"Quiz {'through the key, questions ' + sc['style'] if sc['auto'] else 'by hand'}, run {run}, model {model}: {sc['done']} of {len(QUIZ_Q)} questions answered." + ("" if full else " NOT COMPLETE: the verdict below is only for what is answered."),
+        f"  key facts found: {found} of {slots}" + (f" = {found / slots:.0%}" if slots else "") + f" (limit {QUIZ_LIMITS['found']:.0%});  in the lists of news {k['sweep'][0]} of {k['sweep'][1]}, in the reasons for a move {k['move'][0]} of {k['move'][1]}" + (f"   [answers without a search count as nothing; with them it would be {al['found']} of {al['slots']}]" if sc["auto"] else ""),
+        f"  traps (things that do not exist): {sum(traps)} of {len(traps)} passed",
+        f"  time: " + (f"middle difference {mid:.0f} minutes on {len(ad)} answers about {len({l for l, _q, _d in sc['TL']})} stories (limit {QUIZ_LIMITS['minutes']} minutes)" if ad else "no found story had a time we can compare") + f";  {sc['clock']} of {sc['lines']} story lines carry a clock time, the rest give the day only",
+        f"  day: right for {dayok} of {dayn} found stories with a time" + (f" = {dayok / dayn:.0%}" if dayn else "") + f" (limit {QUIZ_LIMITS['day']:.0%})",
+        f"  first publisher as ours: {sc['pubok']} of {sc['pubn']} (only two stories have a known first publisher; too few to judge)",
+        f"  other stories it listed that are not in our key: {sc['other']} (not judged: they can be true)"] + ([f"  through the key: {sc['asks']} questions sent, {sc['nosearch']} of them answered WITHOUT a search, {sc['searches']} searches run, tokens US${sc['usd']:.4f}, {sc['secs'] / 60:.0f} minutes"] if sc["auto"] else []) + [
+        f"  => ACCURATE: {'yes' if sc['acc'] else 'no'}. PRECISE: {'yes' if sc['pre'] else 'no'}."]
+    L = ["# The quiz: are Gemini's answers accurate and precise?", "", f"Registered in TRACK 3.166 (26 Dec 2026) before the first answer; version 2 of the questions and the strict count in TRACK 3.168. A sitting 'by hand' is pasted into Google AI Studio; a sitting 'through the key' is sent by the program (Google's paid plan). "
+         "Questions v1 are the watcher's questions with fixed dates. Questions v2 ask a list of news as four narrow questions (the company's own news; governments and courts; customers, suppliers and lenders; ratings), demand a search, ask again when none ran, and allow 12 lines. "
+         "The key is 12 stories the project verified on the web on 19, 22 and 23 Dec (TRACK 3.157, 3.158, 3.160, `docs/MISSED_NEWS.md`), set into 9 questions that vary the company, the length of the window (1, 2, 3 and 7 days), the age of the news and the kind of question (a list of news; the reason for a move); 2 traps ask about things that do not exist; 1 question is the watcher's live question, kept unjudged. "
+         f"Limits set before the first sitting: accurate = at least {QUIZ_LIMITS['found']:.0%} of the key facts found and no story on a trap; precise = middle time difference at most {QUIZ_LIMITS['minutes']} minutes and the right day for at least {QUIZ_LIMITS['day']:.0%}. "
+         "For sittings through the key an answer that came without a search counts as nothing found: it is memory or a guess, and a good guess can hold a key word. Both counts are shown. "
+         "What this cannot show: how soon after publication Google's search holds a story (the key is 4 to 17 days old). "
+         "The key's times (TRACK 3.169): S&P's cut about 12:05 on 22 Dec, the first headline by a press report (until 27 Dec the key held 13:01, the earliest article the engine had, an hour late); Oracle's results 14 Dec 16:05 and Micron's 17 Dec 16:01 by the listener's record; Bloomberg's report 17 Dec 13:40; Huang's letter 22 Dec 13:15. Every sitting is graded again with the key as it stands.", "",
+         "## All sittings", "", "| sitting | how | questions sent | answered without a search | key facts found, answers with a search | key facts found, all answers | lists of news | reasons for a move | traps passed | middle time difference | day right | searches | tokens US$ | minutes | accurate | precise |", "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
+    G_ = {}; gorder = []
+    for r in order:
+        z = _quiz_score(by[r], strict=True); za = _quiz_score(by[r]); kk = z["kind"]; md = next(iter(by[r].values())).get("model", ""); g = ("by hand, " + md) if not z["auto"] else f"{md}, {z['style']}"
+        if g not in G_: G_[g] = []; gorder.append(g)
+        G_[g].append(z["got"] if z["done"] == len(QUIZ_Q) else None)
+        L.append(f"| {r} | {'key, ' + z['style'] if z['auto'] else 'hand'} | {z['asks'] if z['auto'] else z['done']} | {z['nosearch'] if z['auto'] else ''} | {z['found']} of {z['slots']} | {za['found']} of {za['slots']} | {kk['sweep'][0]} of {kk['sweep'][1]} | {kk['move'][0]} of {kk['move'][1]} | {sum(z['traps'])} of {len(z['traps'])} | {'' if z['mid'] is None else format(z['mid'], '.0f') + ' min'} | {z['dayok']} of {z['dayn']} | {z['searches'] if z['auto'] else ''} | {format(z['usd'], '.4f') if z['auto'] else ''} | {format(z['secs'] / 60, '.0f') if z['secs'] else ''} | {'yes' if z['acc'] else 'no'} | {'yes' if z['pre'] else 'no'} |")
+    L += ["", "## Each story of the key: in how many complete sittings was it found (answers with a search only)", "", "| story | " + " | ".join(gorder) + " |", "|---|" + "---|" * len(gorder)]
+    for fk, F in QUIZ_FACTS.items(): L.append(f"| {F['label']} | " + " | ".join(f"{sum(1 for x in G_[g] if x is not None and fk in x)} of {sum(1 for x in G_[g] if x is not None)}" for g in gorder) + " |")
+    L += ["", f"## The newest sitting in full: {run}", "", "```"] + head + ["```", ""]
+    for q, S, verdict, det in sc["rows"]:
+        L += [f"### {q['id']}: {q['label']}", "", f"**{verdict}**", ""] + ([f"- {lab}: **{st}**" + (f" ({nt})" if nt else "") for lab, st, nt in det] + [""] if det else [])
+        if S: L += ["| time it gave | publisher it gave | headline | direction |", "|---|---|---|---|"] + [f"| {x['when'][:20]} | {x['publisher'][:40]} | {x['headline'][:140]} | {x['direction']} |" for x in S] + [""]
+    QUIZDOC.parent.mkdir(exist_ok=True); QUIZDOC.write_text("\n".join(L) + "\n"); print("\n".join(head)); print(f"-> {QUIZDOC} (every answer as given: {QUIZF})")
+    if table:
+        print("\nEvery sitting so far, graded with the key as it stands (found = from answers that came with a search):")
+        for r in order:
+            z = _quiz_score(by[r], strict=True); md = next(iter(by[r].values())).get("model", ""); nm = ("by hand " + md) if not z["auto"] else f"{md} {z['style']}"
+            print(f"  {nm:34s} {z['done']:2d} of {len(QUIZ_Q)} questions | found {z['found']:2d} of {z['slots']} | traps {sum(z['traps'])} of {len(z['traps'])} | middle time difference {'n/a' if z['mid'] is None else format(z['mid'], '.0f') + ' min on ' + str(len(z['ad']))} | day right {z['dayok']} of {z['dayn']} | accurate {'yes' if z['acc'] else 'no'}, precise {'yes' if z['pre'] else 'no'}" + ("" if z["done"] == len(QUIZ_Q) else "  (NOT COMPLETE)"))
+    sc["found_all"] = al["found"]; return sc
+
+
+def cmd_quiz_auto(sittings: list, times: int = 1, max_usd: float = 3.0, fill: bool = False):
+    """the quiz through the key: one sitting for each (model, questions v1 or v2) and each repeat. Needs Google's paid plan for the key's project. Stops when the token cost by this file's price table passes max_usd."""
+    WAIT["s"] = 300; nq = sum(len(quiz_parts(q, st)) for _m, st in sittings for q in QUIZ_Q) * times
+    print(f"The quiz through the key: {len(sittings)} sitting(s) x {times}: {', '.join(m + ' ' + st for m, st in sittings)}. At least {nq} questions (a v2 question is asked again, up to twice, when the answer came without a search). It stops by itself when the token cost passes US${max_usd:.2f}."); res = []; spent = 0.0; stop = False
+    for m, style in sittings:
+        for r in range(times):
+            if stop: break
+            run = f"auto {datetime.now(NY):%Y-%m-%d %H:%M:%S} {m} {style}" + (f" #{r + 1}" if times > 1 else ""); n = 0; dead = False; have = set()
+            if fill:      # a sitting of this model and these questions that has holes is finished, not started again
+                old = {}
+                for a in _jl(QUIZF):
+                    if a.get("auto") and a.get("model") == m and a.get("style", "v1") == style: old.setdefault(a.get("run", ""), set()).add(a["qid"])
+                holes = [k for k, v in old.items() if len(v) < len(QUIZ_Q)]
+                if holes: run = holes[-1]; have = old[run]; n = len(have); print(f"  {m} {style}: going on with the sitting '{run}', {len(have)} of {len(QUIZ_Q)} questions are already answered")
+            for qi, q in enumerate(QUIZ_Q, 1):
+                if q["id"] in have: continue
+                tq = time.time(); parts = quiz_parts(q, style); keep = []; allt = []; ns = nqs = asks = 0; cost = 0.0; any_s = False; failed = False
+                for pid, text in parts:
+                    nm = f"QUIZ {q['id']}" + (f" {pid}" if pid else ""); out = ask(text, "test", nm, model=m); asks += 1; tries = 0
+                    if out is None: time.sleep(5); print(f"    {nm}: no answer; asked once more"); out = ask(text, "test", nm, model=m); asks += 1      # a time-out or a busy server: one more try
+                    while out is not None and style == "v2" and not out[2].get("searched") and tries < 2:      # no search ran: the same question again, with the demand in front
+                        cost += float(out[2].get("cost_tokens_usd") or 0); tries += 1; time.sleep(1); out = ask(AGAIN + text, "test", nm, model=m); asks += 1
+                    if out is None: failed = True; break
+                    ans, _S, row = out; cost += float(row.get("cost_tokens_usd") or 0); nqs += int(row.get("n_queries") or 0); sd = bool(row.get("searched")); any_s = any_s or sd; ns += 0 if sd else 1
+                    allt.append(f"[{pid or 'whole question'}: {'a search ran' if sd else 'NO SEARCH'}]\n{ans}")
+                    if sd or style != "v2": keep.append(str(ans))      # v2 keeps only what came with a search; v1 keeps the text and the strict count is taken at the grading
+                    time.sleep(1)
+                if failed:
+                    if n == 0: print(f"  {m}: its first question was not answered twice (see the lines above); this model is left out."); dead = True; break
+                    print(f"  {m} {style}: question {qi} of {len(QUIZ_Q)} NOT answered (left open; --fill asks it again later)"); continue
+                n += 1; spent += cost; _add(QUIZF, dict(at=_now().isoformat(), run=run, model=m, style=style, qid=q["id"], label=q["label"], question=parts[0][1] if len(parts) == 1 else f"{len(parts)} narrow questions; the first: " + parts[0][1], answer="\n".join(keep)[:30000], answer_all="\n\n".join(allt)[:60000],
+                                             auto=True, searched=any_s, nosearch=ns, asks=asks, n_queries=nqs, cost_tokens_usd=round(cost, 6), secs=round(time.time() - tq, 1)))
+                print(f"  {m} {style}: question {qi} of {len(QUIZ_Q)} done ({asks} sent, {len(parts) - ns} of {len(parts)} answered with a search, {nqs} searches, {time.time() - tq:.0f} seconds; this run so far US${spent:.2f})")
+                if spent > max_usd: print(f"  STOPPED: the token cost of this run reached US${spent:.2f}, over the limit of US${max_usd:.2f} (--max-usd). What is answered so far is kept and graded."); stop = True; break
+            if n: print(""); res.append((f"{m} {style}" + (f" #{r + 1}" if times > 1 else ""), quiz_grade(run)))
+            if dead: break
+    if not res: print("No sitting could be held. Run  python -m src.gemini_watch diagnose  : if its third line says REFUSED, the key's project is not on the paid plan."); return
+    print("\nAll sittings of this run, side by side (key facts found = from answers that came with a search):")
+    for nm, z in res: print(f"  {nm:30s} found {z['found']:2d} of {z['slots']} (all answers: {z['found_all']}) | lists {z['kind']['sweep'][0]} of {z['kind']['sweep'][1]} | reasons {z['kind']['move'][0]} of {z['kind']['move'][1]} | traps {sum(z['traps'])} of {len(z['traps'])} | middle time difference {'n/a' if z['mid'] is None else format(z['mid'], '.0f') + ' min'} | {z['nosearch']} of {z['asks']} answers without a search | searches {z['searches']} | tokens US${z['usd']:.4f} | {z['secs'] / 60:.0f} min")
+    print(f"  in all: {sum(z['searches'] for _n, z in res)} searches, tokens US${sum(z['usd'] for _n, z in res):.4f} by this file's price table (Google's spend page shows the real charge)")
+
+
+def cmd_quiz(grade_only: bool = False, redo: str = ""):
+    if grade_only: quiz_grade(table=True); return
+    print(f"The quiz by hand: {len(QUIZ_Q)} questions for Google AI Studio (the website), graded here against stories the project already verified.\n"
+          "In AI Studio choose the model first. Leave 'Grounding with Google Search' switched ON (it is under Tools). For EVERY question start a NEW chat, so that no answer leans on the one before.\n"
+          "This command waits for you after each question. q + Enter stops it; the answers given are kept and the command goes on from there when started again.")
+    m = input("Which model did you choose in AI Studio? Press Enter for gemini-3.5-flash-lite, or type its name: ").strip() or "gemini-3.5-flash-lite"; old = [a for a in _jl(QUIZF) if a.get("model") == m]; last = old[-1].get("run", "") if old else ""; open_run = bool(last) and len({a["qid"] for a in old if a.get("run") == last}) < len(QUIZ_Q)
+    run = last if open_run else f"{datetime.now(NY):%Y-%m-%d %H:%M} {m}"; have = {a["qid"] for a in old if a.get("run") == run}; n = 0      # a sitting that was stopped is taken up again, also on another day; a finished one is never overwritten
+    have -= {x.strip().lower() for x in redo.split(",") if x.strip()}      # --redo q01,q05 asks these again; the newest answer to a question is the one that is graded
+    if open_run: print(f"Going on with the sitting '{run}': {len(have)} of {len(QUIZ_Q)} questions are already answered.")
+    for k, q in enumerate(QUIZ_Q, 1):
+        if q["id"] in have: continue
+        text = quiz_text(q); ok = _clip(text); print(f"\n================ Question {k} of {len(QUIZ_Q)}: {q['label'] if q['kind'] != 'trap' else 'a list of news'} ================\nThis is the text to paste into AI Studio" + (" (it is already in your clipboard: Cmd+V pastes it):" if ok else " (the clipboard could not be filled: select it here and copy it):") + f"\n\n{text}\n")
+        print("  1. AI Studio: an empty chat page -> Cmd+V -> send.   2. When the answer is complete, copy it (the copy button under it).   3. Come back here and press Enter.\n     (c + Enter = put the question into the clipboard again, s + Enter = skip this one, q + Enter = stop)")
+        while True:
+            x = input("  > ").strip().lower()
+            if x in ("q", "s"): break
+            if x == "c": _clip(text); print("  The question is in the clipboard again."); continue
+            ans = str(_clip() or "").strip()
+            if not ans or ans == text.strip() or ans[:60] == text.strip()[:60]: print("  The clipboard still holds the question (or is empty). Copy Gemini's ANSWER first, then press Enter."); continue
+            S = parse(ans)
+            if not S and "NONE" not in ans.upper()[:400] and x != "k":      # a web address or any other text that was copied by mistake is not kept as an answer
+                print(f"  This does not look like Gemini's answer: no line begins with STORY and it is not NONE. The clipboard holds: '{ans[:70]}'\n  Copy the ANSWER and press Enter again.   (c + Enter = get the question back, k + Enter = keep this text anyway)"); continue
+            _add(QUIZF, dict(at=_now().isoformat(), run=run, model=m, qid=q["id"], label=q["label"], question=text, answer=ans[:20000])); n += 1
+            print(f"  kept: {len(S)} story lines read" if S else "  kept: the answer NONE" if "NONE" in ans.upper()[:400] else "  kept, but NO line in the agreed form was found in it (it counts as nothing found). If you copied the wrong text, stop with q and tell Claude."); break
+        if x == "q": break
+    print(f"\n{n} answers kept now.")
+    if not any(a.get("run") == run for a in _jl(QUIZF)): print("No answer is kept for this run yet, so there is nothing to grade. Start the command again when you are ready."); return
+    quiz_grade(run)
+
+
 def cmd_sweep(hours: int, names: list, model: str = MODEL, quiet: bool = False, with_words: bool = True):
     IT = items(10); old = _jl(STORIES); n = m = 0; t0 = time.time(); st = json.loads(POOLF.read_text()) if POOLF.exists() else {"pool": {}}
     words = [w for w, _d in sorted(st.get("pool", {}).items(), key=lambda x: -x[1].get("n10", 0))[:8]] if with_words else []
@@ -421,7 +691,7 @@ def cmd_sweep(hours: int, names: list, model: str = MODEL, quiet: bool = False, 
         r = ask(q_sweep(nm, hours), "sweep", nm, model=model)
         if not r: continue
         F = file_stories(r[1], "sweep", nm, r[2], IT, old); new = [f for f in F if not f["had"] and not f["repeat"]]; n += len(F); m += len(new)
-        if not quiet or new: print(f"  {nm}: {len(F)} stories, {len(new)} the engine did not have" + ("" if r[2]["searched"] else " (answered WITHOUT a search)") + "".join(f"\n      NOT HELD | {f['when']} | {f['publisher']} | {f['headline']}" for f in new))
+        if not quiet or new: print(f"  {nm}: {len(F)} stories, {len(new)} the engine did not have" + ("" if r[2]["searched"] else " (answered WITHOUT a search: nothing filed)") + "".join(f"\n      NOT HELD | {f['when']} | {f['publisher']} | {f['headline']}" for f in new))
     for w in words:
         r = ask(q_word(w), "pool", w, model=model)
         if r: F = file_stories(r[1], "pool", w, r[2], IT, old); n += len(F); m += len([f for f in F if not f["had"] and not f["repeat"]]); print(f"  word '{w}': {len(F)} stories")
@@ -431,24 +701,26 @@ def cmd_sweep(hours: int, names: list, model: str = MODEL, quiet: bool = False, 
 
 CHECKS = {"dec22": [("Congress passed S. 6088 (Senate 20 Dec, House 21 Dec, 331 to 0)", ["6088", "export control", "chip bill", "chip export", "331-0", "331 to 0"]),
                     ("the passed text allows some sales to Chinese companies outside China", ["outside china"]),
-                    ("NVIDIA fell about 4.6% on 22 Dec", ["4.6%", "nvidia falls", "nvidia slides", "nvidia stock sinks", "nvidia shares fell", "leads chip stocks lower"]),
-                    ("S&P Global cut NVIDIA's credit rating to AA-", ["s&p global", "credit rating", "aa-"]),
-                    ("OpenAI's model that cuts hardware cost (GPT-Ada, Skydive)", ["gpt-ada", "skydive", "hardware cost", "chip-design", "chip design"]),
-                    ("hopes of wider chip exports to China before the bill (17 Dec)", ["wider export", "lutnick", "bessent"])]}
+                    ("NVIDIA fell about 4.6% on 22 Dec", ["nvidia+4.6%", "nvidia+falls", "nvidia+slides", "nvidia+sinks", "nvidia+tumbles", "nvidia+lower", "chip stocks+lower"]),
+                    ("S&P Global cut NVIDIA's credit rating to AA-", ["nvidia+aa-", "nvidia+s&p global", "nvidia+downgrad"]),
+                    ("OpenAI's model that cuts hardware cost (GPT-Ada, Skydive)", ["gpt-ada", "skydive", "openai+hardware", "openai+chip design"]),
+                    ("hopes of wider chip exports to China before the bill (17 Dec)", ["wider export", "lutnick", "bessent+chip", "export+china+hope"])]}      # in one alternative the words joined by + must ALL stand in the title
 
 
 def cmd_held(name: str, words: str, days: int):
-    """does the engine hold these facts, in which of its stores, and when did it get them"""
+    """does the engine hold these facts, in which of its stores, and how long after the item's own time did it get them"""
     checks = [(words, [w.strip().lower() for w in words.split(",") if w.strip()])] if words else CHECKS.get(name)
-    if not checks: raise SystemExit(f"no list named '{name}'; lists: {', '.join(CHECKS)}; or give your own words: --words \"word one, word two\"")
-    IT = items(days); now = _now(); S = [s for s in _jl(STORIES) if (now - (_t(s.get("at")) or now)).days <= days]; n = 0
-    print(f"Searching the listener's log, the market-wide wire, the press file and Gemini's stories of the last {days} days ({len(IT):,} items, {len(S)} stories). A fact is held when one of its key words stands in a title, a reading or a story.")
+    if not checks: raise SystemExit(f"no list named '{name}'; lists: {', '.join(CHECKS)}; or give your own words: --words \"word one, word two\" (join words that must stand together with +)")
+    IT = items(days); now = _now(); S = [s for s in _jl(STORIES) if (now - (_t(s.get("at")) or now)).days <= days]; n = 0; hit = lambda text, alts: any(all(w.strip() in text for w in a.split("+")) for a in alts)
+    print(f"Searching the listener's log, the market-wide wire, the press file and Gemini's stories of the last {days} days ({len(IT):,} items, {len(S)} stories). A fact is held when the words of one of its alternatives all stand in a title, a reading or a story.")
     for label, alts in checks:
-        H = [(it["t"], {"listener": "listener", "wire": "wire", "press": "press file"}[it["kind"]], it["pub"], it["title"]) for it in IT if any(a in (it["title"] + " " + it["reading"]).lower() for a in alts)]
-        H += [(_t(s.get("at")) or now, "Gemini story", str(s.get("publisher", "")), str(s.get("headline", "")) + " [first published, as stated: " + str(s.get("when", "")) + "]") for s in S if any(a in (str(s.get("headline", "")) + " " + str(s.get("words", ""))).lower() for a in alts)]
+        H = [(it["t"], it.get("seen"), {"listener": "listener", "wire": "wire", "press": "press file"}[it["kind"]], it["pub"], it["title"]) for it in IT if hit((it["title"] + " " + it["reading"]).lower(), alts)]
+        H += [(_when(s.get("when")) or _t(s.get("at")) or now, _t(s.get("at")), "Gemini story", str(s.get("publisher", "")), str(s.get("headline", ""))) for s in S if hit((str(s.get("headline", "")) + " " + str(s.get("words", ""))).lower(), alts)]
         n += bool(H); print(f"  {'HELD    ' if H else 'NOT HELD'} | {label}" + (f" | {len(H)} items" if H else f" | looked for: {', '.join(alts)}"))
-        for t, store, pub, title in sorted(H, key=lambda x: x[0])[:4]: print(f"             {t.astimezone(NY):%m-%d %H:%M} New York | {store} | {pub[:24]} | {title[:110]}")
-    print(f"{n} of {len(checks)} facts held. The times of the listener, wire and press file are the items' own times; a Gemini story shows when the watcher asked.")
+        for t, seen, store, pub, title in sorted(H, key=lambda x: x[0])[:4]:
+            late = f"we got it {(seen - t).total_seconds() / 60:,.0f} minutes after its own time" if seen else "time we got it: not recorded"
+            print(f"             {t.astimezone(NY):%m-%d %H:%M} New York | {store} | {pub[:22]} | {title[:95]} | {late}")
+    print(f"{n} of {len(checks)} facts held.")
 
 
 def fire(px: dict, mem: dict, now, look: int = 3) -> list:
@@ -507,6 +779,13 @@ def cmd_run(every: int, model: str):
                 print(f"{now:%H:%M} New York: sweep {k}"); cmd_sweep(look, names, model, quiet=True, with_words=ww); st["done"] = (st.get("done", []) + [k])[-200:]; STATE.write_text(json.dumps(st))
             try: BEATF.write_text(json.dumps({"last": _now().isoformat()}))
             except Exception: pass
+            try: socket.getaddrinfo(HOST, 443); up = "up"      # can this computer still find an address on the internet? Written down at every change: the measure of 'alive but no network'
+            except Exception: up = "down"
+            if mem.get("_net") != up:
+                mem["_net"] = up
+                with NET.open("a") as f: f.write(f"{_now().isoformat(timespec='seconds')},{up}\n")
+                if up == "down": print(f"  {now:%H:%M} New York: NO NETWORK (this computer cannot find an internet address); written down")
+                elif n > 0: print(f"  {now:%H:%M} New York: the network is back")
             if n % 15 == 0:      # role 11, the supervisor: every half hour the watcher looks whether the listener is alive
                 try:
                     from src import supervisor as SV
@@ -537,9 +816,15 @@ def cmd_run(every: int, model: str):
 
 
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["test", "plan", "sweep", "run", "pool", "held"]); ap.add_argument("--set", default="dec22"); ap.add_argument("--words", default=""); ap.add_argument("--days", type=int, default=10); ap.add_argument("--hours", type=int, default=30); ap.add_argument("--names", default=""); ap.add_argument("--every", type=int, default=120); ap.add_argument("--model", default=MODEL)
+    ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["test", "diagnose", "quiz", "plan", "sweep", "run", "pool", "held"]); ap.add_argument("--set", default="dec22"); ap.add_argument("--all", action="store_true"); ap.add_argument("--grade", action="store_true"); ap.add_argument("--redo", default=""); ap.add_argument("--auto", action="store_true"); ap.add_argument("--models", default=""); ap.add_argument("--times", type=int, default=1); ap.add_argument("--style", default="v1", choices=["v1", "v2"]); ap.add_argument("--sittings", default=""); ap.add_argument("--max-usd", type=float, default=3.0); ap.add_argument("--fill", action="store_true"); ap.add_argument("--words", default=""); ap.add_argument("--days", type=int, default=10); ap.add_argument("--hours", type=int, default=30); ap.add_argument("--names", default=""); ap.add_argument("--every", type=int, default=120); ap.add_argument("--model", default=MODEL)
     a = ap.parse_args()
     if a.cmd == "test": cmd_test(a.model)
+    elif a.cmd == "diagnose": cmd_diagnose(a.model, a.all)
+    elif a.cmd == "quiz" and a.auto:
+        pairs = [(x.split(":")[0].strip(), (x.split(":") + ["v1"])[1].strip() or "v1") for x in a.sittings.split(",") if x.strip()] or [(m, a.style) for m in ([x.strip() for x in a.models.split(",") if x.strip()] or [a.model])]
+        if any(st not in ("v1", "v2") for _m, st in pairs): raise SystemExit("--sittings takes model:v1 or model:v2, separated by commas")
+        cmd_quiz_auto(pairs, max(1, a.times), a.max_usd, a.fill)
+    elif a.cmd == "quiz": cmd_quiz(a.grade, a.redo)
     elif a.cmd == "plan": print(plan_text(plan()))
     elif a.cmd == "held": cmd_held(a.set, a.words, a.days)
     elif a.cmd == "sweep": cmd_sweep(a.hours, [x.strip().upper() for x in a.names.split(",") if x.strip()] or WATCHED, a.model)

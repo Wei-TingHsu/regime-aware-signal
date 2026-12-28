@@ -19,7 +19,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 import numpy as np, pandas as pd
 
-LIVE = Path("data_provenance/selloff_live"); STUDY = Path("data_provenance/selloff"); RULES = Path("docs/selloff_rules.json"); FWD = Path("data_provenance/live/selloff_rules_forward.csv"); CARD = Path("processed/selloff_rules_card.json")
+LIVE = Path("data_provenance/selloff_live"); STUDY = Path("data_provenance/selloff"); RULES = Path("docs/selloff_rules.json"); FWD = Path("data_provenance/live/selloff_rules_forward.csv"); LATE = Path("data_provenance/live/selloff_recorded_late.csv"); CARD = Path("processed/selloff_rules_card.json")
 START = pd.Timestamp("2026-11-24"); VERDICT_AT = 30; NY = ZoneInfo("America/New_York"); GROUP_DEF = ("stocks", "1 session, -5% or worse"); FRED_IDS = ["USEPUINDXD", "STLFSI4"]
 COLS = ["code", "ticker", "day", "move_pct", "side", "exit_sessions", "entry_day", "exit_day", "alone_bp", "against_spx_bp", "stock_move_bp", "spx_move_bp", "way", "way_usd", "size_A", "size_B", "size_C", "size_D", "usd_A", "usd_B", "usd_C", "usd_D"]
 # Founder, 26 Nov 2026 (TRACK 3.132): when signals overlap, all four ways are kept side by side. A = one position per stock; B = limits on the whole account (at most US$35,000 sold short in all,
@@ -42,16 +42,48 @@ def _redirect():
     return SS, SI
 
 
+def _last_session(now) -> pd.Timestamp:
+    """24 Dec 2026 (TRACK 3.165): the last session of the exchange that is FINISHED at `now` (New York time), taken from the calendar and not from what Yahoo sends:
+    weekdays that are not NYSE holidays; a session counts as finished 10 minutes after its close (16:00, or 13:00 on the early-close days)."""
+    d = pd.Timestamp(now.date()); mins = now.hour * 60 + now.minute
+    for _ in range(15):
+        if d.weekday() < 5 and d not in HOLIDAYS and (d.date() < now.date() or mins >= (13 if d in EARLY else 16) * 60 + 10): return d
+        d = d - pd.Timedelta(days=1)
+    return d
+
+
 def _prices(SS, now):
+    """Yahoo's daily prices into the live folder. 24 Dec 2026 (TRACK 3.165): on 23 Dec every security was 'downloaded' and the files still ended at 21 Dec, and nothing said so.
+    Now the newest bar of every file is compared with the exchange's calendar; an answer that ends early is asked for a second way; what is still missing is reported as a PROBLEM."""
     import yfinance as yf
-    SS.PX.mkdir(parents=True, exist_ok=True); ticks = SS._stocks() + SS.INDEX + SS.SECTORS + ["^VIX"]; n = 0; bad = []
+    SS.PX.mkdir(parents=True, exist_ok=True); ticks = SS._stocks() + SS.INDEX + SS.SECTORS + ["^VIX"]; n = 0; bad = []; want = _last_session(now); mins = now.hour * 60 + now.minute; shut = (13 if pd.Timestamp(now.date()) in EARLY else 16) * 60 + 10; ends = {}; raw = {}
     logging.getLogger("yfinance").setLevel(logging.CRITICAL)      # Yahoo's own message for a refused request is 'possibly delisted' -- misleading; this code reports refusals itself
-    def save(t, d):
+    path = lambda t: SS.PX / f"{t.replace('^', '_')}.parquet"
+    try: print(f"  before the download: the S&P 500 fund's price file ended at {pd.read_parquet(path('SPY')).index[-1]:%Y-%m-%d} and was written {datetime.fromtimestamp(path('SPY').stat().st_mtime, NY):%d %b %H:%M} New York. The last finished session by the exchange's calendar: {want:%Y-%m-%d}.")
+    except Exception: pass
+    def clean(d):
         if isinstance(d.columns, pd.MultiIndex): d.columns = d.columns.get_level_values(0)
-        d = d[["Open", "High", "Low", "Close", "Volume"]].dropna(subset=["Close"]); d.columns = ["open", "high", "low", "close", "volume"]; d.index = pd.DatetimeIndex(d.index).tz_localize(None)
-        if len(d) and d.index[-1].date() == now.date() and now.hour * 60 + now.minute < 16 * 60 + 10: d = d.iloc[:-1]      # today's bar is not finished: left out
+        d = d[["Open", "High", "Low", "Close", "Volume"]].dropna(subset=["Close"]); d.columns = ["open", "high", "low", "close", "volume"]; d.index = pd.DatetimeIndex(d.index).tz_localize(None); return d
+    def save(t, d):
+        d = clean(d); raw[t] = [f"{x:%d %b}" for x in d.index[-3:]]
+        if len(d) and d.index[-1].date() == now.date() and mins < shut: d = d.iloc[:-1]      # today's bar is not finished: left out
         if len(d) < 300: return False
-        d.to_parquet(SS.PX / f"{t.replace('^', '_')}.parquet"); return True
+        f = path(t)
+        if f.exists():      # an answer that ends EARLIER than the file on disk never replaces it
+            try:
+                e0 = pd.read_parquet(f).index[-1]
+                if e0 > d.index[-1]: ends[t] = e0; return True
+            except Exception: pass
+        d.to_parquet(f); ends[t] = d.index[-1]; return True
+    def patch(t):
+        """the second way: Yahoo's one-month answer. Its newest finished days are added to the file only when the days both hold agree to 0.01% (so no dividend or split lies between them)."""
+        try:
+            f = path(t); o = pd.read_parquet(f); x = clean(yf.Ticker(t).history(period="1mo", interval="1d", auto_adjust=True)); x.index = x.index.normalize()
+            if len(x) and x.index[-1].date() == now.date() and mins < shut: x = x.iloc[:-1]
+            both = o.index.intersection(x.index); add = x[x.index > o.index[-1]]
+            if len(both) < 5 or not len(add) or float((x.close.loc[both] / o.close.loc[both] - 1).abs().max()) > 1e-4: return False
+            pd.concat([o, add[list(o.columns)]]).to_parquet(f); ends[t] = add.index[-1]; return True
+        except Exception: return False
     try: D = yf.download(ticks, start="1998-01-01", interval="1d", progress=False, auto_adjust=True, group_by="ticker", threads=True)
     except Exception: D = None
     for t in ticks:
@@ -66,9 +98,19 @@ def _prices(SS, now):
             except Exception: ok = False
             n += ok; still += [] if ok else [t]
         bad = still
-    print(f"  prices: {n} of {len(ticks)} securities; without prices: {bad or 'none'}")
+    behind = lambda: [t for t in ticks if t in ends and ends[t] < want]; B0 = behind()
+    if B0:
+        probe = "SPY" if "SPY" in B0 else B0[0]; fixed = 0
+        print(f"  Yahoo's answer ends BEFORE the last finished session ({want:%d %b}) for {len(B0)} of {len(ticks)} securities; the last three days it gave for {probe}: {', '.join(raw.get(probe, [])) or 'none'}. Asking Yahoo a second way (its one-month answer) ...")
+        if patch(probe):
+            fixed = 1
+            for t in B0:
+                if t != probe: fixed += int(patch(t)); time.sleep(0.3)
+        print(f"  the second way gave the missing days for {fixed} of {len(B0)} securities")
+    B1 = behind(); print(f"  prices: {n} of {len(ticks)} securities; without prices: {bad or 'none'}; ending before {want:%Y-%m-%d}: {len(B1)}")
     if bad: print(f"  WARNING: {len(bad)} securities have NO fresh price ({', '.join(bad)}). The check below uses their older prices: a match or a miss today may be wrong. Run the daily check again in 30 minutes.")
-    _prices.bad = bad; return n
+    if B1: print(f"  PROBLEM: Yahoo did not give the session of {want:%Y-%m-%d} for {len(B1)} securities ({', '.join(B1[:8])}{' ...' if len(B1) > 8 else ''}), by either way. Their newest day is not tested below. Run the daily check again in an hour.")
+    _prices.bad = bad; _prices.behind = B1; return n
 
 
 def _fred():
@@ -171,7 +213,7 @@ def check(SS=None, start=START, now=None):
     tabs = {}
     for tn in sorted({c["table"] for r in R for c in r["conditions"]}):
         f = tb / f"{tn}.csv"; tabs[tn] = pd.read_csv(f).drop_duplicates("event_id").set_index("event_id").reindex(B.event_id.to_numpy()) if f.exists() else pd.DataFrame(index=B.event_id.to_numpy())
-    new = (B.day >= start).to_numpy(); last = spy.index[-1]; F = pd.read_csv(FWD, parse_dates=["day"]) if FWD.exists() else pd.DataFrame(columns=COLS); have = {(r.code, r.ticker, r.day) for r in F.itertuples()}; rows = []; missing = {}
+    new = (B.day >= start).to_numpy(); last = spy.index[-1]; want = _last_session(now); late = []; F = pd.read_csv(FWD, parse_dates=["day"]) if FWD.exists() else pd.DataFrame(columns=COLS); have = {(r.code, r.ticker, r.day) for r in F.itertuples()}; rows = []; missing = {}
     for r in R:
         need = [c for c in r["conditions"]]; m = np.ones(len(B), bool)
         for c in need:
@@ -181,7 +223,9 @@ def check(SS=None, start=START, now=None):
         r["_mask"] = m
         for q in np.flatnonzero(m & new):
             b = B.iloc[q]
-            if (r["code"], b.ticker, b.day) not in have: rows.append(dict(code=r["code"], ticker=b.ticker, day=b.day, move_pct=round(float(b["last day's move %"]), 2) if "last day's move %" in B.columns else np.nan, side=r["side"], exit_sessions=r["exit"]))
+            if (r["code"], b.ticker, b.day) in have: continue
+            if b.day < last: late.append((r["code"], b.ticker, b.day))      # 24 Dec 2026: its entry (the open of the next session) had already passed when this run first wrote it down
+            rows.append(dict(code=r["code"], ticker=b.ticker, day=b.day, move_pct=round(float(b["last day's move %"]), 2) if "last day's move %" in B.columns else np.nan, side=r["side"], exit_sessions=r["exit"]))
     if rows: F = pd.concat([F, pd.DataFrame(rows)], ignore_index=True)
     for c in COLS:
         if c not in F.columns: F[c] = np.nan
@@ -202,6 +246,7 @@ def check(SS=None, start=START, now=None):
         for v in WAYS: F.at[k, f"usd_{v}"] = np.nan if wu is None else round(wu * plan[k][v][0], 0)      # a smaller position: the same result in proportion (the fixed fee of about US$2 is ignored)
         F.at[k, "entry_day"] = f"{d.index[i + 1]:%Y-%m-%d}"; F.at[k, "exit_day"] = f"{d.index[i + h]:%Y-%m-%d}"; F.at[k, "alone_bp"] = round(alone / A * 1e4, 1); F.at[k, "against_spx_bp"] = round((alone + hedge) / A * 1e4, 1); F.at[k, "stock_move_bp"] = round((pout / pin - 1) * 1e4, 1); F.at[k, "spx_move_bp"] = round((sout / sin - 1) * 1e4, 1)
     F = F[COLS].sort_values(["day", "code", "ticker"]).reset_index(drop=True); FWD.parent.mkdir(parents=True, exist_ok=True); tmp = FWD.with_suffix(".tmp"); F.to_csv(tmp, index=False); os.replace(tmp, FWD)
+    if late: LATE.write_text((LATE.read_text() if LATE.exists() else "code,ticker,day,first_written_new_york,prices_ended_then\n") + "".join(f"{c},{t},{d:%Y-%m-%d},{now:%Y-%m-%d %H:%M},{last:%Y-%m-%d}\n" for c, t, d in late))
     # ---- the tally, per rule: each day counts once
     tally = {}; L = ["# Sell-off rules SS-2a, SS-2b, SS-2c: the forward record", "", f"Registered in TRACK 3.110 (24 Nov 2026) before any case. Every sell-off of 5% or more of the list from {start:%d %b %Y} is tested against the rules as frozen in `docs/selloff_rules.json`. A match is sold at the next open and closed at the rule's exit; "
          f"cost: the founder's fees, 2 basis points of spread per order, 4.8% a year on the short position; account US${70000:,}. Each day counts once per rule. **Verdict per rule at {VERDICT_AT} separate days.** The two bp columns are the registered measure (the stock sold short with the whole account). **'The founder's way' (decided 25 Nov 2026, TRACK 3.121) is how a match is really traded: the inverse fund bought with cash where one exists, otherwise the stock sold short with US$35,000; its result is in US dollars after cost.** The history numbers are flattered (the rules were chosen on those years); this record is the first clean evidence.", "",
@@ -216,6 +261,11 @@ def check(SS=None, start=START, now=None):
     if missing: L += ["", "Not checkable at the last run (an input was missing for the new days): " + "; ".join(f"{k}: {', '.join(sorted(set(v)))[:120]}" for k, v in missing.items()) + "."]
     stale = list(getattr(_prices, "bad", []) or [])
     if stale: L += ["", f"**Warning, last run:** Yahoo gave no fresh price for {', '.join(stale)}; a match or a miss of that run may be wrong until the check is run again."]
+    if last < want: L += ["", f"**Warning, last run:** the prices ended at {last:%Y-%m-%d}; the last finished session was {want:%Y-%m-%d}. The session(s) after {last:%Y-%m-%d} were NOT tested at that run."]
+    if LATE.exists():
+        LT = pd.read_csv(LATE, dtype=str)
+        if len(LT): L += ["", "## Matches written down late (kept from 24 Dec 2026)", "", "A match is late when this record first held it AFTER its entry (the open of the session after the sell-off) had passed, because the daily check did not run or its prices ended early. The rule and the prices are the same, and the match stays in the tally as registered in 3.110. "
+                          "But for these rows the record does not prove that the match was known before the trade. For earlier rows the seals and the repository's history show the day each row first appeared.", "", "| rule | stock | sell-off day | first written down (New York) | the prices ended then at |", "|---|---|---|---|---|"] + [f"| {x.code} | {x.ticker} | {x.day} | {x.first_written_new_york} | {x.prices_ended_then} |" for x in LT.itertuples()]
     m0 = lambda x: "" if pd.isna(x) else ("no trade" if x == 0 else f"{x:,.0f}"); u0 = lambda x: "" if pd.isna(x) else f"{x:+,.0f}"
     L += ["", "## When signals overlap: the four ways side by side (founder, 26 Nov 2026)", "", "; ".join(f"**{v}** = {t}" for v, t in WAYS.items()) + f". Limits of B and C: at most US${CAP_SHORT:,.0f} sold short in all, at most US${CAP_ALL:,.0f} in all positions together; a signal that would get under US${MIN_TRADE:,.0f} is not traded. "
           f"Sizes are the money in the fund or the short sale; results in US dollars after cost. **The page shows way {SHOWN}.**", "", "| sell-off day | rule | stock | size A | size B | size C | size D | result A | result B | result C | result D |", "|---|---|---|---|---|---|---|---|---|---|---|"]
@@ -232,9 +282,11 @@ def check(SS=None, start=START, now=None):
             if now <= ex + timedelta(hours=24): sigs.append(dict(code=r["code"], ticker=b.ticker, day=f"{b.day:%Y-%m-%d}", move_pct=round(float(b["last day's move %"]), 1) if "last day's move %" in B.columns else None, side=r["side"], hedged=not r["passed_alone"], way=shown.get((r["code"], b.ticker, pd.Timestamp(b.day)), _way(b.ticker, not r["passed_alone"]))["text"], way_short=shown.get((r["code"], b.ticker, pd.Timestamp(b.day)), _way(b.ticker, not r["passed_alone"]))["short_text"], entry_at=ent.isoformat(), exit_at=ex.isoformat(), exit_sessions=int(r["exit"]),
                                                              history_bp=r["history"]["alone_bp" if r["passed_alone"] else "against_spx_bp"], history_days=r["history"]["days"]))
     falls = B[(B.day == last)]; card = dict(checked=datetime.now(NY).isoformat(), last_close=f"{last:%Y-%m-%d}", falls_last_close=[dict(ticker=x.ticker, move_pct=round(float(x["last day's move %"]), 1)) for _, x in falls.iterrows()] if "last day's move %" in B.columns else [], signals=sigs, tally=tally,
-                                              rules=[dict(code=r["code"], when=r["when"], exit=r["exit"], hedged=not r["passed_alone"], history_bp=r["history"]["alone_bp" if r["passed_alone"] else "against_spx_bp"], history_days=r["history"]["days"], per_year=r["history"]["per_year"]) for r in R], not_checkable=missing, stale=stale)
+                                              rules=[dict(code=r["code"], when=r["when"], exit=r["exit"], hedged=not r["passed_alone"], history_bp=r["history"]["alone_bp" if r["passed_alone"] else "against_spx_bp"], history_days=r["history"]["days"], per_year=r["history"]["per_year"]) for r in R], not_checkable=missing, stale=stale, expected_close=f"{want:%Y-%m-%d}", behind=list(getattr(_prices, "behind", []) or [])[:20])
     CARD.parent.mkdir(parents=True, exist_ok=True); tmp = CARD.with_suffix(".tmp"); tmp.write_text(json.dumps(card, indent=1, default=float)); os.replace(tmp, CARD)
-    print(f"  last finished session {last:%Y-%m-%d}: {len(falls)} sell-offs of 5% or more in the list" + (f" ({', '.join(falls.ticker)})" if len(falls) else "") + f"; matches of a rule since {start:%d %b}: {len(F)} ({len(rows)} new now)")
+    if last < want: print(f"  PROBLEM: the prices end at {last:%Y-%m-%d}, but the last finished session was {want:%Y-%m-%d}. The session(s) after {last:%d %b} are NOT tested and no result after {last:%d %b} is filled in. Run the daily check again in an hour.")
+    for c, t, d in late: print(f"  WRITTEN DOWN LATE: {c}, {t}, sell-off of {d:%Y-%m-%d}: its entry had passed when this run first recorded it. It is listed as late in the forward record.")
+    print(f"  newest session in the prices {last:%Y-%m-%d}" + (" (the last finished session)" if last >= want else "") + f": {len(falls)} sell-offs of 5% or more in the list" + (f" ({', '.join(falls.ticker)})" if len(falls) else "") + f"; matches of a rule since {start:%d %b}: {len(F)} ({len(rows)} new now)")
     for x in F[F.day >= last - pd.Timedelta(days=7)].itertuples(): print(f"  MATCH {x.code}: {x.ticker} closed {x.move_pct:+.1f}% on {x.day:%Y-%m-%d} -> way {SHOWN} (on the page): {x.way}" + ("" if pd.isna(x.way_usd) else f"; result US${x.way_usd:+,.0f}") + " | sizes A/B/C/D: " + "/".join("no trade" if getattr(x, f"size_{v}") == 0 else f"{getattr(x, f'size_{v}'):,.0f}" for v in WAYS))
     for r in R: tl = tally[r["code"]]; print(f"  {r['code']}: {tl['days']} of {VERDICT_AT} days with a known result" + (f", average {tl[tl['main']]:+.0f} bp after cost" if tl["days"] else "") + f"; {tl['waiting']} waiting" + (f"; NOT CHECKABLE today: {', '.join(sorted(set(missing[r['code']])))[:90]}" if r["code"] in missing else ""))
     print("-> docs/selloff_rules_forward.md, data_provenance/live/selloff_rules_forward.csv"); return card
@@ -279,6 +331,7 @@ def card_html() -> str:
     word = {"red": "TRADE NOW", "yellow": "best entry time passed", "green": "trading time over"}; cls = {"red": "sso-red", "yellow": "sso-yel", "green": "sso-grn"}.get(S[0]["stage"], "") if S else ""
     if S: status = "<b>" + ", ".join(f"{s['ticker']} {s['move_pct']:+.1f}%" for s in S[:3]) + (f" +{len(S) - 3}" if len(S) > 3 else "") + "</b><br>" + (f"<b>{word[S[0]['stage']]}</b> · {S[0]['code']}: {S[0].get('way_short', 'sell at the next open')}" if S[0].get("way_short") != "no trade" else f"{S[0]['code']} met, <b>no trade</b> (overlap rule {SHOWN})")
     else: fl = C.get("falls_last_close", []); status = ("No rule met at the last close." if not fl else f"{len(fl)} fell 5%+ at the last close; no rule met.") + (f"<br><span class='sso-m'>checked {chk:%d %b %H:%M} New York</span>" if not old else "")
+    if C.get("expected_close") and str(C.get("last_close")) < str(C["expected_close"]): status += f"<br><span class='sso-m'><b>Prices ended {C.get('last_close')}: the session of {C['expected_close']} is NOT checked. Run the daily check again.</b></span>"
     if old: status += "<br><span class='sso-m'><b>Not checked since " + f"{chk:%d %b %H:%M}" + " New York — run the daily check.</b></span>"
     d = []
     for s in S:

@@ -6,7 +6,7 @@ Made by `python -m src.forward_seal seal` (TRACK 3.157; version 2 in TRACK 3.158
 |---|---|---|---|---|---|---|---|
 | 1 | 2026-12-19 11:37 | 4906a824c0 (sealed from the disk, before version 2; 3 files not as in the commit) | 32 | first seal | 2212 already there | `304a7a73912bbb0e` | OpenTimestamps, complete: Bitcoin block 980792 |
 | 2 | 2026-12-22 15:23 | 96317e7f04 | 32 | 9 | 65 | `e7d72c06e2658fdd` | OpenTimestamps, complete: Bitcoin block 981196 |
-| 3 | 2026-12-23 15:46 | 8732f3ac18 | 36 | 12 | 179 | `d2bf3cb83a3d6d75` | OpenTimestamps, waiting for its Bitcoin block |
+| 3 | 2026-12-23 15:46 | 8732f3ac18 | 36 | 12 | 179 | `d2bf3cb83a3d6d75` | OpenTimestamps, complete: Bitcoin block 981332 |
 
 ## The sell-off rules, case by case: when was each case first sealed
 
@@ -18,8 +18,8 @@ The entry is the open (09:30 New York) of the entry day; the result is known at 
 | SS-2a, ORCL, 2026-11-25 | 2026-11-27 | 2026-11-30 | 2026-12-19 11:37 | 1 | there before sealing began (the repository's own history is the only record) |
 | SS-2a, SNDK, 2026-11-25 | 2026-11-27 | 2026-11-30 | 2026-12-19 11:37 | 1 | there before sealing began (the repository's own history is the only record) |
 | SS-2a, SNDK, 2026-12-07 | 2026-12-08 | 2026-12-09 | 2026-12-19 11:37 | 1 | there before sealing began (the repository's own history is the only record) |
-| SS-2a, MU, 2026-12-18 |  |  | 2026-12-19 11:37 | 1 | recorded before the entry (no entry on the record yet) |
-| SS-2c, MU, 2026-12-18 |  |  | 2026-12-19 11:37 | 1 | recorded before the entry (no entry on the record yet) |
+| SS-2a, MU, 2026-12-18 | 2026-12-21 | 2026-12-22 | 2026-12-19 11:37 | 1 | recorded before the entry |
+| SS-2c, MU, 2026-12-18 | 2026-12-21 | 2026-12-23 | 2026-12-19 11:37 | 1 | recorded before the entry |
 
 ## What an outsider can and cannot conclude
 

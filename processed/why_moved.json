@@ -1,5 +1,5 @@
 {
- "run": "2026-11-12 15:06",
+ "run": "2026-12-25 15:12",
  "rule": {
   "mult": 1.5,
   "floor": 0.08
@@ -8,243 +8,243 @@
   "SPY": {
    "name": "US equities",
    "episode": {
-    "start": "2026-03-30",
+    "start": "2026-11-20",
     "kind": "trough",
     "direction": 1,
-    "sessions": 157,
-    "move": 0.18927954099561142,
+    "sessions": 20,
+    "move": 0.06190868465912229,
     "extreme_so_far": {
-     "date": "2026-10-06",
-     "move": 0.2143377485855567
+     "date": "2026-12-02",
+     "move": 0.06869229391058307
     },
-    "threshold_now": 0.09551940319940937,
+    "threshold_now": 0.11171284206103538,
     "rule": "the founder's rule \u2014 a turn is confirmed when the price has given back 38% of the leg's own move (floor 0.5\u00d7 monthly volatility, never more than the zigzag's threshold) and 3 open-to-close days against the trend; extremes from the high and low of the day (current-leg scale, promoted 2026-10-23)",
     "big_picture": {
-     "start": "2026-03-30",
-     "direction": 1,
-     "move": 0.18927954099561142,
-     "sessions": 157,
+     "start": "2026-10-06",
+     "direction": -1,
+     "move": -0.059801774643921245,
+     "sessions": 53,
      "scale": "quarter scale, zigzag"
     }
    },
    "target": {
-    "n": 63,
-    "med_size": 0.09565613807484118,
-    "q25": 0.06152359167305863,
-    "q75": 0.1975477802012775,
-    "med_length": 26.0,
-    "target_from_start": 0.09565613807484118,
-    "target_from_now": -0.09362340292077025,
+    "n": 64,
+    "med_size": 0.10521772057666884,
+    "q25": 0.06170800630304625,
+    "q75": 0.21024251920334286,
+    "med_length": 26.5,
+    "target_from_start": 0.10521772057666884,
+    "target_from_now": 0.04330903591754655,
     "band_from_now": [
-     -0.1277559493225528,
-     0.008268239205666078
+     -0.00020067835607603945,
+     0.14833383454422056
     ],
-    "share_of_typical": 1.9787495586275863,
-    "pct_rank": 0.746031746031746,
+    "share_of_typical": 0.5883864839479332,
+    "pct_rank": 0.265625,
     "status": "base rate of past episodes, UNTESTED as a conditional claim"
    },
    "attribution": {
-    "actual": 0.15647609151914088,
-    "sessions": 154,
+    "actual": 0.05630163735626672,
+    "sessions": 19,
     "rows": [
      {
-      "factor": "real",
-      "label": "real 10-yr yield",
-      "beta": -0.0010256569170836738,
-      "move": 58.99999999999999,
-      "contrib": -0.060513758107936744,
-      "share": -0.3867284613287674
+      "factor": "vix",
+      "label": "equity volatility (VIX)",
+      "beta": -0.07076927604041026,
+      "move": -0.7245633767933239,
+      "contrib": 0.051276825621058536,
+      "share": 0.9107519430844956
      },
      {
       "factor": "macro1",
       "label": "macro state, PCA line 1",
-      "beta": 0.06800225022194734,
-      "move": 0.8200531369477586,
-      "contrib": 0.05576545861401433,
-      "share": 0.35638325364992157
+      "beta": 0.09694694278075681,
+      "move": 0.46596756905003023,
+      "contrib": 0.04517413125438163,
+      "share": 0.8023591031381163
      },
      {
-      "factor": "vix",
-      "label": "equity volatility (VIX)",
-      "beta": -0.07607467876893102,
-      "move": -0.1771731209048517,
-      "contrib": 0.013478388259325572,
-      "share": 0.08613704578425538
-     },
-     {
-      "factor": "macro2",
-      "label": "macro state, PCA line 2",
-      "beta": -0.023839167532510815,
-      "move": -0.22967531403894473,
-      "contrib": 0.005475268289456436,
-      "share": 0.0349910854514581
-     },
-     {
-      "factor": "hikes",
-      "label": "rate-hike speculation (2-yr yield minus fed funds)",
-      "beta": 6.054071222074285e-05,
-      "move": 45.000000000000014,
-      "contrib": 0.0027243320499334292,
-      "share": 0.01741053232787436
-     },
-     {
-      "factor": "cot_oil",
-      "label": "speculative positioning in oil (CFTC)",
-      "beta": 0.04120562989280129,
-      "move": -0.05789663282105523,
-      "contrib": -0.0023856672240638137,
-      "share": -0.015246209186992555
+      "factor": "real",
+      "label": "real 10-yr yield",
+      "beta": -0.000996037368555566,
+      "move": 6.999999999999984,
+      "contrib": -0.006972261579888946,
+      "share": -0.12383763434391293
      },
      {
       "factor": "dollar",
       "label": "US dollar (broad index)",
-      "beta": -0.2031397703263351,
-      "move": 0.004895443090846996,
-      "contrib": -0.0009944591851203028,
-      "share": -0.006355342694629205
-     },
-     {
-      "factor": "cot_silver",
-      "label": "speculative positioning in silver (CFTC)",
-      "beta": 0.014141571851862949,
-      "move": -0.06994642165734719,
-      "contrib": -0.000989152347648078,
-      "share": -0.006321428008873037
-     },
-     {
-      "factor": "cot_gold",
-      "label": "speculative positioning in gold (CFTC)",
-      "beta": -0.01354126408981783,
-      "move": -0.020486485334475113,
-      "contrib": 0.00027741290818630745,
-      "share": 0.0017728772842742753
+      "beta": -0.35923950192675963,
+      "move": 0.018295532276090043,
+      "contrib": -0.006572477902347542,
+      "share": -0.11673688743291913
      },
      {
       "factor": "oil",
       "label": "oil (WTI spot)",
-      "beta": 0.002051043263583167,
-      "move": -0.049439911937283476,
-      "contrib": -0.00010140339833111026,
-      "share": -0.0006480440388473413
+      "beta": -0.01847414666918866,
+      "move": -0.11942555293286983,
+      "contrib": 0.0022062851809307913,
+      "share": 0.039186874210599104
+     },
+     {
+      "factor": "macro2",
+      "label": "macro state, PCA line 2",
+      "beta": -0.010406555781292777,
+      "move": 0.16351386170912224,
+      "contrib": -0.0017016161228905736,
+      "share": -0.030223208467687186
+     },
+     {
+      "factor": "cot_gold",
+      "label": "speculative positioning in gold (CFTC)",
+      "beta": 0.025962621091239407,
+      "move": 0.052362368826929184,
+      "contrib": 0.0013594643412932885,
+      "share": 0.024146088908406707
+     },
+     {
+      "factor": "cot_oil",
+      "label": "speculative positioning in oil (CFTC)",
+      "beta": 0.04186011456071269,
+      "move": -0.016430711728204202,
+      "contrib": -0.0006877914752566735,
+      "share": -0.012216189573749902
+     },
+     {
+      "factor": "hikes",
+      "label": "rate-hike speculation (2-yr yield minus fed funds)",
+      "beta": -7.701116454251832e-05,
+      "move": -8.00000000000001,
+      "contrib": 0.0006160893163401474,
+      "share": 0.010942653629087981
+     },
+     {
+      "factor": "cot_silver",
+      "label": "speculative positioning in silver (CFTC)",
+      "beta": -0.004858403832888953,
+      "move": -0.026973242813274526,
+      "contrib": 0.00013104690626945735,
+      "share": 0.0023275860600681275
      },
      {
       "factor": "war",
       "label": "geopolitical risk (GPR index)",
-      "beta": 0.0002860958535820818,
-      "move": -0.06937603824744976,
-      "contrib": -1.9848196880547293e-05,
-      "share": -0.0001268449172512682
+      "beta": 0.0006740866062378723,
+      "move": 0.0,
+      "contrib": 0.0,
+      "share": 0.0
      }
     ],
-    "drift": 0.11245794441828001,
-    "resid": 0.031301575439925386,
-    "unexplained_share": 0.20004062688450033
+    "drift": 0.01189785360397376,
+    "resid": -0.040425911787597156,
+    "unexplained_share": -0.7180237322724594
    },
    "impulse": {
-    "end": "2026-05-26",
-    "sessions": 39,
-    "move": 0.1720176911025229,
+    "end": "2026-12-03",
+    "sessions": 8,
+    "move": 0.0691253128631292,
     "attribution": {
-     "actual": 0.1720176911025229,
-     "sessions": 39,
+     "actual": 0.0691253128631292,
+     "sessions": 8,
      "rows": [
       {
        "factor": "vix",
        "label": "equity volatility (VIX)",
-       "beta": -0.07607467876893102,
-       "move": -0.5875253465495507,
-       "contrib": 0.044695802007361944,
-       "share": 0.25983258885112664
+       "beta": -0.07076927604041026,
+       "move": -0.6648524760848096,
+       "contrib": 0.04705112840619615,
+       "share": 0.6806642379956993
       },
       {
        "factor": "macro1",
        "label": "macro state, PCA line 1",
-       "beta": 0.06800225022194734,
-       "move": 0.2803695779967863,
-       "contrib": 0.019065762197559243,
-       "share": 0.11083605456717827
+       "beta": 0.09694694278075681,
+       "move": 0.4337256233367337,
+       "contrib": 0.04204837318817441,
+       "share": 0.6082919765069537
       },
       {
        "factor": "real",
        "label": "real 10-yr yield",
-       "beta": -0.0010256569170836738,
-       "move": 6.000000000000005,
-       "contrib": -0.006153941502502048,
-       "share": -0.03577505001409585
+       "beta": -0.000996037368555566,
+       "move": 18.000000000000014,
+       "contrib": -0.017928672634000203,
+       "share": -0.2593647954910478
       },
       {
        "factor": "dollar",
        "label": "US dollar (broad index)",
-       "beta": -0.2031397703263351,
-       "move": -0.017596283913496436,
-       "contrib": 0.0035745050727846507,
-       "share": 0.020779868918565116
+       "beta": -0.35923950192675963,
+       "move": 0.008199448709246937,
+       "contrib": -0.002945565870383882,
+       "share": -0.04261197162631606
       },
       {
        "factor": "hikes",
        "label": "rate-hike speculation (2-yr yield minus fed funds)",
-       "beta": 6.054071222074285e-05,
-       "move": 21.000000000000004,
-       "contrib": 0.0012713549566356,
-       "share": 0.0073908383985800035
-      },
-      {
-       "factor": "cot_oil",
-       "label": "speculative positioning in oil (CFTC)",
-       "beta": 0.04120562989280129,
-       "move": -0.018953364781349194,
-       "contrib": -0.0007809853344035296,
-       "share": -0.004540145431542042
-      },
-      {
-       "factor": "macro2",
-       "label": "macro state, PCA line 2",
-       "beta": -0.023839167532510815,
-       "move": -0.022224169900870283,
-       "contrib": 0.0005298057095378309,
-       "share": 0.003079948964214765
-      },
-      {
-       "factor": "cot_silver",
-       "label": "speculative positioning in silver (CFTC)",
-       "beta": 0.014141571851862949,
-       "move": 0.03731516594652051,
-       "contrib": 0.0005276951003969093,
-       "share": 0.0030676792428425397
-      },
-      {
-       "factor": "cot_gold",
-       "label": "speculative positioning in gold (CFTC)",
-       "beta": -0.01354126408981783,
-       "move": -0.03020985904867457,
-       "contrib": 0.00040907967949427515,
-       "share": 0.002378125626918587
+       "beta": -7.701116454251832e-05,
+       "move": 22.00000000000002,
+       "contrib": -0.0016942456199354047,
+       "share": -0.02450977145362187
       },
       {
        "factor": "oil",
        "label": "oil (WTI spot)",
-       "beta": 0.002051043263583167,
-       "move": -0.0698187790936835,
-       "contrib": -0.00014320133653170078,
-       "share": -0.0008324802851024926
+       "beta": -0.01847414666918866,
+       "move": -0.03343317773153842,
+       "contrib": 0.000617649429029493,
+       "share": 0.008935213504963988
+      },
+      {
+       "factor": "cot_gold",
+       "label": "speculative positioning in gold (CFTC)",
+       "beta": 0.025962621091239407,
+       "move": 0.013859404610276349,
+       "contrib": 0.0003598264704467814,
+       "share": 0.005205422667080752
+      },
+      {
+       "factor": "macro2",
+       "label": "macro state, PCA line 2",
+       "beta": -0.010406555781292777,
+       "move": 0.02095209941295681,
+       "contrib": -0.00021803919127612667,
+       "share": -0.003154259738510735
+      },
+      {
+       "factor": "cot_oil",
+       "label": "speculative positioning in oil (CFTC)",
+       "beta": 0.04186011456071269,
+       "move": -0.005012008306085846,
+       "contrib": -0.00020980324187199706,
+       "share": -0.003035114535935853
+      },
+      {
+       "factor": "cot_silver",
+       "label": "speculative positioning in silver (CFTC)",
+       "beta": -0.004858403832888953,
+       "move": -0.012907726571298905,
+       "contrib": 6.271094824788119e-05,
+       "share": 0.0009072067185005195
       },
       {
        "factor": "war",
        "label": "geopolitical risk (GPR index)",
-       "beta": 0.0002860958535820818,
-       "move": -0.48720671741738464,
-       "contrib": -0.00013938782169045077,
-       "share": -0.0008103109674188996
+       "beta": 0.0006740866062378723,
+       "move": 0.0,
+       "contrib": 0.0,
+       "share": 0.0
       }
      ],
-     "drift": 0.02847960930073325,
-     "resid": 0.08068159307314694,
-     "unexplained_share": 0.4690307872174644
+     "drift": 0.005009622570094215,
+     "resid": -0.003027671591592106,
+     "unexplained_share": -0.043799752452289266
     }
    },
    "last_session": {
-    "date": "2026-11-11",
-    "ret": 0.01310188742648096,
+    "date": "2026-12-21",
+    "ret": 0.005607047302855684,
     "attribution": null
    },
    "stable_factors": [
@@ -257,77 +257,77 @@
     "macro1",
     "macro2"
    ],
-   "n_past_episodes": 137,
+   "n_past_episodes": 139,
    "windows": {
     "R1_full": {
-     "sessions": 120,
-     "explained": 0.3784819154946494,
-     "move": 0.20713681219674604,
-     "end": "2026-09-21"
+     "sessions": 19,
+     "explained": 0.49329967078749515,
+     "move": 0.05630163735626671,
+     "end": "2026-12-18"
     },
     "R2_impulse": {
-     "sessions": 39,
-     "explained": 0.36540711787126656,
-     "move": 0.1720176911025229,
-     "end": "2026-05-26"
+     "sessions": 8,
+     "explained": 0.971328144547766,
+     "move": 0.0691253128631292,
+     "end": "2026-12-03"
     },
     "R3_half": {
-     "sessions": 60,
-     "explained": 0.2921754503350572,
-     "move": 0.15264865216316062,
-     "end": "2026-06-25"
+     "sessions": 9,
+     "explained": 0.9546245247881673,
+     "move": 0.05399481536781042,
+     "end": "2026-12-04"
     },
     "R4_ceiling": {
-     "sessions": 3,
-     "explained": 0.7509265894556054,
-     "move": 0.03705979040521019,
-     "end": "2026-04-02"
+     "sessions": 6,
+     "explained": 0.9760536030329554,
+     "move": 0.06894942670567429,
+     "end": "2026-12-01"
     },
     "R5_causal": {
-     "sessions": 8,
-     "explained": 0.7105414399609712,
-     "move": 0.07245649401324664,
-     "end": "2026-04-10"
+     "sessions": 6,
+     "explained": 0.9760536030329554,
+     "move": 0.06894942670567429,
+     "end": "2026-12-01"
     }
    },
    "window_test": {},
-   "ceiling_null": 0.07302959516386975,
+   "ceiling_null": 0.05247244396942219,
    "best_rule": null,
    "r5_rows": [
     {
      "factor": "vix",
      "label": "equity volatility (VIX)",
-     "beta": -0.07607467876893102,
-     "move": -0.4648551933566325,
-     "contrib": 0.03536370950867514,
-     "share": 0.48806818478147557
-    },
-    {
-     "factor": "real",
-     "label": "real 10-yr yield",
-     "beta": -0.0010256569170836738,
-     "move": -9.000000000000007,
-     "contrib": 0.009230912253753071,
-     "share": 0.12739937778476362
+     "beta": -0.07076927604041026,
+     "move": -0.6318180391393753,
+     "contrib": 0.04471330521916519,
+     "share": 0.6484942276610031
     },
     {
      "factor": "macro1",
      "label": "macro state, PCA line 1",
-     "beta": 0.06800225022194734,
-     "move": 0.06446868747452994,
-     "contrib": 0.004384015817123507,
-     "share": 0.060505491975943695
+     "beta": 0.09694694278075681,
+     "move": 0.383049205469963,
+     "contrib": 0.03713544940491086,
+     "share": 0.5385896762192331
+    },
+    {
+     "factor": "real",
+     "label": "real 10-yr yield",
+     "beta": -0.000996037368555566,
+     "move": 10.999999999999988,
+     "contrib": -0.010956411054111213,
+     "share": -0.15890503485810042
     },
     {
      "factor": "dollar",
      "label": "US dollar (broad index)",
-     "beta": -0.2031397703263351,
-     "move": -0.020238026982662305,
-     "contrib": 0.004111148153116193,
-     "share": 0.0567395401765449
+     "beta": -0.35923950192675963,
+     "move": 0.005690192355356061,
+     "contrib": -0.0020441418676055666,
+     "share": -0.029646974097862093
     }
    ],
-   "r5_unexplained": 0.20883126474726518
+   "r5_unexplained": -0.030545962245877897
   },
   "TLT": {
    "name": "long Treasuries",
@@ -335,256 +335,256 @@
     "start": "2026-10-07",
     "kind": "trough",
     "direction": 1,
-    "sessions": 25,
-    "move": 0.05190927230504875,
+    "sessions": 52,
+    "move": 0.04827415897933425,
     "extreme_so_far": {
-     "date": "2026-11-06",
-     "move": 0.0641914215729217
+     "date": "2026-11-25",
+     "move": 0.06809018024313852
     },
     "threshold_now": 0.08,
     "rule": "the founder's rule \u2014 a turn is confirmed when the price has given back 38% of the leg's own move (floor 0.5\u00d7 monthly volatility, never more than the zigzag's threshold) and 3 open-to-close days against the trend; extremes from the high and low of the day (current-leg scale, promoted 2026-10-23)",
     "big_picture": {
      "start": "2026-02-27",
      "direction": -1,
-     "move": -0.08074904529896755,
-     "sessions": 178,
+     "move": -0.0843842636593764,
+     "sessions": 205,
      "scale": "quarter scale, zigzag"
     }
    },
    "target": {
     "n": 71,
-    "med_size": 0.0542358383318795,
-    "q25": 0.03665674505958044,
-    "q75": 0.11995568997757886,
+    "med_size": 0.05423583271976468,
+    "q25": 0.036656985323003426,
+    "q75": 0.12079881141038196,
     "med_length": 24.0,
-    "target_from_start": 0.0542358383318795,
-    "target_from_now": 0.002326566026830748,
+    "target_from_start": 0.05423583271976468,
+    "target_from_now": 0.005961673740430433,
     "band_from_now": [
-     -0.015252527245468307,
-     0.06804641767253011
+     -0.011617173656330824,
+     0.0725246524310477
     ],
-    "share_of_typical": 0.9571027922055146,
-    "pct_rank": 0.4647887323943662,
+    "share_of_typical": 0.8900786907571925,
+    "pct_rank": 0.36619718309859156,
     "status": "base rate of past episodes, UNTESTED as a conditional claim"
    },
    "attribution": {
-    "actual": 0.06419142157292197,
-    "sessions": 22,
+    "actual": 0.05276509693699447,
+    "sessions": 51,
     "rows": [
      {
       "factor": "macro2",
       "label": "macro state, PCA line 2",
-      "beta": 0.2514969758746782,
-      "move": 0.28816274473689946,
-      "contrib": 0.07247205886107705,
-      "share": 1.1289991261332046
-     },
-     {
-      "factor": "real",
-      "label": "real 10-yr yield",
-      "beta": 0.0009178492429998281,
-      "move": -29.000000000000007,
-      "contrib": -0.026617628046995023,
-      "share": -0.41466020528548636
-     },
-     {
-      "factor": "vix",
-      "label": "equity volatility (VIX)",
-      "beta": 0.02120860033215893,
-      "move": 0.5307842694726594,
-      "contrib": 0.01125719143384258,
-      "share": 0.17536909384463964
-     },
-     {
-      "factor": "macro1",
-      "label": "macro state, PCA line 1",
-      "beta": -0.018297807012388936,
-      "move": -0.36368776517076773,
-      "contrib": 0.006654688539861735,
-      "share": 0.10366943708049767
+      "beta": 0.25153946648681086,
+      "move": 0.41083346932306186,
+      "contrib": 0.10334083168844856,
+      "share": 1.958507378690981
      },
      {
       "factor": "dollar",
       "label": "US dollar (broad index)",
-      "beta": -1.1917844049764346,
-      "move": 0.00513705182687918,
-      "contrib": -0.00612225825483031,
-      "share": -0.09537502215736686
+      "beta": -1.1973844421222777,
+      "move": 0.03742591406343987,
+      "contrib": -0.04481320723176825,
+      "share": -0.8492964067758393
+     },
+     {
+      "factor": "real",
+      "label": "real 10-yr yield",
+      "beta": 0.0009018394071290412,
+      "move": -8.000000000000007,
+      "contrib": -0.0072147152570323355,
+      "share": -0.13673272060216723
+     },
+     {
+      "factor": "vix",
+      "label": "equity volatility (VIX)",
+      "beta": 0.021035231903021517,
+      "move": 0.142525965786382,
+      "contrib": 0.0029980667425186557,
+      "share": 0.05681912697134954
+     },
+     {
+      "factor": "macro1",
+      "label": "macro state, PCA line 1",
+      "beta": -0.016367223932998144,
+      "move": 0.15540484850634861,
+      "contrib": -0.00254354595577706,
+      "share": -0.04820508448632714
      },
      {
       "factor": "hikes",
       "label": "rate-hike speculation (2-yr yield minus fed funds)",
-      "beta": -0.00010939895970132863,
-      "move": -25.99999999999998,
-      "contrib": 0.002844372952234542,
-      "share": 0.04431079546981697
+      "beta": -0.0001105405405700806,
+      "move": -21.999999999999975,
+      "contrib": 0.0024318918925417704,
+      "share": 0.04608902539202446
      },
      {
       "factor": "cot_oil",
       "label": "speculative positioning in oil (CFTC)",
-      "beta": -0.04834677781289822,
-      "move": -0.016205084872212547,
-      "contrib": 0.0007834636377560182,
-      "share": 0.012205114305904523
-     },
-     {
-      "factor": "cot_gold",
-      "label": "speculative positioning in gold (CFTC)",
-      "beta": -0.0075525199761432805,
-      "move": -0.08809385231358802,
-      "contrib": 0.0006653305793737894,
-      "share": 0.010364789610056673
-     },
-     {
-      "factor": "war",
-      "label": "geopolitical risk (GPR index)",
-      "beta": -0.0006109278541717737,
-      "move": 0.6462037052910459,
-      "contrib": -0.0003947838430313079,
-      "share": -0.006150102823051368
+      "beta": -0.04762008738405953,
+      "move": -0.04093347065125963,
+      "contrib": 0.0019492554493458199,
+      "share": 0.03694213717968487
      },
      {
       "factor": "cot_silver",
       "label": "speculative positioning in silver (CFTC)",
-      "beta": -0.010398773271782175,
-      "move": -0.022433345028671225,
-      "contrib": 0.00023327926868081387,
-      "share": 0.0036341190608437726
+      "beta": -0.010392902709578518,
+      "move": -0.08449196393119036,
+      "contrib": 0.0008781167608780787,
+      "share": 0.016642000334551016
      },
      {
-      "factor": "btc",
-      "label": "speculative liquidity (Bitcoin)",
-      "beta": -0.002289386015062026,
-      "move": -0.027005009535495006,
-      "contrib": 6.182489116717892e-05,
-      "share": 0.0009631332295226606
+      "factor": "cot_gold",
+      "label": "speculative positioning in gold (CFTC)",
+      "beta": -0.0075575825006772715,
+      "move": -0.07818394140339086,
+      "contrib": 0.0005908815873842439,
+      "share": 0.011198341738854405
+     },
+     {
+      "factor": "war",
+      "label": "geopolitical risk (GPR index)",
+      "beta": -0.0006167650591733794,
+      "move": 0.6462037052910459,
+      "contrib": -0.000398555866531889,
+      "share": -0.007553399684033461
      },
      {
       "factor": "oil",
       "label": "oil (WTI spot)",
-      "beta": -0.00023351641536505877,
-      "move": 0.04747629463520475,
-      "contrib": -1.1086494138028384e-05,
-      "share": -0.00017270990213908937
+      "beta": -0.0005771443462395273,
+      "move": -0.20084611251664697,
+      "contrib": 0.00011591719830317075,
+      "share": 0.002196853697465669
+     },
+     {
+      "factor": "btc",
+      "label": "speculative liquidity (Bitcoin)",
+      "beta": -0.0025608402259394004,
+      "move": -0.027005009535495006,
+      "contrib": 6.91555147203727e-05,
+      "share": 0.0013106299189206386
      }
     ],
-    "drift": 0.0001038810401644898,
-    "resid": 0.0022610870077584416,
-    "unexplained_share": 0.035224130457834284
+    "drift": -3.649431543790863e-05,
+    "resid": -0.004602501270598748,
+    "unexplained_share": -0.0872262449568601
    },
    "impulse": {
     "end": "2026-11-09",
     "sessions": 23,
-    "move": 0.06467959483374869,
+    "move": 0.0646797902234439,
     "attribution": {
-     "actual": 0.06419142157292197,
-     "sessions": 22,
+     "actual": 0.0646797902234439,
+     "sessions": 23,
      "rows": [
       {
        "factor": "macro2",
        "label": "macro state, PCA line 2",
-       "beta": 0.2514969758746782,
-       "move": 0.28816274473689946,
-       "contrib": 0.07247205886107705,
-       "share": 1.1289991261332046
+       "beta": 0.25153946648681086,
+       "move": 0.29829179836131925,
+       "contrib": 0.0750321598171976,
+       "share": 1.1600557076327895
       },
       {
        "factor": "real",
        "label": "real 10-yr yield",
-       "beta": 0.0009178492429998281,
-       "move": -29.000000000000007,
-       "contrib": -0.026617628046995023,
-       "share": -0.41466020528548636
+       "beta": 0.0009018394071290412,
+       "move": -25.999999999999982,
+       "contrib": -0.023447824585355055,
+       "share": -0.362521654822191
       },
       {
        "factor": "vix",
        "label": "equity volatility (VIX)",
-       "beta": 0.02120860033215893,
-       "move": 0.5307842694726594,
-       "contrib": 0.01125719143384258,
-       "share": 0.17536909384463964
+       "beta": 0.021035231903021517,
+       "move": 0.27835488957664234,
+       "contrib": 0.0058552596535846185,
+       "share": 0.09052688070503845
       },
       {
        "factor": "macro1",
        "label": "macro state, PCA line 1",
-       "beta": -0.018297807012388936,
-       "move": -0.36368776517076773,
-       "contrib": 0.006654688539861735,
-       "share": 0.10366943708049767
+       "beta": -0.016367223932998144,
+       "move": -0.2524347886697167,
+       "contrib": 0.0041316567146363154,
+       "share": 0.06387863504756314
       },
       {
        "factor": "dollar",
        "label": "US dollar (broad index)",
-       "beta": -1.1917844049764346,
-       "move": 0.00513705182687918,
-       "contrib": -0.00612225825483031,
-       "share": -0.09537502215736686
+       "beta": -1.1973844421222777,
+       "move": 0.0033468101342677414,
+       "contrib": -0.0040074183855093645,
+       "share": -0.061957813586983955
       },
       {
        "factor": "hikes",
        "label": "rate-hike speculation (2-yr yield minus fed funds)",
-       "beta": -0.00010939895970132863,
-       "move": -25.99999999999998,
-       "contrib": 0.002844372952234542,
-       "share": 0.04431079546981697
+       "beta": -0.0001105405405700806,
+       "move": -20.999999999999996,
+       "contrib": 0.002321351351971692,
+       "share": 0.03588990230104817
       },
       {
        "factor": "cot_oil",
        "label": "speculative positioning in oil (CFTC)",
-       "beta": -0.04834677781289822,
+       "beta": -0.04762008738405953,
        "move": -0.016205084872212547,
-       "contrib": 0.0007834636377560182,
-       "share": 0.012205114305904523
+       "contrib": 0.0007716875576808627,
+       "share": 0.01193089147344136
       },
       {
        "factor": "cot_gold",
        "label": "speculative positioning in gold (CFTC)",
-       "beta": -0.0075525199761432805,
+       "beta": -0.0075575825006772715,
        "move": -0.08809385231358802,
-       "contrib": 0.0006653305793737894,
-       "share": 0.010364789610056673
+       "contrib": 0.0006657765566624208,
+       "share": 0.01029342479872643
       },
       {
        "factor": "war",
        "label": "geopolitical risk (GPR index)",
-       "beta": -0.0006109278541717737,
+       "beta": -0.0006167650591733794,
        "move": 0.6462037052910459,
-       "contrib": -0.0003947838430313079,
-       "share": -0.006150102823051368
+       "contrib": -0.000398555866531889,
+       "share": -0.0061619845264653935
       },
       {
        "factor": "cot_silver",
        "label": "speculative positioning in silver (CFTC)",
-       "beta": -0.010398773271782175,
+       "beta": -0.010392902709578518,
        "move": -0.022433345028671225,
-       "contrib": 0.00023327926868081387,
-       "share": 0.0036341190608437726
+       "contrib": 0.00023314757233338696,
+       "share": 0.0036046432978207163
       },
       {
        "factor": "btc",
        "label": "speculative liquidity (Bitcoin)",
-       "beta": -0.002289386015062026,
+       "beta": -0.0025608402259394004,
        "move": -0.027005009535495006,
-       "contrib": 6.182489116717892e-05,
-       "share": 0.0009631332295226606
+       "contrib": 6.91555147203727e-05,
+       "share": 0.001069198191296955
       },
       {
        "factor": "oil",
        "label": "oil (WTI spot)",
-       "beta": -0.00023351641536505877,
-       "move": 0.04747629463520475,
-       "contrib": -1.1086494138028384e-05,
-       "share": -0.00017270990213908937
+       "beta": -0.0005771443462395273,
+       "move": -0.04984312836064397,
+       "contrib": 2.876667973223671e-05,
+       "share": 0.0004447553035168922
       }
      ],
-     "drift": 0.0001038810401644898,
-     "resid": 0.0022610870077584416,
-     "unexplained_share": 0.035224130457834284
+     "drift": -1.6458220687684284e-05,
+     "resid": 0.0034410858630083804,
+     "unexplained_share": 0.053201871111837974
     }
    },
    "last_session": {
-    "date": "2026-11-11",
-    "ret": 0.0004944489180964401,
+    "date": "2026-12-21",
+    "ret": -0.0044909379576597444,
     "attribution": null
    },
    "stable_factors": [
@@ -598,74 +598,74 @@
    "n_past_episodes": 143,
    "windows": {
     "R1_full": {
-     "sessions": 22,
-     "explained": 0.963157568566443,
-     "move": 0.06419142157292197,
-     "end": "2026-11-06"
+     "sessions": 51,
+     "explained": 0.9120821176245358,
+     "move": 0.05276509693699446,
+     "end": "2026-12-18"
     },
     "R2_impulse": {
-     "sessions": 22,
-     "explained": 0.963157568566443,
-     "move": 0.06419142157292197,
-     "end": "2026-11-06"
+     "sessions": 23,
+     "explained": 0.9470525858156014,
+     "move": 0.0646797902234439,
+     "end": "2026-11-09"
     },
     "R3_half": {
-     "sessions": 11,
-     "explained": 0.8799460720817867,
-     "move": 0.05779180036052928,
-     "end": "2026-10-22"
+     "sessions": 25,
+     "explained": 0.9836977715048509,
+     "move": 0.05190939162170759,
+     "end": "2026-11-11"
     },
     "R4_ceiling": {
-     "sessions": 21,
-     "explained": 0.9686405770469282,
-     "move": 0.06431351051202533,
-     "end": "2026-11-05"
+     "sessions": 35,
+     "explained": 0.9982459248963194,
+     "move": 0.06809018024313891,
+     "end": "2026-11-25"
     },
     "R5_causal": {
      "sessions": 7,
-     "explained": 0.8880617780569201,
-     "move": 0.03689988519658544,
+     "explained": 0.8869564787012557,
+     "move": 0.036900033151463604,
      "end": "2026-10-16"
     }
    },
    "window_test": {},
-   "ceiling_null": 0.07085350548501324,
+   "ceiling_null": 0.09945116001525556,
    "best_rule": null,
    "r5_rows": [
     {
      "factor": "macro2",
      "label": "macro state, PCA line 2",
-     "beta": 0.2514969758746782,
-     "move": 0.16561925739641342,
-     "contrib": 0.041652742381807904,
-     "share": 1.1288041184925495
+     "beta": 0.25153946648681086,
+     "move": 0.16581671237831605,
+     "contrib": 0.041709447366238585,
+     "share": 1.1303363114887668
     },
     {
      "factor": "real",
      "label": "real 10-yr yield",
-     "beta": 0.0009178492429998281,
+     "beta": 0.0009018394071290412,
      "move": -17.99999999999997,
-     "contrib": -0.01652128637399688,
-     "share": -0.44773273103640143
+     "contrib": -0.016233109328322715,
+     "share": -0.43992126678289567
     },
     {
      "factor": "vix",
      "label": "equity volatility (VIX)",
-     "beta": 0.02120860033215893,
+     "beta": 0.021035231903021517,
      "move": 0.2818627859324989,
-     "contrib": 0.005977915175351238,
-     "share": 0.16200362530950121
+     "contrib": 0.005929049066921825,
+     "share": 0.16067869214601654
     },
     {
      "factor": "macro1",
      "label": "macro state, PCA line 1",
-     "beta": -0.018297807012388936,
-     "move": -0.12573682677577436,
-     "contrib": 0.002300708190693297,
-     "share": 0.06235000944951977
+     "beta": -0.016367223932998144,
+     "move": -0.12273926200693586,
+     "contrib": 0.0020089009866384503,
+     "share": 0.05444171224433627
     }
    ],
-   "r5_unexplained": 0.11104247232060627
+   "r5_unexplained": 0.11317926707618016
   },
   "GLD": {
    "name": "gold",
@@ -673,19 +673,19 @@
     "start": "2026-08-24",
     "kind": "peak",
     "direction": -1,
-    "sessions": 56,
-    "move": -0.15569472462310321,
+    "sessions": 83,
+    "move": -0.25306360945195394,
     "extreme_so_far": {
-     "date": "2026-10-30",
-     "move": -0.18174520110591574
+     "date": "2026-11-25",
+     "move": -0.2647223510288475
     },
-    "threshold_now": 0.11574816595891135,
+    "threshold_now": 0.12129797753094365,
     "rule": "the founder's rule \u2014 a turn is confirmed when the price has given back 38% of the leg's own move (floor 0.5\u00d7 monthly volatility, never more than the zigzag's threshold) and 3 open-to-close days against the trend; extremes from the high and low of the day (current-leg scale, promoted 2026-10-23)",
     "big_picture": {
      "start": "2026-08-25",
      "direction": -1,
-     "move": -0.15892371537157937,
-     "sessions": 55,
+     "move": -0.25629260020043,
+     "sessions": 82,
      "scale": "quarter scale, zigzag"
     }
    },
@@ -696,119 +696,119 @@
     "q75": 0.13635927153626407,
     "med_length": 24.5,
     "target_from_start": -0.08930772256152131,
-    "target_from_now": 0.0663870020615819,
+    "target_from_now": 0.16375588689043263,
     "band_from_now": [
-     0.10108939604106414,
-     0.01933545308683915
+     0.19845828086991485,
+     0.11670433791568988
     ],
-    "share_of_typical": 1.7433511924553888,
-    "pct_rank": 0.8703703703703703,
+    "share_of_typical": 2.8336139607370048,
+    "pct_rank": 0.9444444444444444,
     "status": "base rate of past episodes, UNTESTED as a conditional claim"
    },
    "attribution": {
-    "actual": -0.13576706181043757,
-    "sessions": 53,
+    "actual": -0.2449467368025278,
+    "sessions": 82,
     "rows": [
      {
       "factor": "dollar",
       "label": "US dollar (broad index)",
-      "beta": -2.1577598017581856,
-      "move": 0.029650822986605263,
-      "contrib": -0.06397935392954443,
-      "share": 0.47124356288180197
-     },
-     {
-      "factor": "real",
-      "label": "real 10-yr yield",
-      "beta": 0.0013054619719135585,
-      "move": 25.0,
-      "contrib": 0.03263654929783896,
-      "share": -0.24038635632703892
+      "beta": -2.152900744861489,
+      "move": 0.06193968522316595,
+      "contrib": -0.13334999445344015,
+      "share": 0.5444040455249862
      },
      {
       "factor": "macro1",
       "label": "macro state, PCA line 1",
-      "beta": -0.08257598293284583,
-      "move": 0.29028935499707176,
-      "contrib": -0.023970928823825025,
-      "share": 0.17655923685889308
+      "beta": -0.08305451205347962,
+      "move": 0.8108492483899106,
+      "contrib": -0.06734468867395473,
+      "share": 0.27493605162107937
      },
      {
-      "factor": "oil",
-      "label": "oil (WTI spot)",
-      "beta": 0.08275148335409245,
-      "move": 0.14327070026664845,
-      "contrib": 0.01185586296824473,
-      "share": -0.08732503163984115
-     },
-     {
-      "factor": "vix",
-      "label": "equity volatility (VIX)",
-      "beta": -0.019774578518004262,
-      "move": 0.48098413172917986,
-      "contrib": -0.009511258478792773,
-      "share": 0.07005571419136038
-     },
-     {
-      "factor": "cot_gold",
-      "label": "speculative positioning in gold (CFTC)",
-      "beta": 0.09387469225736868,
-      "move": -0.09710883796547376,
-      "contrib": -0.00911606227947953,
-      "share": 0.06714487415370066
+      "factor": "real",
+      "label": "real 10-yr yield",
+      "beta": 0.001305912508201314,
+      "move": 46.0,
+      "contrib": 0.06007197537726044,
+      "share": -0.24524505270584404
      },
      {
       "factor": "macro2",
       "label": "macro state, PCA line 2",
-      "beta": 0.10457116333868016,
-      "move": -0.017331371252648345,
-      "contrib": -0.0018123616541439959,
-      "share": 0.013349052634537195
+      "beta": 0.10492174139933073,
+      "move": 0.1161911704350127,
+      "contrib": 0.012190979937267966,
+      "share": -0.049769921805882814
      },
      {
-      "factor": "btc",
-      "label": "speculative liquidity (Bitcoin)",
-      "beta": 0.0657132138027316,
-      "move": 0.026156352037757458,
-      "contrib": 0.00171881795375667,
-      "share": -0.012660051199727221
+      "factor": "oil",
+      "label": "oil (WTI spot)",
+      "beta": 0.08281510213216924,
+      "move": -0.10505170688520327,
+      "contrib": -0.008699867834856814,
+      "share": 0.03551738614044289
      },
      {
-      "factor": "war",
-      "label": "geopolitical risk (GPR index)",
-      "beta": 0.002801968347141002,
-      "move": 0.47757092047378524,
-      "contrib": 0.0013381386026825389,
-      "share": -0.00985613583175934
-     },
-     {
-      "factor": "cot_oil",
-      "label": "speculative positioning in oil (CFTC)",
-      "beta": 0.03721440268967181,
-      "move": -0.02256939819496937,
-      "contrib": -0.0008399066728911423,
-      "share": 0.0061863802728812645
+      "factor": "cot_gold",
+      "label": "speculative positioning in gold (CFTC)",
+      "beta": 0.09388915847712351,
+      "move": -0.0871989270552766,
+      "contrib": -0.008187033881327997,
+      "share": 0.03342373116784264
      },
      {
       "factor": "cot_silver",
       "label": "speculative positioning in silver (CFTC)",
-      "beta": 0.033161299694833224,
-      "move": -0.0128240157959017,
-      "contrib": -0.0004252610310991715,
-      "share": 0.003132284262680258
+      "beta": 0.03318066343111083,
+      "move": -0.07488263469842084,
+      "contrib": -0.002484655498763123,
+      "share": 0.010143656254405272
+     },
+     {
+      "factor": "vix",
+      "label": "equity volatility (VIX)",
+      "beta": -0.019474937614607904,
+      "move": 0.09272582804290241,
+      "contrib": -0.0018058297163983845,
+      "share": 0.007372336288171155
+     },
+     {
+      "factor": "cot_oil",
+      "label": "speculative positioning in oil (CFTC)",
+      "beta": 0.03707146748981092,
+      "move": -0.04729778397401645,
+      "contrib": -0.0017533982609328506,
+      "share": 0.007158283812314726
+     },
+     {
+      "factor": "btc",
+      "label": "speculative liquidity (Bitcoin)",
+      "beta": 0.0657487157302727,
+      "move": 0.026156352037757458,
+      "contrib": 0.0017197465546714542,
+      "share": -0.007020900041864558
+     },
+     {
+      "factor": "war",
+      "label": "geopolitical risk (GPR index)",
+      "beta": 0.002799041168335966,
+      "move": 0.47757092047378524,
+      "contrib": 0.0013367406672062266,
+      "share": -0.0054572707710080085
      },
      {
       "factor": "hikes",
       "label": "rate-hike speculation (2-yr yield minus fed funds)",
-      "beta": 8.94866604733002e-06,
-      "move": 1.999999999999961,
-      "contrib": 1.7897332094659692e-05,
-      "share": -0.00013182381540854536
+      "beta": 9.000714496807968e-06,
+      "move": 5.9999999999999645,
+      "contrib": 5.4004286980847486e-05,
+      "share": -0.0002204735922829823
      }
     ],
-    "drift": 0.05086024804490937,
-    "resid": -0.12453944314018844,
-    "unexplained_share": 0.9173023373966397
+    "drift": 0.07864676647591858,
+    "resid": -0.1753414817821593,
+    "unexplained_share": 0.7158351406147404
    },
    "impulse": {
     "end": "2026-09-01",
@@ -821,108 +821,108 @@
       {
        "factor": "macro1",
        "label": "macro state, PCA line 1",
-       "beta": -0.08257598293284583,
-       "move": 0.12913721836779146,
-       "contrib": -0.010663632739933933,
-       "share": 0.14657632233951168
+       "beta": -0.08305451205347962,
+       "move": 0.12895285032180492,
+       "contrib": -0.010710116061382901,
+       "share": 0.1472152560382127
       },
       {
        "factor": "real",
        "label": "real 10-yr yield",
-       "beta": 0.0013054619719135585,
+       "beta": 0.001305912508201314,
        "move": 6.000000000000005,
-       "contrib": 0.007832771831481358,
-       "share": -0.10766489401717448
+       "contrib": 0.007835475049207891,
+       "share": -0.10770205093381832
       },
       {
        "factor": "dollar",
        "label": "US dollar (broad index)",
-       "beta": -2.1577598017581856,
+       "beta": -2.152900744861489,
        "move": 0.0028467000943264154,
-       "contrib": -0.006142495031198774,
-       "share": 0.08443129594009428
+       "contrib": -0.0061286627534726116,
+       "share": 0.08424116519871129
       },
       {
        "factor": "oil",
        "label": "oil (WTI spot)",
-       "beta": 0.08275148335409245,
+       "beta": 0.08281510213216924,
        "move": 0.057827379027249215,
-       "contrib": 0.004785301392984208,
-       "share": -0.06577607243008946
+       "contrib": 0.004788980300177305,
+       "share": -0.06582664062760184
       },
       {
        "factor": "cot_gold",
        "label": "speculative positioning in gold (CFTC)",
-       "beta": 0.09387469225736868,
+       "beta": 0.09388915847712351,
        "move": 0.021681201577398834,
-       "contrib": 0.002035316125848292,
-       "share": -0.02797631537027162
+       "contrib": 0.0020356297708748593,
+       "share": -0.027980626559116505
       },
       {
        "factor": "btc",
        "label": "speculative liquidity (Bitcoin)",
-       "beta": 0.0657132138027316,
+       "beta": 0.0657487157302727,
        "move": -0.019964572384720825,
-       "contrib": -0.0013119362135972706,
-       "share": 0.018033140302457885
+       "contrib": -0.001312644994399462,
+       "share": 0.018042882806336605
       },
       {
        "factor": "cot_silver",
        "label": "speculative positioning in silver (CFTC)",
-       "beta": 0.033161299694833224,
+       "beta": 0.03318066343111083,
        "move": 0.025291968479869642,
-       "contrib": 0.0008387145466332327,
-       "share": -0.01152850034658187
+       "contrib": 0.0008392042936408183,
+       "share": -0.011535232134613153
       },
       {
        "factor": "macro2",
        "label": "macro state, PCA line 2",
-       "beta": 0.10457116333868016,
-       "move": -0.006819431773990803,
-       "contrib": -0.0007131159139149776,
-       "share": 0.009802091896132277
+       "beta": 0.10492174139933073,
+       "move": -0.007182998398275076,
+       "contrib": -0.0007536527004156243,
+       "share": 0.010359287856424095
       },
       {
        "factor": "vix",
        "label": "equity volatility (VIX)",
-       "beta": -0.019774578518004262,
+       "beta": -0.019474937614607904,
        "move": 0.030446589108567235,
-       "contrib": -0.0006020684669327762,
-       "share": 0.008275695893868621
+       "contrib": -0.0005929454234669474,
+       "share": 0.0081502956487198
       },
       {
        "factor": "war",
        "label": "geopolitical risk (GPR index)",
-       "beta": 0.002801968347141002,
+       "beta": 0.002799041168335966,
        "move": 0.1225059478379702,
-       "contrib": 0.00034325778817849916,
-       "share": -0.004718229278206672
+       "contrib": 0.00034289919136449703,
+       "share": -0.004713300207271749
       },
       {
        "factor": "hikes",
        "label": "rate-hike speculation (2-yr yield minus fed funds)",
-       "beta": 8.94866604733002e-06,
+       "beta": 9.000714496807968e-06,
        "move": 14.999999999999947,
-       "contrib": 0.00013422999070994985,
-       "share": -0.001845050262491801
+       "contrib": 0.00013501071745211903,
+       "share": -0.0018557816949604682
       },
       {
        "factor": "cot_oil",
        "label": "speculative positioning in oil (CFTC)",
-       "beta": 0.03721440268967181,
+       "beta": 0.03707146748981092,
        "move": 0.00011003979310988954,
-       "contrib": 4.095065172679603e-06,
-       "share": -5.628847198611534e-05
+       "contrib": 4.079336612858789e-06,
+       "share": -5.6072276013274087e-05
       }
      ],
-     "drift": 0.005757763929612381,
-     "resid": -0.0750496028705038,
-     "unexplained_share": 1.031589801532068
+     "drift": 0.005754641449457457,
+     "resid": -0.07498929874111118,
+     "unexplained_share": 1.0307608947491893
     }
    },
    "last_session": {
-    "date": "2026-11-11",
-    "ret": -0.011408703190886311,
+    "date": "2026-12-21",
+    "ret": -0.008116872649426827,
     "attribution": null
    },
    "stable_factors": [
@@ -934,32 +934,32 @@
    "n_past_episodes": 114,
    "windows": {
     "R1_full": {
-     "sessions": 53,
-     "explained": 0.4573117064420794,
-     "move": -0.13576706181043757,
-     "end": "2026-11-06"
+     "sessions": 82,
+     "explained": 0.6052418718923593,
+     "move": -0.2449467368025279,
+     "end": "2026-12-18"
     },
     "R2_impulse": {
      "sessions": 6,
-     "explained": 0.04755319619526266,
+     "explained": 0.04833918311500929,
      "move": -0.07275140056546092,
      "end": "2026-09-01"
     },
     "R3_half": {
-     "sessions": 26,
-     "explained": 0.45437247988578067,
-     "move": -0.11367843017036222,
-     "end": "2026-09-30"
+     "sessions": 41,
+     "explained": 0.4381809545596784,
+     "move": -0.11865345750116608,
+     "end": "2026-10-21"
     },
     "R4_ceiling": {
-     "sessions": 23,
-     "explained": 0.5760534893784263,
-     "move": -0.08120542561101804,
-     "end": "2026-09-25"
+     "sessions": 81,
+     "explained": 0.6455106946689869,
+     "move": -0.2294973304231299,
+     "end": "2026-12-17"
     },
     "R5_causal": {
      "sessions": 5,
-     "explained": 0.05135305674180157,
+     "explained": 0.05183866115186375,
      "move": -0.043761670406795475,
      "end": "2026-08-31"
     }
@@ -977,10 +977,10 @@
     },
     "run": "2026-10-23 16:29"
    },
-   "ceiling_null": 0.15391632663860094,
+   "ceiling_null": 0.300162215010981,
    "best_rule": {
     "sessions": 4,
-    "explained": 0.3362605069229472,
+    "explained": 0.33691960755153993,
     "params": {
      "window": 252,
      "patience": 7,
@@ -999,34 +999,34 @@
      {
       "factor": "macro1",
       "label": "macro state, PCA line 1",
-      "beta": -0.08257598293284583,
-      "move": 0.1069384259453603,
-      "contrib": -0.00883054563572947,
-      "share": 0.20723360281356396
+      "beta": -0.08305451205347962,
+      "move": 0.10606938034451785,
+      "contrib": -0.008809540628328873,
+      "share": 0.20674066120606704
      },
      {
       "factor": "dollar",
       "label": "US dollar (broad index)",
-      "beta": -2.1577598017581856,
+      "beta": -2.152900744861489,
       "move": 0.0036141659825039696,
-      "contrib": -0.007798502073928943,
-      "share": 0.18301379642842902
+      "contrib": -0.007780940635785852,
+      "share": 0.18260166786388649
      },
      {
       "factor": "real",
       "label": "real 10-yr yield",
-      "beta": 0.0013054619719135585,
+      "beta": 0.001305912508201314,
       "move": 4.0000000000000036,
-      "contrib": 0.005221847887654238,
-      "share": -0.12254535515047969
+      "contrib": 0.00522365003280526,
+      "share": -0.12258764755774931
      },
      {
       "factor": "cot_gold",
       "label": "speculative positioning in gold (CFTC)",
-      "beta": 0.09387469225736868,
+      "beta": 0.09388915847712351,
       "move": 0.021681201577398834,
-      "contrib": 0.002035316125848292,
-      "share": -0.04776442034538492
+      "contrib": 0.0020356297708748593,
+      "share": -0.047771780908541644
      }
     ]
    },
@@ -1034,37 +1034,37 @@
     {
      "factor": "macro1",
      "label": "macro state, PCA line 1",
-     "beta": -0.08257598293284583,
-     "move": 0.10291268698515044,
-     "contrib": -0.008498116284059089,
-     "share": 0.19419085709167697
+     "beta": -0.08305451205347962,
+     "move": 0.10209924390460534,
+     "contrib": -0.0084798028835262,
+     "share": 0.1937723767100404
     },
     {
      "factor": "real",
      "label": "real 10-yr yield",
-     "beta": 0.0013054619719135585,
+     "beta": 0.001305912508201314,
      "move": 6.000000000000005,
-     "contrib": 0.007832771831481358,
-     "share": -0.17898703954100106
+     "contrib": 0.007835475049207891,
+     "share": -0.179048810897108
     },
     {
      "factor": "dollar",
      "label": "US dollar (broad index)",
-     "beta": -2.1577598017581856,
+     "beta": -2.152900744861489,
      "move": 0.0020971996910237323,
-     "contrib": -0.004525253189550696,
-     "share": 0.10340677463829165
+     "contrib": -0.004515062776928278,
+     "share": 0.10317391303754168
     },
     {
      "factor": "cot_gold",
      "label": "speculative positioning in gold (CFTC)",
-     "beta": 0.09387469225736868,
+     "beta": 0.09388915847712351,
      "move": 0.021681201577398834,
-     "contrib": 0.002035316125848292,
-     "share": -0.04650910504394824
+     "contrib": 0.0020356297708748593,
+     "share": -0.04651627216128293
     }
    ],
-   "r5_unexplained": 1.0582893897966479
+   "r5_unexplained": 1.057744325435181
   },
   "SLV": {
    "name": "silver",
@@ -1072,19 +1072,19 @@
     "start": "2026-09-09",
     "kind": "peak",
     "direction": -1,
-    "sessions": 45,
-    "move": -0.26360019318874134,
+    "sessions": 72,
+    "move": -0.4713220008421436,
     "extreme_so_far": {
-     "date": "2026-10-30",
-     "move": -0.3085393283776942
+     "date": "2026-11-25",
+     "move": -0.49265622470660336
     },
-    "threshold_now": 0.18616002595498382,
+    "threshold_now": 0.2364945339753696,
     "rule": "the founder's rule \u2014 a turn is confirmed when the price has given back 38% of the leg's own move (floor 0.5\u00d7 monthly volatility, never more than the zigzag's threshold) and 3 open-to-close days against the trend; extremes from the high and low of the day (current-leg scale, promoted 2026-10-23)",
     "big_picture": {
      "start": "2026-08-27",
      "direction": -1,
-     "move": -0.2968042996197153,
-     "sessions": 53,
+     "move": -0.5045261072731174,
+     "sessions": 80,
      "scale": "quarter scale, zigzag"
     }
    },
@@ -1095,119 +1095,119 @@
     "q75": 0.20517484228404828,
     "med_length": 24.0,
     "target_from_start": -0.13766434318079318,
-    "target_from_now": 0.12593585000794816,
+    "target_from_now": 0.3336576576613504,
     "band_from_now": [
-     0.1571052756271527,
-     0.05842535090469306
+     0.36482708328055496,
+     0.26614715855809534
     ],
-    "share_of_typical": 1.9148036964267348,
-    "pct_rank": 0.8307692307692308,
+    "share_of_typical": 3.423704279205845,
+    "pct_rank": 0.9538461538461539,
     "status": "base rate of past episodes, UNTESTED as a conditional claim"
    },
    "attribution": {
-    "actual": -0.25889536404545554,
-    "sessions": 42,
+    "actual": -0.45535524894958374,
+    "sessions": 71,
     "rows": [
      {
       "factor": "dollar",
       "label": "US dollar (broad index)",
-      "beta": -3.7770730669853814,
-      "move": 0.03334341520733641,
-      "contrib": -0.12594051554094116,
-      "share": 0.4864533438259217
-     },
-     {
-      "factor": "vix",
-      "label": "equity volatility (VIX)",
-      "beta": -0.06483008617642068,
-      "move": 0.4432204368035455,
-      "contrib": -0.02873401911312467,
-      "share": 0.11098699746543045
-     },
-     {
-      "factor": "cot_gold",
-      "label": "speculative positioning in gold (CFTC)",
-      "beta": 0.2555823482614741,
-      "move": -0.09963242367171277,
-      "contrib": -0.025464288804998427,
-      "share": 0.09835745378788449
-     },
-     {
-      "factor": "real",
-      "label": "real 10-yr yield",
-      "beta": 0.0014218700227067941,
-      "move": 16.999999999999993,
-      "contrib": 0.02417179038601549,
-      "share": -0.0933650954899738
+      "beta": -3.773457486643424,
+      "move": 0.0656322774438971,
+      "contrib": -0.24766060868613185,
+      "share": 0.5438843831435717
      },
      {
       "factor": "macro1",
       "label": "macro state, PCA line 1",
-      "beta": -0.08289057757921159,
-      "move": 0.14719053141723393,
-      "contrib": -0.01220070816336561,
-      "share": 0.04712602022963792
+      "beta": -0.08320041588336748,
+      "move": 0.6683460472066667,
+      "contrib": -0.05560666908159942,
+      "share": 0.12211711451635447
      },
      {
-      "factor": "macro2",
-      "label": "macro state, PCA line 2",
-      "beta": 0.11326379631627459,
-      "move": 0.04706591738336066,
-      "contrib": 0.00533086447994757,
-      "share": -0.02059080702198902
-     },
-     {
-      "factor": "btc",
-      "label": "speculative liquidity (Bitcoin)",
-      "beta": 0.14968267052510345,
-      "move": 0.035124011260434074,
-      "contrib": 0.005257455805015577,
-      "share": -0.020307261292220356
-     },
-     {
-      "factor": "hikes",
-      "label": "rate-hike speculation (2-yr yield minus fed funds)",
-      "beta": 0.00019713091427251493,
-      "move": -16.999999999999993,
-      "contrib": -0.0033512255426327523,
-      "share": 0.012944324263930662
-     },
-     {
-      "factor": "cot_silver",
-      "label": "speculative positioning in silver (CFTC)",
-      "beta": -0.038834926132967455,
-      "move": -0.07235472955435276,
-      "contrib": 0.002809890577614127,
-      "share": -0.010853383134047856
+      "factor": "real",
+      "label": "real 10-yr yield",
+      "beta": 0.0014227877478947236,
+      "move": 38.0,
+      "contrib": 0.054065934419999497,
+      "share": -0.11873352628462969
      },
      {
       "factor": "oil",
       "label": "oil (WTI spot)",
-      "beta": 0.10772864497859146,
-      "move": 0.024175885418340037,
-      "contrib": 0.00260443537727546,
-      "share": -0.010059799204508684
+      "beta": 0.1077871117692053,
+      "move": -0.22414652173351168,
+      "contrib": -0.02416010619076863,
+      "share": 0.05305770878122369
+     },
+     {
+      "factor": "cot_gold",
+      "label": "speculative positioning in gold (CFTC)",
+      "beta": 0.2556009794518597,
+      "move": -0.0897225127615156,
+      "contrib": -0.022933162140725372,
+      "share": 0.050363232209637926
+     },
+     {
+      "factor": "macro2",
+      "label": "macro state, PCA line 2",
+      "beta": 0.11379792210051823,
+      "move": 0.1808187662096846,
+      "contrib": 0.020576799871441506,
+      "share": -0.04518845433078501
+     },
+     {
+      "factor": "btc",
+      "label": "speculative liquidity (Bitcoin)",
+      "beta": 0.14971797132680598,
+      "move": 0.035124011260434074,
+      "contrib": 0.005258695710772079,
+      "share": -0.011548556259981345
+     },
+     {
+      "factor": "cot_silver",
+      "label": "speculative positioning in silver (CFTC)",
+      "beta": -0.0388190705172912,
+      "move": -0.1344133484568719,
+      "contrib": 0.0052178012522125445,
+      "share": -0.011458748448050176
+     },
+     {
+      "factor": "vix",
+      "label": "equity volatility (VIX)",
+      "beta": -0.0644897731260954,
+      "move": 0.05496213311726805,
+      "contrib": -0.003544495495258871,
+      "share": 0.007784022482304387
      },
      {
       "factor": "cot_oil",
       "label": "speculative positioning in oil (CFTC)",
-      "beta": -0.06253417468114177,
-      "move": -0.02555971379675976,
-      "contrib": 0.001598355607366564,
-      "share": -0.006173751365767727
+      "beta": -0.06264993159603263,
+      "move": -0.050288099575806836,
+      "contrib": 0.0031505459985187757,
+      "share": -0.006918874891167884
+     },
+     {
+      "factor": "hikes",
+      "label": "rate-hike speculation (2-yr yield minus fed funds)",
+      "beta": 0.00019666697414636065,
+      "move": -12.99999999999999,
+      "contrib": -0.0025566706639026863,
+      "share": 0.0056146726534951116
      },
      {
       "factor": "war",
       "label": "geopolitical risk (GPR index)",
-      "beta": 0.006411729556878028,
+      "beta": 0.006409701979925635,
       "move": 0.17340109929900827,
-      "contrib": 0.0011118009535705932,
-      "share": -0.0042944027123459376
+      "contrib": 0.0011114493694981348,
+      "share": -0.0024408401397854377
      }
     ],
-    "drift": 0.0458559905127048,
-    "resid": -0.15194519057990313,
-    "unexplained_share": 0.5868980742089509
+    "drift": 0.07751347166211339,
+    "resid": -0.2657882349757529,
+    "unexplained_share": 0.5836942378261254
    },
    "impulse": {
     "end": "2026-09-14",
@@ -1220,108 +1220,108 @@
       {
        "factor": "dollar",
        "label": "US dollar (broad index)",
-       "beta": -3.7770730669853814,
+       "beta": -3.773457486643424,
        "move": 0.006838429748186492,
-       "contrib": -0.02582924882234682,
-       "share": 0.39115758122161637
+       "contrib": -0.025804523930179422,
+       "share": 0.39078314799350805
       },
       {
        "factor": "real",
        "label": "real 10-yr yield",
-       "beta": 0.0014218700227067941,
+       "beta": 0.0014227877478947236,
        "move": 14.000000000000012,
-       "contrib": 0.019906180317895136,
-       "share": -0.3014587608824521
+       "contrib": 0.019919028470526148,
+       "share": -0.3016533330258729
       },
       {
        "factor": "macro1",
        "label": "macro state, PCA line 1",
-       "beta": -0.08289057757921159,
-       "move": 0.20063106639990202,
-       "contrib": -0.01663042497422103,
-       "share": 0.25185079335237176
+       "beta": -0.08320041588336748,
+       "move": 0.19993414969599543,
+       "contrib": -0.01663460440399427,
+       "share": 0.2519140865457677
       },
       {
        "factor": "macro2",
        "label": "macro state, PCA line 2",
-       "beta": 0.11326379631627459,
-       "move": -0.05662494727206896,
-       "contrib": -0.006413556494243407,
-       "share": 0.09712675976646934
+       "beta": 0.11379792210051823,
+       "move": -0.05684473397640233,
+       "contrib": -0.006468812608871314,
+       "share": 0.0979635571620969
       },
       {
        "factor": "oil",
        "label": "oil (WTI spot)",
-       "beta": 0.10772864497859146,
+       "beta": 0.1077871117692053,
        "move": 0.051694201058764655,
-       "contrib": 0.005568946233311584,
-       "share": -0.08433600038305214
+       "contrib": 0.005571968627340837,
+       "share": -0.08438177145235859
       },
       {
        "factor": "hikes",
        "label": "rate-hike speculation (2-yr yield minus fed funds)",
-       "beta": 0.00019713091427251493,
+       "beta": 0.00019666697414636065,
        "move": 22.000000000000064,
-       "contrib": 0.004336880113995341,
-       "share": -0.06567761792479461
+       "contrib": 0.0043266734312199465,
+       "share": -0.06552304814329692
       },
       {
        "factor": "cot_gold",
        "label": "speculative positioning in gold (CFTC)",
-       "beta": 0.2555823482614741,
+       "beta": 0.2556009794518597,
        "move": 0.014631128369869462,
-       "contrib": 0.0037394581464863103,
-       "share": -0.056630272669546136
+       "contrib": 0.003739730741824526,
+       "share": -0.05663440084740691
       },
       {
        "factor": "vix",
        "label": "equity volatility (VIX)",
-       "beta": -0.06483008617642068,
+       "beta": -0.0644897731260954,
        "move": 0.03814526825969056,
-       "contrib": -0.0024729610284984233,
-       "share": 0.03745046791782288
+       "contrib": -0.002459979695901492,
+       "share": 0.037253878899900846
       },
       {
        "factor": "war",
        "label": "geopolitical risk (GPR index)",
-       "beta": 0.006411729556878028,
+       "beta": 0.006409701979925635,
        "move": -0.17186946039007722,
-       "contrib": -0.0011019804991077356,
-       "share": 0.016688368661013458
+       "contrib": -0.0011016320205510285,
+       "share": 0.016683091309345716
       },
       {
        "factor": "btc",
        "label": "speculative liquidity (Bitcoin)",
-       "beta": 0.14968267052510345,
+       "beta": 0.14971797132680598,
        "move": -0.0012292398781070801,
-       "contrib": -0.0001839959076710204,
-       "share": 0.0027864300156109976
+       "contrib": -0.0001840393008242023,
+       "share": 0.0027870871605770375
       },
       {
        "factor": "cot_oil",
        "label": "speculative positioning in oil (CFTC)",
-       "beta": -0.06253417468114177,
+       "beta": -0.06264993159603263,
        "move": 0.002781011606121639,
-       "contrib": -0.0001739082655674932,
-       "share": 0.002633662983453594
+       "contrib": -0.00017423018689129353,
+       "share": 0.0026385381529650063
       },
       {
        "factor": "cot_silver",
        "label": "speculative positioning in silver (CFTC)",
-       "beta": -0.038834926132967455,
+       "beta": -0.0388190705172912,
        "move": -0.003923390704723861,
-       "contrib": 0.00015236458820872228,
-       "share": -0.002307406003073083
+       "contrib": 0.0001523023804335604,
+       "share": -0.0023064639298818394
       }
      ],
-     "drift": 0.0032754278937646287,
-     "resid": -0.050206028579770454,
-     "unexplained_share": 0.7603190025803477
+     "drift": 0.0032752171124836643,
+     "resid": -0.050189945894380326,
+     "unexplained_share": 0.760075446743319
     }
    },
    "last_session": {
-    "date": "2026-11-11",
-    "ret": 0.003650857307399419,
+    "date": "2026-12-21",
+    "ret": -0.01596675189256018,
     "attribution": null
    },
    "stable_factors": [
@@ -1333,74 +1333,74 @@
    "n_past_episodes": 140,
    "windows": {
     "R1_full": {
-     "sessions": 42,
-     "explained": 0.5902236393519518,
-     "move": -0.2588953640454555,
-     "end": "2026-11-06"
+     "sessions": 71,
+     "explained": 0.5865321334321878,
+     "move": -0.45535524894958357,
+     "end": "2026-12-18"
     },
     "R2_impulse": {
      "sessions": 3,
-     "explained": 0.28928400605544036,
+     "explained": 0.28952436982534413,
      "move": -0.06603284727776466,
      "end": "2026-09-14"
     },
     "R3_half": {
-     "sessions": 21,
-     "explained": 0.8121019954486344,
-     "move": -0.12752650144623603,
-     "end": "2026-10-08"
+     "sessions": 35,
+     "explained": 0.5616388570473716,
+     "move": -0.21322908636876664,
+     "end": "2026-10-28"
     },
     "R4_ceiling": {
-     "sessions": 18,
-     "explained": 0.9910171673539911,
-     "move": -0.09657910121510599,
-     "end": "2026-10-05"
+     "sessions": 22,
+     "explained": 0.9983903822772243,
+     "move": -0.1029480116399861,
+     "end": "2026-10-09"
     },
     "R5_causal": {
-     "sessions": 18,
-     "explained": 0.9910171673539911,
-     "move": -0.09657910121510599,
-     "end": "2026-10-05"
+     "sessions": 22,
+     "explained": 0.9983903822772243,
+     "move": -0.1029480116399861,
+     "end": "2026-10-09"
     }
    },
    "window_test": {},
-   "ceiling_null": 0.020385763354294928,
+   "ceiling_null": 0.3143419164648475,
    "best_rule": null,
    "r5_rows": [
     {
      "factor": "dollar",
      "label": "US dollar (broad index)",
-     "beta": -3.7770730669853814,
-     "move": 0.028330061152323616,
-     "contrib": -0.10700471096449037,
-     "share": 1.1079489208142856
+     "beta": -3.773457486643424,
+     "move": 0.031059883482252637,
+     "contrib": -0.11720314986037864,
+     "share": 1.1384692913763441
     },
     {
      "factor": "real",
      "label": "real 10-yr yield",
-     "beta": 0.0014218700227067941,
-     "move": 49.000000000000014,
-     "contrib": 0.06967163111263293,
-     "share": -0.7213944863439621
+     "beta": 0.0014227877478947236,
+     "move": 45.000000000000014,
+     "contrib": 0.06402544865526258,
+     "share": -0.6219202064743367
     },
     {
      "factor": "macro1",
      "label": "macro state, PCA line 1",
-     "beta": -0.08289057757921159,
-     "move": 0.5626949782981048,
-     "contrib": -0.04664211175205184,
-     "share": 0.4829420771701746
+     "beta": -0.08320041588336748,
+     "move": 0.5432763979782065,
+     "contrib": -0.04520082225140464,
+     "share": 0.43906454851672094
     },
     {
      "factor": "macro2",
      "label": "macro state, PCA line 2",
-     "beta": 0.11326379631627459,
-     "move": -0.2557874811422437,
-     "contrib": -0.02897146116434802,
-     "share": 0.2999765042317102
+     "beta": 0.11379792210051823,
+     "move": -0.176222003356866,
+     "contrib": -0.020053697810401897,
+     "share": 0.19479441604497025
     }
    ],
-   "r5_unexplained": 0.21246958200823937
+   "r5_unexplained": 0.2316951197098729
   },
   "UUP": {
    "name": "the dollar",
@@ -1408,142 +1408,142 @@
     "start": "2026-01-27",
     "kind": "trough",
     "direction": 1,
-    "sessions": 200,
-    "move": 0.10328056897287866,
+    "sessions": 227,
+    "move": 0.11479831646497128,
     "extreme_so_far": {
-     "date": "2026-11-11",
-     "move": 0.10328056897287866
+     "date": "2026-12-16",
+     "move": 0.1417146933148743
     },
     "threshold_now": 0.08,
     "rule": "the founder's rule \u2014 a turn is confirmed when the price has given back 38% of the leg's own move (floor 0.5\u00d7 monthly volatility, never more than the zigzag's threshold) and 3 open-to-close days against the trend; extremes from the high and low of the day (current-leg scale, promoted 2026-10-23)",
     "big_picture": {
      "start": "2025-07-02",
      "direction": 1,
-     "move": 0.12260897049792246,
-     "sessions": 343,
+     "move": 0.13412671799001474,
+     "sessions": 370,
      "scale": "quarter scale, zigzag"
     }
    },
    "target": {
     "n": 23,
-    "med_size": 0.04870281802186373,
-    "q25": 0.024874659547765618,
-    "q75": 0.10392024524411636,
+    "med_size": 0.04870273753968169,
+    "q25": 0.024874695949622647,
+    "q75": 0.10392028214898409,
     "med_length": 78.0,
-    "target_from_start": 0.04870281802186373,
-    "target_from_now": -0.05457775095101493,
+    "target_from_start": 0.04870273753968169,
+    "target_from_now": -0.06609557892528958,
     "band_from_now": [
-     -0.07840590942511304,
-     0.0006396762712377047
+     -0.08992362051534863,
+     -0.01087803431598719
     ],
-    "share_of_typical": 2.120628192941809,
-    "pct_rank": 0.7391304347826086,
+    "share_of_typical": 2.3571224589056556,
+    "pct_rank": 0.782608695652174,
     "status": "base rate of past episodes, UNTESTED as a conditional claim"
    },
    "attribution": {
-    "actual": 0.09575655186291628,
-    "sessions": 197,
+    "actual": 0.1413867631948881,
+    "sessions": 226,
     "rows": [
      {
       "factor": "dollar",
       "label": "US dollar (broad index)",
-      "beta": 1.087227853917648,
-      "move": 0.037007121837585366,
-      "contrib": 0.040235173655146866,
-      "share": 0.4201819392238243
+      "beta": 1.085716190902161,
+      "move": 0.06929598407414606,
+      "contrib": 0.07523577187379868,
+      "share": 0.5321274083493472
      },
      {
       "factor": "macro1",
       "label": "macro state, PCA line 1",
-      "beta": 0.030349090505969536,
-      "move": 0.9731417856811309,
-      "contrib": 0.029533968128777448,
-      "share": 0.3084276485963891
+      "beta": 0.030531966323745753,
+      "move": 1.4905731968193465,
+      "contrib": 0.045510130648366336,
+      "share": 0.3218839558950436
      },
      {
       "factor": "real",
       "label": "real 10-yr yield",
-      "beta": -0.00038812073216985485,
-      "move": 72.99999999999999,
-      "contrib": -0.0283328134483994,
-      "share": -0.29588381052985546
-     },
-     {
-      "factor": "macro2",
-      "label": "macro state, PCA line 2",
-      "beta": -0.02086714603530274,
-      "move": -0.1912752057082041,
-      "contrib": 0.003991367650445667,
-      "share": 0.04168244963707186
+      "beta": -0.0003882515184494311,
+      "move": 94.0,
+      "contrib": -0.036495642734246526,
+      "share": -0.25812630482204885
      },
      {
       "factor": "hikes",
       "label": "rate-hike speculation (2-yr yield minus fed funds)",
-      "beta": 3.831700038952424e-05,
-      "move": 74.00000000000003,
-      "contrib": 0.002835458028824795,
-      "share": 0.02961111248955577
+      "beta": 3.828190062166418e-05,
+      "move": 78.00000000000003,
+      "contrib": 0.0029859882484898075,
+      "share": 0.02111929137506252
      },
      {
-      "factor": "vix",
-      "label": "equity volatility (VIX)",
-      "beta": 0.0036054889490824177,
-      "move": 0.4499257347092067,
-      "contrib": 0.0016222022644018323,
-      "share": 0.016940900991549424
-     },
-     {
-      "factor": "oil",
-      "label": "oil (WTI spot)",
-      "beta": -0.0024388513561780585,
-      "move": 0.47378435208564174,
-      "contrib": -0.00115548960962001,
-      "share": -0.012066950899340994
-     },
-     {
-      "factor": "cot_gold",
-      "label": "speculative positioning in gold (CFTC)",
-      "beta": -0.008950422607010875,
-      "move": -0.06733416581353685,
-      "contrib": 0.0006026692399216991,
-      "share": 0.006293765055204492
-     },
-     {
-      "factor": "cot_oil",
-      "label": "speculative positioning in oil (CFTC)",
-      "beta": -0.022069026414970445,
-      "move": 0.018682090839719064,
-      "contrib": -0.0004122955562286374,
-      "share": -0.004305664189108166
+      "factor": "macro2",
+      "label": "macro state, PCA line 2",
+      "beta": -0.020969759243185754,
+      "move": -0.05930242064012753,
+      "contrib": 0.001243557483361604,
+      "share": 0.008795430740906622
      },
      {
       "factor": "cot_silver",
       "label": "speculative positioning in silver (CFTC)",
-      "beta": 0.012509311302036284,
-      "move": -0.017777475245446345,
-      "contrib": -0.0002223839720095322,
-      "share": -0.0023223890969663774
+      "beta": 0.012531257243953754,
+      "move": -0.07983609414796547,
+      "contrib": -0.0010004466331206662,
+      "share": -0.007075956832972026
+     },
+     {
+      "factor": "oil",
+      "label": "oil (WTI spot)",
+      "beta": -0.002425901835497466,
+      "move": 0.22546194493379001,
+      "contrib": -0.0005469485460497098,
+      "share": -0.0038684565208964693
+     },
+     {
+      "factor": "cot_gold",
+      "label": "speculative positioning in gold (CFTC)",
+      "beta": -0.008992619120875693,
+      "move": -0.05742425490333969,
+      "contrib": 0.0005163944526458123,
+      "share": 0.0036523535936246877
      },
      {
       "factor": "btc",
       "label": "speculative liquidity (Bitcoin)",
-      "beta": 0.0022861835004299477,
+      "beta": 0.0022917426627176414,
       "move": -0.09463364301671184,
-      "contrib": -0.00021634987325038437,
-      "share": -0.0022593741006892956
+      "contrib": -0.00021687595702978994,
+      "share": -0.0015339198106604026
+     },
+     {
+      "factor": "vix",
+      "label": "equity volatility (VIX)",
+      "beta": 0.0034352119637775023,
+      "move": 0.061667431022929264,
+      "contrib": 0.0002118406968253905,
+      "share": 0.0014983064329253256
      },
      {
       "factor": "war",
       "label": "geopolitical risk (GPR index)",
-      "beta": 0.0007294492240272219,
+      "beta": 0.000730135560758078,
       "move": 0.18688444270139382,
-      "contrib": 0.00013632271171129152,
-      "share": 0.0014236384775680852
+      "contrib": 0.00013645097736874308,
+      "share": 0.0009650901844372693
+     },
+     {
+      "factor": "cot_oil",
+      "label": "speculative positioning in oil (CFTC)",
+      "beta": -0.02208114581973487,
+      "move": -0.006046294939328019,
+      "contrib": 0.00013350912022442698,
+      "share": 0.0009442830234425656
      }
     ],
-    "drift": 0.03488938935993406,
-    "resid": 0.012249333283260583,
-    "unexplained_share": 0.12792162045263028
+    "drift": 0.04007662059815989,
+    "resid": 0.01359641296609411,
+    "unexplained_share": 0.0961646808998149
    },
    "impulse": {
     "end": "2026-03-13",
@@ -1556,108 +1556,108 @@
       {
        "factor": "dollar",
        "label": "US dollar (broad index)",
-       "beta": 1.087227853917648,
+       "beta": 1.085716190902161,
        "move": 0.026047242364999335,
-       "contrib": 0.02831928741697107,
-       "share": 0.5419317350044697
+       "contrib": 0.028279912764032477,
+       "share": 0.5411782423876524
       },
       {
        "factor": "macro1",
        "label": "macro state, PCA line 1",
-       "beta": 0.030349090505969536,
-       "move": 0.07879532122364763,
-       "contrib": 0.002391366335263424,
-       "share": 0.045762355811394866
+       "beta": 0.030531966323745753,
+       "move": 0.08351722576470699,
+       "contrib": 0.002549945124500705,
+       "share": 0.04879699708329236
       },
       {
        "factor": "macro2",
        "label": "macro state, PCA line 2",
-       "beta": -0.02086714603530274,
-       "move": 0.0938884602221875,
-       "contrib": -0.0019591842104860987,
-       "share": -0.037491907290923415
+       "beta": -0.020969759243185754,
+       "move": 0.09453451318731854,
+       "contrib": -0.0019823659817098382,
+       "share": -0.03793552500328963
       },
       {
        "factor": "vix",
        "label": "equity volatility (VIX)",
-       "beta": 0.0036054889490824177,
+       "beta": 0.0034352119637775023,
        "move": 0.5086213613011168,
-       "contrib": 0.0018338286974384323,
-       "share": 0.03509304288172978
+       "contrib": 0.0017472221853743958,
+       "share": 0.03343569830753608
       },
       {
        "factor": "cot_oil",
        "label": "speculative positioning in oil (CFTC)",
-       "beta": -0.022069026414970445,
+       "beta": -0.02208114581973487,
        "move": 0.07104440752878738,
-       "contrib": -0.0015678809063887338,
-       "share": -0.030003735876857954
+       "contrib": -0.001568741922319824,
+       "share": -0.030020212698839095
       },
       {
        "factor": "oil",
        "label": "oil (WTI spot)",
-       "beta": -0.0024388513561780585,
+       "beta": -0.002425901835497466,
        "move": 0.46207414356786014,
-       "contrib": -0.0011269301516952906,
-       "share": -0.021565486565565544
+       "contrib": -0.0011209465130171917,
+       "share": -0.021450980729217462
       },
       {
        "factor": "real",
        "label": "real 10-yr yield",
-       "beta": -0.00038812073216985485,
+       "beta": -0.0003882515184494311,
        "move": 2.0000000000000018,
-       "contrib": -0.0007762414643397103,
-       "share": -0.01485453632212271
+       "contrib": -0.0007765030368988629,
+       "share": -0.014859541902550066
       },
       {
        "factor": "hikes",
        "label": "rate-hike speculation (2-yr yield minus fed funds)",
-       "beta": 3.831700038952424e-05,
+       "beta": 3.828190062166418e-05,
        "move": 20.000000000000014,
-       "contrib": 0.0007663400077904854,
-       "share": 0.014665057206783912
+       "contrib": 0.0007656380124332842,
+       "share": 0.014651623480281841
       },
       {
        "factor": "cot_gold",
        "label": "speculative positioning in gold (CFTC)",
-       "beta": -0.008950422607010875,
+       "beta": -0.008992619120875693,
        "move": -0.06949550321699155,
-       "contrib": 0.0006220141230789582,
-       "share": 0.01190316648700186
+       "contrib": 0.0006249465910439964,
+       "share": 0.011959283628254004
       },
       {
        "factor": "cot_silver",
        "label": "speculative positioning in silver (CFTC)",
-       "beta": 0.012509311302036284,
+       "beta": 0.012531257243953754,
        "move": 0.047014190208636925,
-       "contrib": 0.0005881151409329855,
-       "share": 0.011254458984628646
+       "contrib": 0.0005891469116206011,
+       "share": 0.011274203453146987
       },
       {
        "factor": "btc",
        "label": "speculative liquidity (Bitcoin)",
-       "beta": 0.0022861835004299477,
+       "beta": 0.0022917426627176414,
        "move": -0.22755536746809035,
-       "contrib": -0.0005202333265398218,
-       "share": -0.009955439383334128
+       "contrib": -0.0005214983437570128,
+       "share": -0.00997964737152355
       },
       {
        "factor": "war",
        "label": "geopolitical risk (GPR index)",
-       "beta": 0.0007294492240272219,
+       "beta": 0.000730135560758078,
        "move": 0.4461857584248161,
-       "contrib": 0.00032546985525497957,
-       "share": 0.006228350337808391
+       "contrib": 0.00032577608892977143,
+       "share": 0.006234210575188421
       }
      ],
-     "drift": 0.0056673119772481725,
-     "resid": 0.017692925962133073,
-     "unexplained_share": 0.33858048484010683
+     "drift": 0.00567456574841202,
+     "resid": 0.017669091828017403,
+     "unexplained_share": 0.33812438319236926
     }
    },
    "last_session": {
-    "date": "2026-11-11",
-    "ret": 0.006837659561309044,
+    "date": "2026-12-21",
+    "ret": -0.026588446729916955,
     "attribution": null
    },
    "stable_factors": [
@@ -1671,330 +1671,330 @@
    "windows": {
     "R1_full": {
      "sessions": 120,
-     "explained": 0.4764925201098791,
+     "explained": 0.4774448083525563,
      "move": 0.07319008017212086,
      "end": "2026-07-21"
     },
     "R2_impulse": {
      "sessions": 32,
-     "explained": 0.5529670612750133,
+     "explained": 0.5532843512099324,
      "move": 0.052256189456661925,
      "end": "2026-03-13"
     },
     "R3_half": {
      "sessions": 60,
-     "explained": 0.3947549888781756,
+     "explained": 0.39574991884366373,
      "move": 0.03926435379774235,
      "end": "2026-04-23"
     },
     "R4_ceiling": {
      "sessions": 44,
-     "explained": 0.681239810982206,
+     "explained": 0.6815685175048265,
      "move": 0.04830437174496682,
      "end": "2026-03-31"
     },
     "R5_causal": {
      "sessions": 6,
-     "explained": 0.3606395828183043,
+     "explained": 0.36041737042886923,
      "move": 0.02019518597999911,
      "end": "2026-02-04"
     }
    },
    "window_test": {},
-   "ceiling_null": 0.08981566014045983,
+   "ceiling_null": 0.145193948293865,
    "best_rule": null,
    "r5_rows": [
     {
      "factor": "dollar",
      "label": "US dollar (broad index)",
-     "beta": 1.087227853917648,
+     "beta": 1.085716190902161,
      "move": 0.006854987865787088,
-     "contrib": 0.007452933745951214,
-     "share": 0.3690450661525199
+     "contrib": 0.007442571314322892,
+     "share": 0.3685319522035528
     },
     {
      "factor": "real",
      "label": "real 10-yr yield",
-     "beta": -0.00038812073216985485,
+     "beta": -0.0003882515184494311,
      "move": 4.0000000000000036,
-     "contrib": -0.0015524829286794207,
-     "share": -0.07687391095169746
+     "contrib": -0.0015530060737977257,
+     "share": -0.07689981539837219
     },
     {
      "factor": "macro1",
      "label": "macro state, PCA line 1",
-     "beta": 0.030349090505969536,
-     "move": 0.027944197042844898,
-     "contrib": 0.0008480809651699461,
-     "share": 0.041994214166181376
+     "beta": 0.030531966323745753,
+     "move": 0.02881141470396198,
+     "contrib": 0.0008796691434808404,
+     "share": 0.0435583581330742
     },
     {
-     "factor": "vix",
-     "label": "equity volatility (VIX)",
-     "beta": 0.0036054889490824177,
-     "move": 0.1310819119141824,
-     "contrib": 0.0004726143848311795,
-     "share": 0.023402328916368828
+     "factor": "btc",
+     "label": "speculative liquidity (Bitcoin)",
+     "beta": 0.0022917426627176414,
+     "move": -0.19905887101120356,
+     "contrib": -0.0004561917070887832,
+     "share": -0.02258913126824313
     }
    ],
-   "r5_unexplained": 0.5867428776954818
+   "r5_unexplained": 0.5868977432382692
   },
   "USO": {
    "name": "oil",
    "episode": {
-    "start": "2026-07-10",
-    "kind": "trough",
-    "direction": 1,
-    "sessions": 87,
-    "move": 0.26349592304743513,
+    "start": "2026-10-30",
+    "kind": "peak",
+    "direction": -1,
+    "sessions": 35,
+    "move": -0.20207347663246453,
     "extreme_so_far": {
-     "date": "2026-10-30",
-     "move": 0.44030053628254073
+     "date": "2026-12-11",
+     "move": -0.27008819592379824
     },
-    "threshold_now": 0.21022918506616517,
+    "threshold_now": 0.18006281494733747,
     "rule": "the founder's rule \u2014 a turn is confirmed when the price has given back 38% of the leg's own move (floor 0.5\u00d7 monthly volatility, never more than the zigzag's threshold) and 3 open-to-close days against the trend; extremes from the high and low of the day (current-leg scale, promoted 2026-10-23)",
     "big_picture": {
-     "start": "2026-07-01",
-     "direction": 1,
-     "move": 0.31474080392261483,
-     "sessions": 93,
+     "start": "2026-10-23",
+     "direction": -1,
+     "move": -0.20621106940715717,
+     "sessions": 40,
      "scale": "quarter scale, zigzag"
     }
    },
    "target": {
-    "n": 58,
-    "med_size": 0.156012645777733,
-    "q25": 0.10431467005030023,
-    "q75": 0.21341652414765772,
-    "med_length": 33.0,
-    "target_from_start": 0.156012645777733,
-    "target_from_now": -0.10748327726970214,
+    "n": 61,
+    "med_size": 0.1409590564421146,
+    "q25": 0.09654721696597712,
+    "q75": 0.23163714439717417,
+    "med_length": 22.0,
+    "target_from_start": -0.1409590564421146,
+    "target_from_now": 0.06111442019034993,
     "band_from_now": [
-     -0.1591812529971349,
-     -0.050079398899777416
+     0.1055262596664874,
+     -0.029563667764709645
     ],
-    "share_of_typical": 1.6889395198311723,
-    "pct_rank": 0.8275862068965517,
+    "share_of_typical": 1.4335615017077445,
+    "pct_rank": 0.6721311475409836,
     "status": "base rate of past episodes, UNTESTED as a conditional claim"
    },
    "attribution": {
-    "actual": 0.31138697253123576,
-    "sessions": 84,
+    "actual": -0.2116889887710525,
+    "sessions": 34,
     "rows": [
      {
       "factor": "oil",
       "label": "oil (WTI spot)",
-      "beta": 0.780901699326936,
-      "move": 0.318667021627288,
-      "contrib": 0.24884761870820266,
-      "share": 0.7991587338588493
+      "beta": 0.6983448441870804,
+      "move": -0.3248075481585362,
+      "contrib": -0.22682767660956057,
+      "share": 1.071513818108324
      },
      {
       "factor": "real",
       "label": "real 10-yr yield",
-      "beta": -0.001268557696331705,
-      "move": 31.000000000000007,
-      "contrib": -0.03932528858628286,
-      "share": -0.12629073164689983
-     },
-     {
-      "factor": "macro2",
-      "label": "macro state, PCA line 2",
-      "beta": -0.11615667697549345,
-      "move": -0.2236218046328966,
-      "contrib": 0.025975165725420274,
-      "share": 0.08341763791294982
+      "beta": -0.002741547095870687,
+      "move": 23.99999999999998,
+      "contrib": -0.06579713030089643,
+      "share": 0.3108198054271866
      },
      {
       "factor": "macro1",
       "label": "macro state, PCA line 1",
-      "beta": 0.03070150703449932,
-      "move": 0.26831279089623195,
-      "contrib": 0.008237607037146811,
-      "share": 0.026454565424442997
+      "beta": 0.09417263653544458,
+      "move": 0.4276740037085056,
+      "contrib": 0.04027518850689948,
+      "share": -0.19025641692897977
      },
      {
-      "factor": "btc",
-      "label": "speculative liquidity (Bitcoin)",
-      "beta": -0.022092077420339147,
-      "move": 0.23428685354673462,
-      "contrib": -0.00517588330712212,
-      "share": -0.016622029062577173
-     },
-     {
-      "factor": "vix",
-      "label": "equity volatility (VIX)",
-      "beta": -0.008385917485890591,
-      "move": 0.5341054282875861,
-      "contrib": -0.004478964050385952,
-      "share": -0.014383915980738916
+      "factor": "macro2",
+      "label": "macro state, PCA line 2",
+      "beta": -0.2429031566259614,
+      "move": 0.12555702086681558,
+      "contrib": -0.03049819670510121,
+      "share": 0.14407077516009043
      },
      {
       "factor": "dollar",
       "label": "US dollar (broad index)",
-      "beta": 0.2799808021697021,
-      "move": 0.01135148907600847,
-      "contrib": 0.003178199017321462,
-      "share": 0.010206589541900799
-     },
-     {
-      "factor": "cot_gold",
-      "label": "speculative positioning in gold (CFTC)",
-      "beta": 0.02066675429055965,
-      "move": -0.07267681026585182,
-      "contrib": -0.001501993780385983,
-      "share": -0.004823560112924491
-     },
-     {
-      "factor": "cot_silver",
-      "label": "speculative positioning in silver (CFTC)",
-      "beta": 0.01638072032366357,
-      "move": -0.08330907460856932,
-      "contrib": -0.001364662651586196,
-      "share": -0.0043825296880373
-     },
-     {
-      "factor": "hikes",
-      "label": "rate-hike speculation (2-yr yield minus fed funds)",
-      "beta": 0.00018713586007025314,
-      "move": 4.0000000000000036,
-      "contrib": 0.0007485434402810132,
-      "share": 0.00240390095383944
+      "beta": 0.8757191066369922,
+      "move": 0.034051980035855856,
+      "contrib": 0.029819969536220382,
+      "share": -0.1408668901927228
      },
      {
       "factor": "cot_oil",
       "label": "speculative positioning in oil (CFTC)",
-      "beta": 0.12910242041849765,
-      "move": 0.0023166743913743265,
-      "contrib": 0.00029908827124797545,
-      "share": 0.0009605034816219661
+      "beta": 0.23933742250085907,
+      "move": -0.022076829313823407,
+      "contrib": -0.005283811424961904,
+      "share": 0.02496025634416201
+     },
+     {
+      "factor": "cot_silver",
+      "label": "speculative positioning in silver (CFTC)",
+      "beta": 0.021809871542063566,
+      "move": -0.04772257122638078,
+      "contrib": -0.0010408231481043436,
+      "share": 0.004916756200437155
+     },
+     {
+      "factor": "cot_gold",
+      "label": "speculative positioning in gold (CFTC)",
+      "beta": -0.02102990036553294,
+      "move": -0.01016037144624854,
+      "contrib": 0.00021367159919141263,
+      "share": -0.001009365675710721
+     },
+     {
+      "factor": "vix",
+      "label": "equity volatility (VIX)",
+      "beta": -0.001518939039977963,
+      "move": -0.11040813449698694,
+      "contrib": 0.00016770322581861116,
+      "share": -0.0007922151586258785
+     },
+     {
+      "factor": "hikes",
+      "label": "rate-hike speculation (2-yr yield minus fed funds)",
+      "beta": 0.00016711563335770614,
+      "move": -0.9999999999999787,
+      "contrib": -0.0001671156333577026,
+      "share": 0.0007894394239770439
      },
      {
       "factor": "war",
       "label": "geopolitical risk (GPR index)",
-      "beta": 0.00020197655477311935,
-      "move": 0.47263137520660514,
-      "contrib": 9.54604568419116e-05,
-      "share": 0.0003065653519989048
+      "beta": 0.00104636182330426,
+      "move": 0.0,
+      "contrib": 0.0,
+      "share": -0.0
+     },
+     {
+      "factor": "btc",
+      "label": "speculative liquidity (Bitcoin)",
+      "beta": -0.022663087362915474,
+      "move": 0.0,
+      "contrib": -0.0,
+      "share": 0.0
      }
     ],
-    "drift": 0.07402258292849669,
-    "resid": 0.0018294993220400874,
-    "unexplained_share": 0.005875323900573802
+    "drift": 0.04116634048386681,
+    "resid": 0.0062828916989330005,
+    "unexplained_share": -0.029679822910997616
    },
    "impulse": {
-    "end": "2026-07-23",
-    "sessions": 9,
-    "move": 0.24940118743237175,
+    "end": "2026-11-10",
+    "sessions": 7,
+    "move": -0.17694602616189592,
     "attribution": {
-     "actual": 0.24940118743237172,
-     "sessions": 9,
+     "actual": -0.17694602616189592,
+     "sessions": 7,
      "rows": [
       {
        "factor": "oil",
        "label": "oil (WTI spot)",
-       "beta": 0.780901699326936,
-       "move": 0.25056266966739926,
-       "contrib": 0.1956648145311658,
-       "share": 0.7845384239969698
+       "beta": 0.6983448441870804,
+       "move": -0.18247032204266755,
+       "contrib": -0.12742720861565307,
+       "share": 0.7201473318144153
       },
       {
        "factor": "real",
        "label": "real 10-yr yield",
-       "beta": -0.001268557696331705,
-       "move": 11.000000000000032,
-       "contrib": -0.013954134659648796,
-       "share": -0.055950554218722935
-      },
-      {
-       "factor": "macro2",
-       "label": "macro state, PCA line 2",
-       "beta": -0.11615667697549345,
-       "move": -0.10160725760853456,
-       "contrib": 0.011802361400400299,
-       "share": 0.04732279554042083
+       "beta": -0.002741547095870687,
+       "move": 17.99999999999997,
+       "contrib": -0.049347847725672286,
+       "share": 0.2788864423579748
       },
       {
        "factor": "macro1",
        "label": "macro state, PCA line 1",
-       "beta": 0.03070150703449932,
-       "move": 0.1055670804344917,
-       "contrib": 0.0032410684625711022,
-       "share": 0.012995401088256482
+       "beta": 0.09417263653544458,
+       "move": 0.1863580991425322,
+       "contrib": 0.01754983353598603,
+       "share": -0.09918184610672688
       },
       {
-       "factor": "hikes",
-       "label": "rate-hike speculation (2-yr yield minus fed funds)",
-       "beta": 0.00018713586007025314,
-       "move": 15.000000000000036,
-       "contrib": 0.0028070379010538037,
-       "share": 0.011255110410470549
-      },
-      {
-       "factor": "vix",
-       "label": "equity volatility (VIX)",
-       "beta": -0.008385917485890591,
-       "move": 0.21847532009565773,
-       "contrib": -0.0018321160070257202,
-       "share": -0.007346059679537499
+       "factor": "macro2",
+       "label": "macro state, PCA line 2",
+       "beta": -0.2429031566259614,
+       "move": -0.0326090934220343,
+       "contrib": 0.007920851726923006,
+       "share": -0.04476422499409995
       },
       {
        "factor": "dollar",
        "label": "US dollar (broad index)",
-       "beta": 0.2799808021697021,
-       "move": 0.003337863960176435,
-       "contrib": 0.0009345378291035368,
-       "share": 0.0037471266224702662
+       "beta": 0.8757191066369922,
+       "move": 0.003681193623439327,
+       "contrib": 0.0032236915912760796,
+       "share": -0.01821850233769352
+      },
+      {
+       "factor": "hikes",
+       "label": "rate-hike speculation (2-yr yield minus fed funds)",
+       "beta": 0.00016711563335770614,
+       "move": 17.00000000000008,
+       "contrib": 0.002840965767081018,
+       "share": -0.016055549981561553
       },
       {
        "factor": "cot_oil",
        "label": "speculative positioning in oil (CFTC)",
-       "beta": 0.12910242041849765,
-       "move": -0.006325284431427963,
-       "contrib": -0.0008166095299327907,
-       "share": -0.003274280841803228
+       "beta": 0.23933742250085907,
+       "move": 0.0026515564652236784,
+       "contrib": 0.000634616690002124,
+       "share": -0.003586498684189067
       },
       {
        "factor": "cot_gold",
        "label": "speculative positioning in gold (CFTC)",
-       "beta": 0.02066675429055965,
-       "move": -0.03593618653993125,
-       "contrib": -0.0007426843373604761,
-       "share": -0.0029778700935891265
+       "beta": -0.02102990036553294,
+       "move": -0.0200702823564457,
+       "contrib": 0.0004220760382641668,
+       "share": -0.0023853377632679375
       },
       {
        "factor": "cot_silver",
        "label": "speculative positioning in silver (CFTC)",
-       "beta": 0.01638072032366357,
-       "move": -0.02842058977553666,
-       "contrib": -0.0004655497325466384,
-       "share": -0.0018666700721819062
+       "beta": 0.021809871542063566,
+       "move": 0.014336047676138358,
+       "contrib": 0.0003126673582374765,
+       "share": -0.0017670210799275198
       },
       {
-       "factor": "btc",
-       "label": "speculative liquidity (Bitcoin)",
-       "beta": -0.022092077420339147,
-       "move": 0.014208770429601003,
-       "contrib": -0.0003139012563785709,
-       "share": -0.0012586197347744753
+       "factor": "vix",
+       "label": "equity volatility (VIX)",
+       "beta": -0.001518939039977963,
+       "move": 0.002057613894680177,
+       "contrib": -3.1253900738308255e-06,
+       "share": 1.7662957126662257e-05
       },
       {
        "factor": "war",
        "label": "geopolitical risk (GPR index)",
-       "beta": 0.00020197655477311935,
-       "move": 0.5555080802734844,
-       "contrib": 0.0001121996082022678,
-       "share": 0.00044987599841597443
+       "beta": 0.00104636182330426,
+       "move": 0.0,
+       "contrib": 0.0,
+       "share": -0.0
+      },
+      {
+       "factor": "btc",
+       "label": "speculative liquidity (Bitcoin)",
+       "beta": -0.022663087362915474,
+       "move": 0.0,
+       "contrib": -0.0,
+       "share": 0.0
       }
      ],
-     "drift": 0.007930991028053216,
-     "resid": 0.04503317219471468,
-     "unexplained_share": 0.1805651875932868
+     "drift": 0.008475423040796107,
+     "resid": -0.041547970179062706,
+     "unexplained_share": 0.23480589578795394
     }
    },
    "last_session": {
-    "date": "2026-11-11",
-    "ret": 0.00014141292679017693,
+    "date": "2026-12-21",
+    "ret": 0.00961551213858749,
     "attribution": null
    },
    "stable_factors": [
@@ -2004,77 +2004,77 @@
     "macro1",
     "macro2"
    ],
-   "n_past_episodes": 127,
+   "n_past_episodes": 128,
    "windows": {
     "R1_full": {
-     "sessions": 84,
-     "explained": 0.756405730034426,
-     "move": 0.31138697253123554,
-     "end": "2026-11-06"
+     "sessions": 34,
+     "explained": 0.7758540372918616,
+     "move": -0.2116889887710525,
+     "end": "2026-12-18"
     },
     "R2_impulse": {
-     "sessions": 9,
-     "explained": 0.7876346790163948,
-     "move": 0.24940118743237175,
-     "end": "2026-07-23"
+     "sessions": 7,
+     "explained": 0.8130924561820503,
+     "move": -0.17694602616189592,
+     "end": "2026-11-10"
     },
     "R3_half": {
-     "sessions": 42,
-     "explained": 0.75818552653716,
-     "move": 0.3218435161811225,
-     "end": "2026-09-09"
+     "sessions": 17,
+     "explained": 0.9960403606439202,
+     "move": -0.22043745474859028,
+     "end": "2026-11-24"
     },
     "R4_ceiling": {
-     "sessions": 20,
-     "explained": 0.9793079403414833,
-     "move": 0.08192338097622658,
-     "end": "2026-08-07"
+     "sessions": 17,
+     "explained": 0.9960403606439202,
+     "move": -0.22043745474859028,
+     "end": "2026-11-24"
     },
     "R5_causal": {
      "sessions": 5,
-     "explained": 0.8141815259807061,
-     "move": 0.13136715948176553,
-     "end": "2026-07-17"
+     "explained": 0.8290543181055917,
+     "move": -0.12891356375130447,
+     "end": "2026-11-06"
     }
    },
    "window_test": {},
-   "ceiling_null": 0.1767751840144814,
+   "ceiling_null": 0.11866637508333872,
    "best_rule": null,
    "r5_rows": [
     {
      "factor": "oil",
      "label": "oil (WTI spot)",
-     "beta": 0.780901699326936,
-     "move": 0.14111128814729135,
-     "contrib": 0.11019404470843273,
-     "share": 0.8388249022292993
+     "beta": 0.6983448441870804,
+     "move": -0.1308256053674226,
+     "contrib": -0.09136138699599321,
+     "share": 0.7087026712894571
+    },
+    {
+     "factor": "real",
+     "label": "real 10-yr yield",
+     "beta": -0.002741547095870687,
+     "move": 2.9999999999999805,
+     "contrib": -0.008224641287612007,
+     "share": 0.06379965806762349
     },
     {
      "factor": "macro1",
      "label": "macro state, PCA line 1",
-     "beta": 0.03070150703449932,
-     "move": -0.06509247431399023,
-     "contrib": -0.0019984370580439373,
-     "share": -0.015212607670955473
+     "beta": 0.09417263653544458,
+     "move": -0.08461518839619941,
+     "contrib": -0.007968435382213455,
+     "share": 0.06181223410738905
     },
     {
-     "factor": "macro2",
-     "label": "macro state, PCA line 2",
-     "beta": -0.11615667697549345,
-     "move": -0.01699907298280595,
-     "contrib": 0.001974555829346629,
-     "share": 0.015030817725953098
-    },
-    {
-     "factor": "vix",
-     "label": "equity volatility (VIX)",
-     "beta": -0.008385917485890591,
-     "move": 0.22221164683353445,
-     "contrib": -0.0018634485347498813,
-     "share": -0.014185040934896198
+     "factor": "dollar",
+     "label": "US dollar (broad index)",
+     "beta": 0.8757191066369922,
+     "move": 0.0017631177992951663,
+     "contrib": 0.0015439959440945426,
+     "share": -0.011976985967692007
     }
    ],
-   "r5_unexplained": 0.15227808124473718
+   "r5_unexplained": 0.2179064005682599
   },
   "NVDA": {
    "name": "Nvidia",
@@ -2082,240 +2082,240 @@
     "start": "2026-10-06",
     "kind": "peak",
     "direction": -1,
-    "sessions": 26,
-    "move": -0.31996490982397857,
+    "sessions": 53,
+    "move": -0.523994646219693,
     "extreme_so_far": {
-     "date": "2026-11-10",
-     "move": -0.3482196433213218
+     "date": "2026-12-16",
+     "move": -0.6614120812601155
     },
-    "threshold_now": 0.22292839546044918,
+    "threshold_now": 0.5145238391415402,
     "rule": "the founder's rule \u2014 a turn is confirmed when the price has given back 38% of the leg's own move (floor 0.5\u00d7 monthly volatility, never more than the zigzag's threshold) and 3 open-to-close days against the trend; extremes from the high and low of the day (current-leg scale, promoted 2026-10-23)",
     "big_picture": {
      "start": "2026-10-06",
      "direction": -1,
-     "move": -0.31996490982397857,
-     "sessions": 26,
+     "move": -0.523994646219693,
+     "sessions": 53,
      "scale": "quarter scale, zigzag"
     }
    },
    "target": {
     "n": 91,
-    "med_size": 0.19959277618911023,
-    "q25": 0.12811019351966046,
-    "q75": 0.3756087104312096,
+    "med_size": 0.1995932157329947,
+    "q25": 0.12811041121236366,
+    "q75": 0.37560860049286626,
     "med_length": 20.0,
-    "target_from_start": -0.19959277618911023,
-    "target_from_now": 0.12037213363486834,
+    "target_from_start": -0.1995932157329947,
+    "target_from_now": 0.32440143048669834,
     "band_from_now": [
-     0.1918547163043181,
-     -0.05564380060723101
+     0.3958842350073294,
+     0.1483860457268268
     ],
-    "share_of_typical": 1.6030886284221937,
-    "pct_rank": 0.7142857142857143,
+    "share_of_typical": 2.6253129110393485,
+    "pct_rank": 0.8351648351648352,
     "status": "base rate of past episodes, UNTESTED as a conditional claim"
    },
    "attribution": {
-    "actual": -0.24828563069428225,
-    "sessions": 23,
+    "actual": -0.525551295637916,
+    "sessions": 52,
     "rows": [
      {
-      "factor": "vix",
-      "label": "equity volatility (VIX)",
-      "beta": -0.14848908348669565,
-      "move": 0.5354369864070989,
-      "contrib": -0.07950654737646844,
-      "share": 0.32022210529922296
+      "factor": "macro2",
+      "label": "macro state, PCA line 2",
+      "beta": -0.059887809325580424,
+      "move": 0.41042728071044027,
+      "contrib": -0.024579590729203318,
+      "share": 0.046769156375817744
      },
      {
       "factor": "macro1",
       "label": "macro state, PCA line 1",
-      "beta": 0.15476201929869246,
-      "move": -0.36794197404999807,
-      "contrib": -0.0569434428887248,
-      "share": 0.22934651002353051
-     },
-     {
-      "factor": "real",
-      "label": "real 10-yr yield",
-      "beta": -0.0013588174028595014,
-      "move": -28.00000000000003,
-      "contrib": 0.038046887280066076,
-      "share": -0.15323837780573685
-     },
-     {
-      "factor": "macro2",
-      "label": "macro state, PCA line 2",
-      "beta": -0.06274981962093709,
-      "move": 0.2877146254621377,
-      "contrib": -0.018054040850054617,
-      "share": 0.0727148035090473
-     },
-     {
-      "factor": "cot_gold",
-      "label": "speculative positioning in gold (CFTC)",
-      "beta": -0.12743686024094095,
-      "move": -0.08809385231358802,
-      "contrib": 0.011226403945372809,
-      "share": -0.04521568128602676
+      "beta": 0.15542770231215783,
+      "move": 0.15128549800891244,
+      "contrib": 0.023513957348675788,
+      "share": -0.0447415077155018
      },
      {
       "factor": "dollar",
       "label": "US dollar (broad index)",
-      "beta": -0.5247265325144562,
-      "move": 0.0080955092448729,
-      "contrib": -0.004247928495000881,
-      "share": 0.017109038824044628
+      "beta": -0.5482105523561657,
+      "move": 0.04038437148143359,
+      "contrib": -0.02213913859639329,
+      "share": 0.04212555231078011
+     },
+     {
+      "factor": "vix",
+      "label": "equity volatility (VIX)",
+      "beta": -0.1492332425966692,
+      "move": 0.14717868272082146,
+      "contrib": -0.021963952063534554,
+      "share": 0.041792213711269864
+     },
+     {
+      "factor": "cot_gold",
+      "label": "speculative positioning in gold (CFTC)",
+      "beta": -0.12731434570419572,
+      "move": -0.07818394140339086,
+      "contrib": 0.009953937344347885,
+      "share": -0.018939992017840544
+     },
+     {
+      "factor": "real",
+      "label": "real 10-yr yield",
+      "beta": -0.0013277875284482476,
+      "move": -7.000000000000028,
+      "contrib": 0.009294512699137772,
+      "share": -0.017685262649492776
      },
      {
       "factor": "cot_silver",
       "label": "speculative positioning in silver (CFTC)",
-      "beta": 0.0722560483455506,
-      "move": -0.022433345028671225,
-      "contrib": -0.0016209448629440854,
-      "share": 0.006528548826653519
-     },
-     {
-      "factor": "hikes",
-      "label": "rate-hike speculation (2-yr yield minus fed funds)",
-      "beta": 3.0358568519717976e-05,
-      "move": -28.000000000000025,
-      "contrib": -0.0008500399185521041,
-      "share": 0.003423637188246189
+      "beta": 0.07209680504725269,
+      "move": -0.08449196393119036,
+      "contrib": -0.006091600651606538,
+      "share": 0.011590877431312449
      },
      {
       "factor": "oil",
       "label": "oil (WTI spot)",
-      "beta": 0.018507135223304168,
-      "move": 0.034718618727556105,
-      "contrib": 0.0006425421715572213,
-      "share": -0.0025879152561526725
+      "beta": 0.019019125727925214,
+      "move": -0.21360378842429562,
+      "contrib": -0.004062557308002815,
+      "share": 0.007730087132734909
+     },
+     {
+      "factor": "hikes",
+      "label": "rate-hike speculation (2-yr yield minus fed funds)",
+      "beta": 2.821669250113711e-05,
+      "move": -24.000000000000036,
+      "contrib": -0.0006772006200272916,
+      "share": 0.001288552850403124
      },
      {
       "factor": "cot_oil",
       "label": "speculative positioning in oil (CFTC)",
-      "beta": 0.011074769123504764,
-      "move": -0.016205084872212547,
-      "contrib": -0.00017946757358655366,
-      "share": 0.00072282706447694
+      "beta": 0.011130419621813737,
+      "move": -0.04093347065125963,
+      "contrib": -0.00045560670492571687,
+      "share": 0.0008669119621762131
      },
      {
       "factor": "war",
       "label": "geopolitical risk (GPR index)",
-      "beta": 0.0008467912347467293,
+      "beta": 0.0008669739120078725,
       "move": 0.21061372162978476,
-      "contrib": 0.00017834585339348937,
-      "share": -0.0007183092025695568
+      "contrib": 0.00018259660216391155,
+      "share": -0.00034743821141621417
      }
     ],
-    "drift": 0.028511263544673152,
-    "resid": -0.16548866152401354,
-    "unexplained_share": 0.6665253283537063
+    "drift": 0.06436052286073211,
+    "resid": -0.5528871758192799,
+    "unexplained_share": 1.0520137242705938
    },
    "impulse": {
     "end": "2026-10-16",
     "sessions": 8,
-    "move": -0.11088392511609532,
+    "move": -0.11088391999992481,
     "attribution": {
-     "actual": -0.11088392511609532,
+     "actual": -0.11088391999992482,
      "sessions": 8,
      "rows": [
       {
        "factor": "vix",
        "label": "equity volatility (VIX)",
-       "beta": -0.14848908348669565,
+       "beta": -0.1492332425966692,
        "move": 0.2865155028669384,
-       "contrib": -0.0425444244254414,
-       "share": 0.383684329183851
+       "contrib": -0.042757637547048484,
+       "share": 0.3856071966708741
       },
       {
        "factor": "real",
        "label": "real 10-yr yield",
-       "beta": -0.0013588174028595014,
+       "beta": -0.0013277875284482476,
        "move": -16.999999999999993,
-       "contrib": 0.023099895848611513,
-       "share": -0.208325019378832
+       "contrib": 0.0225723879836202,
+       "share": -0.20356773086337046
       },
       {
        "factor": "macro1",
        "label": "macro state, PCA line 1",
-       "beta": 0.15476201929869246,
-       "move": -0.1299910356550047,
-       "contrib": -0.020117675168696857,
-       "share": 0.18143004179941932
+       "beta": 0.15542770231215783,
+       "move": -0.12685861250437203,
+       "contrib": -0.019717342660062916,
+       "share": 0.17781967538734458
       },
       {
        "factor": "macro2",
        "label": "macro state, PCA line 2",
-       "beta": -0.06274981962093709,
-       "move": 0.16517113812165168,
-       "contrib": -0.01036445912371853,
-       "share": 0.09347125034460094
+       "beta": -0.059887809325580424,
+       "move": 0.16541052376569446,
+       "contrib": -0.009906073907724298,
+       "share": 0.08933733500521099
       },
       {
        "factor": "dollar",
        "label": "US dollar (broad index)",
-       "beta": -0.5247265325144562,
+       "beta": -0.5482105523561657,
        "move": 0.00418651025167005,
-       "contrib": -0.002196773007695049,
-       "share": 0.019811465055868383
+       "contrib": -0.0022950890975127884,
+       "share": 0.020698123745213414
       },
       {
        "factor": "oil",
        "label": "oil (WTI spot)",
-       "beta": 0.018507135223304168,
+       "beta": 0.019019125727925214,
        "move": 0.11722871191713313,
-       "contrib": 0.002169567623504152,
-       "share": -0.01956611493715268
+       "contrib": 0.00222958761087468,
+       "share": -0.020107402505937667
       },
       {
        "factor": "cot_gold",
        "label": "speculative positioning in gold (CFTC)",
-       "beta": -0.12743686024094095,
+       "beta": -0.12731434570419572,
        "move": -0.0134082934700408,
-       "contrib": 0.0017087108210111104,
-       "share": -0.015409905621776037
+       "contrib": 0.0017070681101480844,
+       "share": -0.015395091643127712
       },
       {
        "factor": "war",
        "label": "geopolitical risk (GPR index)",
-       "beta": 0.0008467912347467293,
+       "beta": 0.0008669739120078725,
        "move": -0.6573799077718254,
-       "contrib": -0.000556663543799795,
-       "share": 0.005020236641307286
+       "contrib": -0.000569931230316314,
+       "share": 0.005139890710183229
       },
       {
        "factor": "cot_silver",
        "label": "speculative positioning in silver (CFTC)",
-       "beta": 0.0722560483455506,
+       "beta": 0.07209680504725269,
        "move": 0.0024169626181276826,
-       "contrib": 0.0001746401677848224,
-       "share": -0.0015749818344000213
+       "contrib": 0.00017425528268564898,
+       "share": -0.001571510843824489
       },
       {
        "factor": "hikes",
        "label": "rate-hike speculation (2-yr yield minus fed funds)",
-       "beta": 3.0358568519717976e-05,
+       "beta": 2.821669250113711e-05,
        "move": -4.999999999999982,
-       "contrib": -0.00015179284259858933,
-       "share": 0.0013689346083272434
+       "contrib": -0.00014108346250568505,
+       "share": 0.0012723527677032044
       },
       {
        "factor": "cot_oil",
        "label": "speculative positioning in oil (CFTC)",
-       "beta": 0.011074769123504764,
+       "beta": 0.011130419621813737,
        "move": -0.005462005495302957,
-       "contrib": -6.0490449811794534e-05,
-       "share": 0.0005455294782220337
+       "contrib": -6.079441313937449e-05,
+       "share": 0.0005482707784809169
       }
      ],
-     "drift": 0.009916961232929792,
-     "resid": -0.07196142224817469,
-     "unexplained_share": 0.6489797522303722
+     "drift": 0.009901618901651095,
+     "resid": -0.07202088557059466,
+     "unexplained_share": 0.6495160485906657
     }
    },
    "last_session": {
-    "date": "2026-11-11",
-    "ret": 0.0282547334973439,
+    "date": "2026-12-21",
+    "ret": 0.0015566494182241394,
     "attribution": null
    },
    "stable_factors": [
@@ -2327,74 +2327,74 @@
    "n_past_episodes": 192,
    "windows": {
     "R1_full": {
-     "sessions": 23,
-     "explained": 0.44830718718473617,
-     "move": -0.24828563069428225,
-     "end": "2026-11-06"
+     "sessions": 52,
+     "explained": 0.07044915118024309,
+     "move": -0.525551295637916,
+     "end": "2026-12-18"
     },
     "R2_impulse": {
      "sessions": 8,
-     "explained": 0.4404557653394354,
-     "move": -0.11088392511609532,
+     "explained": 0.43978110920875024,
+     "move": -0.11088391999992481,
      "end": "2026-10-16"
     },
     "R3_half": {
-     "sessions": 11,
-     "explained": 0.13577446771742507,
-     "move": -0.07492501203227395,
-     "end": "2026-10-21"
+     "sessions": 26,
+     "explained": 0.09118836958957266,
+     "move": -0.3199648957247715,
+     "end": "2026-11-11"
     },
     "R4_ceiling": {
      "sessions": 22,
-     "explained": 0.48946861621919513,
-     "move": -0.27566075536038914,
+     "explained": 0.4928313713662018,
+     "move": -0.27566074002008584,
      "end": "2026-11-05"
     },
     "R5_causal": {
      "sessions": 8,
-     "explained": 0.4404557653394354,
-     "move": -0.11088392511609532,
+     "explained": 0.43978110920875024,
+     "move": -0.11088391999992481,
      "end": "2026-10-16"
     }
    },
    "window_test": {},
-   "ceiling_null": 0.0713696157463089,
+   "ceiling_null": 0.07613575673639117,
    "best_rule": null,
    "r5_rows": [
     {
      "factor": "vix",
      "label": "equity volatility (VIX)",
-     "beta": -0.14848908348669565,
+     "beta": -0.1492332425966692,
      "move": 0.2865155028669384,
-     "contrib": -0.0425444244254414,
-     "share": 0.383684329183851
+     "contrib": -0.042757637547048484,
+     "share": 0.3856071966708741
     },
     {
      "factor": "real",
      "label": "real 10-yr yield",
-     "beta": -0.0013588174028595014,
+     "beta": -0.0013277875284482476,
      "move": -16.999999999999993,
-     "contrib": 0.023099895848611513,
-     "share": -0.208325019378832
+     "contrib": 0.0225723879836202,
+     "share": -0.20356773086337046
     },
     {
      "factor": "macro1",
      "label": "macro state, PCA line 1",
-     "beta": 0.15476201929869246,
-     "move": -0.1299910356550047,
-     "contrib": -0.020117675168696857,
-     "share": 0.18143004179941932
+     "beta": 0.15542770231215783,
+     "move": -0.12685861250437203,
+     "contrib": -0.019717342660062916,
+     "share": 0.17781967538734458
     },
     {
      "factor": "macro2",
      "label": "macro state, PCA line 2",
-     "beta": -0.06274981962093709,
-     "move": 0.16517113812165168,
-     "contrib": -0.01036445912371853,
-     "share": 0.09347125034460094
+     "beta": -0.059887809325580424,
+     "move": 0.16541052376569446,
+     "contrib": -0.009906073907724298,
+     "share": 0.08933733500521099
     }
    ],
-   "r5_unexplained": 0.6489797522303722
+   "r5_unexplained": 0.6495160485906657
   }
  }
 }
