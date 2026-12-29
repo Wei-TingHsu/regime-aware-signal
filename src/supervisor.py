@@ -79,18 +79,27 @@ def status(now=None) -> list:
     w = _newest(LIVE / "market_wire.jsonl"); pr = _newest(Path("data_provenance/press_wire/raw/press.jsonl")); nw = max([x for x in (w, pr) if x] or [None], key=lambda x: x or now) if (w or pr) else None
     blind = fresh and nw is not None and (now - nw).total_seconds() > 2 * 3600 and ny.weekday() < 5 and 7 <= ny.hour < 18      # alive but nothing collected: the state of 9 to 10 Dec and of 21 to 22 Dec
     R.append(("  its newest item of the market-wide wire", _ago(w, now), "", "")); R.append(("  its newest item of the press file", _ago(pr, now), "possibly BLIND" if blind else "", "the listener passes but has collected nothing for 2 hours in New York's working day" if blind else ""))
-    gb = None
-    try: gb = _t(json.loads((G / "beat.json").read_text()).get("last"))
+    pb = None; off = {}
+    try: pb = _t(json.loads(Path("data_provenance/press_index/beat.json").read_text()).get("last"))
     except Exception: pass
-    gok = gb is not None and (now - gb).total_seconds() <= 600; R.append(("Gemini watcher (Window 4)", _ago(gb, now), "OK" if gok else "OFF", "" if gok else "not started yet" if gb is None else "no pass since " + f"{gb.astimezone(TPE):%d %b %H:%M} Taipei"))
-    ga = _newest(G / "asks.jsonl", "at"); A = []
-    if (G / "asks.jsonl").exists():
-        for ln in (G / "asks.jsonl").read_text(encoding="utf-8", errors="replace").splitlines()[-400:]:
-            try: A.append(json.loads(ln))
-            except Exception: pass
-    good = [a for a in A if not a.get("error")]; tail = A[-10:]; allbad = bool(tail) and all(a.get("error") for a in tail); refused = allbad and any("429" in str(a.get("error")) or "403" in str(a.get("error")) for a in tail)
-    R.append(("  its newest question to Gemini", _ago(ga, now), "REFUSED" if refused else "NO NETWORK" if allbad else "", (f"Google refused its last {len(tail)} questions (the key's plan or spend cap does not allow the search tool): run python -m src.gemini_watch diagnose" if refused else f"its last {len(tail)} questions could not reach Google" if allbad else "")))
-    R.append(("  its newest ANSWER from Gemini", _ago(_t(good[-1].get("at")) if good else None, now), "", f"{len(good)} of its last {len(A)} questions were answered" if A else ""))
+    try: off = json.loads((G / "off.json").read_text())
+    except Exception: pass
+    if pb is not None or off:      # 29 Dec 2026 (TRACK 3.173): Window 4 runs the free press index watcher; it keeps the network log and the listener-off notice
+        pok = pb is not None and (now - pb).total_seconds() <= 600; R.append(("Press index watcher (Window 4, free)", _ago(pb, now), "OK" if pok else "OFF", "" if pok else "not started yet: caffeinate -dims python -m src.press_index watch" if pb is None else "no pass since " + f"{pb.astimezone(TPE):%d %b %H:%M} Taipei"))
+    if off: R.append(("Gemini (paid)", "", "", "switched off on purpose since " + str(off.get("since", "?")) + ": " + str(off.get("why", ""))[:110]))
+    else:
+        gb = None
+        try: gb = _t(json.loads((G / "beat.json").read_text()).get("last"))
+        except Exception: pass
+        gok = gb is not None and (now - gb).total_seconds() <= 600; R.append(("Gemini watcher (Window 4)", _ago(gb, now), "OK" if gok else "OFF", "" if gok else "not started yet" if gb is None else "no pass since " + f"{gb.astimezone(TPE):%d %b %H:%M} Taipei"))
+        ga = _newest(G / "asks.jsonl", "at"); A = []
+        if (G / "asks.jsonl").exists():
+            for ln in (G / "asks.jsonl").read_text(encoding="utf-8", errors="replace").splitlines()[-400:]:
+                try: A.append(json.loads(ln))
+                except Exception: pass
+        good = [a for a in A if not a.get("error")]; tail = A[-10:]; allbad = bool(tail) and all(a.get("error") for a in tail); refused = allbad and any("429" in str(a.get("error")) or "403" in str(a.get("error")) for a in tail)
+        R.append(("  its newest question to Gemini", _ago(ga, now), "REFUSED" if refused else "NO NETWORK" if allbad else "", (f"Google refused its last {len(tail)} questions (the key's plan or spend cap does not allow the search tool): run python -m src.gemini_watch diagnose" if refused else f"its last {len(tail)} questions could not reach Google" if allbad else "")))
+        R.append(("  its newest ANSWER from Gemini", _ago(_t(good[-1].get("at")) if good else None, now), "", f"{len(good)} of its last {len(A)} questions were answered" if A else ""))
     try: c = subprocess.run(["git", "log", "-1", "--format=%cI|%s"], capture_output=True, text=True, timeout=30).stdout.strip().split("|", 1); ct = _t(c[0]); subj = c[1] if len(c) > 1 else ""
     except Exception: ct = None; subj = ""
     late = ct is None or (now - ct).total_seconds() > 26 * 3600; R.append(("Daily block (last commit)", _ago(ct, now), "LATE" if late else "OK", ("the block has not run for more than a day; last: " if late else "") + subj[:60]))
@@ -166,7 +175,7 @@ def cmd_report():
     L += ["", "## Alive but blind: the listener was passing and collected nothing (last 7 days; gaps of 6 hours or more that began on a working day)", "", "| nothing collected from (New York) | to (New York) | hours | share of that time the listener was passing |", "|---|---|---|---|"]
     L += [f"| {x.astimezone(NY):%a %d %b %H:%M} | {y.astimezone(NY):%a %d %b %H:%M} | {h:.0f} | {r:.0f}% |" for x, y, h, r in B] or ["| (none found) | | | |"]
     D = net_down(now)
-    L += ["", "## No network: the computer could not find an internet address (last 7 days; written down by the Gemini watcher while it runs)", "", "| from (Taipei) | to (Taipei) | hours |", "|---|---|---|"]
+    L += ["", "## No network: the computer could not find an internet address (last 7 days; written down by the watcher of Window 4 while it runs)", "", "| from (Taipei) | to (Taipei) | hours |", "|---|---|---|"]
     L += [f"| {x.astimezone(TPE):%a %d %b %H:%M} | {y.astimezone(TPE):%a %d %b %H:%M} | {h:.1f} |" for x, y, h in D] or ["| (none written down) | | |"]
     DOC.parent.mkdir(exist_ok=True); DOC.write_text("\n".join(L) + "\n")
     print(f"Supervisor, {now.astimezone(TPE):%d %b %H:%M} Taipei: " + (f"{len(bad)} PROBLEM(S)" if bad else "no problem found") + ".")

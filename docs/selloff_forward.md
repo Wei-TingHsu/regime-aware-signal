@@ -6,8 +6,8 @@ Registered in TRACK 3.101 on 22 Nov 2026. Counts every case from 23 Nov 2026. Ru
 
 | day | stock | meets the rule | move % | volume, times normal | fall, times its usual move | against the S&P 500 after 1 / 2 / 3 sessions (bp) | overnight to next open (bp) | next open to close +2 (bp) |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-22 | SNDK | no | -6.0 | 0.9 | 0.8 | +34 / -28 /  | -166 | +142 |
-| 2026-12-22 | AMD | no | -5.8 | 0.8 | 0.9 | +173 / -43 /  | -116 | +75 |
+| 2026-12-22 | SNDK | no | -6.0 | 0.9 | 0.8 | +34 / -28 / +22 | -166 | +142 |
+| 2026-12-22 | AMD | no | -5.8 | 0.8 | 0.9 | +173 / -43 / +43 | -116 | +75 |
 | 2026-12-18 | NKE | YES | -6.7 | 2.4 | 2.7 | +145 / +256 / +300 | -92 | +349 |
 | 2026-12-18 | MU | no | -6.2 | 2.1 | 1.0 | -135 / -420 / -535 | -90 | -332 |
 | 2026-12-14 | TXN | no | -5.1 | 0.9 | 1.4 | +20 / +454 / +797 | +94 | +356 |

@@ -1,21 +1,20 @@
 # The supervisor's report: is every part of the engine alive and on time?
 
-Made 2026-12-28 23:45 Taipei (2026-12-28 10:45 New York) by `python -m src.supervisor report` (TRACK 3.161; role 11 of `docs/ROLES.md`).
+Made 2026-12-29 11:10 Taipei (2026-12-28 22:10 New York) by `python -m src.supervisor report` (TRACK 3.161; role 11 of `docs/ROLES.md`).
 
-**2 problem(s).**
+**1 problem(s).**
 
 | part | last sign of life | state | note |
 |---|---|---|---|
 | Listener (Window 1) | 0 minutes ago | OK |  |
-|   its newest item of a watched company | 30 minutes ago |  | seen 28 Dec 10:16 New York |
-|   its newest item of the market-wide wire | 75 minutes ago |  |  |
-|   its newest item of the press file | 38 minutes ago |  |  |
-| Gemini watcher (Window 4) | 6 minutes ago | OK |  |
-|   its newest question to Gemini | 4 minutes ago |  |  |
-|   its newest ANSWER from Gemini | 4 minutes ago |  | 388 of its last 400 questions were answered |
-| Daily block (last commit) | 34 hours ago | **LATE** | the block has not run for more than a day; last: quiz answers through the key, all sittings |
+|   its newest item of a watched company | 12 hours ago |  | seen 28 Dec 10:16 New York |
+|   its newest item of the market-wide wire | 4 hours ago |  |  |
+|   its newest item of the press file | 66 minutes ago |  |  |
+| Press index watcher (Window 4, free) | never | **OFF** | not started yet: caffeinate -dims python -m src.press_index watch |
+| Gemini (paid) |  |  | switched off on purpose since 29 Dec 2026: every search of a Gemini 4 model is billed at 1.4 cents, so a question costs about 18 cents (TRACK 3.173) |
+| Daily block (last commit) | 11 hours ago | OK | seal of the forward records |
 | Sell-off check: newest session in its prices | 2026-12-24 | OK |  |
-| Seal of the forward records | 5 days ago | **LATE** |  |
+| Seal of the forward records | 11 hours ago | OK |  |
 | Key FRED_API_KEY in this window |  | set |  |
 | Key GEMINI_API_KEY in this window |  | set |  |
 | Key SEC_CONTACT in this window |  | set |  |
@@ -25,7 +24,7 @@ Made 2026-12-28 23:45 Taipei (2026-12-28 10:45 New York) by `python -m src.super
 
 | session | share of the session with the listener running |
 |---|---|
-| Mon 28 Dec 2026 (still open) | 99% |
+| Mon 28 Dec 2026 | 99% |
 | Fri 25 Dec 2026 | 100% |
 | Thu 24 Dec 2026 | 100% |
 | Wed 23 Dec 2026 | 100% |
@@ -38,7 +37,7 @@ Made 2026-12-28 23:45 Taipei (2026-12-28 10:45 New York) by `python -m src.super
 | Thu 24 Dec 11:12 | Sat 26 Dec 04:36 | 41 | 100% |
 | Wed 23 Dec 19:05 | Thu 24 Dec 11:10 | 16 | 100% |
 
-## No network: the computer could not find an internet address (last 7 days; written down by the Gemini watcher while it runs)
+## No network: the computer could not find an internet address (last 7 days; written down by the watcher of Window 4 while it runs)
 
 | from (Taipei) | to (Taipei) | hours |
 |---|---|---|

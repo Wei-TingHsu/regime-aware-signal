@@ -18,7 +18,10 @@ TRADE     the first list of the day that holds a story with a direction: in at t
     python -m src.news_backtest read --max-usd 1        # Claude reads the headlines not read yet (Anthropic credit; stops at the limit)
     python -m src.news_backtest run                     # free: the counts, the softer price trigger, the table of K
     python -m src.news_backtest backfill                # prints what the history of news would cost and sends NOTHING
-    python -m src.news_backtest backfill --max-usd 12   # PAID (Gemini): asks it, stops at the limit, goes on where it stopped
+    python -m src.news_backtest backfill --max-usd 12   # PAID (Gemini): asks it, stops at the limit, goes on where it stopped; --keep 550 leaves that many of the month's free searches
+    python -m src.news_backtest fresh --max-usd 0.7     # PAID (Gemini): during a US session, the live list for three names every 60 minutes until the close
+    python -m src.news_backtest fresh --check --max-usd 0.7   # PAID (Gemini), 20 hours or more later: the same windows asked again, and the verdict FRESH / NOT FRESH
+    python -m src.news_backtest group --max-usd 0.8     # PAID (Gemini): several companies in one question against one company a question
 """
 from __future__ import annotations
 import argparse, json, math, os, random, re, time
@@ -27,16 +30,27 @@ from datetime import datetime, timezone
 from pathlib import Path
 import numpy as np, pandas as pd
 
-NY = "America/New_York"; G = Path("data_provenance/gemini"); QUIZF = G / "quiz_answers.jsonl"; BACK = G / "backfill.jsonl"; READS = G / "story_reads.jsonl"; LOG = Path("data_provenance/live/events.jsonl"); DOC = Path("docs/news_backtest.md"); CHAT = Path("docs/quiet_news_check.md")
+NY = "America/New_York"; G = Path("data_provenance/gemini"); QUIZF = G / "quiz_answers.jsonl"; BACK = G / "backfill.jsonl"; READS = G / "story_reads.jsonl"; FRESHF = G / "fresh.jsonl"; GROUPF = G / "group.jsonl"; LOG = Path("data_provenance/live/events.jsonl"); DOC = Path("docs/news_backtest.md"); CHAT = Path("docs/quiet_news_check.md")
 QTK = {"q01": "NVDA", "q02": "NVDA", "q03": "NVDA", "q05": "NVDA", "q06": "NVDA", "q07": "NVDA", "q08": "ORCL", "q09": "MU"}      # the quiz question -> the share (OpenAI has no share price; the traps and the live question are left out)
 KS = [0, 5, 10, 15, 20, 30, 45, 60, 90, 120, 180, 240, 390]; XS = list(range(5, 391, 5)); EARLY = {"2026-11-27", "2026-12-24"}; ACCOUNT = 70_000.0; MIXES = 2000; SEED = 20261228; MIN_DAYS = 30; LIST0 = 565; LAG = 2; PHASES = 4      # the first list at 09:25 New York; 2 minutes for the answer (65 to 69 seconds measured) and the reading
-Q_USD, Q_SEARCHES, Q_SECS, SEARCH_USD = 0.0254, 9.3, 67, 0.014      # one question to gemini-4-carbon as measured on 27 Dec (TRACK 3.170); Google's price for a search past the month's free 5,000
+Q_USD, Q_SEARCHES, Q_SECS, SEARCH_USD = 0.044, 9.5, 84, 0.014      # one question to gemini-4-carbon as measured on the 32 history questions of 29 Dec; EVERY search of a Gemini 4 model is billed at 1.4 cents (the founder's bill of 29 Dec, TRACK 3.173): about 18 cents a question
+KEEP = 550; FRESH_HOURS = 2; FRESH_NAMES = "NVDA,MU,ORCL"; GROUP_SHARES = ["NVDA", "MU", "ORCL", "AMD", "AVGO", "TSM", "MSFT", "GOOG"]; HOLIDAYS = {"2026-12-25", "2027-01-01", "2027-01-18"}
 HIST_MODEL = "gemini-4-carbon"; READ_MODEL = "claude-sonnet-5"; READ_PRICE = (2.0, 10.0); READ_V = "headline-v1-2026-12-28"      # US$ per million tokens in and out (Anthropic's list, read 28 Dec 2026); the model's knowledge ends in January 2026: it cannot know December's prices
 STOP = set("the a an of to in on for and or as at by with from its it is are was be has have will after amid over into than that this their new says say said report reports reported news stock stocks share shares price nvidia nvda oracle orcl micron mu openai company companies inc corp us u.s ai chip chips chipmaker maker tech big more first up down fall falls fell rise rises rose drop drops dropped jump jumps surge surges plunge plunges slide slides ceo form items".split())
 MOVE = re.compile(r"\b(slide|slides|slid|fall|falls|fell|drop|drops|dropped|sink|sinks|tumble|tumbles|plunge|plunges|soar|soars|rally|rallies|climb|climbs|dip|dips|whipsaw|selloff|sell-off|shares (rise|jump|surge|gain)|stock (rises|jumps|surges|gains))\b", re.I)
 ANALYST = re.compile(r"price target|downgrad|upgrad|initiates coverage|fair value|overweight|outperform|equal weight|buy rating|trims nvidia|upside for", re.I)
 HAND = {"Nvidia 10-Q reveals": "business", "Board letter to Senator Booker": "business", "Nvidia proposes new business model": "business", "Leaked memo reveals CEO": "business", "Jensen Huang promises changes": "business", "Nvidia core Southeast Asia distributor": "business", "Senator Whitehouse questions": "business",
         "Oracle Files Form 8-K": "business", "Oracle Corporation Files Form 10-Q": "business", "Oracle AI cloud backlog": "business"}      # headlines my reading of 27 Dec had put under another line of the same story; used only until Claude has read them
+
+
+def _nowny(): return pd.Timestamp.now(tz=NY)
+def gemini_off() -> bool:
+    """29 Dec 2026 (TRACK 3.173): Gemini is switched off on purpose (the file data_provenance/gemini/off.json). While it is, no paid Gemini command sends anything"""
+    f = G / "off.json"
+    if not f.exists(): return False
+    try: o = json.loads(f.read_text())
+    except Exception: o = {}
+    print(f"SWITCHED OFF since {o.get('since', '29 Dec 2026')}: {o.get('why', 'every search of a Gemini 4 model is billed')}. Nothing is sent to Gemini. (To switch it on again the founder deletes {f}; the spending limits must first count the searches.)"); return True
 
 
 def _jl(p: Path) -> list:
@@ -46,6 +60,19 @@ def _jl(p: Path) -> list:
             try: out.append(json.loads(ln))
             except Exception: pass
     return out
+
+
+_SW = {}
+def _stopwords() -> set:
+    """words that do not tell one story from another: the joining words, and every word of a watched company's own name ('Texas Instruments' in two headlines does not make them the same story; found on 29 Dec, TRACK 3.172)"""
+    if "s" not in _SW:
+        from src import gemini_watch as W
+        _SW["s"] = STOP | {w for k, v in W.NAMES.items() for w in re.findall(r"[a-z0-9]+", (str(v) + " " + str(k)).lower())}
+    return _SW["s"]
+def _tok(text: str) -> set: return {w for w in re.findall(r"[a-z0-9$&\-\.]+", str(text).lower().replace("'s", "").replace("\u2019s", "")) if w not in _stopwords() and len(w) > 2}
+def _same(a: set, b: set) -> bool:
+    """two headlines are the same story: 3 key words in common, or 2 that are half of the shorter one (the rule of distinct())"""
+    i = len(a & b); return i >= 3 or (i >= 2 and i / max(1, min(len(a), len(b))) >= 0.5)
 
 
 def stories() -> list:
@@ -71,7 +98,7 @@ def stories() -> list:
 
 def distinct(S: list) -> list:
     """the same story comes back many times (many sittings, windows that overlap, two collectors): one story when the share is the same, the days are at most 2 apart and the headlines have 3 key words in common (or 2 that are half of the shorter one)"""
-    tok = lambda s: {w for w in re.findall(r"[a-z0-9$&\-\.]+", (s["head"] + " " + s["words"]).lower().replace("'s", "").replace("\u2019s", "")) if w not in STOP and len(w) > 2}
+    tok = lambda s: _tok(s["head"] + " " + s["words"])
     far = pd.Timestamp("2099-01-01", tz=NY); C = []; BY = {}
     for s in sorted(S, key=lambda x: (x["tk"], x["t"] if x["t"] is not None else far, x["head"])):
         k = tok(s); best = None; bs = 0.0
@@ -157,13 +184,15 @@ def phases(k: int) -> list:
     return [0] if k in (0, 390) else [int(round(k * i / PHASES)) for i in range(PHASES)]
 
 
-def trades(D: list, k: int, src: str, classes: tuple, rule: str = "first", recaps: bool = False, p: int = 0) -> list:
+def trades(D: list, k: int, src: str, classes: tuple, rule: str = "first", recaps: bool = False, p: int = 0, conf: float = 0.0, side: int = 0, pool: bool = False) -> list:
     """rule first: one trade per share per day, at the first list that holds a story with a direction (stories of the same list are netted). rule every: every such list is its own trade"""
     from src import real_cost as RC
     sig = {}
     for d in D:
         dr = d.get("cdir") if src == "claude" else d["gdir"]
         if d["t"] is None or not dr or d["cls"] not in classes or (d["recap"] and not recaps) or not len(bars(d["tk"])): continue
+        if side and dr != side: continue      # a trader who takes one side only does not see the other side's stories
+        if conf and src == "claude" and not (isinstance(d.get("conf"), (int, float)) and d["conf"] >= conf): continue      # Claude's own sureness of the direction
         days = tdays(d["tk"]); kn = known(d["t"], k, days, p)
         if d.get("seen") is not None and (kn is None or d["seen"] + pd.Timedelta(minutes=LAG) < kn): kn = d["seen"] + pd.Timedelta(minutes=LAG)      # the listener held it earlier than any list
         e = enter(kn, days) if kn is not None else None
@@ -180,8 +209,28 @@ def trades(D: list, k: int, src: str, classes: tuple, rule: str = "first", recap
             if sh <= 0: continue
             amt = sh * pin; cost = RC.round_trip(pin, pout, size, short=(dr < 0))[0] + 2 * RC.SPREAD_BP["stock"] / 1e4 * amt; raw = (pout / pin - 1.0) * 1e4; cbp = cost / amt * 1e4; first = min(E[e0], key=lambda x: x[1]["t"])[1]
             out.append(dict(tk=tk, day=day, entry=a.index[0], dr=dr, raw=raw, cbp=cbp, bp=dr * raw - cbp, usd=dr * (pout - pin) * sh - cost, wait=(a.index[0] - first["t"]).total_seconds() / 60.0, insess=_part(first, tdays(tk)) == "in the session", head=first["head"], n=len(E[e0])))
+            if pool:      # what the other pool shares did over the same minutes
+                px = pool_px(); oth = [c for c in px.columns if c != tk]; r0 = px.loc[a.index[0], oth] if a.index[0] in px.index else None; r1 = px.loc[b.index[-1], oth] if b.index[-1] in px.index else None
+                pm = float((r1 / r0 - 1.0).mean() * 1e4) if r0 is not None and r1 is not None else float("nan"); out[-1]["pool"] = pm; out[-1]["xbp"] = dr * (raw - pm) - cbp
             if rule == "first": break
     return out
+
+
+_PX = {}
+def pool_px() -> pd.DataFrame:
+    """the minute prices of all pool shares side by side (a gap of up to 5 minutes takes the last price)"""
+    if "px" not in _PX:
+        from src import gemini_watch as W
+        _PX["px"] = pd.DataFrame({tk: bars(tk) for tk in W.POOL if len(bars(tk))}).sort_index().ffill(limit=5)
+    return _PX["px"]
+
+
+def flips(T: list) -> float:
+    """for trades of ONE side a coin toss on the direction says nothing. The question is whether the share beat the other pool shares over the same minutes: the sign of each share-day's difference is tossed 2,000 times; the share of tosses as good or better"""
+    T = [t for t in T if t.get("pool") == t.get("pool") and t.get("pool") is not None]
+    if not T: return float("nan")
+    key = sorted({(t["tk"], t["day"]) for t in T}); ix = np.array([key.index((t["tk"], t["day"])) for t in T]); x = np.array([t["dr"] * (t["raw"] - t["pool"]) for t in T]); c = np.array([t["cbp"] for t in T]); obs = float(np.mean(x - c))
+    sg = np.random.RandomState(SEED).choice((1.0, -1.0), size=(MIXES, len(key)))[:, ix]; return float(((sg * x - c).mean(axis=1) >= obs - 1e-9).mean())
 
 
 def mixes(T: list) -> float:
@@ -189,6 +238,24 @@ def mixes(T: list) -> float:
     if not T: return float("nan")
     key = sorted({(t["tk"], t["day"]) for t in T}); ix = np.array([key.index((t["tk"], t["day"])) for t in T]); raw = np.array([t["raw"] * t["dr"] for t in T]); c = np.array([t["cbp"] for t in T]); obs = float(np.mean([t["bp"] for t in T]))
     sg = np.random.RandomState(SEED).choice((1.0, -1.0), size=(MIXES, len(key)))[:, ix]; return float(((sg * raw - c).mean(axis=1) >= obs - 1e-9).mean())
+
+
+def sides(D: list, P):
+    """the founder, 29 Dec: 'does this suggest that subjective traders only do the long positions can have a good chance of rolling up the snow ball?' Fixed in TRACK 3.172 before its first run"""
+    if not any(d.get("cdir") for d in D): return
+    print("   reading the minute prices of all pool shares for the comparison ...", flush=True); pool_px()
+    P(""); P("3b. UP ONLY AND DOWN ONLY. A trader who acts only on stories Claude read as up (long US$70,000), and one who acts only on stories read as down (short US$35,000). Business stories, one trade per share per day, Claude's direction.")
+    P("   'against the pool' = the same trade less what the other pool shares did over the same minutes: it takes out a day on which everything rose or fell. 'by chance' = how often a toss of that difference's sign does as well. Sureness = Claude's own number for its direction (0 to 1).")
+    for k in (20, 60, 390):
+        P(""); P(f"   A list every {k} minutes" + (" (one list a day)" if k == 390 else ""))
+        P("   | Claude's sureness | UP only: trades | average after cost, bp | against the pool, bp | won | by chance | DOWN only: trades | average after cost, bp | against the pool, bp | won | by chance |"); P("   |---|---|---|---|---|---|---|---|---|---|---|")
+        for cf in (0.0, 0.5, 0.6, 0.7):
+            cells = []
+            for sd in (1, -1):
+                PH = phases(k); T = [t for p in PH for t in trades(D, k, "claude", ("business",), "first", p=p, conf=cf, side=sd, pool=True)]; X = [t["xbp"] for t in T if t.get("xbp") == t.get("xbp")]
+                cells.append(f"{len(T) / len(PH):.1f} | {np.mean([t['bp'] for t in T]):+.1f} | {(format(np.mean(X), '+.1f') if X else 'n/a')} | {100.0 * sum(t['bp'] > 0 for t in T) / len(T):.0f}% | {flips(T):.1%}" if T else "0 | | | | ")
+            P(f"   | {'any' if not cf else format(cf, '.1f') + ' or more'} | {cells[0]} | {cells[1]} |")
+    P(f"   -> Read it with the same limit: a row with fewer than {MIN_DAYS} trades is a first look. A side 'gains' only if it is above 0 AGAINST THE POOL and does so by chance in under 5% of the tosses.")
 
 
 def best_x(D: list, P):
@@ -201,11 +268,12 @@ def best_x(D: list, P):
             for t in trades(D, x, src, ("business",), "first", p=p): acc[(t["day"], t["tk"])] = acc.get((t["day"], t["tk"]), 0.0) + t["usd"] / len(PH)
         rows[x] = acc; keys |= set(acc)
     P(""); P(f"4. WHICH X IS RIGHT. No X is given. Every X from {XS[0]} to {XS[-1]} minutes in steps of 5 is tried ({len(XS)} values), each with {PHASES} starting minutes. Direction: " + ("Claude, blind" if src == "claude" else "GEMINI'S OWN (Claude has not read the headlines yet), so the most that could be there") + "; business stories; one trade per share per day.")
-    P("   Score of an X = US$ per share-day from its trades, less what its lists cost for that share-day (tokens and searches, searches at the paid price).")
+    P("   Score of an X = US$ per share-day from its trades, less what its lists cost for that share-day (tokens and searches at the billed price).")
     keys = sorted(keys); n = len(keys)
     if n < 2: P("   Not enough trades to compare."); return
     M = np.array([[rows[x].get(k, 0.0) for k in keys] for x in XS]); cost = np.array([float(np.mean([lists(x, p=p) for p in phases(x)])) * (Q_USD + Q_SEARCHES * SEARCH_USD) for x in XS]); sc = M.mean(axis=1) - cost
     pick = lambda v: len(v) - 1 - int(np.argmax(v[::-1]))      # the best score; between equal scores the larger X (fewer lists)
+    nd = int(((M.max(axis=0) - M.min(axis=0)) > 1.0).sum())      # share-days on which the trade's result depends on X at all (more than US$1 between the best and the worst X)
     b = pick(sc); order = np.argsort(-sc)[:5]; days = sorted({k[0] for k in keys}); h = set(days[: (len(days) + 1) // 2]); m1 = np.array([k[0] in h for k in keys])
     P(f"   Best X on all {n} share-days: X = {XS[b]} minutes, US${sc[b]:+,.0f} a share-day. The five best: " + ", ".join(f"{XS[i]} (US${sc[i]:+,.0f})" for i in order) + f". The worst: X = {XS[int(np.argmin(sc))]} (US${sc.min():+,.0f}).")
     if m1.any() and (~m1).any():
@@ -214,7 +282,8 @@ def best_x(D: list, P):
     rng = np.random.RandomState(SEED); best = [XS[pick(M[:, rng.randint(0, n, n)].mean(axis=1) - cost)] for _ in range(1000)]; cut = [(5, 30), (35, 60), (65, 120), (125, 240), (245, 390)]
     P("   How sure: the share-days are drawn again 1,000 times and the best X is taken each time. The best X fell in: " + "; ".join(f"{lo} to {hi} minutes: {100.0 * sum(lo <= v <= hi for v in best) / 1000:.0f}%" for lo, hi in cut) + ".")
     top = max(cut, key=lambda r: sum(r[0] <= v <= r[1] for v in best)); share = sum(top[0] <= v <= top[1] for v in best) / 1000
-    if n < MIN_DAYS: P(f"   -> X CANNOT BE NAMED YET: {n} share-days carry a trade and the limit set before the run is {MIN_DAYS}. The numbers above are a first look.")
+    P(f"   X changes the result on {nd} of the {n} share-days. On the other {n - nd} every X gives the same trade (the story came out while the market was closed, or the listener held it first), so they say nothing about X. The draws above count all {n} and look surer than they are (found on 29 Dec, TRACK 3.172).")
+    if n < MIN_DAYS or nd < 20: P(f"   -> X CANNOT BE NAMED YET: {n} share-days carry a trade (limit {MIN_DAYS}) and X matters on {nd} of them (limit 20, set on 29 Dec). The numbers above are a first look.")
     elif sc[b] <= 0: P(f"   -> NO X PAYS: the best X loses money after cost. The lists are then worth their cost as information, not as a trading rule.")
     elif share < 0.6: P(f"   -> X IS NOT PINNED DOWN: no range holds 60% of the draws. Inside the range where the scores are the same within luck, the largest X is taken (fewest lists). Best single value: {XS[b]}.")
     else: P(f"   -> THE ANSWER: X = {XS[b]} minutes (range {top[0]} to {top[1]} in {share:.0%} of the draws). Confirmed only by the forward record.")
@@ -267,7 +336,7 @@ def cmd_run():
     # ---- 3. trading on the lists
     P(""); P("3. TRADING ON THE LISTS. In at the first minute price after the list, out at the session's last price. Long US$70,000, short US$35,000 in the share. After fees and spread. bp = hundredths of a percent of the amount traded.")
     P(f"   Each K is run with its lists started at {PHASES} different minutes after 09:25 and the results are put together, so that no K wins by the luck of where its lists fall. Luck check: the direction of each share-day is a coin toss, {MIXES:,} times.")
-    P(f"   A list = one question to {HIST_MODEL}: {Q_USD * 100:.2f} cents of tokens and {Q_SEARCHES} searches (measured, TRACK 3.170). A search is free inside the month's 5,000 and costs {SEARCH_USD * 100:.1f} cents past them.")
+    P(f"   A list = one question to {HIST_MODEL}: about {Q_USD * 100:.1f} cents of tokens and {Q_SEARCHES} searches at {SEARCH_USD * 100:.1f} cents each = about {(Q_USD + Q_SEARCHES * SEARCH_USD) * 100:.0f} cents. Every search of a Gemini 4 model is billed (the bill of 29 Dec, TRACK 3.173).")
     both = [d for d in D if d.get("cdir") and d["gdir"]]
     if both: P(f"   Claude and Gemini both give up or down on {len(both)} stories; they agree on {sum(d['cdir'] == d['gdir'] for d in both)}.")
     BT = [d for d in TM if d["cls"] == "business"]; P(f"   Of {len(BT)} business stories with a clock time, {sum(_part(d, tdays(d['tk'])) != 'in the session' for d in BT)} were published outside the session.")
@@ -275,15 +344,15 @@ def cmd_run():
         if src == "claude" and not any(d.get("cdir") for d in D): P(""); P(f"   {name}: no headline is read yet. Run: python -m src.news_backtest read --max-usd 1"); continue
         for classes, rule, cn in ((("business",), "first", "business stories; one trade per share per day"), (("business", "analyst", "other"), "first", "every kind of story; one trade per share per day"), (("business",), "every", "business stories; every list with a new story is its own trade")):
             P(""); P(f"   {name}; {cn}; headlines that report a price move left out")
-            P("   | minutes between two lists | lists a session | trades | average after cost, bp | earlier half of the days | later half | trades won | US$ in all | middle wait from story to entry, stories published in the session, minutes | as good or better in the mixes | lists' cost per share per session, US$: searches free / paid | US$ a trade, less the paid lists |"); P("   |---|---|---|---|---|---|---|---|---|---|---|---|")
+            P("   | minutes between two lists | lists a session | trades | average after cost, bp | earlier half of the days | later half | trades won | US$ in all | middle wait from story to entry, stories published in the session, minutes | as good or better in the mixes | lists' cost per share per session at the billed price, US$ | US$ a trade, less the lists |"); P("   |---|---|---|---|---|---|---|---|---|---|---|---|")
             for k in KS:
                 PH = phases(k); T = [t for p in PH for t in trades(D, k, src, classes, rule, p=p)]; nm = "0 (known at once)" if k == 0 else f"{k} (one list a day)" if k == 390 else str(k); n = float(np.mean([lists(k, p=p) for p in PH]))
                 if not T: P(f"   | {nm} | {n:.1f} | 0 | | | | | | | | | |"); continue
                 dd = sorted({t["day"] for t in T}); h = set(dd[: (len(dd) + 1) // 2]); A = [t["bp"] for t in T if t["day"] in h]; B = [t["bp"] for t in T if t["day"] not in h]; usd = sum(t["usd"] for t in T) / len(PH); W_ = [t["wait"] for t in T if t["insess"]]; c1 = n * Q_USD; c2 = n * (Q_USD + Q_SEARCHES * SEARCH_USD)
-                P(f"   | {nm} | {('n/a' if k == 0 else format(n, '.1f'))} | {len(T) / len(PH):.1f} | {np.mean([t['bp'] for t in T]):+.1f} | {np.mean(A):+.1f} | {(format(np.mean(B), '+.1f') if B else 'n/a')} | {100.0 * sum(t['bp'] > 0 for t in T) / len(T):.0f}% | {usd:+,.0f} | {(format(np.median(W_), '.0f') if W_ else 'n/a')} | {mixes(T):.1%} | {c1:.2f} / {c2:.2f} | {usd / (len(T) / len(PH)) - c2:+,.0f} |")
+                P(f"   | {nm} | {('n/a' if k == 0 else format(n, '.1f'))} | {len(T) / len(PH):.1f} | {np.mean([t['bp'] for t in T]):+.1f} | {np.mean(A):+.1f} | {(format(np.mean(B), '+.1f') if B else 'n/a')} | {100.0 * sum(t['bp'] > 0 for t in T) / len(T):.0f}% | {usd:+,.0f} | {(format(np.median(W_), '.0f') if W_ else 'n/a')} | {mixes(T):.1%} | {c2:.2f} | {usd / (len(T) / len(PH)) - c2:+,.0f} |")
             T0 = trades(D, 60, src, classes, "first"); nd = len({(t["tk"], t["day"]) for t in T0})
-            P(f"   -> {nd} share-days carry a trade. " + (f"TOO FEW TO JUDGE: the limit set before the run is {MIN_DAYS}. This is a first look, not a verdict." if nd < MIN_DAYS else "Enough share-days for a verdict by the rule of TRACK 3.171."))
-    best_x(D, P)
+            P(f"   -> {nd} share-days carry a trade. " + (f"TOO FEW TO JUDGE: the limit set before the run is {MIN_DAYS}. This is a first look, not a verdict." if nd < MIN_DAYS else "Enough share-days by the count, but still a FIRST LOOK: the verdict is read once, on the first run with the complete record (TRACK 3.172, 3.173)."))
+    sides(D, P); best_x(D, P)
     P(""); P("WHAT THIS CANNOT SHOW. (1) A headline found days later can be worded with the outcome, and Google ranks what turned out to matter: read every number as the most that could be there. (2) It takes for granted that a list returns what was published up to the minute it is asked; "
              "that is not measured yet (the freshness test). (3) Gemini's times were checked on four stories only. The forward record decides.")
     DOC.parent.mkdir(exist_ok=True); DOC.write_text("# News backtest: trading on the news lists, and the minutes between two lists\n\nFixed in TRACK 3.171 (28 Dec 2026) before the first run. Free: no question is sent to Gemini. Every run replaces this file.\n\n" + "\n".join(("\n" if x.startswith("   | ") and i and not L[i - 1].startswith("   |") and L[i - 1].strip() else "") + (x[3:] if x.startswith("   |") else x.strip()) for i, x in enumerate(L)) + "\n", encoding="utf-8"); print(f"-> {DOC}")
@@ -320,43 +389,250 @@ def cmd_read(max_usd: float):
     print(f"{done} headlines read, US${spent:.2f} by Anthropic's list price. -> {READS}. Now: python -m src.news_backtest run")
 
 
-def cmd_backfill(max_usd: float):
+def _windows(tk: str) -> list:
+    """the finished sessions of a share with stored minute prices: (day, from the close before, to this close)"""
+    now = _nowny(); days = tdays(tk); out = []
+    for i, d in enumerate(days):
+        end = pd.Timestamp(f"{d} 00:00", tz=NY) + pd.Timedelta(minutes=close_min(d))
+        if end + pd.Timedelta(minutes=30) > now: continue      # a session that is not finished is not asked
+        if i > 0: p = days[i - 1]; start = pd.Timestamp(f"{p} 00:00", tz=NY) + pd.Timedelta(minutes=close_min(p))
+        else: start = end - pd.Timedelta(days=3 if end.dayofweek == 0 else 1); start = start.replace(hour=16, minute=0)
+        out.append((d, start.strftime("%Y-%m-%d %H:%M"), end.strftime("%Y-%m-%d %H:%M")))
+    return out
+
+
+def _hist_ask(W, tk: str, d: str, start: str, end: str):
+    """one question of the history: asked (once more after a failure), saved, returned. None when it was not answered"""
+    text = W.quiz_text(dict(kind="sweep", name=tk, start=start, end=end)); tq = time.time(); out = W.ask(text, "test", f"HISTORY {tk} {d}", model=HIST_MODEL)
+    if out is None: time.sleep(5); out = W.ask(text, "test", f"HISTORY {tk} {d}", model=HIST_MODEL)      # a time-out or a busy server: one more try
+    if out is None: return None
+    ans, S, row = out; r = dict(at=datetime.now(timezone.utc).isoformat(timespec="seconds"), tk=tk, day=d, start=start, end=end, model=HIST_MODEL, question=text, answer=str(ans)[:30000], searched=bool(row.get("searched")), n_queries=int(row.get("n_queries") or 0), cost_tokens_usd=round(float(row.get("cost_tokens_usd") or 0), 6), secs=round(time.time() - tq, 1), n_stories=len(S))
+    W._add(BACK, r); return r
+
+
+def cmd_backfill(max_usd: float, keep: int = KEEP):
     """PAID (Gemini): the news of every pool share for every session with stored minute prices. One question a share a session, the watcher's list question as it passed the quiz, window = from the close before to this close"""
     from src import gemini_watch as W
-    print(f"Listing the sessions with stored minute prices of the {len(W.POOL)} pool shares ...", flush=True); now = pd.Timestamp.now(tz=NY); allq = []
-    for tk in W.POOL:
-        days = tdays(tk)
-        for i, d in enumerate(days):
-            end = pd.Timestamp(f"{d} 00:00", tz=NY) + pd.Timedelta(minutes=close_min(d))
-            if end + pd.Timedelta(minutes=30) > now: continue      # a session that is not finished is not asked
-            if i > 0: p = days[i - 1]; start = pd.Timestamp(f"{p} 00:00", tz=NY) + pd.Timedelta(minutes=close_min(p))
-            else: start = end - pd.Timedelta(days=3 if end.dayofweek == 0 else 1); start = start.replace(hour=16, minute=0)
-            allq.append((tk, d, start.strftime("%Y-%m-%d %H:%M"), end.strftime("%Y-%m-%d %H:%M")))
+    if gemini_off(): return
+    print(f"Listing the sessions with stored minute prices of the {len(W.POOL)} pool shares ...", flush=True); allq = [(tk, d, a, b) for tk in W.POOL for d, a, b in _windows(tk)]
     allq.sort(); random.Random(SEED).shuffle(allq); old = _jl(BACK); ok = {(a.get("tk"), a.get("day")) for a in old if a.get("searched")}; tried = Counter((a.get("tk"), a.get("day")) for a in old)
     todo = [q for q in allq if (q[0], q[1]) not in ok and tried[(q[0], q[1])] < 2]; u = W.usage(); left = max(0, W.FREE_Q - u["mon_q"])
     print(f"\nTHE HISTORY OF NEWS: {len(allq)} questions in all (one a share a session), {len(allq) - len(todo)} done, {len(todo)} to ask. Model {HIST_MODEL}.")
     print(f"  Quote for the {len(todo)}: tokens about US${len(todo) * Q_USD:.2f} ({Q_USD * 100:.2f} cents a question, measured); about {len(todo) * Q_SEARCHES:,.0f} searches ({Q_SEARCHES} a question, measured); about {len(todo) * Q_SECS / 3600:.1f} hours ({Q_SECS} seconds a question, measured).")
-    print(f"  This month's searches so far: {u['mon_q']:,} of {W.FREE_Q:,} free; {left:,} left = about {left / Q_SEARCHES:.0f} questions. It never pays for a search: it stops when the free ones are used. Google allows 1,500 searches a day.")
+    print(f"  This month's searches so far: {u['mon_q']:,} of {W.FREE_Q:,} free; {left:,} left. It stops when {keep} of them are left (--keep; they are for the freshness test and the several-companies test): room for about {max(0, left - keep) / Q_SEARCHES:.0f} questions. It never pays for a search. Google allows 1,500 searches a day.")
     if max_usd <= 0: print("  NOTHING SENT. To ask, after the top-up:  caffeinate -dims python -m src.news_backtest backfill --max-usd 12   (stops by itself at the limit; goes on where it stopped; safe to stop with Ctrl+C)"); return
     if not todo: print("  Nothing left to ask."); return
     W.WAIT["s"] = 300; spent = 0.0; fails = 0; done = 0; nq = 0; t0 = time.time()
     for i, (tk, d, start, end) in enumerate(todo, 1):
-        if W.usage()["mon_q"] >= W.FREE_Q - 20: print("  STOPPED: this month's free searches are used. Run the same command again after the 1st; it goes on where it stopped."); break
-        text = W.quiz_text(dict(kind="sweep", name=tk, start=start, end=end)); tq = time.time(); out = W.ask(text, "test", f"HISTORY {tk} {d}", model=HIST_MODEL)
-        if out is None: time.sleep(5); out = W.ask(text, "test", f"HISTORY {tk} {d}", model=HIST_MODEL)      # a time-out or a busy server: one more try
-        if out is None:
+        if W.usage()["mon_q"] >= W.FREE_Q - max(20, keep): print(f"  STOPPED: {max(20, keep)} or fewer of this month's free searches are left, and they are kept (--keep). Run the same command again after the 1st, or now with --keep 20; it goes on where it stopped."); break
+        tq = time.time(); r = _hist_ask(W, tk, d, start, end)
+        if r is None:
             fails += 1; print(f"  {i} of {len(todo)}: {tk} {d}: NOT answered (asked twice)", flush=True)
             if fails >= 3: print("  STOPPED: three questions in a row were not answered. If the line above says 402 or 429: the credit is used or Google's limit of 1,500 searches a day is reached. Run the same command again later; it goes on where it stopped."); break
             continue
-        fails = 0; ans, S, row = out; cost = float(row.get("cost_tokens_usd") or 0); spent += cost; done += 1; nq += int(row.get("n_queries") or 0)
-        W._add(BACK, dict(at=datetime.now(timezone.utc).isoformat(timespec="seconds"), tk=tk, day=d, start=start, end=end, model=HIST_MODEL, question=text, answer=str(ans)[:30000], searched=bool(row.get("searched")), n_queries=int(row.get("n_queries") or 0), cost_tokens_usd=round(cost, 6), secs=round(time.time() - tq, 1)))
-        print(f"  {i} of {len(todo)}: {tk} {d}: {len(S)} stories, {int(row.get('n_queries') or 0)} searches" + ("" if row.get("searched") else " (NO SEARCH: kept, not used)") + f", {time.time() - tq:.0f} seconds; so far US${spent:.2f} and {nq:,} searches; about {(len(todo) - i) * (time.time() - t0) / i / 60:.0f} minutes left", flush=True)
+        fails = 0; cost = r["cost_tokens_usd"]; spent += cost; done += 1; nq += r["n_queries"]
+        print(f"  {i} of {len(todo)}: {tk} {d}: {r['n_stories']} stories, {r['n_queries']} searches" + ("" if r["searched"] else " (NO SEARCH: kept, not used)") + f", {time.time() - tq:.0f} seconds; so far US${spent:.2f} and {nq:,} searches; about {(len(todo) - i) * (time.time() - t0) / i / 60:.0f} minutes left", flush=True)
         if spent >= max_usd: print(f"  STOPPED at the limit of US${max_usd:.2f} (--max-usd). Run again with a new limit to go on."); break
         time.sleep(1)
     print(f"\n{done} questions answered, {nq:,} searches, tokens US${spent:.2f} by this file's price table (Google's spend page shows the real charge), {(time.time() - t0) / 60:.0f} minutes. -> {BACK}")
     print("Now:  python -m src.news_backtest read --max-usd 3     then:  python -m src.news_backtest run")
 
 
+def _lines(tk: str, text: str) -> list:
+    """the story lines of one answer as rows with a time and key words"""
+    from src import gemini_watch as W
+    out = []
+    for x in W.parse(text):
+        t = W._when(x["when"]); tl = pd.Timestamp(t).tz_convert(NY) if t else None
+        out.append(dict(tk=tk, t=tl if (tl is not None and tl.strftime("%H:%M") != "00:00") else None, head=x["headline"], tok=_tok(x["headline"] + " " + x["words"])))
+    return out
+
+
+def _merge(L: list) -> list:
+    """the same story once (earliest time, all key words)"""
+    out = []
+    for x in L:
+        c = next((c for c in out if _same(c["tok"], x["tok"])), None)
+        if c is None: out.append(dict(tk=x["tk"], t=x["t"], head=x["head"], tok=set(x["tok"])))
+        else: c["tok"] |= x["tok"]; c["t"] = min([v for v in (c["t"], x["t"]) if v is not None], default=None)
+    return out
+
+
+def cmd_fresh(names: list, every: int, max_usd: float, check: bool):
+    """PAID (Gemini). THE FRESHNESS TEST (fixed in TRACK 3.171): does a list asked at a minute hold what was published shortly before it? Live: the watcher's own question ('the news of the last 2 hours') for three names, every 60 minutes of one session.
+    Check, 20 hours or more later: the same windows as fixed-date questions. FRESH = the live lists hold 70% or more of the timed stories the later lists hold for the same windows AND the middle age of a story when a list first returned it is 60 minutes or less"""
+    from src import gemini_watch as W
+    if gemini_off(): return
+    if check: return _fresh_check(max_usd)
+    now = _nowny(); day = now.strftime("%Y-%m-%d"); m = now.hour * 60 + now.minute; last = close_min(day) - 10
+    if now.dayofweek >= 5 or day in HOLIDAYS or m > last: raise SystemExit(f"It is {now:%A %H:%M} in New York: no US session is open or about to open today. The session runs 09:30 to 16:00 New York (22:30 to 05:00 Taipei). Start this command on a session day, before or during the session.")
+    times = list(range(max(m, 575), last + 1, every)); n = len(times) * len(names); u = W.usage(); left = max(0, W.FREE_Q - u["mon_q"])
+    print(f"THE FRESHNESS TEST, live part. {', '.join(names)}; a list every {every} minutes from {times[0] // 60:02d}:{times[0] % 60:02d} to {times[-1] // 60:02d}:{times[-1] % 60:02d} New York: {len(times)} lists x {len(names)} names = {n} questions. Model {HIST_MODEL}.")
+    print(f"  Quote: tokens about US${n * Q_USD:.2f}; about {n * Q_SEARCHES:.0f} searches (this month {u['mon_q']:,} of {W.FREE_Q:,} used, {left:,} left). It ends by itself a few minutes after the last list.")
+    if max_usd <= 0: print("  NOTHING SENT. To run it:  caffeinate -dims python -m src.news_backtest fresh --max-usd 0.7"); return
+    W.WAIT["s"] = 300; spent = 0.0; fails = 0; done = 0
+    for li, tm in enumerate(times, 1):
+        target = pd.Timestamp(f"{day} 00:00", tz=NY) + pd.Timedelta(minutes=tm); wait = (target - _nowny()).total_seconds()
+        if wait > 0: print(f"  waiting until {target:%H:%M} New York for list {li} of {len(times)} ...", flush=True); time.sleep(wait)
+        for tk in names:
+            asked = _nowny(); text = W.q_sweep(tk, FRESH_HOURS); tq = time.time(); out = W.ask(text, "test", f"FRESH {tk} {asked:%H:%M}", model=HIST_MODEL)
+            if out is None: time.sleep(5); asked = _nowny(); text = W.q_sweep(tk, FRESH_HOURS); out = W.ask(text, "test", f"FRESH {tk} {asked:%H:%M}", model=HIST_MODEL)
+            if out is None:
+                fails += 1; print(f"  list {li}, {tk}: NOT answered (asked twice)", flush=True)
+                if fails >= 3: print("  STOPPED: three questions in a row were not answered (402 = the credit is used; 429 = Google's limit). What was collected stays; the check works with it."); return
+                continue
+            fails = 0; ans, S, row = out; cost = float(row.get("cost_tokens_usd") or 0); spent += cost; done += 1
+            W._add(FRESHF, dict(phase="live", at=datetime.now(timezone.utc).isoformat(timespec="seconds"), tk=tk, day=day, list=li, asked=asked.strftime("%Y-%m-%d %H:%M"), start=(asked - pd.Timedelta(hours=FRESH_HOURS)).strftime("%Y-%m-%d %H:%M"), end=asked.strftime("%Y-%m-%d %H:%M"), model=HIST_MODEL, question=text, answer=str(ans)[:30000],
+                                searched=bool(row.get("searched")), n_queries=int(row.get("n_queries") or 0), cost_tokens_usd=round(cost, 6), secs=round(time.time() - tq, 1)))
+            print(f"  list {li} of {len(times)}, {tk}, asked {asked:%H:%M} New York: {len(S)} stories, {int(row.get('n_queries') or 0)} searches" + ("" if row.get("searched") else " (NO SEARCH)") + f", {time.time() - tq:.0f} seconds; so far US${spent:.2f}", flush=True)
+            if spent >= max_usd: print(f"  STOPPED at the limit of US${max_usd:.2f} (--max-usd)."); return
+    print(f"\n{done} live questions answered, tokens US${spent:.2f} by this file's price table. -> {FRESHF}\nThe second part, 20 hours or more from now:  python -m src.news_backtest fresh --check --max-usd 0.7")
+
+
+def _fresh_check(max_usd: float):
+    from src import gemini_watch as W
+    rows = _jl(FRESHF); live = [r for r in rows if r.get("phase") == "live"]; later = {(r["tk"], r["asked"]): r for r in rows if r.get("phase") == "later"}
+    if not live: raise SystemExit(f"No live list in {FRESHF} yet. First, during a US session:  caffeinate -dims python -m src.news_backtest fresh --max-usd 0.7")
+    T = lambda x: pd.Timestamp(x, tz=NY); now = _nowny(); todo = [r for r in live if (r["tk"], r["asked"]) not in later]; newest = max(T(r["asked"]) for r in live)
+    print(f"THE FRESHNESS TEST, check. {len(live)} live lists on file, {len(live) - len(todo)} already asked again, {len(todo)} to ask again. Quote for them: tokens about US${len(todo) * Q_USD:.2f}, about {len(todo) * Q_SEARCHES:.0f} searches, about {len(todo) * Q_SECS / 60:.0f} minutes.")
+    if todo and now - newest < pd.Timedelta(hours=20): print(f"  TOO EARLY: the last live list was asked {newest:%d %b %H:%M} New York. The lists are asked again 20 hours or more later, so that Google's search has had time to hold every story. Run this again after {newest + pd.Timedelta(hours=20):%d %b %H:%M} New York ({(newest + pd.Timedelta(hours=20)).tz_convert('Asia/Taipei'):%d %b %H:%M} Taipei)."); todo = []
+    elif todo and max_usd <= 0: print("  NOTHING SENT. To ask:  python -m src.news_backtest fresh --check --max-usd 0.7"); todo = []
+    W.WAIT["s"] = 300; spent = 0.0; fails = 0
+    for i, r in enumerate(todo, 1):
+        text = W.quiz_text(dict(kind="sweep", name=r["tk"], start=r["start"], end=r["end"])); tq = time.time(); out = W.ask(text, "test", f"FRESH-LATER {r['tk']} {r['asked'][11:]}", model=HIST_MODEL)
+        if out is None: time.sleep(5); out = W.ask(text, "test", f"FRESH-LATER {r['tk']} {r['asked'][11:]}", model=HIST_MODEL)
+        if out is None:
+            fails += 1; print(f"  {i} of {len(todo)}: {r['tk']} {r['asked']}: NOT answered (asked twice)", flush=True)
+            if fails >= 3: print("  STOPPED: three questions in a row were not answered. Run the same command again later; it goes on where it stopped."); break
+            continue
+        fails = 0; ans, S, row = out; cost = float(row.get("cost_tokens_usd") or 0); spent += cost
+        x = dict(phase="later", at=datetime.now(timezone.utc).isoformat(timespec="seconds"), tk=r["tk"], day=r["day"], list=r["list"], asked=r["asked"], start=r["start"], end=r["end"], model=HIST_MODEL, question=text, answer=str(ans)[:30000], searched=bool(row.get("searched")), n_queries=int(row.get("n_queries") or 0), cost_tokens_usd=round(cost, 6), secs=round(time.time() - tq, 1))
+        W._add(FRESHF, x); later[(r["tk"], r["asked"])] = x
+        print(f"  {i} of {len(todo)}: {r['tk']}, window to {r['asked'][11:]}: {len(S)} stories, {int(row.get('n_queries') or 0)} searches, {time.time() - tq:.0f} seconds; so far US${spent:.2f}", flush=True)
+        if spent >= max_usd: print(f"  STOPPED at the limit of US${max_usd:.2f} (--max-usd). Run again to go on."); break
+    pairs = [(r, later[(r["tk"], r["asked"])]) for r in live if (r["tk"], r["asked"]) in later]
+    if not pairs: print("  No list has been asked again yet: nothing to compare."); return
+    L = []
+    def P(x=""): print(x, flush=True); L.append(x)
+    hold = caught_next = caught_later = never = 0; ages = []; extra = 0; young = 0; nlive = 0; rowsout = []; gap = []      # gap: (age of the story at the first list after it, held by that list)
+    for tk in sorted({r["tk"] for r, _ in pairs}):
+        PR = sorted([(r, z) for r, z in pairs if r["tk"] == tk], key=lambda x: x[0]["asked"]); LV = [(T(r["asked"]), T(r["start"]), _lines(tk, r["answer"]) if r.get("searched") else []) for r, _ in PR]
+        ref = _merge([x for r, z in PR if z.get("searched") for x in _lines(tk, z["answer"]) if x["t"] is not None and T(z["start"]) <= x["t"] <= T(z["end"])])      # what the later lists say was published inside the windows
+        for asked, start, S in LV:
+            for x in S:
+                nlive += 1
+                if x["t"] is not None and 0 <= (asked - x["t"]).total_seconds() <= 7200: young += 1
+        for c in ref:
+            cover = [(asked, S) for asked, start, S in LV if start <= c["t"] <= asked]      # the live lists that could have held it
+            if not cover: continue
+            hold += 1; got = [asked for asked, S in cover if any(_same(c["tok"], x["tok"]) for x in S)]; gap.append(((cover[0][0] - c["t"]).total_seconds() / 60.0, bool(got and got[0] == cover[0][0])))
+            if got and got[0] == cover[0][0]: caught_next += 1
+            elif got: caught_later += 1
+            else: never += 1
+            if got: ages.append((got[0] - c["t"]).total_seconds() / 60.0)
+            rowsout.append(f"| {tk} | {c['t']:%H:%M} | {c['head'][:90]} | {cover[0][0]:%H:%M} | {(format(got[0], '%H:%M') if got else 'never')} | {(format((got[0] - c['t']).total_seconds() / 60.0, '.0f') if got else '')} |")
+        allref = _merge([x for r, z in PR if z.get("searched") for x in _lines(tk, z["answer"])])
+        extra += sum(1 for c in _merge([x for asked, start, S in LV for x in S]) if not any(_same(c["tok"], y["tok"]) for y in allref))
+    P(""); P(f"THE FRESHNESS TEST, result, {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC. {len(pairs)} live lists compared with the same windows asked again later.")
+    P(f"  Stories the later lists place inside the windows (with a clock time), which a live list could have held: {hold}.")
+    if hold:
+        P(f"  Held by the first live list after their time: {caught_next} ({100.0 * caught_next / hold:.0f}%). Held only by a later live list: {caught_later}. Never held by a live list: {never}.")
+        P(f"  Middle age of a story when a live list first returned it: " + (f"{np.median(ages):.0f} minutes (youngest {min(ages):.0f}, oldest {max(ages):.0f})" if ages else "n/a") + ".")
+    P(f"  The live lists held {nlive} story lines; {young} of them were under 2 hours old by their own time when asked (prior #308). Stories of the live lists that the later lists do not have at all: {extra}.")
+    cov = (caught_next + caught_later) / hold if hold else float("nan")
+    if hold < 10: P(f"  -> TOO FEW TO JUDGE: {hold} stories; the limit is 10. Run the live part on one more session.")
+    elif cov >= 0.70 and ages and np.median(ages) <= 60: P(f"  -> FRESH: the live lists held {cov:.0%} of the stories (limit 70%) and the middle age was {np.median(ages):.0f} minutes (limit 60). Lists inside the session make sense. How small X may be: the table by age below.")
+    else: P(f"  -> NOT FRESH: the live lists held {cov:.0%} of the stories (limit 70%)" + (f" and the middle age was {np.median(ages):.0f} minutes (limit 60)" if ages else "") + ". A list inside the session misses too much of what was just published; a small X is not worth its cost.")
+    if gap:
+        P(""); P("How fast Google's search holds a story: the age of a story at the first live list after it, and whether that list held it."); P("| age of the story at that list | stories | held by that list |"); P("|---|---|---|")
+        for lo, hi in ((0, 15), (15, 30), (30, 60), (60, 121)):
+            X = [h for a, h in gap if lo <= a < hi]; P(f"| {lo} to {min(hi, 120)} minutes | {len(X)} | " + (f"{sum(X)} ({100.0 * sum(X) / len(X):.0f}%)" if X else "") + " |")
+        P("A row with fewer than 10 stories is a first look. An X smaller than the youngest age that is mostly held buys nothing.")
+    if rowsout: P(""); P("| share | published (later list) | story | first live list after it | first live list that held it | age then, minutes |"); P("|---|---|---|---|---|---|"); [P(x) for x in rowsout]
+    Path("docs/news_fresh.md").write_text("# The freshness test: does a list hold what was just published?\n\nFixed in TRACK 3.171 before its run. Every run of the check replaces this file.\n\n" + "\n".join(x.strip() if not x.startswith("|") else x for x in L) + "\n", encoding="utf-8"); print("-> docs/news_fresh.md")
+
+
+def _gparse(text: str, shares: list) -> dict:
+    """an answer for several companies: a line 'COMPANY | TICKER', then that company's STORY lines"""
+    out = {t: [] for t in shares}; cur = None
+    for ln in str(text).splitlines():
+        x = ln.strip().lstrip("-*#0123456789. ").strip()
+        if x.upper().startswith("COMPANY"):
+            f = re.findall(r"[A-Z]{2,5}", x.upper().replace("COMPANY", " ")); cur = next((t for t in f if t in out), None); continue
+        if cur and x.upper().startswith("STORY"): out[cur] += _lines(cur, x)
+    return out
+
+
+def cmd_group(max_usd: float):
+    """PAID (Gemini). SEVERAL COMPANIES IN ONE QUESTION (fixed in TRACK 3.172): 8 shares, 2 sessions. One company a question (these are questions of the history, saved there, nothing is asked twice) against 4 companies and 8 companies a question.
+    A size PASSES when it finds 80% or more of the stories the single questions found AND the middle difference of the times is 30 minutes or less"""
+    from src import gemini_watch as W
+    if gemini_off(): return
+    print("Listing the sessions ...", flush=True); win = {tk: {d: (a, b) for d, a, b in _windows(tk)} for tk in GROUP_SHARES}; common = sorted(set.intersection(*[set(v) for v in win.values()]))
+    if len(common) < 2: raise SystemExit("Fewer than two finished sessions with stored minute prices for the eight shares.")
+    days = random.Random(SEED + 1).sample(common, 2); ok = {(a.get("tk"), a.get("day")): a for a in _jl(BACK) if a.get("searched")}; need = [(tk, d) for d in days for tk in GROUP_SHARES if (tk, d) not in ok]
+    sets = [(d, g) for d in days for g in (GROUP_SHARES[:4], GROUP_SHARES[4:], GROUP_SHARES)]; have = {(r["day"], ",".join(r["shares"])) for r in _jl(GROUPF) if r.get("searched")}; gtodo = [(d, g) for d, g in sets if (d, ",".join(g)) not in have]
+    print(f"SEVERAL COMPANIES IN ONE QUESTION. Shares: {', '.join(GROUP_SHARES)}. Sessions (drawn with a fixed seed): {', '.join(days)}.")
+    print(f"  To ask: {len(need)} single questions (they belong to the history and are saved there) and {len(gtodo)} questions for several companies. Quote: tokens about US${len(need) * Q_USD + len(gtodo) * 3 * Q_USD:.2f} (a question for several companies is taken as three single ones; not measured yet), about {(len(need) + 3 * len(gtodo)) * Q_SEARCHES:.0f} searches.")
+    if max_usd <= 0 and (need or gtodo): print("  NOTHING SENT. To ask:  python -m src.news_backtest group --max-usd 0.8"); return
+    W.WAIT["s"] = 300; spent = 0.0; fails = 0
+    for i, (tk, d) in enumerate(need, 1):
+        r = _hist_ask(W, tk, d, *win[tk][d])
+        if r is None:
+            fails += 1; print(f"  single {i} of {len(need)}: {tk} {d}: NOT answered", flush=True)
+            if fails >= 3: print("  STOPPED: three questions in a row were not answered. Run the same command again later."); return
+            continue
+        fails = 0; spent += r["cost_tokens_usd"]; print(f"  single {i} of {len(need)}: {tk} {d}: {r['n_stories']} stories, {r['n_queries']} searches; so far US${spent:.2f}", flush=True)
+        if r["searched"]: ok[(tk, d)] = r
+        if spent >= max_usd: print(f"  STOPPED at the limit of US${max_usd:.2f}. Run again to go on."); return
+    GF = W.FORM.replace("at most 8 lines", "at most 8 lines for each company").replace("If there is no such news, answer with the single word NONE.", "If a company has no such news, write the single word NONE under its COMPANY line.")
+    for i, (d, g) in enumerate(gtodo, 1):
+        a, b = win[g[0]][d]; text = (f"Search the web. For EACH of these {len(g)} companies separately, list the news published between {a} and {b} (New York time) that could move its share price: its own announcements and filings, press reports about it, actions of governments, regulators, Congress or courts, "
+                                     f"news of its large customers, suppliers and rivals, and rating or target-price changes by large banks. The companies: " + "; ".join(f"{W.NAMES.get(t, t)} (ticker {t})" for t in g) + ". For each company first write one line 'COMPANY | <its ticker>' and under it that company's stories. " + GF)
+        tq = time.time(); out = W.ask(text, "test", f"GROUP{len(g)} {d}", model=HIST_MODEL)
+        if out is None: time.sleep(5); out = W.ask(text, "test", f"GROUP{len(g)} {d}", model=HIST_MODEL)
+        if out is None:
+            fails += 1; print(f"  {len(g)} companies, {d}: NOT answered", flush=True)
+            if fails >= 3: print("  STOPPED: three questions in a row were not answered. Run the same command again later."); return
+            continue
+        fails = 0; ans, S, row = out; cost = float(row.get("cost_tokens_usd") or 0); spent += cost
+        W._add(GROUPF, dict(at=datetime.now(timezone.utc).isoformat(timespec="seconds"), day=d, shares=g, size=len(g), start=a, end=b, model=HIST_MODEL, question=text, answer=str(ans)[:60000], searched=bool(row.get("searched")), n_queries=int(row.get("n_queries") or 0), cost_tokens_usd=round(cost, 6), secs=round(time.time() - tq, 1)))
+        print(f"  {len(g)} companies, {d}: {len(S)} story lines, {int(row.get('n_queries') or 0)} searches, {time.time() - tq:.0f} seconds; so far US${spent:.2f}", flush=True)
+        if spent >= max_usd: print(f"  STOPPED at the limit of US${max_usd:.2f}. Run again to go on."); break
+    GR = [r for r in _jl(GROUPF) if r.get("searched") and r.get("day") in days]; L = []
+    def P(x=""): print(x, flush=True); L.append(x)
+    P(""); P(f"SEVERAL COMPANIES IN ONE QUESTION, result, {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC. Sessions {', '.join(days)}; shares {', '.join(GROUP_SHARES)}.")
+    sing = [ok[(tk, d)] for d in days for tk in GROUP_SHARES if (tk, d) in ok]
+    if not sing or not GR: P("  Not enough answers to compare yet."); return
+    c1 = float(np.mean([r["cost_tokens_usd"] for r in sing])); q1 = float(np.mean([r["n_queries"] for r in sing]))
+    P("  | question | share-days compared | stories of the single questions | found again | the same in % | middle difference of the times, minutes | stories only this form has | tokens a share-day, cents | searches a share-day | verdict |"); P("  |---|---|---|---|---|---|---|---|---|---|")
+    P(f"  | one company (the reference) | {len(sing)} | {sum(len(_merge(_lines(r['tk'], r['answer']))) for r in sing)} | | | | | {c1 * 100:.2f} | {q1:.1f} | |")
+    for size in (4, 8):
+        X = [r for r in GR if r["size"] == size]; nref = found = more = nsd = 0; dts = []
+        for r in X:
+            G2 = _gparse(r["answer"], r["shares"])
+            for tk in r["shares"]:
+                if (tk, r["day"]) not in ok: continue
+                nsd += 1; A = _merge(_lines(tk, ok[(tk, r["day"])]["answer"])); B = _merge(G2.get(tk, [])); nref += len(A)
+                for c in A:
+                    m = next((y for y in B if _same(c["tok"], y["tok"])), None)
+                    if m is not None:
+                        found += 1
+                        if c["t"] is not None and m["t"] is not None: dts.append(abs((c["t"] - m["t"]).total_seconds()) / 60.0)
+                more += sum(1 for y in B if not any(_same(c["tok"], y["tok"]) for c in A))
+        if not X or not nsd: P(f"  | {size} companies | 0 | | | | | | | | not asked yet |"); continue
+        cg = sum(r["cost_tokens_usd"] for r in X) / sum(len(r["shares"]) for r in X); qg = sum(r["n_queries"] for r in X) / sum(len(r["shares"]) for r in X); cov = found / nref if nref else float("nan"); md = float(np.median(dts)) if dts else float("nan")
+        v = "TOO FEW stories to judge" if nref < 10 else "PASSES" if cov >= 0.80 and (not dts or md <= 30) else "FAILS"
+        P(f"  | {size} companies | {nsd} | {nref} | {found} | {100.0 * cov:.0f}% | {(format(md, '.0f') if dts else 'n/a')} | {more} | {cg * 100:.2f} | {qg:.1f} | {v} |")
+    P("  PASSES = 80% or more of the single questions' stories found again AND a middle difference of the times of 30 minutes or less (fixed in TRACK 3.172). A size that passes may be used for the list before the open; the lists inside the session stay one company a question until that is tested too.")
+    Path("docs/news_group.md").write_text("# Several companies in one question\n\nFixed in TRACK 3.172 before its run. Every run replaces this file.\n\n" + "\n".join(x.strip() for x in L) + "\n", encoding="utf-8"); print("-> docs/news_group.md")
+
+
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["run", "read", "backfill"]); ap.add_argument("--max-usd", type=float, default=None); a = ap.parse_args()
-    cmd_run() if a.cmd == "run" else cmd_read(1.0 if a.max_usd is None else a.max_usd) if a.cmd == "read" else cmd_backfill(0.0 if a.max_usd is None else a.max_usd)
+    ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["run", "read", "backfill", "fresh", "group"]); ap.add_argument("--max-usd", type=float, default=None); ap.add_argument("--keep", type=int, default=KEEP); ap.add_argument("--names", default=FRESH_NAMES); ap.add_argument("--every", type=int, default=60); ap.add_argument("--check", action="store_true"); a = ap.parse_args()
+    mx = a.max_usd
+    if a.cmd == "run": cmd_run()
+    elif a.cmd == "read": cmd_read(1.0 if mx is None else mx)
+    elif a.cmd == "backfill": cmd_backfill(0.0 if mx is None else mx, a.keep)
+    elif a.cmd == "fresh": cmd_fresh([x.strip().upper() for x in a.names.split(",") if x.strip()], a.every, 0.0 if mx is None else mx, a.check)
+    else: cmd_group(0.0 if mx is None else mx)

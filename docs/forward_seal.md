@@ -7,7 +7,7 @@ Made by `python -m src.forward_seal seal` (TRACK 3.157; version 2 in TRACK 3.158
 | 1 | 2026-12-19 11:37 | 4906a824c0 (sealed from the disk, before version 2; 3 files not as in the commit) | 32 | first seal | 2212 already there | `304a7a73912bbb0e` | OpenTimestamps, complete: Bitcoin block 980792 |
 | 2 | 2026-12-22 15:23 | 96317e7f04 | 32 | 9 | 65 | `e7d72c06e2658fdd` | OpenTimestamps, complete: Bitcoin block 981196 |
 | 3 | 2026-12-23 15:46 | 8732f3ac18 | 36 | 12 | 179 | `d2bf3cb83a3d6d75` | OpenTimestamps, complete: Bitcoin block 981332 |
-| 4 | 2026-12-28 16:21 | 9ead5c8544 | 41 | 22 | 118 | `87e06250846a2586` | OpenTimestamps, waiting for its Bitcoin block |
+| 4 | 2026-12-28 16:21 | 9ead5c8544 | 41 | 22 | 118 | `87e06250846a2586` | OpenTimestamps, complete: Bitcoin block 982035 |
 
 ## The sell-off rules, case by case: when was each case first sealed
 
