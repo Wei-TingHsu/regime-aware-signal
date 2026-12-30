@@ -1,10 +1,10 @@
 # The Gemini watcher: news the engine did not have, who carried it first, and the key-word pool
 
-Made 2026-12-29 11:40 Taipei by `python -m src.gemini_watch` (TRACK 3.159). **Everything here is Gemini's statement from Google's index: the stories, their times and 'who was first' are unverified.** Nothing here is a rule or a signal; nothing is on the page.
+Made 2026-12-30 12:27 Taipei by `python -m src.gemini_watch` (TRACK 3.159). **Everything here is Gemini's statement from Google's index: the stories, their times and 'who was first' are unverified.** Nothing here is a rule or a signal; nothing is on the page.
 
-**This month:** 736 questions, 1026 searches of the 5,000 Google gives free, which is the limit; tokens US$6.37. Today: 58 questions, 303 searches (sweeps 0, pool words 0, triggers 0).
+**This month:** 736 questions, 1026 searches of the 5,000 Google gives free, which is the limit; tokens US$6.37. Today: 0 questions, 0 searches (sweeps 0, pool words 0, triggers 0).
 
-Search count for 2026-12-28 (New York): 4,177 of the 5,000 free searches left at the start of the day (100 kept back for triggers), 4.0 day-units left in the month -> today 1044 searches: sweeps 679, pool words 104, price triggers 261 (may borrow up to 2088). At 11.02 searches a question (measured on 50 questions): the 6 first names 4 times (06:00, 10:00, 14:00, 18:00), the other 10 names 2 times (08:00, 16:00), 9 questions on pool words.
+Search count for 2026-12-29 (New York): 3,874 of the 5,000 free searches left at the start of the day (100 kept back for triggers), 3.0 day-units left in the month -> today 1291 searches: sweeps 839, pool words 129, price triggers 323 (may borrow up to 2582). At 11.02 searches a question (measured on 50 questions): the 6 first names 6 times (05:20, 08:00, 10:40, 13:20, 16:00, 18:40), the other 10 names 3 times (06:40, 12:00, 17:20), 11 questions on pool words.
 
 Questions NOT sent because of the limit: 0 today, 28 this month (sweeps 28, pool words 0, triggers 0). This is the measure of whether 5,000 a month is enough.
 
@@ -68,12 +68,12 @@ First on 3 stories = a candidate source: to be connected privately and raced by 
 
 ## The key-word pool
 
-Counted: 2404 titles of the last 60 days (listener, wire, press file on this computer, Gemini's stories); history before the 10-day window: 49.3 days. A name or code (a word in neither of two public lists of common English words) enters with 8 titles of 3 publishers in 10 days when it is new; an ordinary word only in a clear burst and with 30 days of titles before the window (now: 49.3 days, 1863 titles). Leaves: under 3 titles.
+Counted: 2503 titles of the last 60 days (listener, wire, press file on this computer, Gemini's stories); history before the 10-day window: 47.3 days. A name or code (a word in neither of two public lists of common English words) enters with 8 titles of 3 publishers in 10 days when it is new; an ordinary word only in a clear burst and with 30 days of titles before the window (now: 47.3 days, 1867 titles). Leaves: under 3 titles.
 
 | word in the pool | what kind | entered | titles in 10 days | publishers | filings or readings | rule that admits it | how new |
 |---|---|---|---|---|---|---|---|
-| chip | an ordinary word in a burst | 2026-12-28T16:20 | 13 | 3 | 3 | A (titles and filings) | 19.8 times its earlier share, G2 23.4 |
+| chip | an ordinary word in a burst | 2026-12-28T16:20 | 14 | 3 | 3 | A (titles and filings) | 18.1 times its earlier share, G2 23.1 |
 
-Frequent but ordinary, so not admitted: trade, rate, board, china, sales, revenue.
+Frequent but ordinary, so not admitted: trade, rate, board, revenue, china, sales, trump, high.
 
 Left the pool: bank (in 2026-12-23, out 2026-12-23); bank (in 2026-12-23, out 2026-12-23).

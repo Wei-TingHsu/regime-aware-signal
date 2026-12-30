@@ -2,7 +2,7 @@
 
 From the heartbeat the listener writes on every pass (TRACK 3.150). A pause of more than 120 seconds between two passes ends a stretch. A pause of some minutes is most likely one slow pass while the listener ran (see `data_provenance/live/slow_passes.csv`); a pause of hours is the laptop asleep or the listener stopped.
 
-**Heartbeat on record from 2026-11-30 07:35 to 2026-12-28 22:20 New York: running for 461.7 of 686.7 hours (67%).**
+**Heartbeat on record from 2026-11-30 07:35 to 2026-12-29 22:48 New York: running for 485.9 of 711.2 hours (68%).**
 
 | passes following each other from (New York) | to (New York) | hours | then no pass for, hours |
 |---|---|---|---|
@@ -925,11 +925,20 @@ From the heartbeat the listener writes on every pass (TRACK 3.150). A pause of m
 | 2026-12-28 16:54 | 2026-12-28 17:05 | 0.2 | 0.1 |
 | 2026-12-28 17:09 | 2026-12-28 17:09 | 0.0 | 0.1 |
 | 2026-12-28 17:13 | 2026-12-28 17:13 | 0.0 | 0.1 |
-| 2026-12-28 17:20 | 2026-12-28 22:20 | 5.0 |  |
+| 2026-12-28 17:20 | 2026-12-28 23:56 | 6.6 | 0.0 |
+| 2026-12-28 23:59 | 2026-12-29 09:24 | 9.4 | 0.0 |
+| 2026-12-29 09:26 | 2026-12-29 09:26 | 0.0 | 0.0 |
+| 2026-12-29 09:29 | 2026-12-29 09:29 | 0.0 | 0.0 |
+| 2026-12-29 09:31 | 2026-12-29 09:31 | 0.0 | 0.0 |
+| 2026-12-29 09:34 | 2026-12-29 09:38 | 0.1 | 0.0 |
+| 2026-12-29 09:41 | 2026-12-29 09:41 | 0.0 | 0.0 |
+| 2026-12-29 09:43 | 2026-12-29 09:43 | 0.0 | 0.0 |
+| 2026-12-29 09:45 | 2026-12-29 09:48 | 0.0 | 0.1 |
+| 2026-12-29 09:51 | 2026-12-29 22:48 | 13.0 |  |
 
-## Items published since the heartbeat began: 64
+## Items published since the heartbeat began: 66
 
-- published while the listener WAS running: 30; from publication to seeing it, middle 52 minutes -- this part is the source's own delay
+- published while the listener WAS running: 32; from publication to seeing it, middle 52 minutes -- this part is the source's own delay
 - published while it was NOT running: 34; middle 20 minutes -- this part is ours
 
 | published (New York) | who | first source | listener running then | minutes until seen | title |
@@ -998,3 +1007,5 @@ From the heartbeat the listener writes on every pass (TRACK 3.150). A pause of m
 | 2026-12-26 18:30 | SKHY | SK Hynix newsroom | yes | 0 | SK hynix Completes Development and Begins Mass Production of |
 | 2026-12-26 18:31 | SKHY | PR Newswire | yes | 3 | SK hynix Completes Development and Begins Mass Production of |
 | 2026-12-28 10:15 | NVDA | PR Newswire | yes | 1 | NVIDIA (NASDAQ: NVDA) INVESTOR ALERT: JANUARY 8, 2027 DEADLI |
+| 2026-12-29 09:24 | GOOG | SEC filings | yes | 2 | 8-K items n/a |
+| 2026-12-29 21:08 | INTC | PR Newswire | yes | 74 | Intel Corporation Class Action Reminder - Robbins LLP Encour |

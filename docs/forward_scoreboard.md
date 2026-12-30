@@ -9,9 +9,9 @@ Signal = last completed US close; **entry = next US session**; exit = H trading 
 
 | model | matured trades | mean spread | hit-rate | NON-OVERLAP trades | NON-OVERLAP mean spread |
 |---|---|---|---|---|---|
-| model_1_baseline | 81 | +1.581% | 56% | 17 | +2.663% |
-| model_2_horizon_trend | 76 | -3.936% | 46% | 8 | -0.321% |
-| model_3_overfit | 66 | -5.097% | 45% | 4 | -6.361% |
+| model_1_baseline | 85 | +1.595% | 56% | 17 | +2.663% |
+| model_2_horizon_trend | 80 | -3.694% | 48% | 8 | -0.321% |
+| model_3_overfit | 70 | -4.662% | 46% | 4 | -6.361% |
 
 *Naive column counts overlapping daily entries (they share most of their days, so significance would be inflated). The NON-OVERLAP column samples every H-th trade and is the statistically honest one.*
 
@@ -19,38 +19,50 @@ Signal = last completed US close; **entry = next US session**; exit = H trading 
 
 | signal date | entry date | model | regime | longs | shorts | H | status | spread |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-28 | 2026-12-29 | model_1_baseline | 3 | PLTR, LMT, MSFT, XLV, XLP | REMX, ARM, FLY, DRAM, SNDK | 5 | pending | pending |
+| 2026-12-28 | 2026-12-29 | model_2_horizon_trend | 3 | IAU, GLD, SPCX, SLV, MU | ARM, URNM, INTC, REMX, FLY | 10 | pending | pending |
+| 2026-12-28 | 2026-12-29 | model_3_overfit | 3 | SNDK, DRAM, SLV, PLTR, MU | LMT, UUP, REMX, FLY, INTC | 20 | pending | pending |
+| 2026-12-24 | 2026-12-28 | model_1_baseline | 3 | PLTR, LMT, MSFT, XLV, XLP | REMX, ARM, FLY, DRAM, SNDK | 5 | pending | pending |
+| 2026-12-24 | 2026-12-28 | model_2_horizon_trend | 3 | SPCX, DRAM, MU, IAU, GLD | INTC, LMT, URNM, REMX, FLY | 10 | pending | pending |
+| 2026-12-24 | 2026-12-28 | model_3_overfit | 3 | DRAM, SNDK, SLV, MU, PLTR | UUP, LMT, XLE, REMX, FLY | 20 | pending | pending |
+| 2026-12-23 | 2026-12-24 | model_1_baseline | 3 | LMT, PLTR, MSFT, XLV, HACK | INTC, REMX, FLY, DRAM, SNDK | 5 | pending | pending |
+| 2026-12-23 | 2026-12-24 | model_2_horizon_trend | 3 | TSLA, CIBR, HACK, DRAM, NVDA | INTC, URA, SNDK, URNM, REMX | 10 | pending | pending |
+| 2026-12-23 | 2026-12-24 | model_3_overfit | 3 | DRAM, SNDK, PLTR, MU, ARM | LMT, URNM, REMX, FLY, SPCX | 20 | pending | pending |
+| 2026-12-22 | 2026-12-23 | model_1_baseline | 3 | LMT, PLTR, MSFT, HACK, ITA | ARM, REMX, INTC, DRAM, SNDK | 5 | pending | pending |
+| 2026-12-22 | 2026-12-23 | model_2_horizon_trend | 3 | HACK, CIBR, XLP, MLPA, TLT | DRAM, URNM, SPCX, REMX, FLY | 10 | pending | pending |
+| 2026-12-22 | 2026-12-23 | model_3_overfit | 3 | DRAM, PLTR, MU, HACK, CIBR | URA, URNM, REMX, SPCX, FLY | 20 | pending | pending |
 | 2026-12-21 | 2026-12-22 | model_1_baseline | 3 | LMT, MSFT, HACK, PLTR, ITA | REMX, INTC, FLY, DRAM, SNDK | 5 | pending | pending |
 | 2026-12-21 | 2026-12-22 | model_2_horizon_trend | 3 | IAU, GLD, SLV, XLP, HACK | INTC, SNDK, REMX, DRAM, FLY | 10 | pending | pending |
 | 2026-12-21 | 2026-12-22 | model_3_overfit | 3 | SLV, PLTR, FNGS, MSFT, MAGS | SNDK, REMX, INTC, DRAM, FLY | 20 | pending | pending |
 | 2026-12-18 | 2026-12-21 | model_1_baseline | 3 | PLTR, LMT, MSFT, HACK, ITA | REMX, FLY, INTC, DRAM, SNDK | 5 | pending | pending |
 | 2026-12-18 | 2026-12-21 | model_2_horizon_trend | 3 | XLP, IAU, TLT, GLD, SLV | ARM, REMX, SPCX, DRAM, FLY | 10 | pending | pending |
 | 2026-12-18 | 2026-12-21 | model_3_overfit | 3 | PLTR, MSFT, SLV, FNGS, MAGS | ORCL, REMX, DRAM, SPCX, FLY | 20 | pending | pending |
-| 2026-12-17 | 2026-12-18 | model_1_baseline | 3 | PLTR, JETS, HACK, ITA, XAR | REMX, SLV, USO, DRAM, SNDK | 5 | pending | pending |
+| 2026-12-17 | 2026-12-18 | model_1_baseline | 3 | PLTR, JETS, HACK, ITA, XAR | REMX, SLV, USO, DRAM, SNDK | 5 | matured | +3.306% |
 | 2026-12-17 | 2026-12-18 | model_2_horizon_trend | 3 | PLTR, USO, HACK, LMT, WCLD | URNM, FLY, DRAM, ARM, SPCX | 10 | pending | pending |
 | 2026-12-17 | 2026-12-18 | model_3_overfit | 3 | USO, PLTR, HACK, LMT, XLP | URNM, ARM, ORCL, DRAM, SPCX | 20 | pending | pending |
-| 2026-12-16 | 2026-12-17 | model_1_baseline | 3 | FLY, INTC, PLTR, MU, XSD | XLE, SPCX, XLV, SLV, USO | 5 | pending | pending |
+| 2026-12-16 | 2026-12-17 | model_1_baseline | 3 | FLY, INTC, PLTR, MU, XSD | XLE, SPCX, XLV, SLV, USO | 5 | matured | -3.171% |
 | 2026-12-16 | 2026-12-17 | model_2_horizon_trend | 3 | PLTR, MU, XAR, ITA, LMT | INTC, NVDA, ORCL, ARM, DRAM | 10 | pending | pending |
 | 2026-12-16 | 2026-12-17 | model_3_overfit | 3 | PLTR, FLY, SNDK, USO, HACK | NVDA, ORCL, SPCX, ARM, DRAM | 20 | pending | pending |
-| 2026-12-15 | 2026-12-16 | model_1_baseline | 3 | FLY, INTC, MU, SNDK, XSD | XLV, SLV, UUP, USO, SPCX | 5 | pending | pending |
+| 2026-12-15 | 2026-12-16 | model_1_baseline | 3 | FLY, INTC, MU, SNDK, XSD | XLV, SLV, UUP, USO, SPCX | 5 | matured | +1.528% |
 | 2026-12-15 | 2026-12-16 | model_2_horizon_trend | 3 | PLTR, FLY, MU, XAR, ITA | SPCX, ORCL, NVDA, ARM, DRAM | 10 | pending | pending |
 | 2026-12-15 | 2026-12-16 | model_3_overfit | 3 | FLY, PLTR, USO, SNDK, HACK | ORCL, SPCX, NVDA, ARM, DRAM | 20 | pending | pending |
-| 2026-12-14 | 2026-12-15 | model_1_baseline | 3 | FLY, PLTR, INTC, MU, XSD | XLE, UUP, SLV, SPCX, USO | 5 | pending | pending |
+| 2026-12-14 | 2026-12-15 | model_1_baseline | 3 | FLY, PLTR, INTC, MU, XSD | XLE, UUP, SLV, SPCX, USO | 5 | matured | +5.802% |
 | 2026-12-14 | 2026-12-15 | model_2_horizon_trend | 3 | SNDK, INTC, HACK, CIBR, MU | SLV, URA, URNM, REMX, SPCX | 10 | pending | pending |
 | 2026-12-14 | 2026-12-15 | model_3_overfit | 3 | PLTR, HACK, INTC, SNDK, CIBR | ORCL, URA, REMX, URNM, SPCX | 20 | pending | pending |
 | 2026-12-11 | 2026-12-14 | model_1_baseline | 3 | FLY, PLTR, INTC, MU, XSD | XLV, UUP, SLV, USO, SPCX | 5 | matured | +11.744% |
 | 2026-12-11 | 2026-12-14 | model_2_horizon_trend | 3 | HACK, CIBR, WCLD, MSFT, FNGS | SLV, REMX, URA, URNM, SPCX | 10 | pending | pending |
 | 2026-12-11 | 2026-12-14 | model_3_overfit | 3 | HACK, MU, CIBR, SNDK, ARM | URA, URNM, REMX, FLY, SPCX | 20 | pending | pending |
 | 2026-12-10 | 2026-12-11 | model_1_baseline | 3 | FLY, INTC, SNDK, MU, PLTR | SLV, USO, TLT, UUP, SPCX | 5 | matured | +5.863% |
-| 2026-12-10 | 2026-12-11 | model_2_horizon_trend | 3 | FLY, NVDA, INTC, HACK, CIBR | LMT, URA, REMX, URNM, SPCX | 10 | pending | pending |
+| 2026-12-10 | 2026-12-11 | model_2_horizon_trend | 3 | FLY, NVDA, INTC, HACK, CIBR | LMT, URA, REMX, URNM, SPCX | 10 | matured | +1.688% |
 | 2026-12-10 | 2026-12-11 | model_3_overfit | 3 | SNDK, ARM, DRAM, INTC, NVDA | USO, REMX, LMT, URNM, SPCX | 20 | pending | pending |
 | 2026-12-09 | 2026-12-10 | model_1_baseline | 3 | PLTR, HACK, JETS, ITA, FLY | SLV, USO, SPCX, DRAM, SNDK | 5 | matured | -5.653% |
-| 2026-12-09 | 2026-12-10 | model_2_horizon_trend | 3 | NVDA, ASML, MSFT, TSM, HACK | SNDK, URA, URNM, REMX, FLY | 10 | pending | pending |
+| 2026-12-09 | 2026-12-10 | model_2_horizon_trend | 3 | NVDA, ASML, MSFT, TSM, HACK | SNDK, URA, URNM, REMX, FLY | 10 | matured | +4.765% |
 | 2026-12-09 | 2026-12-10 | model_3_overfit | 3 | DRAM, SLV, FNGS, TSM, MSFT | SNDK, URNM, INTC, REMX, FLY | 20 | pending | pending |
 | 2026-12-08 | 2026-12-09 | model_1_baseline | 3 | PLTR, JETS, ITA, TSLA, XAR | SLV, SNDK, DRAM, USO, SPCX | 5 | matured | +0.089% |
-| 2026-12-08 | 2026-12-09 | model_2_horizon_trend | 3 | FLY, TSM, NVDA, CIBR, HACK | SNDK, URA, REMX, URNM, SPCX | 10 | pending | pending |
+| 2026-12-08 | 2026-12-09 | model_2_horizon_trend | 3 | FLY, TSM, NVDA, CIBR, HACK | SNDK, URA, REMX, URNM, SPCX | 10 | matured | +1.488% |
 | 2026-12-08 | 2026-12-09 | model_3_overfit | 3 | DRAM, ARM, MU, TSM, SNDK | XLE, LMT, URNM, REMX, SPCX | 20 | pending | pending |
 | 2026-12-07 | 2026-12-08 | model_1_baseline | 3 | FLY, INTC, PLTR, XSD, MU | IAU, GLD, SLV, USO, SPCX | 5 | matured | -1.506% |
-| 2026-12-07 | 2026-12-08 | model_2_horizon_trend | 3 | DRAM, TSM, NVDA, MSFT, IAU | LMT, URNM, ARM, REMX, FLY | 10 | pending | pending |
+| 2026-12-07 | 2026-12-08 | model_2_horizon_trend | 3 | DRAM, TSM, NVDA, MSFT, IAU | LMT, URNM, ARM, REMX, FLY | 10 | matured | -4.315% |
 | 2026-12-07 | 2026-12-08 | model_3_overfit | 3 | DRAM, SLV, TSM, MU, FNGS | INTC, UUP, XLE, REMX, FLY | 20 | pending | pending |
 | 2026-12-04 | 2026-12-07 | model_1_baseline | 3 | PLTR, MSFT, LMT, WCLD, HACK | ARM, REMX, INTC, DRAM, SNDK | 5 | matured | -0.026% |
 | 2026-12-04 | 2026-12-07 | model_2_horizon_trend | 3 | DRAM, SLV, TSM, MU, IAU | UUP, LMT, URNM, REMX, FLY | 10 | matured | +1.800% |
@@ -72,16 +84,16 @@ Signal = last completed US close; **entry = next US session**; exit = H trading 
 | 2026-11-27 | 2026-11-30 | model_3_overfit | 3 | PLTR, IAU, GLD, SLV, ITA | XSD, ORCL, ASML, INTC, ARM | 20 | pending | pending |
 | 2026-11-25 | 2026-11-27 | model_1_baseline | 3 | FLY, DRAM, SNDK, INTC, MU | GLD, XLP, TLT, UUP, TSLA | 5 | matured | +9.256% |
 | 2026-11-25 | 2026-11-27 | model_2_horizon_trend | 3 | PLTR, SNDK, MU, XAR, ITA | WCLD, TSLA, ORCL, SPCX, DRAM | 10 | matured | +7.908% |
-| 2026-11-25 | 2026-11-27 | model_3_overfit | 3 | PLTR, FLY, SNDK, SLV, IAU | URNM, XSD, ORCL, ARM, DRAM | 20 | pending | pending |
+| 2026-11-25 | 2026-11-27 | model_3_overfit | 3 | PLTR, FLY, SNDK, SLV, IAU | URNM, XSD, ORCL, ARM, DRAM | 20 | matured | -3.590% |
 | 2026-11-24 | 2026-11-25 | model_1_baseline | 3 | FLY, INTC, SNDK, DRAM, MU | IAU, GLD, UUP, SLV, SPCX | 5 | matured | +19.229% |
 | 2026-11-24 | 2026-11-25 | model_2_horizon_trend | 3 | SNDK, PLTR, MU, SOXX, SMH | FLY, REMX, ORCL, TSLA, SPCX | 10 | matured | +6.257% |
-| 2026-11-24 | 2026-11-25 | model_3_overfit | 3 | PLTR, SNDK, FLY, SLV, MU | LMT, URNM, ARM, ORCL, DRAM | 20 | pending | pending |
+| 2026-11-24 | 2026-11-25 | model_3_overfit | 3 | PLTR, SNDK, FLY, SLV, MU | LMT, URNM, ARM, ORCL, DRAM | 20 | matured | +4.350% |
 | 2026-11-23 | 2026-11-24 | model_1_baseline | 3 | FLY, SNDK, ARM, MU, INTC | XLV, XLP, UUP, TLT, TSLA | 5 | matured | +11.409% |
 | 2026-11-23 | 2026-11-24 | model_2_horizon_trend | 3 | FLY, PLTR, SNDK, INTC, ARM | GLD, TLT, UUP, SLV, LMT | 10 | matured | +3.756% |
-| 2026-11-23 | 2026-11-24 | model_3_overfit | 3 | FLY, PLTR, SNDK, ARM, URA | XLP, UUP, LMT, TLT, XLV | 20 | pending | pending |
+| 2026-11-23 | 2026-11-24 | model_3_overfit | 3 | FLY, PLTR, SNDK, ARM, URA | XLP, UUP, LMT, TLT, XLV | 20 | matured | +13.459% |
 | 2026-11-20 | 2026-11-23 | model_1_baseline | 3 | FLY, DRAM, SNDK, INTC, ARM | TSLA, IAU, GLD, UUP, TLT | 5 | matured | +5.147% |
 | 2026-11-20 | 2026-11-23 | model_2_horizon_trend | 3 | FLY, SNDK, ARM, DRAM, INTC | IAU, GLD, SPCX, USO, SLV | 10 | matured | -5.815% |
-| 2026-11-20 | 2026-11-23 | model_3_overfit | 3 | SNDK, FLY, INTC, ARM, XSD | TLT, URNM, UUP, LMT, USO | 20 | pending | pending |
+| 2026-11-20 | 2026-11-23 | model_3_overfit | 3 | SNDK, FLY, INTC, ARM, XSD | TLT, URNM, UUP, LMT, USO | 20 | matured | -4.166% |
 | 2026-11-19 | 2026-11-20 | model_1_baseline | 3 | FLY, DRAM, SNDK, INTC, ARM | TSLA, IAU, GLD, UUP, TLT | 5 | matured | +8.426% |
 | 2026-11-19 | 2026-11-20 | model_2_horizon_trend | 3 | FLY, ARM, PLTR, SNDK, NVDA | TLT, SLV, USO, REMX, URNM | 10 | matured | +5.017% |
 | 2026-11-19 | 2026-11-20 | model_3_overfit | 3 | SNDK, FLY, INTC, ARM, NVDA | AMLP, DRAM, UUP, USO, URNM | 20 | matured | +8.192% |
