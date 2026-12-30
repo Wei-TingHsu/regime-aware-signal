@@ -7,7 +7,7 @@ The daily detector (src.missed_news) already asks it once a day. This file asks 
 
     python -m src.press_index check      # free, 5 to 30 minutes: HOW LATE IS THE INDEX? Five stories whose true minute is known; one table
     python -m src.press_index watch      # free, runs until Ctrl+C (Window 4): reads the index's plain files as they come out (every 15 minutes); a line when a story reaches 2, 3, 5 publishers
-    python -m src.press_index history --days 10   # free: downloads the files of the last 10 days (about 156 MB a day) and builds the stories of every pool share for every session
+    python -m src.press_index history --days 10   # free: downloads the files of the last 10 days (about 103 MB a day; nothing of it stays on the disk but the headlines that name a watched company) and builds the stories of every pool share for every session
     python -m src.press_index report     # free, at once: what the watcher did (answers and refusals, stories a day, delays) -> docs/press_index.md
     python -m src.press_index probe      # free, 2 to 5 minutes (TRACK 3.174): a SECOND door of the same project, plain files in place of the search service that refuses
                                          # most questions: do the files exist today, how big is a day, and at which minute did they hold two stories whose true minute is known?
@@ -32,7 +32,7 @@ HIST = P / "history_stories.jsonl"; HDONE = P / "history_done.jsonl"; CHECKF = P
 EXTRA = {"AAPL": ["Apple"], "CSCO": ["Cisco"], "EMR": ["Emerson Electric"], "GE": ["GE Aerospace", "General Electric"], "IBM": ["International Business Machines", "IBM"], "QCOM": ["Qualcomm"], "TXN": ["Texas Instruments"]}      # the pool shares the daily detector does not ask about
 GROUPS = [["NVDA", "OPENAI", "ANTHROPIC"], ["AMD", "MU", "INTC", "AVGO", "QCOM", "TXN"], ["SNDK", "SKHY", "ORCL", "TSM", "CRWD", "CSCO"], ["GOOG", "META", "AAPL"], ["AMZN", "MSFT", "IBM", "GE", "EMR"]]      # one question a group; the much-written-about names apart (a question returns at most 250 articles)
 STEP = 60; LOOK_H = 2; LEVELS = (2, 3, 5); KEEP_H = 36; HPAUSE = 30.0; SEED = 20261229      # the watcher looks once a minute; the files come out every 15 minutes
-TRY_AGES = (2, 5, 10, 20); FDAYS = P / "files_days.jsonl"; FDONE = P / "files_done.json"; DAY_MB = 156      # a minute's file is asked for when it is 2, 5, 10 and 20 minutes old, then left; a day of files measured on 29 Dec 2026: about 156 MB
+TRY_AGES = (2, 5, 10, 20); FDAYS = P / "files_days.jsonl"; FDONE = P / "files_done.json"; DAY_MB = 103      # a minute's file is asked for when it is 2, 5, 10 and 20 minutes old, then left; a day of files: about 103 MB (the middle of the first 10 whole days, 78 to 131; the 156 of 29 Dec came from 46 minutes of one busy hour)
 RANGE = "https://api.gdeltproject.org/api/v2/doc/doc?query={q}&mode=artlist&maxrecords=250&startdatetime={a}&enddatetime={b}&sort=dateasc&format=json"
 # stories whose TRUE minute is known from another source (the quiz key of 27 Dec, TRACK 3.169): label, words asked (a second try if the first finds nothing), true time New York
 KNOWN = [("S&P Global cut NVIDIA's credit rating to AA-", ['Nvidia "credit rating"', "Nvidia rating downgrade"], "2026-12-22 12:05"),
@@ -79,6 +79,24 @@ def _named(title: str, nm: list) -> bool:
     return any(re.search(rf"(?<![A-Za-z0-9]){re.escape(n)}(?![A-Za-z0-9])", title, re.I if len(n) >= 6 else 0) for n in nm)      # the headline itself must name the company (the rule of src.missed_news)
 
 
+TWO = {"co.uk", "org.uk", "ac.uk", "gov.uk", "com.au", "net.au", "org.au", "co.nz", "co.in", "net.in", "org.in", "com.pk", "com.sg", "com.my", "com.hk", "com.tw", "com.cn", "co.jp", "co.kr", "co.za", "com.br", "com.mx", "com.ph", "com.ng", "co.id", "com.tr", "com.bd", "com.np", "co.ke", "com.gh", "com.eg", "com.sa", "co.il", "com.ua", "com.vn", "co.th"}
+def _pub(domain: str) -> str:
+    """the publisher of an article: its site without sub-sites ('radionow1057.iheart.com' and 'eagle929online.iheart.com' are one publisher, iheart.com; found on 30 Dec: one how-to article counted as 223 publishers)"""
+    d = str(domain).lower().strip("."); L = d.split(".")
+    if len(L) <= 2: return d
+    return ".".join(L[-3:]) if ".".join(L[-2:]) in TWO else ".".join(L[-2:])
+
+
+FILE_MINUTES = (0, 1, 2, 3, 4, 5, 6)      # the files come out in the minutes 1, 2 and 3 after each quarter hour (every file of the probe and of the watcher's first night); asked for: 0 to 6
+def _file_minutes() -> tuple:
+    """which minutes after a quarter hour are asked for. Checked against the days already on this computer (downloaded with EVERY minute asked): if a single headline there came in a minute outside 0 to 6, every minute is asked, as before"""
+    mm = Counter()
+    for f in sorted(RAW.glob("files_*.jsonl")):
+        for r in _jl(f):
+            try: mm[int(str(r.get("when", ""))[14:16]) % 15] += 1
+            except ValueError: pass
+    _file_minutes.seen = mm
+    return FILE_MINUTES if mm and not any(k not in FILE_MINUTES for k in mm) else tuple(range(15))
 def _clean(title: str) -> str:
     """the headline without the outlet's name at its end ('... | The Motley Fool', '... - Daily Star')"""
     t = " ".join(str(title).split()); m = re.match(r"^(.{25,}?)\s[|\u2013\u2014-]\s[^|\u2013\u2014-]{2,40}$", t); return m.group(1) if m else t
@@ -94,7 +112,7 @@ def _named_rows(rows: list, NM: dict) -> list:
         hit = [tk for tk, nm in NM.items() if _named(ti, nm)]
         if not hit: continue
         url = str(r.get("url", "")); dom = str(r.get("domain") or urllib.parse.urlparse(url).netloc).lower()
-        out.append(dict(title=ti, domain=dom[4:] if dom.startswith("www.") else dom, url=url, pub=str(r.get("date", ""))[:19], tk=hit))
+        out.append(dict(title=ti, domain=_pub(dom), url=url, pub=str(r.get("date", ""))[:19], tk=hit))
     return out
 
 
@@ -171,13 +189,16 @@ def cmd_watch(step: int):
             seen.add(r.get("url")); t = datetime.fromisoformat(r["when"])
             if t >= cut:
                 for tk in r.get("tk", []):
-                    if tk in C: _join(C[tk], tk, dict(title=r["title"], domain=r["domain"], url=r["url"], when=t), NM[tk])
+                    if tk in C: _join(C[tk], tk, dict(title=r["title"], domain=_pub(r["domain"]), url=r["url"], when=t), NM[tk])
     try: done = set(json.loads(FDONE.read_text()))
     except Exception: done = set()
     if not PASSES.exists(): PASSES.write_text("at_utc,group,answered,articles,new,note\n")
+    try: beat0 = datetime.fromisoformat(json.loads(BEAT.read_text())["last"])      # when the watcher last looked before this start: the files since then are fetched first, so that a stop loses nothing (up to 24 hours)
+    except Exception: beat0 = None
     print(f"Press index watcher on the files (free): {len(NM)} names. It looks once every {step} seconds; the index puts out new files every 15 minutes, about {DAY_MB} MB a day. A line appears when a story reaches {', '.join(map(str, LEVELS))} different publishers. "
           f"It also writes down when there is no network and warns when the listener is off. Nothing is paid. Stop with Ctrl+C.", flush=True)
-    i = 0; mem = {}; last_alarm = 0.0; tried = {}; last_row = 0.0; mb = 0.0
+    i = 0; mem = {}; last_alarm = 0.0; tried = {}; last_row = 0.0; mb = 0.0; last_good = beat0; FM = _file_minutes()
+    print("   " + ("It asks only for the minutes 0 to 6 after each quarter hour: every file of the days on this computer came in those minutes." if len(FM) < 15 else "It asks for every minute (the days on this computer do not yet show that the files keep to fixed minutes)."), flush=True)
     try:
         while True:
             t0 = time.time(); now = datetime.now(timezone.utc); nowm = now.replace(second=0, microsecond=0); i += 1; cold = i == 1; top = {}; nfiles = 0; nart = 0; n_new = 0; errs = 0; note = ""
@@ -189,9 +210,11 @@ def cmd_watch(step: int):
                 if up == "down": print(f"  {now.astimezone(NY):%H:%M} New York: NO NETWORK (this computer cannot find an internet address); written down", flush=True)
                 elif i > 1: print(f"  {now.astimezone(NY):%H:%M} New York: the network is back", flush=True)
             if up == "up":
-                for age in range(30, 0, -1):      # oldest first, so that a story's publishers are counted in the order the index saw them
+                back = 30 if last_good is None else int(min(1440, max(30, (now - last_good).total_seconds() / 60 + 25)))      # after a time without network: back to the last good pass, so that no batch is lost (found on 30 Dec: about five batches lost in an outage of 1.9 hours)
+                if back > 30: print(f"  {now.astimezone(NY):%H:%M} New York: catching up: the files of the last {back / 60:.1f} hours that this computer does not hold yet (about {back / 1440 * DAY_MB:.0f} MB, free)", flush=True)
+                for age in range(back, 0, -1):      # oldest first, so that a story's publishers are counted in the order the index saw them
                     t = nowm - timedelta(minutes=age); key = t.strftime("%Y%m%d%H%M"); n = tried.get(key, 0)
-                    if key in done or n >= len(TRY_AGES) or (age < TRY_AGES[n] and not cold): continue
+                    if t.minute % 15 not in FM or key in done or n >= len(TRY_AGES) or (age < TRY_AGES[min(n, len(TRY_AGES) - 1)] and not cold and age <= 30): continue
                     st, rows, nb = _galfile(t)
                     if st.startswith("error"):
                         errs += 1; note = st
@@ -206,14 +229,15 @@ def cmd_watch(step: int):
                         for tk in a["tk"]:
                             s, lvl = _join(C[tk], tk, dict(title=a["title"], domain=a["domain"], url=a["url"], when=t), NM[tk])
                             if s is None or lvl not in LEVELS or (s["key"], lvl) in ann: continue
-                            ann.add((s["key"], lvl)); _add(STORIES, dict(at=now.isoformat(timespec="seconds"), ny=f"{now.astimezone(NY):%Y-%m-%d %H:%M}", tk=tk, level=lvl, key=s["key"], head=s["head"], first_seen=s["first"].isoformat(), seen_now=t.isoformat(), domains=s["domains"][:5], url=s["url"], cold=cold, src="files"))
+                            ann.add((s["key"], lvl)); _add(STORIES, dict(at=now.isoformat(timespec="seconds"), ny=f"{now.astimezone(NY):%Y-%m-%d %H:%M}", tk=tk, level=lvl, key=s["key"], head=s["head"], first_seen=s["first"].isoformat(), seen_now=t.isoformat(), domains=s["domains"][:5], url=s["url"], cold=cold or age > 30, src="files"))      # cold: seen late (first round after a start, or a file older than 30 minutes fetched after a time without network)
                             top[s["key"]] = (lvl, tk, s)
+                if errs < 3: last_good = now
                 for lvl, tk, s in top.values(): print(f"  {now.astimezone(NY):%H:%M} New York | {tk} | {lvl} publishers | the index first saw it {s['first'].astimezone(NY):%d %b %H:%M} | {s['head'][:110]}", flush=True)      # one line a story a pass: the highest count reached
             else: note = "no network"
-            if nfiles or errs or up == "down" or time.time() - last_row > 900:      # a row when something happened, and one every 15 minutes
-                last_row = time.time(); what = (f"{nfiles} files" if nfiles else "") + ((" " + note) if note else "")
+            if nfiles or errs or (up == "down" and mem.get("row_down") != True) or time.time() - last_row > 900:      # a row when something happened (one when an outage begins), and one every 15 minutes
+                last_row = time.time(); mem["row_down"] = up == "down"; what = (f"{nfiles} files" if nfiles else "") + ((" " + note) if note else "")
                 with PASSES.open("a") as f: f.write(f"{now.isoformat(timespec='seconds')},files,{0 if (errs or up == 'down') else 1},{nart},{n_new},{what.strip()}\n")
-            try: BEAT.write_text(json.dumps({"last": now.isoformat()})); FDONE.write_text(json.dumps(sorted(done)[-600:]))
+            try: BEAT.write_text(json.dumps({"last": now.isoformat()})); FDONE.write_text(json.dumps(sorted(done)[-400:]))
             except Exception: pass
             if nfiles: print(f"  {now.astimezone(NY):%H:%M} New York: {nfiles} new file{'s' if nfiles > 1 else ''}, {nart:,} articles, {n_new} new headlines that name a watched company" + (" (first round after the start)" if cold else ""), flush=True)
             elif i % max(1, 3600 // step) == 0: print(f"  {now.astimezone(NY):%H:%M} New York: alive; no new file in this minute; {mb:.0f} MB downloaded since the start", flush=True)
@@ -225,7 +249,7 @@ def cmd_watch(step: int):
                 except Exception: pass
             old = now - timedelta(hours=KEEP_H); lim = (nowm - timedelta(minutes=45)).strftime("%Y%m%d%H%M"); lim6 = (nowm - timedelta(hours=6)).strftime("%Y%m%d%H%M")
             for tk in C: C[tk] = [s for s in C[tk] if s["first"] >= old]
-            tried = {k: v for k, v in tried.items() if k >= lim}; done = {k for k in done if k >= lim6}
+            tried = {k: v for k, v in tried.items() if k >= lim}; done = {k for k in done if k >= (nowm - timedelta(hours=26)).strftime("%Y%m%d%H%M")}
             if len(seen) > 300000: seen = set(list(seen)[-150000:])
             time.sleep(max(1.0, step - (time.time() - t0)))
     except KeyboardInterrupt: print("\nstopped.")
@@ -234,7 +258,12 @@ def cmd_watch(step: int):
 # ---------------------------------------------------------------- history: the press of the past sessions
 def _day_minute(t):
     """one minute's file, reduced at once to what is kept (a whole day of lines would not fit in memory)"""
-    st, rows, nb = _galfile(t); return t, st, nb, len(rows), sum(1 for r in rows if _eng(r)), (_named_rows(rows, _day_minute.NM) if st == "ok" else [])
+    if _day_minute.stop: return t, "error stopped", 0, 0, 0, []
+    st, rows, nb = _galfile(t)
+    if st.startswith("error"):
+        _day_minute.errs += 1
+        if _day_minute.errs >= 40: _day_minute.stop = True      # the host does not answer: the rest of the day is not hammered
+    return t, st, nb, len(rows), sum(1 for r in rows if _eng(r)), (_named_rows(rows, _day_minute.NM) if st == "ok" else [])
 
 
 def cmd_history(days: int, workers: int):
@@ -242,20 +271,24 @@ def cmd_history(days: int, workers: int):
     from concurrent.futures import ThreadPoolExecutor
     NM = names(); _day_minute.NM = NM; RAW.mkdir(parents=True, exist_ok=True); today = datetime.now(timezone.utc).replace(hour=0, minute=0, second=0, microsecond=0); have = {r["day"] for r in _jl(FDAYS) if r.get("complete")}
     want = [today - timedelta(days=k) for k in range(1, days + 1)]; todo = [d for d in want if f"{d:%Y-%m-%d}" not in have]
-    print(f"THE PRESS OF THE PAST, from the index's plain files: the last {days} days, {len(want) - len(todo)} on this computer, {len(todo)} to download, the newest first. Free. About {DAY_MB} MB a day (measured 29 Dec), so about {len(todo) * DAY_MB / 1000:.1f} GB now. "
+    FM = _file_minutes(); sm = _file_minutes.seen
+    print(f"THE PRESS OF THE PAST, from the index's plain files: the last {days} days, {len(want) - len(todo)} on this computer, {len(todo)} to download, the newest first. Free. About {DAY_MB} MB a day (measured on 10 whole days), so about {len(todo) * DAY_MB / 1000:.1f} GB now; nothing of it stays on the disk but the headlines that name a watched company. "
           f"The time left is printed after the first day (not measured before). It goes on where it stopped; safe to stop with Ctrl+C.", flush=True)
+    print("   Minute after the quarter hour in which the files of the days on this computer came: " + (", ".join(f"{k}: {v:,}" for k, v in sorted(sm.items())) or "no day on this computer yet") + ". -> " + (f"only the minutes 0 to 6 are asked for ({len(FM) * 96} requests a day, not 1,440), {workers} at a time." if len(FM) < 15 else f"every minute is asked for, {workers} at a time."), flush=True)
     t00 = time.time()
     try:
         for k, d in enumerate(todo, 1):
-            t0 = time.time(); mins = [d + timedelta(minutes=m) for m in range(1440)]
+            t0 = time.time(); mins = [d + timedelta(minutes=m) for m in range(1440) if m % 15 in FM]; _day_minute.errs = 0; _day_minute.stop = False
             with ThreadPoolExecutor(max_workers=workers) as ex: R = list(ex.map(_day_minute, mins))
-            bad = [r[0] for r in R if r[1].startswith("error")]
-            if bad: time.sleep(5); R = [r for r in R if not r[1].startswith("error")] + [_day_minute(t) for t in bad]      # a second, slow try for what failed
+            bad = [r[0] for r in R if r[1].startswith("error")]; why = Counter(r[1] for r in R if r[1].startswith("error") and r[1] != "error stopped").most_common(1)
+            if bad and not _day_minute.stop: time.sleep(5); _day_minute.errs = 0; R = [r for r in R if not r[1].startswith("error")] + [_day_minute(t) for t in bad]      # a second, slow try for what failed
             bad = [r for r in R if r[1].startswith("error")]; ok = [r for r in R if r[1] == "ok"]; rows = sorted(((r[0], a) for r in ok for a in r[5]), key=lambda x: x[0])
+            if _day_minute.stop or (bad and not ok):
+                print(f"  {k} of {len(todo)}: {d:%d %b}: STOPPED. The file host did not answer ({why[0][0] if why else 'error'}; {len(bad)} of {len(mins)} minutes). Nothing of this day is kept. Check the network (is Window 4 still printing new files?), wait some minutes, and run the same command again; it goes on where it stopped.", flush=True); break
             with (RAW / f"files_{d:%Y-%m-%d}.jsonl").open("w", encoding="utf-8") as f:
                 for t, a in rows: f.write(json.dumps(dict(when=t.isoformat(), pub=a["pub"], domain=a["domain"], title=a["title"], url=a["url"], tk=a["tk"]), ensure_ascii=False) + "\n")
             _add(FDAYS, dict(day=f"{d:%Y-%m-%d}", at=datetime.now(timezone.utc).isoformat(timespec="seconds"), files=len(ok), mb=round(sum(r[2] for r in ok) / 1e6, 1), articles=sum(r[3] for r in ok), english=sum(r[4] for r in ok), named=len(rows), errors=len(bad), complete=not bad and len(ok) > 0))
-            print(f"  {k} of {len(todo)}: {d:%d %b}: {len(ok)} files, {sum(r[2] for r in ok) / 1e6:.0f} MB, {sum(r[3] for r in ok):,} articles, {len(rows):,} English headlines name a watched company" + (f"; {len(bad)} minutes FAILED (the day is asked again at the next run)" if bad else "") + ("; NO FILE AT ALL for this day" if not ok else "")
+            print(f"  {k} of {len(todo)}: {d:%d %b}: {len(ok)} files, {sum(r[2] for r in ok) / 1e6:.0f} MB, {sum(r[3] for r in ok):,} articles, {len(rows):,} English headlines name a watched company" + (f"; {len(bad)} minutes FAILED ({why[0][0] if why else 'error'}; the day is asked again at the next run)" if bad else "") + ("; NO FILE AT ALL for this day" if not ok else "")
                   + f"; {time.time() - t0:.0f} seconds; about {(len(todo) - k) * (time.time() - t00) / k / 60:.0f} minutes left", flush=True)
     except KeyboardInterrupt: print("\nstopped; run the same command again to go on.")
     build_stories()
@@ -264,15 +297,17 @@ def cmd_history(days: int, workers: int):
 def build_stories():
     """from the headlines on this computer: the stories of every pool share for every session with stored minute prices, with the minute the index saw the 1st, 2nd, 3rd and 5th publisher"""
     from src import missed_news as M, news_backtest as B, gemini_watch as W
-    NM = names(); days = {r["day"] for r in _jl(FDAYS) if r.get("complete")}; A = {tk: [] for tk in W.POOL}; seen = set()
+    NM = names(); days = {r["day"] for r in _jl(FDAYS) if r.get("complete")}; A = {tk: [] for tk in W.POOL}; seen = set(); mm = Counter()
     for f in sorted(RAW.glob("files_*.jsonl")):
         if f.stem[6:] not in days: continue
         for r in _jl(f):
             if r["url"] in seen: continue
             seen.add(r["url"])
             for tk in r.get("tk", []):
-                if tk in A: A[tk].append(dict(title=r["title"], domain=r["domain"], url=r["url"], when=datetime.fromisoformat(r["when"])))
-    print(f"Building the stories: {len(days)} whole days of files on this computer, {len(seen):,} headlines. Listing the sessions (free; Yahoo) ...", flush=True); H = []; D = []
+                if tk in A: A[tk].append(dict(title=r["title"], domain=_pub(r["domain"]), url=r["url"], when=datetime.fromisoformat(r["when"])))
+            mm[datetime.fromisoformat(r["when"]).minute % 15] += 1
+    odd = sum(v for k, v in mm.items() if k not in FILE_MINUTES)
+    print(f"Building the stories: {len(days)} whole days of files on this computer, {len(seen):,} headlines. Minute after the quarter hour in which the files came: " + ", ".join(f"{k}: {v:,}" for k, v in sorted(mm.items())) + (f". NOTE: {odd:,} headlines came in minutes outside 0 to 6; tell Claude." if odd else ".") + " Listing the sessions (free; Yahoo) ...", flush=True); H = []; D = []
     for tk in W.POOL:
         for d, a, b in B._windows(tk):
             ta = datetime.fromisoformat(a).replace(tzinfo=NY); tb = datetime.fromisoformat(b).replace(tzinfo=NY); u = ta.astimezone(timezone.utc); need = set()
@@ -283,7 +318,7 @@ def build_stories():
                 lv, pubs = levels(s["arts"])
                 if len(pubs) < 2: continue
                 n2 += 1; first = min(s["arts"], key=lambda x: x["when"]); iso = lambda k: lv[k].isoformat() if k in lv else None
-                H.append(dict(tk=tk, day=d, head=first["title"][:160], url=first["url"], n_pub=len(pubs), n_art=len(s["arts"]), t1=iso(1), t2=iso(2), t3=iso(3), t5=iso(5), domains=pubs[:5], src="files"))
+                H.append(dict(tk=tk, day=d, head=first["title"][:160], url=first["url"], n_pub=len(pubs), n_art=len(s["arts"]), t1=iso(1), t2=iso(2), t3=iso(3), t5=iso(5), domains=pubs[:5], src="files", v=2))      # v 2: sub-sites of one site are one publisher
             D.append(dict(tk=tk, day=d, start=a, end=b, articles=len(L), named=len(L), stories=len(S), stories2=n2, whole=True, src="files"))
     P.mkdir(parents=True, exist_ok=True)
     for f, X in ((HIST, H), (HDONE, D)): f.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in X), encoding="utf-8")
@@ -378,14 +413,14 @@ def write_doc():
             x["ok" if r.get("answered") == "1" else "busy" if "too many" in nt else "net" if "no network" in nt else "other"] += 1
         for d in sorted(by)[-10:]: x = by[d]; L.append(f"| {d} | {x['n']} | {x['ok']} | {x['busy']} | {x['net']} | {x['other']} | {100.0 * x['ok'] / x['n']:.0f}% |")
         L.append("")
-    S = _jl(STORIES)
+    S = [r for r in _jl(STORIES) if r.get("src") == "files"]      # 30 Dec: the 16 rows of the search-based watcher of 29 Dec (before 09:00 New York) are left out; they were counted in by mistake
     if S:
-        L += ["## Stories by the number of publishers reached, by New York day (last 10 days)", "", "| day | reached 2 | reached 3 | reached 5 | middle minutes from the index's first sight to 3 publishers | middle minutes the watcher was behind the index |", "|---|---|---|---|---|---|"]; by = {}
+        L += ["## Stories by the number of publishers reached, by New York day (last 10 days; the watcher on the files only)", "", "| day | reached 2 | reached 3 | reached 5 | middle minutes from the index's first sight to 2 publishers | to 3 publishers | middle minutes the watcher was behind the index |", "|---|---|---|---|---|---|---|"]; by = {}
         for r in S: by.setdefault(r["ny"][:10], []).append(r)
         mins = lambda a, b: (datetime.fromisoformat(a) - datetime.fromisoformat(b)).total_seconds() / 60.0
         for d in sorted(by)[-10:]:
-            X = by[d]; t3 = [mins(r["seen_now"], r["first_seen"]) for r in X if r["level"] == 3]; lag = [mins(r["at"], r["seen_now"]) for r in X if not r.get("cold")]
-            L.append(f"| {d} | {sum(r['level'] == 2 for r in X)} | {sum(r['level'] == 3 for r in X)} | {sum(r['level'] == 5 for r in X)} | {(format(statistics.median(t3), '.0f') if t3 else '')} | {(format(statistics.median(lag), '.0f') if lag else '')} |")
+            X = by[d]; t2 = [mins(r["seen_now"], r["first_seen"]) for r in X if r["level"] == 2]; t3 = [mins(r["seen_now"], r["first_seen"]) for r in X if r["level"] == 3]; lag = [mins(r["at"], r["seen_now"]) for r in X if not r.get("cold")]
+            L.append(f"| {d} | {sum(r['level'] == 2 for r in X)} | {sum(r['level'] == 3 for r in X)} | {sum(r['level'] == 5 for r in X)} | {(format(statistics.median(t2), '.0f') if t2 else '')} | {(format(statistics.median(t3), '.0f') if t3 else '')} | {(format(statistics.median(lag), '.0f') if lag else '')} |")
         week = [r for r in S if r["level"] == 3 and (now - datetime.fromisoformat(r["at"])).total_seconds() < 7 * 86400]; LI = {}; had = 0
         for r in week:
             nm = NM.get(r["tk"], [r["tk"]]); LI.setdefault(r["tk"], M._listener(r["tk"])); v, _w = M._had(dict(first=datetime.fromisoformat(r["first_seen"]), core=M._words(r["head"], nm)), LI[r["tk"]], nm); had += v != "MISSED"
@@ -402,12 +437,12 @@ def write_doc():
 def cmd_report():
     write_doc(); rows = 0
     if PASSES.exists(): rows = max(0, len(PASSES.read_text().splitlines()) - 1)
-    S = _jl(STORIES); b = None
+    S = [r for r in _jl(STORIES) if r.get("src") == "files"]; b = None
     try: b = datetime.fromisoformat(json.loads(BEAT.read_text())["last"])
     except Exception: pass
     print(f"Press index (free): the watcher's last pass " + (f"{b.astimezone(TPE):%d %b %H:%M} Taipei" if b else "never (start it in Window 4: caffeinate -dims python -m src.press_index watch)") + f"; {rows:,} rows on record; {sum(r['level'] == 3 for r in S):,} stories reached 3 publishers; history {len(_jl(HDONE))} share-days. -> {DOC}")
 
 
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["check", "watch", "history", "report", "probe"]); ap.add_argument("--step", type=int, default=STEP); ap.add_argument("--days", type=int, default=10); ap.add_argument("--workers", type=int, default=6); a = ap.parse_args()
-    cmd_probe() if a.cmd == "probe" else cmd_check() if a.cmd == "check" else cmd_watch(max(30, a.step)) if a.cmd == "watch" else cmd_history(max(1, min(a.days, 120)), max(1, min(a.workers, 8))) if a.cmd == "history" else cmd_report()
+    ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["check", "watch", "history", "report", "probe", "stories"]); ap.add_argument("--step", type=int, default=STEP); ap.add_argument("--days", type=int, default=10); ap.add_argument("--workers", type=int, default=4); a = ap.parse_args()
+    build_stories() if a.cmd == "stories" else cmd_probe() if a.cmd == "probe" else cmd_check() if a.cmd == "check" else cmd_watch(max(30, a.step)) if a.cmd == "watch" else cmd_history(max(1, min(a.days, 120)), max(1, min(a.workers, 8))) if a.cmd == "history" else cmd_report()

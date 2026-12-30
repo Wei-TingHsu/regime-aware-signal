@@ -22,6 +22,9 @@ TRADE     the first list of the day that holds a story with a direction: in at t
     python -m src.news_backtest fresh --max-usd 0.7     # PAID (Gemini): during a US session, the live list for three names every 60 minutes until the close
     python -m src.news_backtest fresh --check --max-usd 0.7   # PAID (Gemini), 20 hours or more later: the same windows asked again, and the verdict FRESH / NOT FRESH
     python -m src.news_backtest group --max-usd 0.8     # PAID (Gemini): several companies in one question against one company a question
+    python -m src.news_backtest press                   # free: the press of the past from the index's files: what is on file, what is missing; no result
+    python -m src.news_backtest press --read --max-usd 6   # Claude reads the stories' headlines once, blind (Anthropic credit; about 0.12 cent a headline)
+    python -m src.news_backtest press --verdict         # free: THE TEST THAT IS READ ONCE (direction, long only, kind of news, size of the effect)
 """
 from __future__ import annotations
 import argparse, json, math, os, random, re, time
@@ -184,7 +187,7 @@ def phases(k: int) -> list:
     return [0] if k in (0, 390) else [int(round(k * i / PHASES)) for i in range(PHASES)]
 
 
-def trades(D: list, k: int, src: str, classes: tuple, rule: str = "first", recaps: bool = False, p: int = 0, conf: float = 0.0, side: int = 0, pool: bool = False) -> list:
+def trades(D: list, k: int, src: str, classes: tuple, rule: str = "first", recaps: bool = False, p: int = 0, conf: float = 0.0, side: int = 0, pool: bool = False, hold: int = 0) -> list:
     """rule first: one trade per share per day, at the first list that holds a story with a direction (stories of the same list are netted). rule every: every such list is its own trade"""
     from src import real_cost as RC
     sig = {}
@@ -203,8 +206,8 @@ def trades(D: list, k: int, src: str, classes: tuple, rule: str = "first", recap
         for e0 in sorted(E):
             dr = int(np.sign(sum(x[0] for x in E[e0])))
             if dr == 0: continue
-            s = bars(tk); cl = pd.Timestamp(f"{day} 00:00", tz=NY) + pd.Timedelta(minutes=close_min(day) - 1); a = s[e0: e0 + pd.Timedelta(minutes=5)]; b = s[e0: cl]
-            if not len(a) or not len(b) or b.index[-1] <= a.index[0] or b.index[-1] < cl - pd.Timedelta(minutes=10): continue      # no price at the entry, or the session is not finished in the file
+            s = bars(tk); cl = pd.Timestamp(f"{day} 00:00", tz=NY) + pd.Timedelta(minutes=close_min(day) - 1); a = s[e0: e0 + pd.Timedelta(minutes=5)]; end = min(cl, e0 + pd.Timedelta(minutes=hold)) if hold else cl; b = s[e0: end]      # hold: out after that many minutes (at the close if it comes first)
+            if not len(a) or not len(b) or b.index[-1] <= a.index[0] or b.index[-1] < end - pd.Timedelta(minutes=10): continue      # no price at the entry, or the session is not finished in the file
             pin = float(a.iloc[0]); pout = float(b.iloc[-1]); size = ACCOUNT if dr > 0 else ACCOUNT / 2; sh = math.floor(size / pin)
             if sh <= 0: continue
             amt = sh * pin; cost = RC.round_trip(pin, pout, size, short=(dr < 0))[0] + 2 * RC.SPREAD_BP["stock"] / 1e4 * amt; raw = (pout / pin - 1.0) * 1e4; cbp = cost / amt * 1e4; first = min(E[e0], key=lambda x: x[1]["t"])[1]
@@ -628,10 +631,188 @@ def cmd_group(max_usd: float):
     Path("docs/news_group.md").write_text("# Several companies in one question\n\nFixed in TRACK 3.172 before its run. Every run replaces this file.\n\n" + "\n".join(x.strip() for x in L) + "\n", encoding="utf-8"); print("-> docs/news_group.md")
 
 
+# ================================================================ the press of the past: the test that is read once (TRACK 3.176)
+PRESS = Path("data_provenance/press_index"); PHIST = PRESS / "history_stories.jsonl"; PDONE = PRESS / "history_done.jsonl"; PREADS = G / "press_reads.jsonl"; PDOC = Path("docs/news_press_test.md"); PVERDICT = PRESS / "verdict.jsonl"
+READ_V2 = "headline-v2-2026-12-30"; PLEVELS = (2, 3, 5); MAIN_LEVEL = 3; LAG_FILES = 5; READ2_USD = 0.0012      # 5 minutes from a file's minute to the entry (the watcher holds a file a middle 2.4 minutes after its minute, measured 30 Dec; then the reading); 0.12 cent a headline: 0.10 measured on 372 headlines, and two more fields to answer
+READ2_SYSTEM = ("You read news headlines for a trader in shares. Each line gives a listed company and a headline that names it. Judge every headline ONLY from its own words. You do not know what happened afterwards and you must not guess it. For each headline give: "
+                "about = true if the headline is about this company itself or about something that bears on its business; false if the name is only a word in it (another company or thing with a similar name, a person, a film, a shopping tip, a how-to, a programme on its streaming service, a local event). "
+                "cls = business if it states a new fact or action that can change the company's sales, costs, financing, legal position, regulation, large customers or suppliers, or its management; analyst if it is an analyst's rating, a target price or a commentator's view of the share; "
+                "other for everything else (product marketing, consumer deals, reviews, entertainment, a recap of a price move, routine notices). "
+                "dir = the direction in which this news by itself should push the company's share during the rest of the same trading day: up, down or none. "
+                "size = how large the effect on the company's value could be: 0 none, 1 small, 2 medium, 3 large. conf = how sure you are of dir, 0 to 1. recap = true if the headline itself reports how the share price moved. "
+                'Answer ONLY with a JSON list, one object per headline, in the same order: [{"n": 1, "about": true, "cls": "business", "dir": "down", "size": 2, "conf": 0.7, "recap": false}]')
+
+
+def _press_load():
+    H = [h for h in _jl(PHIST) if h.get("v") == 2]; R = {(r.get("tk"), r.get("head")): r for r in _jl(PREADS) if r.get("prompt") == READ_V2}; return H, R
+
+
+def cmd_press_read(max_usd: float):
+    """Claude reads each story's first headline once, blind (prompt headline-v2: is it about the company at all, kind, direction, size)"""
+    from src import gemini_watch as W
+    H, R = _press_load(); todo = []; seen = set()
+    for h in H:
+        k = (h["tk"], h["head"][:150])
+        if k not in R and k not in seen: seen.add(k); todo.append(h)
+    print(f"{len(H):,} stories of the press of the past (2 or more publishers); {len(todo):,} headlines not read yet. Model {READ_MODEL}, 15 headlines a request, {math.ceil(len(todo) / 15)} requests. Quote: about US${len(todo) * READ2_USD:.2f} (0.12 cent a headline). It stops by itself; limit US${max_usd:.2f}.", flush=True)
+    if not H: raise SystemExit("No story of the new kind on file. Run first:  python -m src.press_index stories")
+    if not todo: return
+    if not os.environ.get("ANTHROPIC_API_KEY", "").strip(): raise SystemExit("ANTHROPIC_API_KEY is not set in this window. Type it yourself:  export ANTHROPIC_API_KEY=...   (leave that line out when you paste output). Then run the same command again.")
+    from anthropic import Anthropic
+    client = Anthropic(); spent = 0.0; done = 0; t0 = time.time()
+    for i in range(0, len(todo), 15):
+        B = todo[i:i + 15]; body = "\n".join(f"{j + 1}. [{W.NAMES.get(h['tk'], h['tk'])}, ticker {h['tk']}] {h['head']}" for j, h in enumerate(B))
+        try:
+            r = client.messages.create(model=READ_MODEL, max_tokens=4000, system=READ2_SYSTEM, messages=[{"role": "user", "content": body}]); text = "".join(b.text for b in r.content if b.type == "text"); J = json.loads(text[text.find("["): text.rfind("]") + 1])
+            cost = (r.usage.input_tokens * READ_PRICE[0] + r.usage.output_tokens * READ_PRICE[1]) / 1e6; spent += cost
+        except Exception as e: print(f"  request {i // 15 + 1}: not read ({type(e).__name__}: {str(e)[:160]}); run the command again to read these", flush=True); continue
+        G.mkdir(parents=True, exist_ok=True)
+        with PREADS.open("a", encoding="utf-8") as f:
+            for j, h in enumerate(B):
+                x = next((o for o in J if isinstance(o, dict) and str(o.get("n", "")) == str(j + 1)), None)
+                if x is None: continue
+                f.write(json.dumps(dict(tk=h["tk"], head=h["head"][:150], about=bool(x.get("about")), cls=str(x.get("cls", "other")).lower(), dir=str(x.get("dir", "none")).lower(), size=x.get("size"), conf=x.get("conf"), recap=bool(x.get("recap")), model=READ_MODEL, prompt=READ_V2, at=datetime.now(timezone.utc).isoformat(timespec="seconds")), ensure_ascii=False) + "\n"); done += 1
+        if (i // 15) % 10 == 0 or i + 15 >= len(todo): print(f"  request {i // 15 + 1} of {math.ceil(len(todo) / 15)}: {done:,} headlines read; so far US${spent:.2f}; about {(len(todo) - i - 15) / 15 * (time.time() - t0) / (i // 15 + 1) / 60:.0f} minutes left", flush=True)
+        if spent > max_usd: print(f"  STOPPED at the limit of US${max_usd:.2f}. Run again with a higher --max-usd to read the rest."); break
+    print(f"{done:,} headlines read, US${spent:.2f} by Anthropic's list price. -> {PREADS}")
+
+
+def _press_D(H: list, R: dict, level: int) -> list:
+    """the stories as the trader would know them: at the minute the index saw the level-th publisher, plus 5 minutes"""
+    key = {1: "t1", 2: "t2", 3: "t3", 5: "t5"}[level]; D = []
+    for h in H:
+        r = R.get((h["tk"], h["head"][:150])); t = h.get(key)
+        if r is None or not t or not r.get("about"): continue
+        sz = r.get("size"); D.append(dict(tk=h["tk"], t=pd.Timestamp(t).tz_convert(NY) + pd.Timedelta(minutes=LAG_FILES - 1), day=h["day"], head=h["head"], cls=r["cls"] if r.get("cls") in ("business", "analyst", "other") else "other", cdir={"up": 1, "down": -1}.get(r.get("dir"), 0), gdir=0, recap=bool(r.get("recap")),
+                         conf=r.get("conf"), seen=None, size=int(sz) if isinstance(sz, (int, float)) else 0, n_pub=h.get("n_pub", 0)))
+    return D
+
+
+def _react(tk: str, e, w: int = 60) -> float:
+    """how far the share moved against the other pool shares in the w minutes after e (to the close if that comes first), in bp, without its sign"""
+    px = pool_px(); day = e.strftime("%Y-%m-%d"); cl = pd.Timestamp(f"{day} 00:00", tz=NY) + pd.Timedelta(minutes=close_min(day) - 1)
+    if tk not in px.columns or e > cl - pd.Timedelta(minutes=30) or e.hour * 60 + e.minute < 575: return float("nan")
+    a = px.index.searchsorted(e); b = px.index.searchsorted(min(e + pd.Timedelta(minutes=w), cl), side="right") - 1
+    if a >= len(px.index) or b <= a or (px.index[a] - e) > pd.Timedelta(minutes=5): return float("nan")
+    r = px.iloc[b] / px.iloc[a] - 1.0; own = r[tk]; oth = r.drop(tk).mean()
+    return float(abs(own - oth) * 1e4) if own == own and oth == oth else float("nan")
+
+
+def _perm(A: list, B: list) -> float:
+    """is the middle of A above the middle of B by more than luck: the two groups' labels are mixed 2,000 times; the share of mixes in which the difference is as large or larger"""
+    if len(A) < 2 or len(B) < 2: return float("nan")
+    x = np.array(A + B, dtype=float); n = len(A); obs = np.median(x[:n]) - np.median(x[n:]); rng = np.random.RandomState(SEED); k = 0
+    for _ in range(MIXES): rng.shuffle(x); k += (np.median(x[:n]) - np.median(x[n:])) >= obs - 1e-12
+    return k / MIXES
+
+
+def cmd_press(verdict: bool, as_is: bool = False):
+    """THE PRESS OF THE PAST, THE TEST THAT IS READ ONCE. Stories from the index's plain files (stamped by the index at the time; no hindsight), Claude's blind reading v2, the stored minute prices. Fixed in TRACK 3.176 before its run"""
+    from src import gemini_watch as W
+    H, R = _press_load(); L = []
+    def P(x=""): print(x, flush=True); L.append(x)
+    if not H: raise SystemExit("No story of the new kind on file. Run first:  python -m src.press_index stories")
+    print("Listing the sessions with stored minute prices (free; Yahoo) ...", flush=True); want = {(tk, d) for tk in W.POOL for d, _a, _b in _windows(tk)}; have = {(r.get("tk"), r.get("day")) for r in _jl(PDONE)}; cov = want & have
+    keys = {(h["tk"], h["head"][:150]) for h in H}; nread = sum(1 for k in keys if k in R); days = sorted({d for _t, d in cov}); miss = sorted({d for _t, d in want - have})
+    P(""); P(f"THE PRESS OF THE PAST, {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC. Share-days with stored minute prices: {len(want)}; covered by the files on this computer: {len(cov)}" + (f" ({days[0]} to {days[-1]})" if days else "") + (f"; NOT covered: the sessions of {', '.join(miss)}" if miss else "") + ".")
+    P(f"Stories with 2 or more publishers: {len(H):,} ({sum(1 for h in H if h['n_pub'] >= 3):,} with 3 or more, {sum(1 for h in H if h['n_pub'] >= 5):,} with 5 or more). Headlines read by Claude (prompt {READ_V2}): {nread:,} of {len(keys):,}.")
+    if nread < len(keys): P(f"-> NOT RUN: {len(keys) - nread:,} headlines are not read yet. Run:  python -m src.news_backtest press --read --max-usd 6   (quote: about US${(len(keys) - nread) * READ2_USD:.2f})"); return
+    X = [R[k] for k in keys]; ab = [r for r in X if r.get("about")]
+    P(f"Claude's sorting of the {len(X):,} headlines: about the company {len(ab):,} ({100.0 * len(ab) / len(X):.0f}%), not about it {len(X) - len(ab):,}. Of those about it: business {sum(r['cls'] == 'business' for r in ab):,}, analyst's view {sum(r['cls'] == 'analyst' for r in ab):,}, other {sum(r['cls'] == 'other' for r in ab):,}; "
+      f"direction up {sum(r['dir'] == 'up' for r in ab):,}, down {sum(r['dir'] == 'down' for r in ab):,}, none {sum(r['dir'] not in ('up', 'down') for r in ab):,}.")
+    bytk = Counter(k[0] for k in keys); nab = Counter(k[0] for k in keys if not R[k].get("about")); P("Not about the company, by name: " + ", ".join(f"{tk} {nab[tk]} of {bytk[tk]}" for tk, _n in bytk.most_common(8)) + ".")
+    if not verdict:
+        P("-> NOT RUN. Everything is in place. The test is read ONCE (TRACK 3.172, 3.176). " + (f"{len(want) - len(cov)} share-days are still not covered: download them first (python -m src.press_index history --days 37). " if want - cov else "") + "To read it:  python -m src.news_backtest press --verdict"); return
+    if (want - cov) and not as_is and not PVERDICT.exists():
+        P(f"-> NOT READ YET: {len(want) - len(cov)} of {len(want)} share-days are not covered by the files (the sessions of {', '.join(miss)}). The rule (TRACK 3.176): the verdict is read on the whole press of the past. Run the download once more:  caffeinate -dims python -m src.press_index history --days 37"); P("   If the download was refused twice after 30 Dec, the verdict is read on what is here, and that is said in the record:  python -m src.news_backtest press --verdict --as-is"); return
+    old = None
+    try: old = json.loads(PVERDICT.read_text())
+    except Exception: pass
+    if want - cov: P(f"NOTE: read on {len(cov)} of {len(want)} share-days; the files of the other sessions could not be downloaded.")
+    P(""); P("THE VERDICT" + (f" (first read on {old.get('at', '?')} on {old.get('share_days', '?')} share-days; this is a repeat run)" if old else " (first reading)") + f". Entry {LAG_FILES} minutes after the index saw the story's 2nd, 3rd or 5th publisher; out at the session's last price; one trade a share a day (the first story); long US$70,000, short US$35,000; after fees and spread. Headlines not about the company and headlines that report a price move are left out.")
+    P("'against the pool' = less what the other pool shares did over the same minutes. bp = hundredths of a percent.")
+    print("   reading the minute prices of all pool shares ...", flush=True); pool_px(); res = {}
+    # ---- T1: both sides
+    P(""); P("T1. BOTH SIDES on Claude's direction, business stories"); P("| publishers | trades | average after cost, bp | against the pool, bp | earlier half of the days | later half | won | reached by a coin toss on the direction |"); P("|---|---|---|---|---|---|---|---|")
+    for lv in PLEVELS:
+        T = trades(_press_D(H, R, lv), 0, "claude", ("business",), "first", pool=True)
+        if not T: P(f"| {lv} or more | 0 | | | | | | |"); continue
+        dd = sorted({t["day"] for t in T}); hh = set(dd[: (len(dd) + 1) // 2]); A = [t["bp"] for t in T if t["day"] in hh]; Bq = [t["bp"] for t in T if t["day"] not in hh]; xb = [t["xbp"] for t in T if t.get("xbp") == t.get("xbp")]; m = mixes(T)
+        P(f"| {lv} or more{' (MAIN)' if lv == MAIN_LEVEL else ''} | {len(T)} | {np.mean([t['bp'] for t in T]):+.1f} | {(format(np.mean(xb), '+.1f') if xb else 'n/a')} | {np.mean(A):+.1f} | {(format(np.mean(Bq), '+.1f') if Bq else 'n/a')} | {100.0 * sum(t['bp'] > 0 for t in T) / len(T):.0f}% | {m:.1%} |")
+        if lv == MAIN_LEVEL: res["both"] = dict(n=len(T), bp=float(np.mean([t["bp"] for t in T])), a=float(np.mean(A)), b=float(np.mean(Bq)) if Bq else float("nan"), chance=m)
+    Tc = trades([dict(d, cls="business") for d in _press_D(H, R, MAIN_LEVEL) if d["cls"] == "other"], 0, "claude", ("business",), "first", pool=True)
+    if Tc: xb = [t["xbp"] for t in Tc if t.get("xbp") == t.get("xbp")]; P(f"| control: 'other' stories, {MAIN_LEVEL} or more | {len(Tc)} | {np.mean([t['bp'] for t in Tc]):+.1f} | {(format(np.mean(xb), '+.1f') if xb else 'n/a')} | | | {100.0 * sum(t['bp'] > 0 for t in Tc) / len(Tc):.0f}% | {mixes(Tc):.1%} |")
+    # ---- T2: one side only
+    P(""); P("T2. UP ONLY AND DOWN ONLY, business stories"); P("| publishers | Claude's sureness | UP only: trades | average after cost, bp | against the pool, bp | won | by chance | DOWN only: trades | average after cost, bp | against the pool, bp | won | by chance |"); P("|---|---|---|---|---|---|---|---|---|---|---|---|")
+    for lv in PLEVELS:
+        for cf in (0.0, 0.6):
+            cells = []
+            for sd in (1, -1):
+                T = trades(_press_D(H, R, lv), 0, "claude", ("business",), "first", conf=cf, side=sd, pool=True); xb = [t["xbp"] for t in T if t.get("xbp") == t.get("xbp")]; f = flips(T) if T else float("nan")
+                cells.append(f"{len(T)} | {np.mean([t['bp'] for t in T]):+.1f} | {(format(np.mean(xb), '+.1f') if xb else 'n/a')} | {100.0 * sum(t['bp'] > 0 for t in T) / len(T):.0f}% | {f:.1%}" if T else "0 | | | | ")
+                if lv == MAIN_LEVEL and cf == 0.0: res["up" if sd == 1 else "down"] = dict(n=len(T), bp=float(np.mean([t["bp"] for t in T])) if T else float("nan"), x=float(np.mean(xb)) if xb else float("nan"), chance=f)
+            P(f"| {lv} or more{' (MAIN)' if lv == MAIN_LEVEL and not cf else ''} | {'any' if not cf else '0.6 or more'} | {cells[0]} | {cells[1]} |")
+    P(""); P(f"T1b. THE HOLDING TIME, business stories, {MAIN_LEVEL} publishers or more. MAIN: out at the session's last price (the founder's rule of 28 Dec). The other rows are shown and decide nothing.")
+    P("| out | BOTH SIDES: trades | average after cost, bp | by a coin toss | UP ONLY: trades | against the pool, bp | by chance | DOWN ONLY: trades | against the pool, bp | by chance |"); P("|---|---|---|---|---|---|---|---|---|---|")
+    for hd in (30, 60, 120, 0):
+        row = []
+        for sd in (0, 1, -1):
+            T = trades(_press_D(H, R, MAIN_LEVEL), 0, "claude", ("business",), "first", side=sd, pool=True, hold=hd); xb = [t["xbp"] for t in T if t.get("xbp") == t.get("xbp")]
+            row.append("0 | | " if not T else f"{len(T)} | {np.mean([t['bp'] for t in T]):+.1f} | {mixes(T):.1%}" if sd == 0 else f"{len(T)} | {(format(np.mean(xb), '+.1f') if xb else 'n/a')} | {flips(T):.1%}")
+        P(f"| {'the last price of the session (MAIN)' if not hd else f'after {hd} minutes'} | " + " | ".join(row) + " |")
+    # ---- T3 and T4: the kind and the size, on the 60 minutes after the story
+    S3 = {}; S4 = {}
+    for d in sorted(_press_D(H, R, MAIN_LEVEL), key=lambda d: d["t"]):
+        if d["recap"] or not len(bars(d["tk"])): continue
+        e = (d["t"] + pd.Timedelta(minutes=1)).floor("min"); day = e.strftime("%Y-%m-%d")
+        if day not in tdays(d["tk"]): continue
+        v = _react(d["tk"], e)
+        if v != v: continue
+        S3.setdefault((d["tk"], day, d["cls"]), v); S4.setdefault((d["tk"], day), (d["size"], v))      # the first story of its kind on that share-day; the first story of the share-day
+    EV = {}
+    for d in sorted(_press_D(H, R, MAIN_LEVEL), key=lambda d: d["t"]):      # the same stories, the move measured over 15, 30 and 120 minutes (60 is MAIN; the others are shown and decide nothing)
+        if d["recap"] or not len(bars(d["tk"])): continue
+        e = (d["t"] + pd.Timedelta(minutes=1)).floor("min"); day = e.strftime("%Y-%m-%d")
+        if day in tdays(d["tk"]) and (d["tk"], day, d["cls"]) not in EV: EV[(d["tk"], day, d["cls"])] = (e, d["size"], d["t"])
+    WIN = {}
+    for w in (15, 30, 60, 120):
+        V = {k: _react(k[0], e, w) for k, (e, sz, t) in EV.items()}; V = {k: v for k, v in V.items() if v == v}; fst = {}
+        for k in sorted(V, key=lambda k: EV[k][2]): fst.setdefault((k[0], k[1]), k)
+        WIN[w] = ([v for k, v in V.items() if k[2] == "business"], [v for k, v in V.items() if k[2] == "other"], [V[k] for k in fst.values() if EV[k][1] >= 2], [V[k] for k in fst.values() if EV[k][1] <= 1])
+    bz = [v for (tk, day, c), v in S3.items() if c == "business"]; ot = [v for (tk, day, c), v in S3.items() if c == "other"]; an = [v for (tk, day, c), v in S3.items() if c == "analyst"]; p3 = _perm(bz, ot)
+    P(""); P(f"T3. THE KIND OF NEWS. Stories that reached {MAIN_LEVEL} publishers inside the session: how far the share moved against the pool in the next 60 minutes (without its sign). The first story of each kind on a share-day.")
+    P("| kind (Claude) | stories | middle move, bp | average move, bp |"); P("|---|---|---|---|")
+    for nm, v in (("business", bz), ("analyst's view", an), ("other", ot)): P(f"| {nm} | {len(v)} | {(format(np.median(v), '.0f') if v else '')} | {(format(np.mean(v), '.0f') if v else '')} |")
+    P(f"Business above other by luck alone in {p3:.1%} of 2,000 mixes of the labels.")
+    P("| minutes after the story | business: stories | middle move, bp | other: stories | middle move, bp | by luck alone |"); P("|---|---|---|---|---|---|")
+    for w, (a1, a2, _h, _l) in WIN.items(): P(f"| {w}{' (MAIN)' if w == 60 else ''} | {len(a1)} | {(format(np.median(a1), '.0f') if a1 else '')} | {len(a2)} | {(format(np.median(a2), '.0f') if a2 else '')} | {_perm(a1, a2):.1%} |")
+    hi = [v for (s, v) in S4.values() if s >= 2]; lo = [v for (s, v) in S4.values() if s <= 1]; p4 = _perm(hi, lo)
+    P(""); P(f"T4. THE SIZE. The first story of a share-day (same stories as T3, any kind): Claude's size call against the move of the next 60 minutes."); P("| Claude's size | stories | middle move, bp | average move, bp |"); P("|---|---|---|---|")
+    for nm, v in (("2 or 3 (medium, large)", hi), ("0 or 1 (none, small)", lo)): P(f"| {nm} | {len(v)} | {(format(np.median(v), '.0f') if v else '')} | {(format(np.mean(v), '.0f') if v else '')} |")
+    P(f"Larger above smaller by luck alone in {p4:.1%} of 2,000 mixes of the labels.")
+    P("| minutes after the story | size 2 or 3: stories | middle move, bp | size 0 or 1: stories | middle move, bp | by luck alone |"); P("|---|---|---|---|---|---|")
+    for w, (_a, _b, h1, l1) in WIN.items(): P(f"| {w}{' (MAIN)' if w == 60 else ''} | {len(h1)} | {(format(np.median(h1), '.0f') if h1 else '')} | {len(l1)} | {(format(np.median(l1), '.0f') if l1 else '')} | {_perm(h1, l1):.1%} |")
+    # ---- the four answers, by the rules fixed before
+    P(""); P("THE FOUR ANSWERS, by the rules fixed before the run (TRACK 3.171, 3.172, 3.176):"); b = res.get("both", {}); u = res.get("up", {}); dn = res.get("down", {})
+    ok1 = b.get("n", 0) >= MIN_DAYS and b.get("bp", -1) > 0 and b.get("chance", 1) < 0.05 and b.get("a", -1) > 0 and b.get("b", -1) > 0
+    P(f"  1. Trading both sides on Claude's direction: {'PAYS' if ok1 else 'DOES NOT PAY'} ({b.get('n', 0)} trades, {b.get('bp', float('nan')):+.1f} bp a trade after cost, a coin toss does as well in {b.get('chance', float('nan')):.1%}; needed: 30 trades, above 0, under 5%, above 0 in both halves).")
+    ok2 = u.get("n", 0) >= MIN_DAYS and u.get("x", -1) > 0 and u.get("chance", 1) < 0.05
+    P(f"  2. Long only: {'GAINS' if ok2 else 'DOES NOT GAIN'} ({u.get('n', 0)} trades, {u.get('x', float('nan')):+.1f} bp a trade against the pool, by chance {u.get('chance', float('nan')):.1%}; needed: 30 trades, above 0 against the pool, under 5%). Short only: {dn.get('n', 0)} trades, {dn.get('x', float('nan')):+.1f} bp against the pool, by chance {dn.get('chance', float('nan')):.1%}.")
+    ok3 = len(bz) >= MIN_DAYS and len(ot) >= MIN_DAYS and np.median(bz) > np.median(ot) and p3 < 0.05
+    P(f"  3. Fundamental or not: Claude's 'business' label {'DOES' if ok3 else 'DOES NOT'} mark the news that moves the share more (needed: 30 stories of each kind, a larger middle move, under 5%).")
+    ok4 = len(hi) >= MIN_DAYS and len(lo) >= MIN_DAYS and np.median(hi) > np.median(lo) and p4 < 0.05
+    P(f"  4. Size of the effect: Claude's size call {'DOES' if ok4 else 'DOES NOT'} go with a larger move (same rule).")
+    P("Limits: one month, 20 shares, a falling and rebounding December for the chip names; sites of one owner still count as several publishers; the index's times are steps of 15 minutes; a headline, not the article, was read. The forward record of the watcher decides from here.")
+    PDOC.parent.mkdir(exist_ok=True); PDOC.write_text("# The press of the past: the test read once\n\nFixed in TRACK 3.176 before its run. Stories: the GDELT Project's article list (https://www.gdeltproject.org/), stamped by the index at the time. Headlines belong to their publishers.\n\n" + "\n".join(("\n" if x.startswith("| ") and i and not L[i - 1].startswith("|") else "") + x for i, x in enumerate(L)) + "\n", encoding="utf-8")
+    if old is None: PVERDICT.write_text(json.dumps(dict(at=datetime.now(timezone.utc).isoformat(timespec="seconds"), share_days=len(cov), stories=len(H), both=b, up=u, down=dn, kind=dict(business=len(bz), other=len(ot), chance=p3, yes=bool(ok3)), size=dict(hi=len(hi), lo=len(lo), chance=p4, yes=bool(ok4)), pays=bool(ok1), long_gains=bool(ok2))) + "\n")
+    print(f"-> {PDOC}" + ("" if old else f", {PVERDICT} (the first reading, kept)"))
+
+
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["run", "read", "backfill", "fresh", "group"]); ap.add_argument("--max-usd", type=float, default=None); ap.add_argument("--keep", type=int, default=KEEP); ap.add_argument("--names", default=FRESH_NAMES); ap.add_argument("--every", type=int, default=60); ap.add_argument("--check", action="store_true"); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["run", "read", "backfill", "fresh", "group", "press"]); ap.add_argument("--read", action="store_true"); ap.add_argument("--verdict", action="store_true"); ap.add_argument("--as-is", action="store_true"); ap.add_argument("--max-usd", type=float, default=None); ap.add_argument("--keep", type=int, default=KEEP); ap.add_argument("--names", default=FRESH_NAMES); ap.add_argument("--every", type=int, default=60); ap.add_argument("--check", action="store_true"); a = ap.parse_args()
     mx = a.max_usd
-    if a.cmd == "run": cmd_run()
+    if a.cmd == "press": cmd_press_read(6.0 if mx is None else mx) if a.read else cmd_press(a.verdict, a.as_is)
+    elif a.cmd == "run": cmd_run()
     elif a.cmd == "read": cmd_read(1.0 if mx is None else mx)
     elif a.cmd == "backfill": cmd_backfill(0.0 if mx is None else mx, a.keep)
     elif a.cmd == "fresh": cmd_fresh([x.strip().upper() for x in a.names.split(",") if x.strip()], a.every, 0.0 if mx is None else mx, a.check)
