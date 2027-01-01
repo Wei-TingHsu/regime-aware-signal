@@ -12,6 +12,7 @@ has read a fair sample. What is kept: data_provenance/gemini/kind_reads.jsonl --
     python -m src.news_kinds read --second --max-usd 2          # PAID: the first headlines of the stories read a second time (how often the teacher agrees with itself)
     python -m src.news_kinds read --model claude-sonnet-5-5 --max-usd 4   # PAID: the stories' first headlines read by ANOTHER model (the exam for 'upgrade by test')
     python -m src.news_kinds status                             # free: what is on file, by kind -> docs/news_kinds.md
+    python -m src.news_kinds train                              # free: THE STUDENT. A small network learns the teacher's sorting; its exam -> docs/news_student.md
 1 Jan 2027, 20:30: the first run cost 0.35 cent a headline, ten times the estimate, and kept 3,460 of 18,925 headlines asked. Cause: this model THINKS before it
 answers unless told not to, the thinking is paid as output and counts toward the length limit of an answer, and the limit was 1,200 tokens, so most answers were
 cut off after a few lines. Now: thinking is switched off where the model accepts it (it does for claude-sonnet-5), the run says which way it reads, counts the
@@ -174,9 +175,81 @@ def cmd_status():
     DOC.parent.mkdir(exist_ok=True); DOC.write_text("# The kinds of news: the teacher's reading\n\nFixed in TRACK 3.178. The headlines themselves stay on the founder's computer; this record holds a fingerprint of each with its kind.\n\n" + "\n".join(L) + "\n", encoding="utf-8"); print(f"-> {DOC}")
 
 
+# ================================================================ THE STUDENT: a small neural network that learns the teacher's sorting (free, on this computer)
+STUDENT = Path("processed/news_student.joblib"); SDOC = Path("docs/news_student.md"); SEXAM = Path("data_provenance/gemini/student_exam.jsonl"); EXAM_SHARE = 0.2
+
+
+def items_days() -> dict:
+    """fingerprint -> (company, headline, the first day the headline is on file). The headlines are read from this computer only"""
+    D = {}
+    def put(tk, t, day):
+        k = key(tk, t); old = D.get(k)
+        if old is None or (day and day < old[2]): D[k] = (tk, t[:300], day)
+    for f in sorted(RAW.glob("files_*.jsonl")) + sorted(RAW.glob("live_*.jsonl")):
+        day = f.stem.split("_", 1)[1]
+        for r in _jl(f):
+            t = str(r.get("title", "")).strip(); tks = r.get("tk") or []
+            for tk in ([tks] if isinstance(tks, str) else tks):
+                if t: put(tk, t, day)
+    for h in _jl(HIST):
+        if key(h["tk"], h["head"]) not in D: put(h["tk"], h["head"], h.get("day", ""))
+    return D
+
+
+def cmd_train():
+    """THE STUDENT. x = one number for each word and pair of words of the headline (how typical the word is of this headline, 'TF-IDF'); h = max(0, W1 * x + b1), 64 numbers;
+    z = W2 * h + b2, one number a kind; the chance of kind k = exp(z_k) / sum of exp(z_j); the kind with the highest chance is taken. Training sets W1, b1, W2, b2 so that
+    the chances fit the teacher's labels. THE EXAM: the headlines first seen on the LAST fifth of the days; the network never sees them in training. (Not a random fifth:
+    the same story is printed by many sites in nearly the same words, so a random fifth would hold copies of what was learned.) Rule fixed in TRACK 3.180 before the first run"""
+    import numpy as np, joblib
+    from sklearn.feature_extraction.text import TfidfVectorizer
+    from sklearn.neural_network import MLPClassifier
+    from sklearn.linear_model import LogisticRegression
+    L = []
+    def P(x=""): print(x, flush=True); L.append(x)
+    D = items_days(); T = {r["k"]: r for r in _jl(OUT) if r.get("p") == PROMPT_V}; rows = [(k, *D[k], T[k]) for k in T if k in D and D[k][2]]
+    if len(rows) < 500: raise SystemExit(f"Only {len(rows)} labelled headlines could be joined to their text on this computer (the teacher's record holds {len(T):,}). The headlines are in data_provenance/press_index/raw; run this on the computer that downloaded them.")
+    days = sorted({r[3] for r in rows}); cut = days[int(len(days) * (1 - EXAM_SHARE))]; tr = [r for r in rows if r[3] < cut]; te = [r for r in rows if r[3] >= cut]; text = lambda r: f"{r[1]} | {r[2]}"; fund = lambda k: KINDS[k][1]
+    P(f"THE STUDENT, {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC. Headlines with the teacher's label and their text on this computer: {len(rows):,} of {len(T):,}, first seen on {len(days)} days ({days[0]} to {days[-1]}).")
+    P(f"Training: the {len(tr):,} headlines first seen before {cut}. THE EXAM: the {len(te):,} headlines first seen from {cut} on ({len([d for d in days if d >= cut])} days); the student never sees them in training.")
+    t0 = time.time(); vec = TfidfVectorizer(lowercase=True, ngram_range=(1, 2), min_df=2, max_features=30000, sublinear_tf=True); Xtr = vec.fit_transform([text(r) for r in tr]); Xte = vec.transform([text(r) for r in te]); print(f"   words and word pairs kept: {Xtr.shape[1]:,}. Training two networks and two plain models (a few minutes, free) ...", flush=True)
+    M = {}; pred = {}
+    for tg in ("kind", "d"):
+        ytr = [r[4][tg] for r in tr]; net = MLPClassifier(hidden_layer_sizes=(64,), activation="relu", early_stopping=True, validation_fraction=0.1, max_iter=40, random_state=SEED).fit(Xtr, ytr); print(f"   network for the {'kind' if tg == 'kind' else 'direction'}: trained, {time.time() - t0:.0f} seconds so far", flush=True)
+        base = LogisticRegression(max_iter=400, C=4.0).fit(Xtr, ytr); print(f"   plain model for the {'kind' if tg == 'kind' else 'direction'}: trained, {time.time() - t0:.0f} seconds so far", flush=True)
+        M[tg] = net; pred[tg] = dict(net=list(net.predict(Xte)), plain=list(base.predict(Xte)), common=[Counter(ytr).most_common(1)[0][0]] * len(te))
+    pct = lambda a, b: 100.0 * sum(x == y for x, y in zip(a, b)) / max(len(a), 1); tk_ = [r[4]["kind"] for r in te]; td_ = [r[4]["d"] for r in te]
+    sc = {w: (pct(pred["kind"][w], tk_), pct([fund(x) for x in pred["kind"][w]], [fund(x) for x in tk_]), pct(pred["d"][w], td_)) for w in ("net", "plain", "common")}
+    P(""); P("THE EXAM: how often the answer is the same as the teacher's, on headlines never seen in training."); P("| who answers | the same kind (13 kinds) | the same fundamental-or-not | the same direction |"); P("|---|---|---|---|")
+    for w, nm in (("net", "THE STUDENT (the network)"), ("plain", "a plain model with no middle layer"), ("common", "always the most common answer (no reading at all)")): P(f"| {nm} | {sc[w][0]:.1f}% | {sc[w][1]:.1f}% | {sc[w][2]:.1f}% |")
+    # the paid readers on the SAME headlines: the stories' first headlines among the exam days
+    idx = {r[0]: i for i, r in enumerate(te)}; E = [r for r in _jl(OUT3) if r.get("p") == PROMPT_V]; same = {}
+    for mo in sorted({r["m"] for r in E}):
+        X = [(r, idx[r["k"]]) for r in E if r["m"] == mo and r["k"] in idx]
+        if len(X) >= 50: same[mo] = dict(n=len(X), paid=(pct([r["kind"] for r, i in X], [tk_[i] for r, i in X]), pct([fund(r["kind"]) for r, i in X], [fund(tk_[i]) for r, i in X]), pct([r["d"] for r, i in X], [td_[i] for r, i in X])),
+                                       student=(pct([pred["kind"]["net"][i] for r, i in X], [tk_[i] for r, i in X]), pct([fund(pred["kind"]["net"][i]) for r, i in X], [fund(tk_[i]) for r, i in X]), pct([pred["d"]["net"][i] for r, i in X], [td_[i] for r, i in X])))
+    for mo, v in same.items(): P(f"| {mo} (paid), on the {v['n']:,} story headlines of the exam days | {v['paid'][0]:.1f}% | {v['paid'][1]:.1f}% | {v['paid'][2]:.1f}% |"); P(f"| the student on the same {v['n']:,} headlines | {v['student'][0]:.1f}% | {v['student'][1]:.1f}% | {v['student'][2]:.1f}% |")
+    S2 = {r["k"]: r for r in _jl(OUT2) if r.get("p") == PROMPT_V}; X = [(T[k], S2[k]) for k in S2 if k in T and S2[k].get("e", "on") == T[k].get("e", "on")]
+    if X: P(f"| the teacher read a second time ({len(X):,} headlines; the most any reader can reach) | {pct([a['kind'] for a, b in X], [b['kind'] for a, b in X]):.1f}% | {pct([fund(a['kind']) for a, b in X], [fund(b['kind']) for a, b in X]):.1f}% | {pct([a['d'] for a, b in X], [b['d'] for a, b in X]):.1f}% |")
+    P(""); P("By kind, on the exam (the teacher's kind; how often the student gives the same):"); P("| kind | exam headlines | the student gives the same kind | what it gives most often otherwise |"); P("|---|---|---|---|")
+    for k in KINDS:
+        ii = [i for i, x in enumerate(tk_) if x == k]; oth = Counter(pred["kind"]["net"][i] for i in ii if pred["kind"]["net"][i] != k).most_common(1)
+        if ii: P(f"| {k} | {len(ii):,} | {100.0 * sum(pred['kind']['net'][i] == k for i in ii) / len(ii):.0f}% | {(oth[0][0] + ' (' + str(oth[0][1]) + ')') if oth else ''} |")
+    cheap = same.get("claude-haiku-5-5"); ok = bool(cheap and cheap["student"][1] >= cheap["paid"][1] and cheap["student"][0] >= cheap["paid"][0])
+    P(""); P("THE RULE (TRACK 3.180): the free network may do the daily sorting when, on the same story headlines of the exam days, it agrees with the teacher at least as often as the cheap paid model (claude-haiku-5-5) does, on the kind AND on fundamental-or-not.")
+    if cheap: P(f"-> {'PASSES' if ok else 'DOES NOT PASS'}: kind {cheap['student'][0]:.1f}% against {cheap['paid'][0]:.1f}%; fundamental-or-not {cheap['student'][1]:.1f}% against {cheap['paid'][1]:.1f}%." + ("" if ok else " Until it passes, Claude does the sorting (0.029 cent a headline, measured 1 Jan)."))
+    else: P("-> NOT DECIDED: fewer than 50 story headlines of the exam days were read by the cheap paid model.")
+    P("Limits: the student copies the teacher, so it can be no better than the teacher; five weeks of news, in which a few long stories fill much of the record; a word it has never seen tells it nothing.")
+    STUDENT.parent.mkdir(exist_ok=True); joblib.dump(dict(vec=vec, kind=M["kind"], d=M["d"], prompt=PROMPT_V, cut=cut, made=datetime.now(timezone.utc).isoformat(timespec="seconds")), STUDENT, compress=3)
+    SDOC.write_text("# The student: a small network that learns the teacher's sorting\n\nRule fixed in TRACK 3.180 before its first run. The headlines stay on the founder's computer; the network file too (processed/, not pushed).\n\n" + "\n".join(L) + "\n", encoding="utf-8")
+    with SEXAM.open("a", encoding="utf-8") as f: f.write(json.dumps(dict(at=datetime.now(timezone.utc).isoformat(timespec="seconds"), prompt=PROMPT_V, train=len(tr), exam=len(te), cut=cut, student=sc["net"], plain=sc["plain"], common=sc["common"], same=same, passes=ok)) + "\n")
+    print(f"-> {SDOC}, {SEXAM} (one line a training, kept), {STUDENT} (the network; on this computer only). {time.time() - t0:.0f} seconds.")
+
+
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["plan", "read", "status"]); ap.add_argument("--max-usd", type=float, default=0.0); ap.add_argument("--workers", type=int, default=6); ap.add_argument("--second", action="store_true"); ap.add_argument("--model", default=MODEL); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["plan", "read", "status", "train"]); ap.add_argument("--max-usd", type=float, default=0.0); ap.add_argument("--workers", type=int, default=6); ap.add_argument("--second", action="store_true"); ap.add_argument("--model", default=MODEL); a = ap.parse_args()
     if a.cmd == "plan": cmd_plan()
     elif a.cmd == "status": cmd_status()
+    elif a.cmd == "train": cmd_train()
     elif a.max_usd <= 0: raise SystemExit("this step spends credit: give a limit, for example --max-usd 12")
     else: cmd_read(a.max_usd, a.workers, a.second, a.model)
