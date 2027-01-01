@@ -378,7 +378,7 @@ def cmd_read(max_usd: float):
     for i in range(0, len(todo), 15):
         B = todo[i:i + 15]; body = "\n".join(f"{j + 1}. [{W.NAMES.get(d['tk'], d['tk'])}, ticker {d['tk']}] {d['head']}" for j, d in enumerate(B))
         try:
-            r = client.messages.create(model=READ_MODEL, max_tokens=4000, system=system, messages=[{"role": "user", "content": body}]); text = "".join(b.text for b in r.content if b.type == "text"); J = json.loads(text[text.find("["): text.rfind("]") + 1])
+            r = client.messages.create(model=READ_MODEL, max_tokens=4000, system=system, messages=[{"role": "user", "content": body}]); text = "".join(b.text for b in r.content if b.type == "text"); J = json.JSONDecoder().raw_decode(text[text.find("["):])[0]      # the first list in the answer; text after it is ignored (1 of 253 requests failed on 31 Dec because the answer went on after the list)
             cost = (r.usage.input_tokens * READ_PRICE[0] + r.usage.output_tokens * READ_PRICE[1]) / 1e6; spent += cost
         except Exception as e: print(f"  request {i // 15 + 1}: not read ({type(e).__name__}: {str(e)[:160]}); run the command again to read these", flush=True); continue
         G.mkdir(parents=True, exist_ok=True)
@@ -633,6 +633,7 @@ def cmd_group(max_usd: float):
 
 # ================================================================ the press of the past: the test that is read once (TRACK 3.176)
 PRESS = Path("data_provenance/press_index"); PHIST = PRESS / "history_stories.jsonl"; PDONE = PRESS / "history_done.jsonl"; PREADS = G / "press_reads.jsonl"; PDOC = Path("docs/news_press_test.md"); PVERDICT = PRESS / "verdict.jsonl"
+PRESS_LAST = "2026-12-31"      # the press test is read on the sessions up to this day (25 Nov to 31 Dec 2026 = 25 sessions); later sessions belong to the forward record. Fixed on 1 Jan 2027 before any result was seen (TRACK 3.177): the command counted every new session as 'missing' and would never have run
 READ_V2 = "headline-v2-2026-12-30"; PLEVELS = (2, 3, 5); MAIN_LEVEL = 3; LAG_FILES = 5; READ2_USD = 0.0012      # 5 minutes from a file's minute to the entry (the watcher holds a file a middle 2.4 minutes after its minute, measured 30 Dec; then the reading); 0.12 cent a headline: 0.10 measured on 372 headlines, and two more fields to answer
 READ2_SYSTEM = ("You read news headlines for a trader in shares. Each line gives a listed company and a headline that names it. Judge every headline ONLY from its own words. You do not know what happened afterwards and you must not guess it. For each headline give: "
                 "about = true if the headline is about this company itself or about something that bears on its business; false if the name is only a word in it (another company or thing with a similar name, a person, a film, a shopping tip, a how-to, a programme on its streaming service, a local event). "
@@ -644,7 +645,7 @@ READ2_SYSTEM = ("You read news headlines for a trader in shares. Each line gives
 
 
 def _press_load():
-    H = [h for h in _jl(PHIST) if h.get("v") == 2]; R = {(r.get("tk"), r.get("head")): r for r in _jl(PREADS) if r.get("prompt") == READ_V2}; return H, R
+    H = [h for h in _jl(PHIST) if h.get("v") == 2 and h.get("day", "") <= PRESS_LAST]; R = {(r.get("tk"), r.get("head")): r for r in _jl(PREADS) if r.get("prompt") == READ_V2}; return H, R
 
 
 def cmd_press_read(max_usd: float):
@@ -663,7 +664,7 @@ def cmd_press_read(max_usd: float):
     for i in range(0, len(todo), 15):
         B = todo[i:i + 15]; body = "\n".join(f"{j + 1}. [{W.NAMES.get(h['tk'], h['tk'])}, ticker {h['tk']}] {h['head']}" for j, h in enumerate(B))
         try:
-            r = client.messages.create(model=READ_MODEL, max_tokens=4000, system=READ2_SYSTEM, messages=[{"role": "user", "content": body}]); text = "".join(b.text for b in r.content if b.type == "text"); J = json.loads(text[text.find("["): text.rfind("]") + 1])
+            r = client.messages.create(model=READ_MODEL, max_tokens=4000, system=READ2_SYSTEM, messages=[{"role": "user", "content": body}]); text = "".join(b.text for b in r.content if b.type == "text"); J = json.JSONDecoder().raw_decode(text[text.find("["):])[0]      # the first list in the answer; text after it is ignored (1 of 253 requests failed on 31 Dec because the answer went on after the list)
             cost = (r.usage.input_tokens * READ_PRICE[0] + r.usage.output_tokens * READ_PRICE[1]) / 1e6; spent += cost
         except Exception as e: print(f"  request {i // 15 + 1}: not read ({type(e).__name__}: {str(e)[:160]}); run the command again to read these", flush=True); continue
         G.mkdir(parents=True, exist_ok=True)
@@ -706,21 +707,111 @@ def _perm(A: list, B: list) -> float:
     return k / MIXES
 
 
+_DAYL = {}
+def _day_logs(day: str):
+    """the log prices of every pool share for each minute of one session (09:30 to the last minute), gaps filled with the last price; a share with under 100 minute prices that day is left out"""
+    if day not in _DAYL:
+        px = pool_px(); t0 = pd.Timestamp(f"{day} 09:30", tz=NY); t1 = pd.Timestamp(f"{day} 00:00", tz=NY) + pd.Timedelta(minutes=close_min(day) - 1); w = px.loc[t0:t1]
+        cols = [c for c in w.columns if w[c].notna().sum() >= 100]; _DAYL[day] = np.log(w[cols].reindex(pd.date_range(t0, t1, freq="1min")).ffill().bfill()) if cols else None
+    return _DAYL[day]
+
+
+def _shape(tk: str, day: str, step: int = 15, rel: bool = True, split: int = 60):
+    """THE SHAPE OF ONE SHARE'S SESSION. The session is cut into steps of `step` minutes; d = the share's move in each step (less the average move of the other pool shares when rel).
+    straight = |sum of d| / sum of |d|: 1 when every step went the same way (a straight slope), near 1 / square root of the number of steps when the steps are a coin toss (0.15 to 0.20 for 26 steps).
+    r2 = the fit of a straight line to the path x (x = running sum of d; line x = a + b * step number): 1 - (spread left around the line) / (spread of x).
+    net = |sum of d| in bp. cont = 1 when the first `split` minutes and the rest of the session went the same way. sign = the direction of the whole session"""
+    L = _day_logs(day)
+    if L is None or tk not in L.columns or len(L) < 2 * step: return None
+    ix = list(range(0, len(L), step)); ix = ix + ([len(L) - 1] if ix[-1] != len(L) - 1 else []); g = L.iloc[ix].diff().iloc[1:]; d = g[tk].values - (g.drop(columns=[tk]).mean(axis=1).values if rel and g.shape[1] > 1 else 0.0)
+    path = float(np.abs(d).sum()); net = float(d.sum())
+    if path <= 0: return None
+    x = np.concatenate([[0.0], np.cumsum(d)]); tt = np.arange(len(x)); b, a = np.polyfit(tt, x, 1); res = x - (a + b * tt); k = max(1, split // step); f = float(d[:k].sum()); r = float(d[k:].sum())
+    return dict(straight=abs(net) / path, r2=(1.0 - float(res.var()) / float(x.var())) if x.var() > 0 else float("nan"), net=abs(net) * 1e4, cont=(1.0 if f * r > 0 else 0.0) if f and r else float("nan"), sign=int(np.sign(net)))
+
+
+def _perm_in(rows: list) -> tuple:
+    """rows: (share, fundamental day or not, value). Is the value higher on a share's fundamental days than on the SAME share's other days, by more than luck? Each value is taken less its share's average; the difference of the two groups' averages is compared with 2,000 mixes of the labels inside each share. Only shares with both kinds of days count. Returns (difference, share of mixes as large or larger, fundamental days used, other days used)"""
+    by = {}
+    for s, f, v in rows:
+        if v == v: by.setdefault(s, []).append((bool(f), float(v)))
+    by = {s: x for s, x in by.items() if any(f for f, _v in x) and any(not f for f, _v in x)}
+    if not by: return float("nan"), float("nan"), 0, 0
+    lab = []; val = []; grp = []
+    for s, x in sorted(by.items()):
+        m = np.mean([v for _f, v in x]); lab += [f for f, _v in x]; val += [v - m for _f, v in x]; grp += [s] * len(x)
+    lab = np.array(lab); val = np.array(val); grp = np.array(grp); nf = int(lab.sum()); obs = val[lab].mean() - val[~lab].mean(); rng = np.random.RandomState(SEED); k = 0; idx = [np.where(grp == s)[0] for s in sorted(by)]
+    for _ in range(MIXES):
+        p = lab.copy()
+        for i in idx: p[i] = rng.permutation(lab[i])
+        k += (val[p].mean() - val[~p].mean()) >= obs - 1e-12
+    return float(obs), k / MIXES, nf, int(len(lab) - nf)
+
+
+def _fund_days(H: list, R: dict, level: int) -> dict:
+    """the share-days with fundamental news: a story with `level` publishers or more by the end of its session that Claude read as about the company and of the kind 'business' (not a recap of a price move). For each: the directions Claude gave, and the earliest time the index saw one of them"""
+    F = {}
+    for h in H:
+        r = R.get((h["tk"], h["head"][:150]))
+        if r is None or not r.get("about") or r.get("cls") != "business" or r.get("recap") or h.get("n_pub", 0) < level: continue
+        x = F.setdefault((h["tk"], h["day"]), dict(dirs=set(), first=None, n=0)); x["n"] += 1; t = pd.Timestamp(h["t1"]).tz_convert(NY) if h.get("t1") else None
+        if r.get("dir") in ("up", "down"): x["dirs"].add(r["dir"])
+        if t is not None and (x["first"] is None or t < x["first"]): x["first"] = t
+    return F
+
+
+def _press_shape(H: list, R: dict, cov: set, P) -> dict:
+    """T5, the founder's hypothesis of 1 Jan 2027: on a day with fundamental news the share's price runs like an inclined slope, as long as no fundamental news of the other direction comes the same day"""
+    days = sorted(cov); med = lambda v: (format(np.nanmedian(v), ".2f") if len(v) else ""); out = {}
+    def table(level, step, rel, split=60):
+        F = _fund_days(H, R, level); rows = []
+        for tk, d in days:
+            if d in EARLY: continue      # the two short sessions (27 Nov, 24 Dec) have fewer steps, so their straightness is not comparable
+            s = _shape(tk, d, step, rel, split)
+            if s is None: continue
+            f = F.get((tk, d)); kind = "none" if f is None else "mixed" if {"up", "down"} <= f["dirs"] else "clean"
+            open_ = pd.Timestamp(f"{d} 09:30", tz=NY); when = None if f is None or f["first"] is None else "before" if f["first"] < open_ else "inside"
+            rows.append(dict(tk=tk, day=d, kind=kind, when=when, want=0 if f is None or len(f["dirs"]) != 1 else (1 if "up" in f["dirs"] else -1), **s))
+        return rows
+    M = table(MAIN_LEVEL, 15, True); G = lambda rows, k: [r for r in rows if (r["kind"] == k if k in ("clean", "mixed", "none") else r["kind"] != "none" if k == "any" else r["kind"] == "clean" and r["when"] == k)]
+    P(""); P(f"T5. THE SHAPE OF THE DAY (the founder's hypothesis of 1 Jan). A share-day has FUNDAMENTAL NEWS when a story that Claude read as 'business' and about the company had {MAIN_LEVEL} publishers or more, first seen by the index between the close before and this session's close. The two short sessions (27 Nov, 24 Dec) are left out.")
+    P("straightness = the session's net move divided by all its moves up and down in steps of 15 minutes, the share against the other pool shares: 1 = a straight slope, about 0.15 to 0.20 = steps that are a coin toss. line fit = how well a straight line fits the path (1 = exactly).")
+    P("| share-days | number | straightness, middle | line fit, middle | net move against the pool, middle bp | first hour and the rest went the same way |"); P("|---|---|---|---|---|---|")
+    for nm, k in (("fundamental news, one direction only (MAIN)", "clean"), ("  of those: first seen before the open", "before"), ("  of those: first seen inside the session", "inside"), ("fundamental news in both directions", "mixed"), ("any fundamental news", "any"), ("no fundamental news", "none")):
+        g = G(M, k); c = [r["cont"] for r in g if r["cont"] == r["cont"]]; P(f"| {nm} | {len(g)} | {med([r['straight'] for r in g])} | {med([r['r2'] for r in g])} | {(format(np.median([r['net'] for r in g]), '.0f') if g else '')} | {(format(100.0 * np.mean(c), '.0f') + '%' if c else '')} |")
+    dif, pv, nf, nn = _perm_in([(r["tk"], r["kind"] == "clean", r["straight"]) for r in M if r["kind"] in ("clean", "none")])
+    if not nf: P("MAIN: no share has both kinds of days; nothing can be compared.")
+    else: P(f"MAIN: on the shares that have both kinds of days ({nf} days with fundamental news in one direction, {nn} without any), straightness is {dif:+.3f} {'higher' if dif > 0 else 'lower'} on the days with fundamental news than on the same share's days without; luck alone gives that or more in {pv:.1%} of 2,000 mixes.")
+    dd = [r for r in G(M, "clean") if r["want"] and r["sign"]]; hit = sum(r["sign"] == r["want"] for r in dd); tail = sum(math.comb(len(dd), j) for j in range(hit, len(dd) + 1)) / 2 ** len(dd) if dd else float("nan")
+    P(f"Direction: on {len(dd)} days with fundamental news in one direction, the session's net move against the pool went the way of the news on {hit} ({(100.0 * hit / len(dd)) if dd else float('nan'):.0f}%); a coin gives {hit} or more in {tail:.1%}.")
+    P("The same with other values (shown; they decide nothing):"); P("| publishers | step, minutes | against the pool | days with fundamental news, one direction | days without | straightness with, middle | without, middle | difference inside the same share | by luck alone |"); P("|---|---|---|---|---|---|---|---|---|")
+    for lv in PLEVELS:
+        for st in (5, 15, 30):
+            for rel in ((True, False) if (lv == MAIN_LEVEL and st == 15) else (True,)):
+                T = M if (lv == MAIN_LEVEL and st == 15 and rel) else table(lv, st, rel); a = [r["straight"] for r in T if r["kind"] == "clean"]; b = [r["straight"] for r in T if r["kind"] == "none"]; d2, p2, _a, _b = _perm_in([(r["tk"], r["kind"] == "clean", r["straight"]) for r in T if r["kind"] in ("clean", "none")])
+                P(f"| {lv} or more | {st} | {'yes' if rel else 'no (the share alone)'} | {len(a)} | {len(b)} | {med(a)} | {med(b)} | {d2:+.3f} | {p2:.1%} |" + (" MAIN" if lv == MAIN_LEVEL and st == 15 and rel else ""))
+    P("| the session is split after | with fundamental news: both parts the same way | without |"); P("|---|---|---|")
+    for sp in (30, 60, 120):
+        T = table(MAIN_LEVEL, 15, True, sp); a = [r["cont"] for r in T if r["kind"] == "clean" and r["cont"] == r["cont"]]; b = [r["cont"] for r in T if r["kind"] == "none" and r["cont"] == r["cont"]]; P(f"| {sp} minutes | {(format(100.0 * np.mean(a), '.0f') + '% of ' + str(len(a))) if a else ''} | {(format(100.0 * np.mean(b), '.0f') + '% of ' + str(len(b))) if b else ''} |")
+    return dict(clean=nf, none=nn, diff=dif, chance=pv, dir_days=len(dd), dir_hit=hit, yes=bool(nf >= MIN_DAYS and nn >= MIN_DAYS and dif > 0 and pv < 0.05))
+
+
 def cmd_press(verdict: bool, as_is: bool = False):
     """THE PRESS OF THE PAST, THE TEST THAT IS READ ONCE. Stories from the index's plain files (stamped by the index at the time; no hindsight), Claude's blind reading v2, the stored minute prices. Fixed in TRACK 3.176 before its run"""
     from src import gemini_watch as W
     H, R = _press_load(); L = []
     def P(x=""): print(x, flush=True); L.append(x)
     if not H: raise SystemExit("No story of the new kind on file. Run first:  python -m src.press_index stories")
-    print("Listing the sessions with stored minute prices (free; Yahoo) ...", flush=True); want = {(tk, d) for tk in W.POOL for d, _a, _b in _windows(tk)}; have = {(r.get("tk"), r.get("day")) for r in _jl(PDONE)}; cov = want & have
+    print("Listing the sessions with stored minute prices (free; Yahoo) ...", flush=True); want = {(tk, d) for tk in W.POOL for d, _a, _b in _windows(tk) if d <= PRESS_LAST}; have = {(r.get("tk"), r.get("day")) for r in _jl(PDONE)}; cov = want & have
     keys = {(h["tk"], h["head"][:150]) for h in H}; nread = sum(1 for k in keys if k in R); days = sorted({d for _t, d in cov}); miss = sorted({d for _t, d in want - have})
     P(""); P(f"THE PRESS OF THE PAST, {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC. Share-days with stored minute prices: {len(want)}; covered by the files on this computer: {len(cov)}" + (f" ({days[0]} to {days[-1]})" if days else "") + (f"; NOT covered: the sessions of {', '.join(miss)}" if miss else "") + ".")
     P(f"Stories with 2 or more publishers: {len(H):,} ({sum(1 for h in H if h['n_pub'] >= 3):,} with 3 or more, {sum(1 for h in H if h['n_pub'] >= 5):,} with 5 or more). Headlines read by Claude (prompt {READ_V2}): {nread:,} of {len(keys):,}.")
-    if nread < len(keys): P(f"-> NOT RUN: {len(keys) - nread:,} headlines are not read yet. Run:  python -m src.news_backtest press --read --max-usd 6   (quote: about US${(len(keys) - nread) * READ2_USD:.2f})"); return
-    X = [R[k] for k in keys]; ab = [r for r in X if r.get("about")]
+    if nread < 0.99 * len(keys): P(f"-> NOT RUN: {len(keys) - nread:,} headlines are not read yet (99% must be read). Run:  python -m src.news_backtest press --read --max-usd 6   (quote: about US${(len(keys) - nread) * READ2_USD:.2f})"); return
+    if nread < len(keys): P(f"NOTE: {len(keys) - nread} headlines could not be read; their stories are left out.")
+    X = [R[k] for k in keys if k in R]; ab = [r for r in X if r.get("about")]
     P(f"Claude's sorting of the {len(X):,} headlines: about the company {len(ab):,} ({100.0 * len(ab) / len(X):.0f}%), not about it {len(X) - len(ab):,}. Of those about it: business {sum(r['cls'] == 'business' for r in ab):,}, analyst's view {sum(r['cls'] == 'analyst' for r in ab):,}, other {sum(r['cls'] == 'other' for r in ab):,}; "
       f"direction up {sum(r['dir'] == 'up' for r in ab):,}, down {sum(r['dir'] == 'down' for r in ab):,}, none {sum(r['dir'] not in ('up', 'down') for r in ab):,}.")
-    bytk = Counter(k[0] for k in keys); nab = Counter(k[0] for k in keys if not R[k].get("about")); P("Not about the company, by name: " + ", ".join(f"{tk} {nab[tk]} of {bytk[tk]}" for tk, _n in bytk.most_common(8)) + ".")
+    bytk = Counter(k[0] for k in keys); nab = Counter(k[0] for k in keys if k in R and not R[k].get("about")); P("Not about the company, by name: " + ", ".join(f"{tk} {nab[tk]} of {bytk[tk]}" for tk, _n in bytk.most_common(8)) + ".")
     if not verdict:
         P("-> NOT RUN. Everything is in place. The test is read ONCE (TRACK 3.172, 3.176). " + (f"{len(want) - len(cov)} share-days are still not covered: download them first (python -m src.press_index history --days 37). " if want - cov else "") + "To read it:  python -m src.news_backtest press --verdict"); return
     if (want - cov) and not as_is and not PVERDICT.exists():
@@ -792,8 +883,9 @@ def cmd_press(verdict: bool, as_is: bool = False):
     P(f"Larger above smaller by luck alone in {p4:.1%} of 2,000 mixes of the labels.")
     P("| minutes after the story | size 2 or 3: stories | middle move, bp | size 0 or 1: stories | middle move, bp | by luck alone |"); P("|---|---|---|---|---|---|")
     for w, (_a, _b, h1, l1) in WIN.items(): P(f"| {w}{' (MAIN)' if w == 60 else ''} | {len(h1)} | {(format(np.median(h1), '.0f') if h1 else '')} | {len(l1)} | {(format(np.median(l1), '.0f') if l1 else '')} | {_perm(h1, l1):.1%} |")
-    # ---- the four answers, by the rules fixed before
-    P(""); P("THE FOUR ANSWERS, by the rules fixed before the run (TRACK 3.171, 3.172, 3.176):"); b = res.get("both", {}); u = res.get("up", {}); dn = res.get("down", {})
+    sh = _press_shape(H, R, cov, P)
+    # ---- the five answers, by the rules fixed before
+    P(""); P("THE FIVE ANSWERS, by the rules fixed before the run (TRACK 3.171, 3.172, 3.176, 3.177):"); b = res.get("both", {}); u = res.get("up", {}); dn = res.get("down", {})
     ok1 = b.get("n", 0) >= MIN_DAYS and b.get("bp", -1) > 0 and b.get("chance", 1) < 0.05 and b.get("a", -1) > 0 and b.get("b", -1) > 0
     P(f"  1. Trading both sides on Claude's direction: {'PAYS' if ok1 else 'DOES NOT PAY'} ({b.get('n', 0)} trades, {b.get('bp', float('nan')):+.1f} bp a trade after cost, a coin toss does as well in {b.get('chance', float('nan')):.1%}; needed: 30 trades, above 0, under 5%, above 0 in both halves).")
     ok2 = u.get("n", 0) >= MIN_DAYS and u.get("x", -1) > 0 and u.get("chance", 1) < 0.05
@@ -802,9 +894,10 @@ def cmd_press(verdict: bool, as_is: bool = False):
     P(f"  3. Fundamental or not: Claude's 'business' label {'DOES' if ok3 else 'DOES NOT'} mark the news that moves the share more (needed: 30 stories of each kind, a larger middle move, under 5%).")
     ok4 = len(hi) >= MIN_DAYS and len(lo) >= MIN_DAYS and np.median(hi) > np.median(lo) and p4 < 0.05
     P(f"  4. Size of the effect: Claude's size call {'DOES' if ok4 else 'DOES NOT'} go with a larger move (same rule).")
+    P(f"  5. The shape of the day: fundamental news {'DOES' if sh['yes'] else 'DOES NOT'} go with a straighter session ({sh['clean']} days with it, {sh['none']} without, inside the same shares; difference {sh['diff']:+.3f}, by luck {sh['chance']:.1%}; needed: 30 days of each kind, straighter, under 5%). The net move went the way of the news on {sh['dir_hit']} of {sh['dir_days']} days.")
     P("Limits: one month, 20 shares, a falling and rebounding December for the chip names; sites of one owner still count as several publishers; the index's times are steps of 15 minutes; a headline, not the article, was read. The forward record of the watcher decides from here.")
     PDOC.parent.mkdir(exist_ok=True); PDOC.write_text("# The press of the past: the test read once\n\nFixed in TRACK 3.176 before its run. Stories: the GDELT Project's article list (https://www.gdeltproject.org/), stamped by the index at the time. Headlines belong to their publishers.\n\n" + "\n".join(("\n" if x.startswith("| ") and i and not L[i - 1].startswith("|") else "") + x for i, x in enumerate(L)) + "\n", encoding="utf-8")
-    if old is None: PVERDICT.write_text(json.dumps(dict(at=datetime.now(timezone.utc).isoformat(timespec="seconds"), share_days=len(cov), stories=len(H), both=b, up=u, down=dn, kind=dict(business=len(bz), other=len(ot), chance=p3, yes=bool(ok3)), size=dict(hi=len(hi), lo=len(lo), chance=p4, yes=bool(ok4)), pays=bool(ok1), long_gains=bool(ok2))) + "\n")
+    if old is None: PVERDICT.write_text(json.dumps(dict(at=datetime.now(timezone.utc).isoformat(timespec="seconds"), share_days=len(cov), stories=len(H), both=b, up=u, down=dn, kind=dict(business=len(bz), other=len(ot), chance=p3, yes=bool(ok3)), size=dict(hi=len(hi), lo=len(lo), chance=p4, yes=bool(ok4)), pays=bool(ok1), long_gains=bool(ok2), shape=sh)) + "\n")
     print(f"-> {PDOC}" + ("" if old else f", {PVERDICT} (the first reading, kept)"))
 
 
