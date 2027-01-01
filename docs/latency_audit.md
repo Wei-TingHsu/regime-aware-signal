@@ -1,31 +1,31 @@
 # Input latency audit
 
-*2026-12-30 15:12. Last completed NYSE session: 2026-12-29. Lag = sessions the series is behind it at run time. Flag rule (TRACK 3.27): ≥ 2 sessions behind on ≥ 20% of the last 20 runs → STALE. Runs on record: 20.*
+*2026-12-31 15:12. Last completed NYSE session: 2026-12-30. Lag = sessions the series is behind it at run time. Flag rule (TRACK 3.27): ≥ 2 sessions behind on ≥ 20% of the last 20 runs → STALE. Runs on record: 20.*
 
 | file | series | last date this run | lag now | runs seen | share ≥ 2 behind | flag |
 |---|---|---|---|---|---|---|
-| asset_returns.parquet | SPY | 2026-12-28 | 1 | 20 | 20% | STALE |
-| asset_returns.parquet | TLT | 2026-12-28 | 1 | 20 | 20% | STALE |
-| asset_returns.parquet | GLD | 2026-12-28 | 1 | 20 | 20% | STALE |
-| asset_returns.parquet | UUP | 2026-12-28 | 1 | 20 | 20% | STALE |
-| asset_returns.parquet | USO | 2026-12-28 | 1 | 20 | 20% | STALE |
-| wti_cont.parquet | WTI_SPOT | 2026-12-28 | 1 | 20 | 40% | STALE |
-| wti_cont.parquet | WTI_FUT | 2026-12-29 | 0 | 20 | 0% |  |
-| wti_cont.parquet | USO | 2026-12-28 | 1 | 20 | 20% | STALE |
-| raw/yfinance | GLD | 2026-12-28 | 1 | 20 | 20% | STALE |
-| raw/yfinance | SPY | 2026-12-28 | 1 | 20 | 20% | STALE |
-| raw/yfinance | TLT | 2026-12-28 | 1 | 20 | 20% | STALE |
-| raw/yfinance | USO | 2026-12-28 | 1 | 20 | 20% | STALE |
-| raw/yfinance | UUP | 2026-12-28 | 1 | 20 | 20% | STALE |
-| raw/fred | DFII10 | 2026-12-24 | 3 | 20 | 55% | STALE |
-| raw/fred | DGS10 | 2026-12-24 | 3 | 20 | 55% | STALE |
-| raw/fred | DGS2 | 2026-12-24 | 3 | 20 | 55% | STALE |
-| raw/fred | DTWEXBGS | 2026-12-24 | 3 | 20 | 85% | STALE |
-| raw/fred | EFFR | 2026-12-24 | 3 | 20 | 55% | STALE |
-| raw/fred | M2SL | 2026-11-01 | 41 | 20 | 100% | STALE |
-| raw/fred | SOFR | 2026-07-02 | 128 | 20 | 100% | STALE |
-| raw/fred | T10Y2Y | 2026-12-28 | 1 | 20 | 20% | STALE |
-| raw/fred | VIXCLS | 2026-12-24 | 3 | 20 | 50% | STALE |
+| asset_returns.parquet | SPY | 2026-12-28 | 2 | 20 | 25% | STALE |
+| asset_returns.parquet | TLT | 2026-12-28 | 2 | 20 | 25% | STALE |
+| asset_returns.parquet | GLD | 2026-12-28 | 2 | 20 | 25% | STALE |
+| asset_returns.parquet | UUP | 2026-12-28 | 2 | 20 | 25% | STALE |
+| asset_returns.parquet | USO | 2026-12-28 | 2 | 20 | 25% | STALE |
+| wti_cont.parquet | WTI_SPOT | 2026-12-28 | 2 | 20 | 45% | STALE |
+| wti_cont.parquet | WTI_FUT | 2026-12-29 | 1 | 20 | 0% |  |
+| wti_cont.parquet | USO | 2026-12-28 | 2 | 20 | 25% | STALE |
+| raw/yfinance | GLD | 2026-12-28 | 2 | 20 | 25% | STALE |
+| raw/yfinance | SPY | 2026-12-28 | 2 | 20 | 25% | STALE |
+| raw/yfinance | TLT | 2026-12-28 | 2 | 20 | 25% | STALE |
+| raw/yfinance | USO | 2026-12-28 | 2 | 20 | 25% | STALE |
+| raw/yfinance | UUP | 2026-12-28 | 2 | 20 | 25% | STALE |
+| raw/fred | DFII10 | 2026-12-24 | 4 | 20 | 60% | STALE |
+| raw/fred | DGS10 | 2026-12-24 | 4 | 20 | 60% | STALE |
+| raw/fred | DGS2 | 2026-12-24 | 4 | 20 | 60% | STALE |
+| raw/fred | DTWEXBGS | 2026-12-24 | 4 | 20 | 90% | STALE |
+| raw/fred | EFFR | 2026-12-24 | 4 | 20 | 60% | STALE |
+| raw/fred | M2SL | 2026-11-01 | 42 | 20 | 100% | STALE |
+| raw/fred | SOFR | 2026-07-02 | 129 | 20 | 100% | STALE |
+| raw/fred | T10Y2Y | 2026-12-28 | 2 | 20 | 25% | STALE |
+| raw/fred | VIXCLS | 2026-12-24 | 4 | 20 | 55% | STALE |
 | yahoo-live | SPY |  |  | 20 | 0% |  |
 | yahoo-live | GLD |  |  | 20 | 0% |  |
 | yahoo-live | USO |  |  | 20 | 0% |  |
