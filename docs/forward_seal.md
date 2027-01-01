@@ -11,6 +11,7 @@ Made by `python -m src.forward_seal seal` (TRACK 3.157; version 2 in TRACK 3.158
 | 5 | 2026-12-29 03:40 | 1ad226a1bf | 43 | 14 | 35 | `37e69bd68ca4d1f5` | OpenTimestamps, complete: Bitcoin block 982104 |
 | 6 | 2026-12-30 04:27 | cf34451236 | 44 | 12 | 191 | `ee78b6d394207a07` | OpenTimestamps, complete: Bitcoin block 982268 |
 | 7 | 2027-01-01 02:16 | 253aa79d58 | 45 | 9 | 145 | `c183c91ee0d9e012` | OpenTimestamps, complete: Bitcoin block 982560 |
+| 8 | 2027-01-01 08:57 | 770cfd0b0f | 46 | 8 | 80 | `d42291bad8546cc8` | OpenTimestamps, waiting for its Bitcoin block |
 
 ## The sell-off rules, case by case: when was each case first sealed
 
