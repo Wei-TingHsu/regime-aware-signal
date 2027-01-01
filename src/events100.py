@@ -97,17 +97,27 @@ def cmd_cost():
     print("Nothing was read.")
 
 
-def cmd_score(max_usd: float, press_only: bool):
+def cmd_score(max_usd: float, press_only: bool, workers: int = 1):
+    """1 Jan 2027: several filings can be read at the same time (--workers), because the founder's credit ran out that day; a request that is refused for speed is tried again up to 8 times"""
     from src.news_events2 import _client
-    client = _client(); A.READS = READS; READS.mkdir(parents=True, exist_ok=True); D = _rows(press_only).sort_values("accepted_ny", ascending=False); tin = tout = n = bad = 0; cost = lambda: tin / 1e6 * A.IN_RATE + tout / 1e6 * A.OUT_RATE
-    for r in D.itertuples():
+    import threading
+    from concurrent.futures import ThreadPoolExecutor
+    _client(); from anthropic import Anthropic
+    client = Anthropic(max_retries=8); A.READS = READS; READS.mkdir(parents=True, exist_ok=True); D = _rows(press_only).sort_values("accepted_ny", ascending=False); st = dict(tin=0, tout=0, n=0, bad=0, stop=False); lock = threading.Lock(); cost = lambda: st["tin"] / 1e6 * A.IN_RATE + st["tout"] / 1e6 * A.OUT_RATE
+    todo = [r for r in D.itertuples() if not (READS / f"{Path(r.file).stem}__{A.PV2}.json").exists()]; print(f"ET-2 reading: {len(D):,} filings{' with a press release' if press_only else ''}, {len(D) - len(todo):,} read, {len(todo):,} to read; {workers} at a time; limit US${max_usd:.2f}. Safe to stop with Ctrl+C and to run again.", flush=True)
+    def one(r):
+        if st["stop"]: return
         stem = Path(r.file).stem
-        if (READS / f"{stem}__{A.PV2}.json").exists(): continue
-        d, a, b = A._ask2(client, A.SYS2, f"BASELINE: No scored results release is on file before this event.\n\nEVENT ({r.ticker}, filed {str(r.accepted_ny)[:16]} New York; 8-K items {r.items}):\n{A._release_body(r.file, A.CHARS2)}", stem, A.PV2); tin += a; tout += b
-        if d is None: bad += 1
-        else: n += 1
-        if n and n % 100 == 0: print(f"  {n} read, about US${cost():.2f}")
-        if cost() >= max_usd: print(f"  cap US${max_usd:.2f} reached after {n} filings; run again to continue"); break
+        try: d, a, b = A._ask2(client, A.SYS2, f"BASELINE: No scored results release is on file before this event.\n\nEVENT ({r.ticker}, filed {str(r.accepted_ny)[:16]} New York; 8-K items {r.items}):\n{A._release_body(r.file, A.CHARS2)}", stem, A.PV2)
+        except SystemExit: st["stop"] = True; return
+        with lock:
+            st["tin"] += a; st["tout"] += b; st["bad" if d is None else "n"] += 1
+            if d is not None and st["n"] % 100 == 0: print(f"  {st['n']:,} of {len(todo):,} read, about US${cost():.2f} (that leads to US${cost() / st['n'] * len(todo):.0f} for all)", flush=True)
+            if cost() >= max_usd and not st["stop"]: st["stop"] = True; print(f"  cap US${max_usd:.2f} reached after {st['n']} filings; run again to continue", flush=True)
+    try:
+        with ThreadPoolExecutor(max_workers=max(1, workers)) as ex: list(ex.map(one, todo))
+    except KeyboardInterrupt: st["stop"] = True; print("  stopped by you; what was read is kept", flush=True)
+    n = st["n"]; bad = st["bad"]
     left = sum(1 for r in D.itertuples() if not (READS / f"{Path(r.file).stem}__{A.PV2}.json").exists()); rows = []
     for r in _rows(False).itertuples():
         f = READS / f"{Path(r.file).stem}__{A.PV2}.json"
@@ -117,5 +127,5 @@ def cmd_score(max_usd: float, press_only: bool):
 
 
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["universe", "filings", "texts", "cost", "score"]); ap.add_argument("--since", default=SINCE); ap.add_argument("--limit", type=int); ap.add_argument("--max-usd", type=float, default=20.0); ap.add_argument("--press-only", action="store_true"); a = ap.parse_args()
-    {"universe": cmd_universe, "filings": lambda: cmd_filings(a.since), "texts": lambda: cmd_texts(a.limit), "cost": cmd_cost, "score": lambda: cmd_score(a.max_usd, a.press_only)}[a.cmd]()
+    ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["universe", "filings", "texts", "cost", "score"]); ap.add_argument("--since", default=SINCE); ap.add_argument("--limit", type=int); ap.add_argument("--max-usd", type=float, default=20.0); ap.add_argument("--press-only", action="store_true"); ap.add_argument("--workers", type=int, default=1); a = ap.parse_args()
+    {"universe": cmd_universe, "filings": lambda: cmd_filings(a.since), "texts": lambda: cmd_texts(a.limit), "cost": cmd_cost, "score": lambda: cmd_score(a.max_usd, a.press_only, a.workers)}[a.cmd]()
