@@ -1,0 +1,53 @@
+{
+ "key": "20180911-10048",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "PCs and notebooks",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -0.2,
+    "period": "2018 full year",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "total notebook shipments will drop by 0.2% YoY"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -2,
+    "period": "4Q18",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "it is now possible that the price decline will become larger due the shortage of Intel CPUs"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "4Q18",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "TrendForce expects the SSD price decline to be steeper in 4Q18 than in this quarter"
+   },
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": null,
+    "period": "future quarters",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "it will affect future server shipments if it becomes more widespread"
+   }
+  ],
+  "companies_named": [
+   "Intel"
+  ],
+  "summary": "Intel CPU shortage cuts notebook shipment forecast; TrendForce expects steeper DRAM and SSD price declines in 4Q18, possible server shipment impact."
+ }
+}

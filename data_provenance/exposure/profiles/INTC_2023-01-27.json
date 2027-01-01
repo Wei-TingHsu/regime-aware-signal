@@ -1,0 +1,63 @@
+{
+ "key": "INTC_2023-01-27",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2022-12-31",
+  "revenue_usd_millions": null,
+  "sells": [
+   {
+    "market": "NAND flash",
+    "product_in_report": "NAND memory business",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "excluded from the NAND memory business and is recorded as Corporate revenue in 2022"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Client Computing Group (Desktop, Notebook)",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "ClientComputingGroupMember ... DesktopMember ... NotebookMember"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "Datacenter and AI segment",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "us-gaap:OperatingSegmentsMember intc:DatacenterAndAIMember"
+   },
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Network and Edge segment",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "intc:NetworkAndEdgeMember us-gaap:OperatingSegmentsMember"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "Mobileye segment",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "us-gaap:OperatingSegmentsMember intc:MobileyeSegmentMember"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "product_in_report": "Accelerated Computing Systems and Graphics",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "intc:AcceleratedComputingSystemsAndGraphicsMember us-gaap:OperatingSegmentsMember"
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "product_in_report": "Intel Foundry Services",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "intc:IntelFoundryServicesMember us-gaap:OperatingSegmentsMember"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Provided excerpt lacks Item 1 business description and Note 3 segment revenue tables; only fragmentary XBRL segment tags and a NAND divestiture reference are available, so revenue figures, shares, and purchase/cost details could not be extracted."
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "key": "20170712-9798",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": null,
+    "period": "Q1 2017",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Global server shipments fell in the first quarter of 2017 due to the seasonal effect"
+   },
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 10,
+    "period": "Q2 2017 vs Q1 2017",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "shipments rebounded in the second quarter and rose by about 10% compared with the first quarter"
+   },
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 10,
+    "period": "2H17 vs 1H17",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "total shipments for the second half of 2017 will also increase by 10% compared with the first half"
+   },
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 4,
+    "period": "2017 annual",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAMeXchange currently puts the annual growth rate of total server shipments for 2017 at 4%"
+   }
+  ],
+  "companies_named": [
+   "Google",
+   "Amazon",
+   "Facebook",
+   "Microsoft",
+   "Huawei",
+   "Inspur",
+   "Sugon",
+   "HPE",
+   "Dell",
+   "Lenovo",
+   "Baidu",
+   "Alibaba",
+   "Tencent"
+  ],
+  "summary": "TrendForce reports server shipments rebounded in Q2 2017, forecasts 10% H2-over-H1 growth and 4% annual growth for 2017."
+ }
+}

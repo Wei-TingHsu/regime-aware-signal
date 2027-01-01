@@ -1,0 +1,35 @@
+{
+ "key": "AMZN_2016-01-29",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2015-12-31",
+  "revenue_usd_millions": 107006,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "retail sales of consumer products (including from sellers) and subscriptions - North America",
+    "share_of_revenue_pct": 60,
+    "share_is": "stated in the report",
+    "evidence": "North America sales mix 60% of total consolidated net sales"
+   },
+   {
+    "market": "other",
+    "product_in_report": "retail sales of consumer products (including from sellers) and subscriptions - International",
+    "share_of_revenue_pct": 33,
+    "share_is": "stated in the report",
+    "evidence": "International sales mix 33% of total consolidated net sales"
+   },
+   {
+    "market": "other",
+    "product_in_report": "AWS compute, storage, database, and other service offerings",
+    "share_of_revenue_pct": 7,
+    "share_is": "stated in the report",
+    "evidence": "AWS sales mix 7% of total consolidated net sales"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Amazon's 2015 10-K describes retail, seller, and AWS cloud services revenue; none of the listed semiconductor/hardware product markets are discussed. No quantified purchases of chips, servers, or components are disclosed."
+ }
+}

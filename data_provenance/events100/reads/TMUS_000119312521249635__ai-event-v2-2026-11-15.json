@@ -1,0 +1,31 @@
+{
+ "event_type": "cyber incident",
+ "material": 0.6,
+ "fcf_outlook": -0.2,
+ "uncertainty": 0.6,
+ "own_stock": -0.4,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "AT&T",
+   "relation": "competitor",
+   "direction": 0.2,
+   "reason": "rival gains if T-Mobile customers churn on trust concerns"
+  },
+  {
+   "company": "VZ",
+   "relation": "competitor",
+   "direction": 0.2,
+   "reason": "possible customer switching away from T-Mobile"
+  },
+  {
+   "company": "CRWD",
+   "relation": "supplier",
+   "direction": 0.1,
+   "reason": "increased demand for cybersecurity remediation services"
+  }
+ ],
+ "evidence": "providing an update on our ongoing investigation into the recent cyberattack against T-Mobile",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

@@ -1,0 +1,25 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.3,
+ "fcf_outlook": 0.15,
+ "uncertainty": 0.05,
+ "own_stock": 0.2,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "MSCI",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "Preqin data competes with private markets benchmarking providers"
+  },
+  {
+   "company": "SPGI",
+   "relation": "competitor",
+   "direction": -0.15,
+   "reason": "private markets data/analytics competition"
+  }
+ ],
+ "evidence": "This strategic transaction strengthens BlackRock\u2019s ability to serve clients\u2019 whole portfolios \u2014 across public and private markets \u2014 by combining investment, technology, and data solutions in one platform.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

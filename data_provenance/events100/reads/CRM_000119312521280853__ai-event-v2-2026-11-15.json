@@ -1,0 +1,31 @@
+{
+ "event_type": "guidance update",
+ "material": 0.3,
+ "fcf_outlook": 0.2,
+ "uncertainty": -0.1,
+ "own_stock": 0.2,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "MSFT",
+   "relation": "competitor",
+   "direction": 0.0,
+   "reason": "CRM growth/margin targets reaffirm competitive cloud spend"
+  },
+  {
+   "company": "ORCL",
+   "relation": "competitor",
+   "direction": 0.0,
+   "reason": "CRM market positioning vs Oracle CX"
+  },
+  {
+   "company": "AMZN",
+   "relation": "competitor",
+   "direction": 0.0,
+   "reason": "cloud infrastructure competition"
+  }
+ ],
+ "evidence": "information regarding the Company\u2019s financial performance and guidance, market opportunity, competitive position and economic model",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

@@ -1,0 +1,43 @@
+{
+ "key": "GOOG_2021-02-03",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2020-12-31",
+  "revenue_usd_millions": null,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "advertising (Search & other, YouTube ads, Google Network), Google Cloud (GCP, Workspace), Google other (Play, hardware, YouTube non-advertising), Other Bets",
+    "share_of_revenue_pct": 100,
+    "share_is": "estimated from the description",
+    "evidence": "Google Services generates revenues primarily by delivering both performance advertising and brand advertising"
+   }
+  ],
+  "buys": [
+   {
+    "market": "general servers",
+    "what": "servers and certain network equipment used in data centers",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "our expectation that the estimated useful life of servers and certain network equipment will have a favorable effect"
+   },
+   {
+    "market": "networking and optical parts",
+    "what": "network equipment for infrastructure/data centers",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "servers and certain network equipment will have a favorable effect on our 2021 operating results"
+   },
+   {
+    "market": "cloud capital spending",
+    "what": "capital expenditures for land and buildings for data centers and offices, and infrastructure",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "plans to continue to invest in...land and buildings for data centers and offices, and infrastructure"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Alphabet is an advertising/internet/cloud services company; the provided text gives no revenue breakdown matching semiconductor/hardware product markets. Only vague capex references to servers/network equipment support any 'buys' entries; no cost shares disclosed."
+ }
+}

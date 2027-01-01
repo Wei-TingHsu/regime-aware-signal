@@ -1,0 +1,36 @@
+{
+ "key": "AMD_2012-02-24",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2011-12-31",
+  "revenue_usd_millions": 6568,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Computing Solutions segment: microprocessors, as standalone devices or as incorporated as an APU, chipsets, and embedded microprocessors and embedded GPUs",
+    "share_of_revenue_pct": 76.2,
+    "share_is": "computed from stated figures",
+    "evidence": "Computing Solutions $5,002 / Total net revenue $6,568"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Graphics segment: graphics, video and multimedia products and game console system revenue",
+    "share_of_revenue_pct": 23.8,
+    "share_is": "computed from stated figures",
+    "evidence": "Graphics $1,565 / Total net revenue $6,568; includes game console systems revenue"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "third-party wafer foundry suppliers, including GLOBALFOUNDRIES (GF) under wafer supply agreement",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "our third-party wafer foundry suppliers will be unable to transition our products to advanced manufacturing process technologies"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Segment data only splits Computing Solutions vs Graphics; no explicit product-market breakdown (e.g., servers, smartphones) or wafer node/cost details provided in excerpt."
+ }
+}

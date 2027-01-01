@@ -1,0 +1,37 @@
+{
+ "key": "20161011-9545",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "down",
+    "change_pct": -10,
+    "period": "2015 vs 2014",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "sales revenue of DRAM module worldwide for 2015 was around US$7.9 billion...a decrease of 10%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -30,
+    "period": "2015 vs 2014",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "average contract prices for PC DRAM fell by more than 30% compared with the previous year"
+   }
+  ],
+  "companies_named": [
+   "Kingston",
+   "Ramaxel",
+   "ADATA",
+   "Microsoft",
+   "Lenovo"
+  ],
+  "summary": "Global DRAM module revenue fell 10% in 2015 on falling PC DRAM prices; contract prices dropped over 30% year-on-year."
+ }
+}

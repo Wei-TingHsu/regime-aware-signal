@@ -1,0 +1,25 @@
+{
+ "event_type": "monthly revenue",
+ "material": 0.4,
+ "fcf_outlook": -0.3,
+ "uncertainty": 0.2,
+ "own_stock": -0.3,
+ "market": -0.1,
+ "affected": [
+  {
+   "company": "HON",
+   "relation": "peer",
+   "direction": -0.1,
+   "reason": "Industrial peer facing similar COVID demand weakness"
+  },
+  {
+   "company": "GE",
+   "relation": "peer",
+   "direction": -0.1,
+   "reason": "Industrial conglomerate exposed to same macro weakness"
+  }
+ ],
+ "evidence": "organic local-currency sales declined...18 percent in Transportation and Electronics",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

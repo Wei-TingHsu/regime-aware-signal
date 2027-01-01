@@ -1,0 +1,38 @@
+{
+ "key": "20230414-11644",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": -2,
+    "period": "by 2025",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "China's share of global DRAM capacity will decline YoY, dropping from 14% to 12% by 2025"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": -13,
+    "period": "by 2025",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "China's share of global NAND Flash capacity is expected to drop from 31% to 18% by 2025"
+   }
+  ],
+  "companies_named": [
+   "TSMC",
+   "VIS",
+   "PSMC",
+   "SK hynix",
+   "Samsung",
+   "Micron"
+  ],
+  "summary": "CHIPS Act restrictions will curb Chinese foundry and memory expansion, shrinking China's DRAM and NAND capacity share by 2025."
+ }
+}

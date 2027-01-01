@@ -1,0 +1,65 @@
+{
+ "key": "20210224-10675",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 20,
+    "period": "1Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "20% YoY growth in the combined revenues of the top 10 foundries"
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "1Q21",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "persistent shortage of production capacities across the foundry industry"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 17,
+    "period": "1Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "SMIC's revenue is projected to stay on a positive trajectory and reach a 17% YoY increase in 1Q21"
+   },
+   {
+    "market": "automotive chips",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "1Q21",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "industry-wide effort to accelerate the production of automotive chips"
+   }
+  ],
+  "companies_named": [
+   "TSMC",
+   "Samsung",
+   "UMC",
+   "GlobalFoundries",
+   "SMIC",
+   "TowerJazz",
+   "PSMC",
+   "VIS",
+   "Hua Hong",
+   "AMD",
+   "Nvidia",
+   "Qualcomm",
+   "MediaTek"
+  ],
+  "summary": "TrendForce forecasts top 10 foundries' 1Q21 revenue to rise 20% YoY amid full capacity utilization, led by TSMC and mature-node demand, especially automotive chips."
+ }
+}

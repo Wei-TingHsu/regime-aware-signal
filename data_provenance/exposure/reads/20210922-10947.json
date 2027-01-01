@@ -1,0 +1,35 @@
+{
+ "key": "20210922-10947",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -5.5,
+    "period": "4Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the overall DRAM ASP will likely decline by about 3-8% QoQ in 4Q21"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "4Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the supply of DRAM will likely begin to outpace demand in 4Q21"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK hynix",
+   "Micron"
+  ],
+  "summary": "TrendForce forecasts DRAM ASP to fall 3-8% QoQ in 4Q21 as supply outpaces demand amid high client inventory."
+ }
+}

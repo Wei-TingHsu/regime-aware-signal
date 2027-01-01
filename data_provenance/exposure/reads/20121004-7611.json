@@ -1,0 +1,76 @@
+{
+ "key": "20121004-7611",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2013",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Commodity DRAM output is expected to fall below 40% in 2013"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -10,
+    "period": "each quarter in 2012",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "ASP fell by 10% or more each quarter in 2012"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2013",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "yearly PC DRAM production will decrease for the first time ever"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 52.7,
+    "period": "2013",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "demand bit growth will hit 52.7% YoY next year"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "capital spending",
+    "direction": "down",
+    "change_pct": -50,
+    "period": "2013",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Samsung recently announced its capex for 2013 would be less than 50% of this year\u2019s figure"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 30,
+    "period": "2013",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "smartphone shipments are expected to see nearly 30% YoY growth"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron",
+   "Elpida"
+  ],
+  "summary": "TrendForce forecasts DRAM shift toward server/mobile output, falling commodity DRAM share, price declines, and Samsung capex cuts for 2013."
+ }
+}

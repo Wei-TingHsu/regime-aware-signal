@@ -1,0 +1,50 @@
+{
+ "key": "20120809-7582",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -10,
+    "period": "1Q12",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "mobile DRAM contract price fell by approximately 10% QoQ in the first quarter"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 12.4,
+    "period": "2Q12",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "mobile memory revenue unexpectedly increased by 12.4% QoQ"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2H12",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "preparing instead for the worst DRAM winter since 2009"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Elpida",
+   "Micron",
+   "Nanya",
+   "Winbond",
+   "Apple",
+   "MediaTek"
+  ],
+  "summary": "Mobile DRAM revenue rose 12.4% QoQ in Q2 2012 despite falling contract prices; Korean makers dominate; oversupply expected in H2 2012."
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "event_type": "legal or regulatory",
+ "material": 0.9,
+ "fcf_outlook": 0.9,
+ "uncertainty": -0.9,
+ "own_stock": 0.95,
+ "market": 0.1,
+ "affected": [
+  {
+   "company": "INTC",
+   "relation": "competitor",
+   "direction": -0.7,
+   "reason": "Loses Apple modem business as QCOM becomes supplier again"
+  },
+  {
+   "company": "AAPL",
+   "relation": "customer",
+   "direction": 0.3,
+   "reason": "Ends litigation, secures chipset supply for 5G iPhones"
+  }
+ ],
+ "evidence": "agreement to dismiss all litigation between the two companies worldwide... reached a six-year license agreement... and a multiyear chipset supply agreement",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

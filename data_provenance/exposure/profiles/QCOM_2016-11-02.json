@@ -1,0 +1,50 @@
+{
+ "key": "QCOM_2016-11-02",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2016-09-25",
+  "revenue_usd_millions": 23554,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "QCT integrated circuits (MSM, Snapdragon, RF/PM chipsets) used in mobile phones and tablets",
+    "share_of_revenue_pct": 65,
+    "share_is": "stated in the report",
+    "evidence": "QCT revenues comprised 65% ... of our total consolidated revenues in fiscal 2016"
+   },
+   {
+    "market": "other",
+    "product_in_report": "QTL licensing of patents for CDMA/OFDMA wireless standards",
+    "share_of_revenue_pct": 33,
+    "share_is": "stated in the report",
+    "evidence": "QTL ... As a percent of total 33%"
+   },
+   {
+    "market": "other",
+    "product_in_report": "QSI strategic investments and nonreportable segments (mobile health, data center, small cell)",
+    "share_of_revenue_pct": 2,
+    "share_is": "computed from stated figures",
+    "evidence": "QSI $47 million; nonreportable segments revenues $438 million"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "silicon wafers purchased from foundries such as TSMC, Samsung, GlobalFoundries for integrated circuits",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "primary foundry suppliers ... Global Foundries, Samsung, SMIC, TSMC and UMC"
+   },
+   {
+    "market": "semiconductor equipment",
+    "what": "third-party assembly and test manufacturing services",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "primary semiconductor assembly and test suppliers are ASE, Amkor, Siliconware Precision, STATSChipPAC"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "QTL royalty rates are contractually fixed (e.g., 5%/3.5% of selling price), not market-priced commodities; QCT ASPs are competitively set, not described as tracking an external commodity market index."
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "key": "20230302-11588",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "down",
+    "change_pct": -32.5,
+    "period": "4Q22",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "global DRAM revenue fell by 32.5% QoQ to US$12,281 million for 4Q22"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -29,
+    "period": "4Q22",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Contract prices of DDR4 and DDR5 server DRAM products registered QoQ drops of 23~28% and 30~35%"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK hynix",
+   "Micron",
+   "Nanya",
+   "PSMC",
+   "Winbond"
+  ],
+  "summary": "DRAM market revenue plunged 32.5% QoQ in 4Q22 on steep price cuts; server DRAM contract prices fell sharply across suppliers."
+ }
+}

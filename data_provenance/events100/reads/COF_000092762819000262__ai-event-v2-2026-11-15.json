@@ -1,0 +1,37 @@
+{
+ "event_type": "cyber incident",
+ "material": 0.75,
+ "fcf_outlook": -0.3,
+ "uncertainty": 0.7,
+ "own_stock": -0.7,
+ "market": -0.1,
+ "affected": [
+  {
+   "company": "MA",
+   "relation": "peer",
+   "direction": -0.1,
+   "reason": "sector regulatory scrutiny"
+  },
+  {
+   "company": "V",
+   "relation": "peer",
+   "direction": -0.1,
+   "reason": "sector regulatory scrutiny"
+  },
+  {
+   "company": "JPM",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "potential customer attrition benefit"
+  },
+  {
+   "company": "AMZN",
+   "relation": "supplier",
+   "direction": -0.2,
+   "reason": "cloud misconfiguration implicated (AWS)"
+  }
+ ],
+ "evidence": "this event affected approximately 100 million individuals in the United States and approximately 6 million in Canada",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

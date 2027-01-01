@@ -1,0 +1,19 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.2,
+ "fcf_outlook": 0.05,
+ "uncertainty": -0.1,
+ "own_stock": 0.05,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "Cox Enterprises",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "counterparty divesting Cox Communications assets into Charter"
+  }
+ ],
+ "evidence": "Charter is filing this Current Report on Form 8-K to provide the (i) unaudited interim condensed consolidated financial statements of Cox Communications... and (ii) certain pro forma financial information regarding the Transactions",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

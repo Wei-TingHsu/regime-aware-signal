@@ -1,0 +1,35 @@
+{
+ "key": "AMD_2010-02-19",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2009-12-26",
+  "revenue_usd_millions": 5403,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Computing Solutions segment: microprocessors, chipsets and embedded processors for PCs and notebooks",
+    "share_of_revenue_pct": 76.4,
+    "share_is": "computed from stated figures",
+    "evidence": "Computing Solutions net revenue of $4.1 billion... decrease in the average selling price of microprocessors, especially for notebook PCs"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Graphics segment: graphics, video and multimedia products and game console royalty revenue",
+    "share_of_revenue_pct": 22.3,
+    "share_is": "computed from stated figures",
+    "evidence": "Graphics segment, which includes graphics, video and multimedia products and related revenue"
+   },
+   {
+    "market": "other",
+    "product_in_report": "All Other: Handheld business unit sales of AMD Imageon media processors",
+    "share_of_revenue_pct": 1.2,
+    "share_is": "computed from stated figures",
+    "evidence": "results of the Handheld business unit, which consist of revenue from sales of AMD Imageon media processors"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Excerpt lacks explicit supplier/cost breakdown; Foundry segment revenue (GF) is intercompany and fully eliminated, not an external purchase disclosure. No server/automotive/smartphone market details given."
+ }
+}

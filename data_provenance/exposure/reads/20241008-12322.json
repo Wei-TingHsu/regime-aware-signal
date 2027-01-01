@@ -1,0 +1,66 @@
+{
+ "key": "20241008-12322",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "other",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -3.6,
+    "period": "4Q24",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "total shipments of MLCCs will reach approximately 1.205 trillion units in 4Q24\u2014representing a quarterly decline of 3.6%"
+   },
+   {
+    "market": "other",
+    "quantity": "demand",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "4Q24",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "demand for high-end MLCCs in Q4 remains stable"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": -6.5,
+    "period": "Q4",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "order forecasts for Q4 notebooks from ODMs have decreased by an average of 5% to 8%"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 65,
+    "period": "Q4",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "orders for Hopper-based H100/H200 GPUs have increased by 65%"
+   },
+   {
+    "market": "networking and optical parts",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 15,
+    "period": "Q4",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "some network manufacturers have seen their order forecast for Q4 grow by nearly 15%"
+   }
+  ],
+  "companies_named": [
+   "NVIDIA",
+   "AWS",
+   "Huawei",
+   "Apple"
+  ],
+  "summary": "TrendForce expects 4Q24 MLCC shipments to fall 3.6% amid weak PC/smartphone demand, while AI server and networking orders surge."
+ }
+}

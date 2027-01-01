@@ -1,0 +1,43 @@
+{
+ "key": "IBM_2011-02-22",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2010-12-31",
+  "revenue_usd_millions": null,
+  "sells": [
+   {
+    "market": "general servers",
+    "product_in_report": "Systems\u2014System z, Power Systems and System x\u2014typically the core technology in data centers",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "These systems\u2014System z, Power Systems and System x\u2014are typically the core technology in data centers"
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "product_in_report": "Microelectronics: Semiconductor design and manufacturing ... delivering semiconductors and related services to external clients",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Semiconductor design and manufacturing primarily for use in IBM systems ... and related services to external clients"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Global Technology Services, Global Business Services, Software (middleware/operating systems), Storage, and Global Financing",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "The company's major operations consists of five business segments: Global Technology Services, Global Business Services, Software, Systems and Technology and Global Financing"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "materials and services procured globally through IBM's integrated supply chain",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "IBM spends approximately $35 billion annually through its supply chain, procuring materials and services globally"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "This excerpt (Item 1 Business) lacks segment revenue figures and product-level financials, which are incorporated by reference from pages not provided; most IBM revenue (services, software, financing) does not map to the given hardware/commodity product markets."
+ }
+}

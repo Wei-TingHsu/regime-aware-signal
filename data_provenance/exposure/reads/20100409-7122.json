@@ -1,0 +1,41 @@
+{
+ "key": "20100409-7122",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 7.5,
+    "period": "before 3Q10",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAM vendors will likely adjust up contract price 5%-10% before 3Q10"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "2Q10",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAM demand in 1Q10 and expected 2Q10 will be sustain the high level same as the peak in 4Q09"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "current",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAM vendors still work on technology migration, which resulted in the limited supply"
+   }
+  ],
+  "companies_named": [],
+  "summary": "DRAM contract prices rose sharply in April and are forecast to climb 5-10% more before Q3 2010 amid tight supply."
+ }
+}

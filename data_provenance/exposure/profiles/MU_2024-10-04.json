@@ -1,0 +1,106 @@
+{
+ "key": "MU_2024-10-04",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2024-08-29",
+  "revenue_usd_millions": 25111,
+  "sells": [
+   {
+    "market": "DRAM",
+    "product_in_report": "DRAM products (DDR, HBM, GDDR, LPDRAM)",
+    "share_of_revenue_pct": 70.1,
+    "share_is": "computed from stated figures",
+    "evidence": "Total reported DRAM revenue was $17.60 billion in 2024"
+   },
+   {
+    "market": "NAND flash",
+    "product_in_report": "NAND products, SSDs, managed NAND",
+    "share_of_revenue_pct": 28.8,
+    "share_is": "computed from stated figures",
+    "evidence": "Total reported NAND revenue was $7.23 billion in 2024"
+   },
+   {
+    "market": "high-bandwidth memory (HBM)",
+    "product_in_report": "HBM3E 8-high 24GB and 12-high 36GB units",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "CNBU sales...consisted primarily of our HBM, DDR5 and DDR4...DRAM products"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "Data center and networking market (servers, cloud/enterprise)",
+    "share_of_revenue_pct": 35,
+    "share_is": "stated in the report",
+    "evidence": "Data center and networking 35 % ... of total revenue"
+   },
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "networking market demand for DDR5 and data center networking",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "networking demand was driven by AI and DDR5 platform deployments in data center networking"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "Mobile Business Unit products (LPDDR5, managed NAND for smartphones)",
+    "share_of_revenue_pct": 25,
+    "share_is": "stated in the report",
+    "evidence": "Mobile 25 % ... of total revenue"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "PC, graphics, and other market products (client SSDs, DDR5, GDDR)",
+    "share_of_revenue_pct": 25,
+    "share_is": "stated in the report",
+    "evidence": "PC, graphics, and other 25 % ... of total revenue"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "Intelligent edge \u2013 automotive, industrial, and consumer embedded products",
+    "share_of_revenue_pct": 20,
+    "share_is": "stated in the report",
+    "evidence": "Intelligent edge \u2013 automotive, industrial, and consumer embedded 20 %"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "product_in_report": "enterprise and cloud SSDs sold into data center market",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "data center market includes enterprise and cloud SSDs and enterprise NAND components"
+   },
+   {
+    "market": "other",
+    "product_in_report": "NOR flash and other products",
+    "share_of_revenue_pct": 1.1,
+    "share_is": "computed from stated figures",
+    "evidence": "Other (primarily NOR) $281"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "controllers, analog integrated circuits, and other components from outsourced semiconductor foundries",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "dependent on our relationships with third-party manufacturers of controllers, analog integrated circuits...and outsourced semiconductor foundries"
+   },
+   {
+    "market": "semiconductor equipment",
+    "what": "advanced semiconductor manufacturing equipment including EUV lithography",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "investments in EUV lithography equipment"
+   },
+   {
+    "market": "other",
+    "what": "chemicals, silicon wafers, gases, photoresist, substrates, lead frames, printed circuit boards, rare earth elements, minerals, and metals",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "availability of materials...such as chemicals, silicon wafers, gases, photoresist, controllers, substrates, lead frames"
+   }
+  ],
+  "priced_by_market": true,
+  "note": "Revenue split by technology (DRAM/NAND) is exact; market-segment percentages are rounded to nearest 5% and combine sub-markets (e.g., data center+networking, PC+graphics, automotive+industrial+consumer) without further breakdown."
+ }
+}

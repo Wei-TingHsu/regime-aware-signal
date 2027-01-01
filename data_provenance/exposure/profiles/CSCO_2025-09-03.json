@@ -1,0 +1,57 @@
+{
+ "key": "CSCO_2025-09-03",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2025-07-26",
+  "revenue_usd_millions": 56654,
+  "sells": [
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Networking (switching, routing, wireless, and servers)",
+    "share_of_revenue_pct": 49.96,
+    "share_is": "computed from stated figures",
+    "evidence": "Networking $28,304 ... Total $41,608"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Security (Network Security, Identity and Access Management, SASE, Threat Intelligence)",
+    "share_of_revenue_pct": 14.29,
+    "share_is": "computed from stated figures",
+    "evidence": "Security 8,094 5,075 3,859"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Collaboration",
+    "share_of_revenue_pct": 7.33,
+    "share_is": "computed from stated figures",
+    "evidence": "Collaboration 4,154 4,113 4,052"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Observability",
+    "share_of_revenue_pct": 1.86,
+    "share_is": "computed from stated figures",
+    "evidence": "Observability 1,055 837 661"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Services (support, software, cloud and virtualization support)",
+    "share_of_revenue_pct": 26.56,
+    "share_is": "computed from stated figures",
+    "evidence": "Services revenue ... Total $15,046"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "components, contract manufacturing, and purchase commitments including for Cisco Silicon One",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "entered into additional purchase commitments with contract manufacturers and suppliers related to manufacturing Cisco Silicon One"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Report discloses revenue by geographic segment and by product category (Networking, Security, Collaboration, Observability, Services), not by the listed component-market taxonomy; AI infrastructure demand mentioned qualitatively without revenue figures, and no cost breakdown by purchased component market is given."
+ }
+}

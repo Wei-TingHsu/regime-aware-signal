@@ -1,0 +1,59 @@
+{
+ "key": "20251125-12796",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2025, as Blackwell approaches mass production",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Demand has been strongly shifting toward CoWoS-L... as NVIDIA\u2019s Blackwell platform approaches mass production in 2025"
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "current",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "The rise in AI/HPC demand has led to significant CoWoS bottlenecks, including capacity shortages, reticle size restrictions, and elevated manufacturing costs"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2027 (Google TPU v9 adoption)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Google plans to implement EMIB in its 2027 TPU v9 and Meta considers it for its MTIA accelerators"
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": null,
+    "period": "future (post-2027)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "EMIB is set to significantly boost IFS's growth"
+   }
+  ],
+  "companies_named": [
+   "TSMC",
+   "Intel",
+   "NVIDIA",
+   "AMD",
+   "Google",
+   "Meta",
+   "Intel Foundry Services (IFS)"
+  ],
+  "summary": "TrendForce: AI-driven demand strains TSMC's CoWoS capacity, pushing CSPs like Google and Meta toward Intel's EMIB packaging, boosting future foundry revenue."
+ }
+}

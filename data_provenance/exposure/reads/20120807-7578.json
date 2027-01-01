@@ -1,0 +1,50 @@
+{
+ "key": "20120807-7578",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "July",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAM contract price fell below the US$20 mark in July"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -0.3,
+    "period": "yearly",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "forecast for yearly PC shipment growth has been adjusted from 3.3% down to -0.3%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": -9.1,
+    "period": "second half of 2012",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "total industry capacity must be lower than 1000K, which means a total of 100K wafers per month must be cut"
+   }
+  ],
+  "companies_named": [
+   "Elpida",
+   "Rexchip",
+   "Samsung",
+   "SK Hynix",
+   "Powerchip",
+   "Micron",
+   "Nanya",
+   "Inotera"
+  ],
+  "summary": "DRAM contract prices fell below $20 in July, PC shipment forecast cut to -0.3%, and industry needs ~100K wafer capacity cuts in 2H12."
+ }
+}

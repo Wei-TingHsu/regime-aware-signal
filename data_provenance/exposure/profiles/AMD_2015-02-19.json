@@ -1,0 +1,43 @@
+{
+ "key": "AMD_2015-02-19",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2014-12-27",
+  "revenue_usd_millions": 5506,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "desktop and notebook processors and chipsets, discrete GPUs and professional graphics (Computing and Graphics segment)",
+    "share_of_revenue_pct": 56.9,
+    "share_is": "computed from stated figures",
+    "evidence": "Computing and Graphics $3,132 ... Total net revenue $5,506"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "server and embedded processors, dense servers, semi-custom SoC products, engineering services and royalties",
+    "share_of_revenue_pct": 43.1,
+    "share_is": "computed from stated figures",
+    "evidence": "Enterprise, Embedded and Semi-Custom $2,374 ... Total net revenue $5,506"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "GF to manufacture most of our microprocessor and APU products and certain of our GPU and semi-custom products",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we rely on GF to manufacture most of our microprocessor and APU products and certain of our GPU and semi-custom products"
+   },
+   {
+    "market": "semiconductor equipment",
+    "what": "essential equipment or materials are not available to manufacture our products",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "if essential equipment or materials are not available to manufacture our products, we could be materially adversely affected"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Segment revenue split (Computing and Graphics vs Enterprise/Embedded/Semi-Custom) is stated; finer product-market breakdown (e.g., AI accelerators, networking) not disclosed in provided text. Cost/supplier shares not quantified."
+ }
+}

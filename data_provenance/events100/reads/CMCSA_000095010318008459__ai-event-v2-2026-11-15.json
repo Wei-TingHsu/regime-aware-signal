@@ -1,0 +1,31 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.7,
+ "fcf_outlook": -0.4,
+ "uncertainty": 0.5,
+ "own_stock": -0.3,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "Twenty-First Century Fox",
+   "relation": "competitor",
+   "direction": -0.3,
+   "reason": "rival bidder for Sky, raises price war risk"
+  },
+  {
+   "company": "Walt Disney",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "Fox/Sky deal interplay raises Disney's effective cost"
+  },
+  {
+   "company": "Sky plc",
+   "relation": "customer",
+   "direction": 0.5,
+   "reason": "shareholders get higher cash payout"
+  }
+ ],
+ "evidence": "Sky shareholders will be entitled to receive \u00a314.75 in cash for each Sky share...implies a value of approximately \u00a326 billion",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

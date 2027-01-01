@@ -1,0 +1,31 @@
+{
+ "event_type": "restructuring",
+ "material": 0.6,
+ "fcf_outlook": -0.5,
+ "uncertainty": 0.7,
+ "own_stock": -0.5,
+ "market": -0.2,
+ "affected": [
+  {
+   "company": "RTX",
+   "relation": "supplier",
+   "direction": -0.3,
+   "reason": "engine/component supplier affected by production halt"
+  },
+  {
+   "company": "SPR",
+   "relation": "supplier",
+   "direction": -0.4,
+   "reason": "fuselage supplier to Puget Sound plants"
+  },
+  {
+   "company": "GE",
+   "relation": "supplier",
+   "direction": -0.3,
+   "reason": "jet engine supplier impacted"
+  }
+ ],
+ "evidence": "Temporary operations shutdown to last 14 days beginning March 25",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

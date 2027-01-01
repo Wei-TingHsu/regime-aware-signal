@@ -1,0 +1,58 @@
+{
+ "key": "20200218-10224",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "down",
+    "change_pct": -1.5,
+    "period": "4Q19",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "4Q19 global DRAM revenue registered a minor decrease of 1.5% QoQ"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "1Q20",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "the uptick in prices is expected to be marginal"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": null,
+    "period": "1Q20",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "expected to post a QoQ decline in their sales bits for the period"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2020",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the growth in the industry\u2019s overall DRAM supply will be fairly limited in 2020"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron",
+   "Nanya",
+   "Winbond",
+   "Powerchip"
+  ],
+  "summary": "DRAM revenue flat in 4Q19 as shipment gains offset price drops; 1Q20 prices rise, shipments dip, 2020 supply growth limited."
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "event_type": "monthly revenue",
+ "material": 0.35,
+ "fcf_outlook": 0.4,
+ "uncertainty": -0.2,
+ "own_stock": 0.5,
+ "market": 0.1,
+ "affected": [
+  {
+   "company": "AMZN",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "retail share competition from strong Costco comps"
+  },
+  {
+   "company": "Walmart",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "comparable sales strength pressures rivals"
+  }
+ ],
+ "evidence": "it will increase annual membership fees by $5 for U.S. and Canada Gold Star (individual), Business, and Business add-on members",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

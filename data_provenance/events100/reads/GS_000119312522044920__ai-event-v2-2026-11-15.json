@@ -1,0 +1,25 @@
+{
+ "event_type": "guidance update",
+ "material": 0.2,
+ "fcf_outlook": 0.1,
+ "uncertainty": 0.0,
+ "own_stock": 0.1,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "MS",
+   "relation": "competitor",
+   "direction": 0.0,
+   "reason": "peer wallet share comparison"
+  },
+  {
+   "company": "JPM",
+   "relation": "competitor",
+   "direction": 0.0,
+   "reason": "peer wallet share comparison"
+  }
+ ],
+ "evidence": "Medium-term refers to approximately 3 year time horizon",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

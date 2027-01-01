@@ -1,0 +1,25 @@
+{
+ "event_type": "guidance update",
+ "material": 0.4,
+ "fcf_outlook": 0.3,
+ "uncertainty": -0.2,
+ "own_stock": 0.5,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "AT&T",
+   "relation": "competitor",
+   "direction": -0.3,
+   "reason": "Lost share in postpaid adds vs T-Mobile"
+  },
+  {
+   "company": "Verizon",
+   "relation": "competitor",
+   "direction": -0.3,
+   "reason": "Lost share in postpaid and broadband adds"
+  }
+ ],
+ "evidence": "Postpaid net customer additions of 6.4 million for full-year 2022 were above the high end of the company's most recently increased annual guidance range",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

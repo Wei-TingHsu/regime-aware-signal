@@ -1,0 +1,25 @@
+{
+ "event_type": "regulatory",
+ "material": 0.35,
+ "fcf_outlook": -0.2,
+ "uncertainty": 0.4,
+ "own_stock": -0.2,
+ "market": 0.1,
+ "affected": [
+  {
+   "company": "MS",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "SCB comparison across banks"
+  },
+  {
+   "company": "JPM",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "capital requirement read-across"
+  }
+ ],
+ "evidence": "the Federal Reserve notified the firm of the Stress Capital Buffer (\u201cSCB\u201d) for The Goldman Sachs Group, Inc. ... of 6.4%, resulting in a Standardized Common Equity Tier 1 (\u201cCET1\u201d) ratio requirement of 13.9%",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

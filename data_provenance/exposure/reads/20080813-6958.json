@@ -1,0 +1,43 @@
+{
+ "key": "20080813-6958",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "late 3Q 2008",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "Contract price is likely to reverse in late 3Q when demand and supply status gradually improves."
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "4Q 2008",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Current demand visibility for 4Q is still low, therefore, most downstream players are being conservative over bookings"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": -42.1,
+    "period": "late 3Q 2008",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Hynix has already made its second announcement about output trim (from 90-100% to 50-60%)"
+   }
+  ],
+  "companies_named": [
+   "Hynix"
+  ],
+  "summary": "NAND Flash contract prices fell 5-15% in 1H Aug amid weak demand; DRAMeXchange expects prices to rebound late 3Q as Hynix cuts output."
+ }
+}

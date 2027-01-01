@@ -1,0 +1,37 @@
+{
+ "event_type": "guidance update",
+ "material": 0.6,
+ "fcf_outlook": 0.0,
+ "uncertainty": 0.4,
+ "own_stock": -0.3,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "ORCL",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "Cloud software competitor benefits from IBM EPS dilution narrative"
+  },
+  {
+   "company": "MSFT",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "Cloud/hybrid competitor gains relative positioning"
+  },
+  {
+   "company": "AMZN",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "Cloud infrastructure competitor"
+  },
+  {
+   "company": "GOOG",
+   "relation": "competitor",
+   "direction": 0.05,
+   "reason": "Cloud competitor"
+  }
+ ],
+ "evidence": "IBM is updating its 2019 operating earnings per share guidance to at least $12.80",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

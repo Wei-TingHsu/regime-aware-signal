@@ -1,0 +1,68 @@
+{
+ "key": "20220104-11079",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -10.5,
+    "period": "1Q22 QoQ",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "maintains its original forecast of QoQ drops in the 8-13% range for 1Q22"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "lately (spot)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "memory spot prices have been registering daily hikes lately"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "lately (spot)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "increases in DRAM spot prices have been more significant than the increases in NAND Flash spot prices"
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "currently",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Foundry fabs on the whole are still operating with a fully loaded capacity because demand continues to outstrip supply"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "currently",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Foundry fabs on the whole are still operating with a fully loaded capacity because demand continues to outstrip supply"
+   }
+  ],
+  "companies_named": [
+   "MTTW",
+   "Nanya",
+   "TSMC",
+   "UMC",
+   "Vanguard",
+   "PSMC"
+  ],
+  "summary": "Taiwan earthquake causes no major DRAM/foundry fab damage; DRAM spot prices rising, 1Q22 contract price drop forecast unchanged; foundry demand still exceeds supply."
+ }
+}

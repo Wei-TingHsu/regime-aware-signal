@@ -1,0 +1,35 @@
+{
+ "key": "GE_2026-01-29",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2025-12-31",
+  "revenue_usd_millions": 45855,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "jet engines for commercial airframes, business aviation and aeroderivative applications, and related MRO/spare parts services",
+    "share_of_revenue_pct": 72.5,
+    "share_is": "computed from stated figures",
+    "evidence": "Commercial Engines & Services ... $33,252 ... CES was approximately 73% of total GE Aerospace revenue"
+   },
+   {
+    "market": "other",
+    "product_in_report": "defense and propulsion technologies, including Defense & Systems and Propulsion & Additive Technology",
+    "share_of_revenue_pct": 19.3,
+    "share_is": "computed from stated figures",
+    "evidence": "Defense & Propulsion Technologies ... 8,868 8,025 7,708"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Corporate & Other revenue",
+    "share_of_revenue_pct": 8.1,
+    "share_is": "computed from stated figures",
+    "evidence": "Corporate & Other 1,987 2,343 2,532 ... 3,735 4,011 4,344"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "GE Aerospace is a jet engine/defense manufacturer; none of the listed semiconductor/tech product markets apply. Revenue and cost inputs (materials, components) are not broken into the specified market categories in the text provided."
+ }
+}

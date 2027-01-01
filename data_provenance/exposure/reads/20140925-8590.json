@@ -1,0 +1,46 @@
+{
+ "key": "20140925-8590",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 8.5,
+    "period": "2015",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "grow from the current 16.5 percent of the industry\u2019s total production volume to 25 percent in 2015"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "current",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "indirectly caused supply shortages in the PC DRAM and server DRAM sectors"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "2015",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "a balance between supply and demand can be achieved as long as manufacturers control production volume"
+   }
+  ],
+  "companies_named": [
+   "Apple",
+   "Samsung",
+   "SK Hynix",
+   "Micron Group"
+  ],
+  "summary": "Apple's 2015 DRAM demand rises to 25% of industry volume, causing PC/server DRAM shortages; supply-demand balance expected in 2015."
+ }
+}

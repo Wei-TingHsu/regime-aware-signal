@@ -1,0 +1,50 @@
+{
+ "key": "QCOM_2010-11-03",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2010-09-26",
+  "revenue_usd_millions": 10991,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "CDMA-based integrated circuits (chipsets) and system software used in mobile devices, particularly mobile phones",
+    "share_of_revenue_pct": 61,
+    "share_is": "stated in the report",
+    "evidence": "QCT revenues comprised 61%, 59% and 60% of total consolidated revenues in fiscal 2010"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "licenses and royalties on wireless products using patented CDMA/OFDMA technology (QTL)",
+    "share_of_revenue_pct": 33,
+    "share_is": "stated in the report",
+    "evidence": "QTL revenues comprised 33%, 35% and 33% of total consolidated revenues in fiscal 2010"
+   },
+   {
+    "market": "other",
+    "product_in_report": "QWI: internet services, government technologies, enterprise asset tracking, Firethorn mobile commerce",
+    "share_of_revenue_pct": 6,
+    "share_is": "stated in the report",
+    "evidence": "QWI revenues comprised 6%, 6% and 7% of total consolidated revenues in fiscal 2010"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "die cut from silicon wafers purchased from semiconductor manufacturing foundries for baseband and RF/PM integrated circuits",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we purchase die from semiconductor manufacturing foundries...primary foundry suppliers for our family of baseband integrated circuits"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "die from foundries for analog, RF and PM integrated circuits",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Freescale...SMIC...are the primary foundry suppliers for our family of analog, RF and PM integrated circuits"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Revenue mix is by Qualcomm's own operating segments (QCT chips, QTL licensing, QWI services), not external product-market categories; no cost percentages for foundry purchases are disclosed."
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "key": "20220307-11150",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 2.5,
+    "period": "2Q22",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "expects DDR3 DRAM prices to recover from a bearish first quarter and undergo a 0-5% QoQ increase in 2Q22"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2022",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the global supply of DDR3 solutions will undergo an impending decline"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2Q22",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "buyers are now procuring DDR3 solutions ahead of time, resulting in a tight supply and demand situation"
+   }
+  ],
+  "companies_named": [
+   "Intel",
+   "AMD",
+   "Samsung",
+   "SK hynix",
+   "Micron",
+   "Nanya Tech",
+   "Winbond",
+   "CXMT",
+   "GigaDevice",
+   "JHICC"
+  ],
+  "summary": "TrendForce forecasts DDR3 consumer DRAM prices to rise 0-5% QoQ in 2Q22 amid shrinking supply and rising procurement demand."
+ }
+}

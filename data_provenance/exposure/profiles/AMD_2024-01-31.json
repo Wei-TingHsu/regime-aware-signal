@@ -1,0 +1,50 @@
+{
+ "key": "AMD_2024-01-31",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2023-12-30",
+  "revenue_usd_millions": 22680,
+  "sells": [
+   {
+    "market": "AI accelerators and AI servers",
+    "product_in_report": "Data Center segment: server CPUs, GPUs, AI accelerators for data centers",
+    "share_of_revenue_pct": 28.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Data Center $6,496 ... Total net revenue $22,680"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Client segment: CPUs, APUs, and chipsets for desktop, notebook and handheld personal computers",
+    "share_of_revenue_pct": 20.5,
+    "share_is": "computed from stated figures",
+    "evidence": "Client 4,651 ... Total net revenue $22,680"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Gaming segment: discrete GPUs, semi-custom SoC products and development services; Embedded segment: embedded CPUs, GPUs, APUs, FPGAs, SOMs",
+    "share_of_revenue_pct": 50.9,
+    "share_is": "computed from stated figures",
+    "evidence": "Gaming 6,212 ... Embedded 5,321 ... Total net revenue $22,680"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "4th Gen AMD EPYC processors built on the \u201cZen 4\u201d 5 nanometer (nm) process node",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "built on the \u201cZen 4\u201d 5 nanometer (nm) process node and redesigned to deliver leadership performance"
+   },
+   {
+    "market": "other",
+    "what": "Assembly, test, mark and packaging (ATMP) services purchased from the ATMP Joint Venture",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "The Company\u2019s purchases from the ATMP JV during 2023 and 2022 both amounted to $1.7 billion"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "AMD does not disclose unit pricing tied to external commodity markets; segment revenue mapped approximately to product markets; foundry/process node details limited, no cost breakdown by supplier or wafer type."
+ }
+}

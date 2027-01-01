@@ -1,0 +1,25 @@
+{
+ "event_type": "monthly revenue",
+ "material": 0.25,
+ "fcf_outlook": 0.3,
+ "uncertainty": -0.2,
+ "own_stock": 0.4,
+ "market": 0.05,
+ "affected": [
+  {
+   "company": "AMZN",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "strong retail comps signal resilient consumer spend, competitive pressure"
+  },
+  {
+   "company": "WMT",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "Costco comp sales strength implies share gains in retail"
+  }
+ ],
+ "evidence": "net sales of $23.48 billion for the retail month of March... an increase of 9.4 percent",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

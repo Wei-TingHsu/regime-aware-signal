@@ -1,0 +1,31 @@
+{
+ "event_type": "leadership change",
+ "material": 0.25,
+ "fcf_outlook": -0.05,
+ "uncertainty": 0.2,
+ "own_stock": -0.1,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "VZ",
+   "relation": "competitor",
+   "direction": 0.05,
+   "reason": "T-Mobile integration distraction and impairments could slow competitive pressure"
+  },
+  {
+   "company": "CHTR",
+   "relation": "competitor",
+   "direction": 0.03,
+   "reason": "Layer3/TVision pivot to broadband signals new competition in home broadband market"
+  },
+  {
+   "company": "CMCSA",
+   "relation": "competitor",
+   "direction": 0.03,
+   "reason": "T-Mobile's broadband/video strategic shift targets cable broadband customers"
+  }
+ ],
+ "evidence": "T-Mobile estimates that these impairments will result in non-cash impairment charges of $418 million in the quarter ending June 30, 2020.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

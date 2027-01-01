@@ -1,0 +1,36 @@
+{
+ "key": "20170221-9658",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 6,
+    "period": "2017",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "production volume of all iPhone devices for 2017 is projected to total around 230 million units...annual increase of almost 6%"
+   },
+   {
+    "market": "displays and panels",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2017",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "most of the global production capacity for AMOLED smartphone panels will be used to fulfill orders from Samsung and Apple this year"
+   }
+  ],
+  "companies_named": [
+   "Apple",
+   "Samsung",
+   "Huawei",
+   "OPPO"
+  ],
+  "summary": "TrendForce forecasts 2017 iPhone output near 230M units (+6% YoY), with AMOLED supply tight, limiting panels for Huawei and OPPO."
+ }
+}

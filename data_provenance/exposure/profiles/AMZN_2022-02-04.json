@@ -1,0 +1,63 @@
+{
+ "key": "AMZN_2022-02-04",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2021-12-31",
+  "revenue_usd_millions": 469822,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Online stores",
+    "share_of_revenue_pct": 47.3,
+    "share_is": "computed from stated figures",
+    "evidence": "Online stores (1) $222,075"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Physical stores",
+    "share_of_revenue_pct": 3.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Physical stores (2) $17,075"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Third-party seller services",
+    "share_of_revenue_pct": 22.0,
+    "share_is": "computed from stated figures",
+    "evidence": "Third-party seller services (3) $103,366"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Subscription services",
+    "share_of_revenue_pct": 6.8,
+    "share_is": "computed from stated figures",
+    "evidence": "Subscription services (4) $31,768"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Advertising services",
+    "share_of_revenue_pct": 6.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Advertising services (5) $31,160"
+   },
+   {
+    "market": "other",
+    "product_in_report": "AWS",
+    "share_of_revenue_pct": 13.2,
+    "share_is": "computed from stated figures",
+    "evidence": "AWS $62,202"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Other",
+    "share_of_revenue_pct": 0.5,
+    "share_is": "computed from stated figures",
+    "evidence": "Other (6) $2,176"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Amazon's 10-K describes retail, seller, subscription, advertising, and cloud computing revenue streams; none correspond to the semiconductor/hardware product markets listed, so all are classified as 'other'. No cost-of-goods breakdown by component market is disclosed."
+ }
+}

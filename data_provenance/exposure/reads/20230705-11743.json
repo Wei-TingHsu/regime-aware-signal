@@ -1,0 +1,35 @@
+{
+ "key": "20230705-11743",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -2.5,
+    "period": "3Q23",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "third quarter will see the ASP for DRAM converging towards a 0~5% decline"
+   },
+   {
+    "market": "high-bandwidth memory (HBM)",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "3Q23",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "accelerating the procurement of high-capacity server DRAM such as DDR5 128G and HBM"
+   }
+  ],
+  "companies_named": [
+   "SK hynix",
+   "Winbond",
+   "NVIDIA"
+  ],
+  "summary": "TrendForce forecasts DRAM ASP decline narrowing to 0-5% in 3Q23 across PC, server, mobile, graphics, consumer segments; HBM demand rising."
+ }
+}

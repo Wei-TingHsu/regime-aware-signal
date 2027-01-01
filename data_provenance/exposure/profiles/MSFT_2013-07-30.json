@@ -1,0 +1,36 @@
+{
+ "key": "MSFT_2013-07-30",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2013-06-30",
+  "revenue_usd_millions": 80000,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "software licensing (Windows, Office, Server and Tools), cloud services (Windows Azure, Office 365, Bing), and devices (Xbox 360, Surface, Windows Phone)",
+    "share_of_revenue_pct": 100,
+    "share_is": "estimated from the description",
+    "evidence": "We generate revenue by developing, licensing, and supporting a wide range of software products and services"
+   }
+  ],
+  "buys": [
+   {
+    "market": "DRAM",
+    "what": "embedded dynamic random access memory chips for the Xbox 360 console",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "the supporting embedded dynamic random access memory chips are purchased from Taiwan Semiconductor Manufacturing Company"
+   },
+   {
+    "market": "other",
+    "what": "integrated central processing unit/graphics processing unit for the Xbox 360 console purchased from IBM",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "The integrated central processing unit/graphics processing unit for the Xbox 360 console is purchased from IBM"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Microsoft's FY2013 revenue derives from software licensing, cloud services, and consumer devices, none of which map cleanly to the listed semiconductor/hardware product markets. Only limited hardware component purchases (CPU/GPU, embedded DRAM) are described, with no cost percentages given. Revenue figure is estimated from R&D being 13% of revenue ($10.4B)."
+ }
+}

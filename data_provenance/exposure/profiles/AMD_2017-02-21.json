@@ -1,0 +1,43 @@
+{
+ "key": "AMD_2017-02-21",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2016-12-31",
+  "revenue_usd_millions": 4272,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "desktop and notebook processors and chipsets, discrete GPUs and professional graphics (Computing and Graphics segment)",
+    "share_of_revenue_pct": 46.0,
+    "share_is": "computed from stated figures",
+    "evidence": "Computing and Graphics $1,967 million / Total net revenue $4,272 million"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "server and embedded processors (Enterprise, Embedded and Semi-Custom segment)",
+    "share_of_revenue_pct": 54.0,
+    "share_is": "estimated from the description",
+    "evidence": "Enterprise, Embedded and Semi-Custom segment, which primarily includes server and embedded processors, semi-custom SoC products"
+   },
+   {
+    "market": "other",
+    "product_in_report": "semi-custom SoC products, development services, technology for game consoles, IP licensing",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "semi-custom SoC products, development services, technology for game consoles and licensing portions of its intellectual property portfolio"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "wafer supply agreement with GF for microprocessor, APU, and GPU product requirements",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "AMD has a wafer supply agreement with GF with obligations to purchase all of our microprocessor and APU product requirements"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "AMD's Enterprise segment mixes server processors with semi-custom SoC/console chips and IP licensing, not separable by product market; no granular revenue split by end-market given."
+ }
+}

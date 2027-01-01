@@ -1,0 +1,36 @@
+{
+ "key": "20220824-11346",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -15.5,
+    "period": "Q3 2022 (QoQ)",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "price declines in the third quarter expanded from the original forecast of 8~13% to 13~18% QoQ"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -12.5,
+    "period": "Q3 2022 (QoQ)",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "Third quarter declines in contract prices is estimated to expanded further to 10-15% QoQ"
+   }
+  ],
+  "companies_named": [
+   "YMTC",
+   "SK Hynix",
+   "Samsung",
+   "Micron"
+  ],
+  "summary": "TrendForce says Q3 2022 NAND Flash contract prices will fall more than previously forecast, 13-18% QoQ, amid weak demand and oversupply."
+ }
+}

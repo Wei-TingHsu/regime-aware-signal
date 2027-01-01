@@ -1,0 +1,72 @@
+{
+ "key": "20210304-10690",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 1.1,
+    "period": "4Q20",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "US$17.65 billion, a 1.1% increase YoY, in 4Q20"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -7.5,
+    "period": "4Q20",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "5-10% QoQ decline in DRAM ASP"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "1Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "resulted in a price hike across all DRAM product categories in 1Q21"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "1Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "TrendForce expects DRAM bit supply to remain unchanged"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": null,
+    "period": "1Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "a slight QoQ increase in global DRAM revenue compared to 4Q20"
+   }
+  ],
+  "companies_named": [
+   "Oppo",
+   "Vivo",
+   "Xiaomi",
+   "Huawei",
+   "Micron",
+   "Samsung",
+   "SK Hynix",
+   "Nanya Tech",
+   "Winbond",
+   "PSMC"
+  ],
+  "summary": "DRAM revenue edged up 1.1% in 4Q20 despite falling ASPs; TrendForce forecasts a price upturn and modest revenue growth in 1Q21."
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "key": "TXN_2026-02-06",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2025-12-31",
+  "revenue_usd_millions": 17682,
+  "sells": [
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive (infotainment & cluster, ADAS, body electronics & lighting, hybrid/electric/powertrain, chassis control & safety)",
+    "share_of_revenue_pct": 33,
+    "share_is": "stated in the report",
+    "evidence": "Automotive ... (33% of TI revenue)"
+   },
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Communications equipment (wireless infrastructure, wired networking, broadband fixed line access)",
+    "share_of_revenue_pct": 3,
+    "share_is": "stated in the report",
+    "evidence": "Communications equipment ... (3% of TI revenue)"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "Data center (data center compute, data center networking, rack power & thermal management)",
+    "share_of_revenue_pct": 9,
+    "share_is": "stated in the report",
+    "evidence": "Data center ... (9% of TI revenue)"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Industrial (33%), Personal electronics incl. mobile phones/PCs/portable electronics (21%), calculators (1%)",
+    "share_of_revenue_pct": 55,
+    "share_is": "computed from stated figures",
+    "evidence": "Industrial ... (33% of TI revenue); Personal electronics ... (21% of TI revenue); calculators, which was about 1%"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "outside suppliers, commonly known as foundries and subcontractors, used to supplement internal wafer fabrication",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we selectively use the capacity of outside suppliers, commonly known as foundries and subcontractors"
+   },
+   {
+    "market": "semiconductor equipment",
+    "what": "manufacturing equipment obtained to support new technology developments and revenue growth",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "obtain manufacturing equipment to support new technology developments and revenue growth"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "TI is a diversified analog/embedded-processing chipmaker; revenue is reported by end-market sector (industrial, automotive, data center, personal electronics, communications), not by product-market categories like NAND/DRAM, so several markets map only loosely to 'other'."
+ }
+}

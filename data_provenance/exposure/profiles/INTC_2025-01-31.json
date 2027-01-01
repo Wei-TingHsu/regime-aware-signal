@@ -1,0 +1,56 @@
+{
+ "key": "INTC_2025-01-31",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2024-12-28",
+  "revenue_usd_millions": 53101,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Client Computing Group (CCG) notebook and desktop products",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "CCG revenue increased 4% from 2023 primarily due to higher notebook volume"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "Datacenter and AI (DCAI) server products, high core count products",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "DCAI revenue increased 1% from 2023 driven by higher server revenue primarily from high core count products"
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "product_in_report": "Intel Foundry external manufacturing, packaging, and equipment sales",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Intel Foundry external revenue decreased 60% from 2023 due to lower traditional packaging services and lower equipment sales"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "Mobileye EyeQ driving-assistance and self-driving products",
+    "share_of_revenue_pct": 3.2,
+    "share_is": "computed from stated figures",
+    "evidence": "Mobileye revenue was $1.7 billion, down $425 million from 2023 ... due to customers tempering purchases of EyeQ products"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Altera programmable semiconductors (FPGAs) and related products",
+    "share_of_revenue_pct": 2.8,
+    "share_is": "computed from stated figures",
+    "evidence": "Altera revenue was $1.5 billion, down $1.3 billion from 2023 as customers tempered purchases"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Other non-reportable start-up and divested businesses within All Other",
+    "share_of_revenue_pct": 1.2,
+    "share_is": "computed from stated figures",
+    "evidence": "All other revenue was $3.8 billion, down $1.8 billion from 2023"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Excerpt lacks dollar figures for CCG, DCAI, NEX, and Intel Foundry segments and provides no detail on purchased inputs (e.g., wafers, equipment, memory), limiting precise revenue/cost shares and buy-side mapping."
+ }
+}

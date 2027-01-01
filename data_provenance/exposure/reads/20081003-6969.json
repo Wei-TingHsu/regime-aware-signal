@@ -1,0 +1,35 @@
+{
+ "key": "20081003-6969",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": -5.5,
+    "period": "around end of October to November",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "reduction in worldwide DRAM production by 5 to 6% around end of October to November"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "October and November",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "DRAM price will continue to fall with the production cost improvement or the weakening demand"
+   }
+  ],
+  "companies_named": [
+   "PSC",
+   "Elpida",
+   "Hynix"
+  ],
+  "summary": "Despite DRAM makers' production cutbacks, spot and contract prices keep falling on weak PC demand; near-term outlook remains bearish."
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "key": "20260713-13142",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 145,
+    "period": "2H26 vs 1H26",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "SLC NAND contract prices will rise by 120\u2013170% in the second half of 2026"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "1H26",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "MLC NAND contract prices reached record highs during the first half of 2026"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2H26",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the SLC NAND market is expected to enter a period of structural undersupply in the second half of 2026"
+   }
+  ],
+  "companies_named": [],
+  "summary": "TrendForce forecasts SLC NAND contract prices to rise 120\u2013170% in 2H26 due to MLC migration and structural undersupply."
+ }
+}

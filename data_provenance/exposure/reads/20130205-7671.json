@@ -1,0 +1,54 @@
+{
+ "key": "20130205-7671",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 11.11,
+    "period": "January (monthly average)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Average 4GB price for the entire month rose by 11.11%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "first quarter",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "TrendForce expects DRAM contract price will continue rising throughout the first quarter"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "ongoing/future",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "supply is decreasing rapidly, causing PC OEMs procurement difficulties"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": -4.7,
+    "period": "this year",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "content per unit growth this year may drop from the originally forecasted 14.7% to approximately 10%"
+   }
+  ],
+  "companies_named": [
+   "Micron",
+   "Elpida"
+  ],
+  "summary": "TrendForce reports DRAM module prices rose 11% in January, with contract prices expected to keep climbing in Q1 amid supply cuts."
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "key": "20230509-11667",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -15.5,
+    "period": "2Q23",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAM prices are projected to fall 13~18%"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -10.5,
+    "period": "2Q23",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "NAND Flash is expected to fall between 8~13%"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -12.5,
+    "period": "2Q23",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "ASP decline of enterprise SSDs in 2Q23 to expand to 10~15%"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2H23",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Demand for enterprise SSDs is expected to grow significantly in 2H23"
+   }
+  ],
+  "companies_named": [],
+  "summary": "TrendForce forecasts DRAM and NAND Flash ASPs to fall further in 2Q23 due to weak server shipments and high inventory."
+ }
+}

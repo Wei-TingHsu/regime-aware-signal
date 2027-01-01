@@ -1,0 +1,78 @@
+{
+ "key": "CSCO_2015-09-08",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2015-07-25",
+  "revenue_usd_millions": 49161,
+  "sells": [
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Switching",
+    "share_of_revenue_pct": 30.0,
+    "share_is": "computed from stated figures",
+    "evidence": "Switching $14,741 million; 39.1% of product revenue; product revenue is 76.8% of total revenue"
+   },
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "NGN Routing (high-end routers, mid-range and low-end routers, and other NGN Routing products)",
+    "share_of_revenue_pct": 15.7,
+    "share_is": "computed from stated figures",
+    "evidence": "NGN Routing $7,704 million; 20.4% of product revenue"
+   },
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Collaboration (unified communications, TelePresence, conferencing)",
+    "share_of_revenue_pct": 8.1,
+    "share_is": "computed from stated figures",
+    "evidence": "Collaboration $4,000 million; 10.6% of product revenue"
+   },
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Service Provider Video (infrastructure, video software, cable access)",
+    "share_of_revenue_pct": 7.2,
+    "share_is": "computed from stated figures",
+    "evidence": "Service Provider Video $3,555 million; 9.4% of product revenue"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "Data Center (Cisco Unified Computing System products)",
+    "share_of_revenue_pct": 6.5,
+    "share_is": "computed from stated figures",
+    "evidence": "Data Center $3,220 million, 8.5% of product revenue; Unified Computing System products"
+   },
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Wireless",
+    "share_of_revenue_pct": 5.2,
+    "share_is": "computed from stated figures",
+    "evidence": "Wireless $2,542 million; 6.7% of product revenue"
+   },
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Security",
+    "share_of_revenue_pct": 3.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Security $1,747 million; 4.6% of product revenue"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Other Products (emerging technology and other networking products) plus Services",
+    "share_of_revenue_pct": 23.7,
+    "share_is": "computed from stated figures",
+    "evidence": "Other Products $241 million; Service revenue $11,411 million, 23.2% of total revenue"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "memory components manufactured by a single supplier; component costs, contract manufacturers and suppliers",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "memory components manufactured by a single supplier between 2005 and 2010"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Report organizes revenue by geography and product category (Switching, Routing, Collaboration, Video, Data Center, Wireless, Security), not by the specified semiconductor/hardware market taxonomy; mapping is approximate. No supplier cost breakdown by market given."
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "key": "TSM_2007-04-20",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2006-12-31",
+  "revenue_usd_millions": 9736,
+  "sells": [
+   {
+    "market": "foundry wafers, leading edge",
+    "product_in_report": "wafer revenue from \u22640.13 micron process technologies (incl. 90nm/65nm)",
+    "share_of_revenue_pct": 44.2,
+    "share_is": "computed from stated figures",
+    "evidence": "0.13 micron 26%; \u22640.09 micron 23% of wafer revenue; wafer fabrication 90.2% of net sales"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "product_in_report": "wafer revenue from 0.15 micron and larger process technologies",
+    "share_of_revenue_pct": 46.0,
+    "share_is": "computed from stated figures",
+    "evidence": "0.15, 0.18, 0.25, 0.35, \u22650.5 micron totaling 51% of wafer revenue"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Mask making",
+    "share_of_revenue_pct": 4.8,
+    "share_is": "stated in the report",
+    "evidence": "Mask making 15,317.1 NT$ millions of net sales"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Others (testing, design services, etc.)",
+    "share_of_revenue_pct": 4.9,
+    "share_is": "stated in the report",
+    "evidence": "Others 15,638.1 NT$ millions of net sales"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "silicon wafers, chemicals and gases (raw materials from Shin-Etsu, SUMCO, Siltronic, MEMC)",
+    "share_of_cost_pct": 12.6,
+    "share_is": "stated in the report",
+    "evidence": "Raw materials costs constituted ... 12.6% of our net sales in 2006"
+   },
+   {
+    "market": "semiconductor equipment",
+    "what": "scanners, steppers, etchers, implanters and other fab equipment",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "we expect to make significant purchases of equipment required for semiconductor manufacturing"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "TSMC is a pure-play foundry selling wafer fabrication services, not commodity chips; pricing is customer-negotiated, not market-indexed. Node-level revenue mix used to approximate leading-edge vs mature split; raw silicon wafer inputs don't map to listed foundry-wafer markets."
+ }
+}

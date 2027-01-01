@@ -1,0 +1,35 @@
+{
+ "key": "AAPL_2015-10-28",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2015-09-26",
+  "revenue_usd_millions": 233715,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "iPhone",
+    "share_of_revenue_pct": 66.3,
+    "share_is": "computed from stated figures",
+    "evidence": "iPhone ... Net sales $155,041 ... Percentage of total net sales 66%"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Mac",
+    "share_of_revenue_pct": 10.9,
+    "share_is": "computed from stated figures",
+    "evidence": "Mac $25,471 ... Total net sales $233,715"
+   },
+   {
+    "market": "other",
+    "product_in_report": "iPad, Services, and Other Products (Apple TV, Apple Watch, Beats, iPod, accessories)",
+    "share_of_revenue_pct": 22.8,
+    "share_is": "computed from stated figures",
+    "evidence": "iPad $23,227; Services $19,909; Other Products $10,067 of Total net sales $233,715"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Report lists net sales by product (iPhone, iPad, Mac, Services, Other) but gives no breakdown of purchased components (e.g., NAND, DRAM, displays) by market or cost share, so buys cannot be populated."
+ }
+}

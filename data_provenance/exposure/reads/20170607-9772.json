@@ -1,0 +1,39 @@
+{
+ "key": "20170607-9772",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "automotive chips",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 11,
+    "period": "2017 vs 2016",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "average value of analog ICs and power transistors for power management will come to US$209 per vehicle in 2017, an increase of 11%"
+   },
+   {
+    "market": "automotive chips",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 3,
+    "period": "2021",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "TrendForce further forecasts that the automotive\u2019s share of the market will reach 26% in 2021"
+   }
+  ],
+  "companies_named": [
+   "Infineon",
+   "Renesas",
+   "STMicroelectronics",
+   "Texas Instruments",
+   "TSMC",
+   "UMC",
+   "Vanguard International Semiconductor Corporation (VIS)"
+  ],
+  "summary": "TrendForce: automotive power-transistor demand share and per-vehicle analog IC value rising, forecast to keep growing through 2021."
+ }
+}

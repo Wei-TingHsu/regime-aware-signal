@@ -1,0 +1,25 @@
+{
+ "event_type": "monthly revenue",
+ "material": 0.2,
+ "fcf_outlook": 0.3,
+ "uncertainty": -0.1,
+ "own_stock": 0.4,
+ "market": 0.05,
+ "affected": [
+  {
+   "company": "AMZN",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "retail share implications from strong Costco growth"
+  },
+  {
+   "company": "WMT",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "retail competition"
+  }
+ ],
+ "evidence": "net sales of $29.24 billion for the retail month of June ... an increase of 10.6 percent",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

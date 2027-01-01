@@ -1,0 +1,47 @@
+{
+ "key": "20161214-9613",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "through 2017",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Prices in DRAM Market Will Keep Rising Through 2017"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 20,
+    "period": "2017 (annual)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAM bit supply will expand by less than 20% annually"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "flat",
+    "change_pct": 0,
+    "period": "2017 vs 2016 (wafer capacity)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "next year\u2019s overall level will be about the same as this year\u2019s"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron",
+   "Intel",
+   "NVIDIA"
+  ],
+  "summary": "TrendForce forecasts DRAM prices rising through 2017 as bit supply growth stays under 20%, with wafer capacity roughly flat versus 2016."
+ }
+}

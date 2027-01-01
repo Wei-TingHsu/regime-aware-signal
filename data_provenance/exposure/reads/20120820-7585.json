@@ -1,0 +1,75 @@
+{
+ "key": "20120820-7585",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "1H August",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "1HAugust NAND contract prices are continuing to stabilize, with average contract prices remaining either flat"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": -30,
+    "period": "recent",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Toshiba, which recently undertook a 30% production cut"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 62.5,
+    "period": "annual",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "the annual shipment growth rate has been adjusted downwards to 60-65%"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "annual",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "ultrabook shipment numbers have fallen below expectation is also contributing to the PC industry\u2019s negative annual growth rate"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2H12",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "many brands must significantly lower their shipment quantities"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "short term",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "NAND Flash contract prices will likely remain stable in the short term"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Toshiba",
+   "Apple"
+  ],
+  "summary": "NAND contract prices stable in 1H August amid supply restraints; Toshiba cut output 30%; shipment growth forecast lowered to 60-65%."
+ }
+}

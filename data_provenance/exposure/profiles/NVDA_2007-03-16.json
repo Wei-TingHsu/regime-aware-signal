@@ -1,0 +1,57 @@
+{
+ "key": "NVDA_2007-03-16",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2007-01-28",
+  "revenue_usd_millions": null,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "GPU Business - products that support desktop PCs, notebook PCs, professional workstations and other GPU-based products; MCP Business - NVIDIA nForce chipsets for desktop/notebook PCs",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "GPU Business is composed of products that support desktop personal computers...notebook PCs, professional workstations"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "Handheld GPU Business - GoForce products for cellular phones and handheld devices",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Handheld GPU Business is composed of products that support handheld personal digital assistants...cellular phones"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Consumer Electronics Business - PlayStation3 custom GPU license/royalty revenue, Xbox-related products, digital media processors",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Consumer Electronics Business is concentrated in products that support video game consoles and other digital consumer electronics devices"
+   },
+   {
+    "market": "other",
+    "product_in_report": "memory sales reported in All Other category",
+    "share_of_revenue_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "Revenue in the \u201cAll Other\u201d category is primarily derived from sales of memory."
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "semiconductor wafers purchased from foundries such as Chartered, SMIC, TSMC, UMC, AMS",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "Cost of revenue consists primarily of the cost of semiconductors purchased from subcontractors, including wafer fabrication"
+   },
+   {
+    "market": "other",
+    "what": "assembly, testing and packaging services from subcontractors (ASE, Amkor, KYEC, SPIL, ChipPAC)",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "we utilize independent subcontractors...to perform assembly, testing and packaging of most of our products"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Report does not break out revenue by product dollar amounts or percentages beyond customer concentration (12% from Asustek) and qualitative gross margin mix commentary by segment; no total revenue figure found in excerpt."
+ }
+}

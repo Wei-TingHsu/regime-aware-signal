@@ -1,0 +1,57 @@
+{
+ "key": "TXN_2024-02-02",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2023-12-31",
+  "revenue_usd_millions": 17519,
+  "sells": [
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive (Infotainment & cluster, HEV/EV & powertrain, ADAS, body electronics, passive safety)",
+    "share_of_revenue_pct": 34,
+    "share_is": "stated in the report",
+    "evidence": "Automotive ... (34% of TI revenue)"
+   },
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Communications equipment (wireless infrastructure, wired networking, broadband fixed line access, datacom module)",
+    "share_of_revenue_pct": 5,
+    "share_is": "estimated from the description",
+    "evidence": "Communications equipment Wireless infrastructure (5% of TI revenue)"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "Enterprise systems (data center & enterprise computing, enterprise projectors, enterprise machine)",
+    "share_of_revenue_pct": 4,
+    "share_is": "estimated from the description",
+    "evidence": "Enterprise systems Data center & enterprise computing (4% of TI revenue)"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Industrial, Personal electronics (mobile phones, PC & notebooks, portable electronics, etc.), and Other (calculators/ASICs)",
+    "share_of_revenue_pct": 57,
+    "share_is": "computed from stated figures",
+    "evidence": "Industrial (40% of TI revenue); Personal electronics (15%...); Other (calculators and other) (2%...)"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "outside suppliers (foundries and subcontractors) used to supplement internal wafer and assembly/test production",
+    "share_of_cost_pct": 20,
+    "share_is": "computed from stated figures",
+    "evidence": "we sourced about 80% of our total wafers and about 65% of our assembly/test production internally"
+   },
+   {
+    "market": "semiconductor equipment",
+    "what": "manufacturing equipment to support new technology developments and revenue growth",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "obtain manufacturing equipment to support new technology developments and revenue growth"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "TI makes analog/embedded chips, not matching most listed commodity markets; revenue splits by sub-sector within Industrial/Personal electronics are not quantified, limiting precise mapping beyond Automotive."
+ }
+}

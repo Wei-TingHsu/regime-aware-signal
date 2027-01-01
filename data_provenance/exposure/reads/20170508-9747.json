@@ -1,0 +1,47 @@
+{
+ "key": "20170508-9747",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": null,
+    "period": "second quarter 2017",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "its share in the total bit shipments of mobile DRAM products is projected to surpass that of LPDDR4 this second quarter"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 50,
+    "period": "2017",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "together LPDDR4 and its variant will account for more than 50% of the total shipments of mobile DRAM products for 2017"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -5,
+    "period": "currently",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "its price difference with LPDDR3 has narrowed down to less than 5% on average"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron",
+   "Qualcomm",
+   "MediaTek"
+  ],
+  "summary": "LPDDR4X is overtaking LPDDR4/LPDDR3 in mobile DRAM shipments and price gap has narrowed, driven by smartphone upgrades in 2017."
+ }
+}

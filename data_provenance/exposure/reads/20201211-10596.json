@@ -1,0 +1,59 @@
+{
+ "key": "20201211-10596",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "1Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "overall DRAM ASP in 1Q21 to make a recovery from its previous decline, with a slight chance for rebound"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "end of 2020",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "overall DRAM production capacity is gradually shifting towards a shortage situation"
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "1H21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "TrendForce expects most Taiwanese foundries to maintain above-90% capacity utilization rates in 1H21"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "1H21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "most fabs in Taiwan are now operating at 90-100% capacity utilization rates"
+   }
+  ],
+  "companies_named": [
+   "Micron",
+   "MTTW",
+   "Nanya Technology",
+   "TSMC",
+   "UMC",
+   "Vanguard",
+   "PSMC"
+  ],
+  "summary": "Earthquake left Taiwan's DRAM and foundry output unaffected; DRAM prices expected to recover in 1Q21, foundries stay near full capacity through 1H21."
+ }
+}

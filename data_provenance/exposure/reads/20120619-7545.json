@@ -1,0 +1,35 @@
+{
+ "key": "20120619-7545",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -3.5,
+    "period": "1HJun (first half of June 2012)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "NAND Flash contract price fell by 2-5% in 1HJun"
+   },
+   {
+    "market": "other",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -10,
+    "period": "2Q12",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "UFD shipments fell by approximately 10% QoQ in 2Q12"
+   }
+  ],
+  "companies_named": [
+   "Intel",
+   "Google",
+   "Dropbox"
+  ],
+  "summary": "NAND Flash contract prices fell 2-5% in 1HJune 2012; USB flash drive shipments dropped about 10% QoQ in 2Q12."
+ }
+}

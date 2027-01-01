@@ -1,0 +1,36 @@
+{
+ "key": "20220330-11181",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 7.5,
+    "period": "2Q22",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "5~10% NAND Flash price appreciation in 2Q22"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 7.5,
+    "period": "2Q22",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "drive the price of enterprise SSD up by 5~10% in 2Q22"
+   }
+  ],
+  "companies_named": [
+   "Kioxia",
+   "WDC",
+   "Samsung",
+   "Solidigm"
+  ],
+  "summary": "TrendForce forecasts NAND Flash and enterprise SSD prices rising 5\u201310% in 2Q22 due to raw material contamination cutting supply at Kioxia and WDC."
+ }
+}

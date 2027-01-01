@@ -1,0 +1,52 @@
+{
+ "key": "20200319-10246",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 30,
+    "period": "1Q20 YoY",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "overall projected revenue... about 30% growth YoY in 1Q20"
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "supply",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "going forward",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "maintain about 90% level of 12/16nm capacity utilization going forward"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": null,
+    "period": "1Q20",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "PSMC and VIS are expected to post increased YoY revenue in 1Q20"
+   }
+  ],
+  "companies_named": [
+   "TSMC",
+   "Samsung",
+   "GlobalFoundries",
+   "ON Semiconductor",
+   "UMC",
+   "SMIC",
+   "PSMC",
+   "VIS",
+   "TowerJazz",
+   "Hua Hong Semiconductor"
+  ],
+  "summary": "TrendForce projects 1Q20 foundry revenue up ~30% YoY (slight 2% QoQ dip), with leading-edge utilization near max; mature-node foundries also gain, though COVID-19 may curb 2Q20 demand."
+ }
+}

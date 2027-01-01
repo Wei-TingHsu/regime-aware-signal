@@ -1,0 +1,50 @@
+{
+ "key": "20120502-7512",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 48,
+    "period": "Q2 2012 (YoY)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Smartphone shipments are forecasted at 148 million for Q2, a 48% YoY increase"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 8.8,
+    "period": "Q2 2012 (QoQ)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Q2 shipments were better than expected (an 8.8% QoQ increase)"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -12.5,
+    "period": "Q2 2012 (QoQ)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Q2 mobile DRAM contract price has fallen by 10-15% QoQ"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Hynix",
+   "Elpida",
+   "HTC",
+   "Nokia",
+   "Sony",
+   "MTK",
+   "Qualcomm"
+  ],
+  "summary": "Mobile DRAM prices drop 10-15% QoQ amid rising competition, while smartphone shipments surge as demand grows."
+ }
+}

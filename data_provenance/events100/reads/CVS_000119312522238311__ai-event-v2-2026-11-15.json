@@ -1,0 +1,37 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.5,
+ "fcf_outlook": -0.2,
+ "uncertainty": 0.4,
+ "own_stock": -0.3,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "UNH",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "Expands CVS home-health/value-based care footprint"
+  },
+  {
+   "company": "Signify Health",
+   "relation": "customer",
+   "direction": 0.6,
+   "reason": "Acquisition target receives premium, deal certainty"
+  },
+  {
+   "company": "CI",
+   "relation": "competitor",
+   "direction": -0.05,
+   "reason": "Competing in value-based care services"
+  },
+  {
+   "company": "HUM",
+   "relation": "competitor",
+   "direction": -0.05,
+   "reason": "Competes in home health/risk adjustment services"
+  }
+ ],
+ "evidence": "the risk that the proposed transaction and its announcement could have an adverse effect on the ability of CVS Health and Signify Health to retain customers and maintain relationships with each of their business partners, suppliers and customers and on their operating results and businesses generally",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

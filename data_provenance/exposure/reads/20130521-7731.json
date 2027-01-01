@@ -1,0 +1,35 @@
+{
+ "key": "20130521-7731",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -5,
+    "period": "2Q13",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "mainstream products such as LPDDR2 4Gb, 8Gb, and 16Gb all underwent price drops of less than 10% QoQ"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "second half of 2013",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "hope that the eMCP shortage situation can be properly resolved during the second half of the year"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Micron",
+   "Elpida"
+  ],
+  "summary": "Mobile DRAM price declines ease in Q2 2013; Samsung's capacity reservation tightens eMCP supply, expected to resolve in H2 2013."
+ }
+}

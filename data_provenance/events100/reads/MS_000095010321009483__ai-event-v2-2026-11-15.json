@@ -1,0 +1,25 @@
+{
+ "event_type": "financing or capital return",
+ "material": 0.6,
+ "fcf_outlook": 0.1,
+ "uncertainty": -0.3,
+ "own_stock": 0.7,
+ "market": 0.2,
+ "affected": [
+  {
+   "company": "GS",
+   "relation": "peer",
+   "direction": 0.3,
+   "reason": "sector-wide capital return optimism post stress test"
+  },
+  {
+   "company": "JPM",
+   "relation": "peer",
+   "direction": 0.3,
+   "reason": "bank capital return read-through"
+  }
+ ],
+ "evidence": "it will double its quarterly common stock dividend to $0.70 per share from the current $0.35 per share ... and authorization of the repurchase of up to $12 billion of common stock",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

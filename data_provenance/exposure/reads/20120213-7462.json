@@ -1,0 +1,37 @@
+{
+ "key": "20120213-7462",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -10,
+    "period": "4Q11",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "4Q11 saw a 10% QoQ decrease, with LPDDR2 8Gb ASP at approximately US$17.4"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -17.5,
+    "period": "1Q12",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "mobile DRAM price will continue on a downtrend, with a forecasted decrease of around 15-20%"
+   }
+  ],
+  "companies_named": [
+   "Samsung Semiconductors",
+   "Samsung Electronics",
+   "Hynix",
+   "Elpida",
+   "Winbond"
+  ],
+  "summary": "Mobile DRAM prices fell 10% QoQ in 4Q11 and are forecast to drop 15-20% in 1Q12 amid weak seasonal demand."
+ }
+}

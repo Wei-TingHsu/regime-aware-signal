@@ -1,0 +1,56 @@
+{
+ "key": "20210219-10669",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": -1.5,
+    "period": "during blackout event, Feb 2021",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "first statement",
+    "evidence": "winter storm is estimated to impair about 1-2% of the global 12-inch wafer foundry capacity"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "adhering to the previous forecast of... 'slight decline' for enterprise SSDs"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "Feb 2021",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "first statement",
+    "evidence": "Line S2\u2019s increased lead times are still expected to exacerbate the strained semiconductor market"
+   },
+   {
+    "market": "other",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "2Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "previous forecast of 'mostly flat' for client SSDs"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Qualcomm",
+   "Tesla",
+   "Renesas"
+  ],
+  "summary": "TrendForce reports Samsung's Texas fab blackout cut ~1-2% of global foundry capacity; SSD prices seen mostly flat/slight decline, with possible upward pressure from controller supply strain."
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "event_type": "regulatory",
+ "material": 0.3,
+ "fcf_outlook": 0.2,
+ "uncertainty": -0.3,
+ "own_stock": 0.3,
+ "market": 0.1,
+ "affected": [
+  {
+   "company": "other banks",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "read-through of CCAR stress test results"
+  }
+ ],
+ "evidence": "its indicative Stress Capital Buffer (\"SCB\") requirement is 2.9% (down from the current 4.0%)",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

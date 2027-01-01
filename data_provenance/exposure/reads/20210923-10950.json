@@ -1,0 +1,56 @@
+{
+ "key": "20210923-10950",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -2.5,
+    "period": "4Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "NAND Flash contract prices will register QoQ declines of 0-5% for that period"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 2.5,
+    "period": "4Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "contract prices of enterprise SSDs will rise by 0-5% QoQ for 4Q21"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": -7,
+    "period": "4Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the demand bits related to enterprise SSDs will also fall by 7% QoQ for the same period"
+   },
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -9,
+    "period": "4Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Server shipments are forecasted to drop by nearly 9% QoQ for 4Q21"
+   }
+  ],
+  "companies_named": [
+   "Intel",
+   "YMTC",
+   "WDC",
+   "Micron"
+  ],
+  "summary": "TrendForce forecasts falling NAND Flash and client SSD prices, rising enterprise SSD prices, and weaker server shipments and enterprise SSD demand for 4Q21."
+ }
+}

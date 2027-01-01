@@ -1,0 +1,60 @@
+{
+ "key": "20200406-10266",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 8,
+    "period": "2Q20 QoQ",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "server shipment is projected to grow by a mere 7-9% QoQ in 2Q20"
+   },
+   {
+    "market": "general servers",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 15,
+    "period": "2020 YoY",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "BAT are expected to see a 10-20% YoY increase in server demand this year"
+   },
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 4,
+    "period": "2020 YoY",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "optimistic scenario...5% YoY increase...pessimistic scenario...mere 3% YoY increase in yearly server shipment"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2H20",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "introducing even more unknowns into the current tight supply of server DRAM"
+   }
+  ],
+  "companies_named": [
+   "Intel",
+   "Samsung",
+   "Alibaba",
+   "ByteDance",
+   "Tencent",
+   "Huawei",
+   "Inspur",
+   "H3C"
+  ],
+  "summary": "TrendForce expects strong 1H20 server shipment growth but warns COVID-19 disruptions in Malaysia/Philippines may hurt 2H20 supply and DRAM tightness."
+ }
+}

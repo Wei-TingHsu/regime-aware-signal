@@ -1,0 +1,43 @@
+{
+ "key": "MSFT_2018-08-03",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2018-06-30",
+  "revenue_usd_millions": 110360,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "operating systems; productivity applications; server applications; business solution applications; cloud services (Office 365, Azure, Dynamics 365, LinkedIn); video games",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Our products include operating systems; cross-device productivity applications; server applications; business solution applications"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Surface devices and PC accessories",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "We design, manufacture, and sell devices, including Surface, PC accessories, and other intelligent devices"
+   }
+  ],
+  "buys": [
+   {
+    "market": "cloud capital spending",
+    "what": "datacenter costs to support and maintain Internet-based products and services",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "costs incurred to support and maintain Internet-based products and services, including datacenter costs and royalties"
+   },
+   {
+    "market": "other",
+    "what": "third-party contract manufacturing of devices (Surface, Xbox, accessories)",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Our devices are primarily manufactured by third-party contract manufacturers"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Microsoft's report describes software, cloud services, and devices revenue, not hardware component markets (NAND, DRAM, foundry, etc.). No quantitative revenue or cost breakdown by these specific product markets is given; figures are largely qualitative or segment-level only."
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "key": "TXN_2023-02-03",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2022-12-31",
+  "revenue_usd_millions": 20028,
+  "sells": [
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive (Infotainment & cluster, HEV/EV & powertrain, ADAS, body electronics & lighting, passive safety)",
+    "share_of_revenue_pct": 25,
+    "share_is": "stated in the report",
+    "evidence": "Automotive ... (25% of TI revenue)"
+   },
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Communications equipment (Wireless infrastructure, wired networking, broadband fixed line access, datacom module)",
+    "share_of_revenue_pct": 7,
+    "share_is": "stated in the report",
+    "evidence": "Communications equipment ... (7% of TI revenue)"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "Enterprise systems (Data center & enterprise computing, enterprise projectors, enterprise machine)",
+    "share_of_revenue_pct": 6,
+    "share_is": "stated in the report",
+    "evidence": "Enterprise systems ... (6% of TI revenue)"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Industrial (factory automation, grid, medical, building automation, etc.) plus Personal electronics (PC & notebooks, mobile phones, TV, wearables) plus calculators/other",
+    "share_of_revenue_pct": 62,
+    "share_is": "stated in the report",
+    "evidence": "Industrial (40% of TI revenue) ... Personal electronics ... (20% of TI revenue) ... Other (2% of TI revenue)"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "outside suppliers, commonly known as foundries and subcontractors, for wafers not sourced internally",
+    "share_of_cost_pct": 20,
+    "share_is": "estimated from the description",
+    "evidence": "In 2022, we sourced about 80% of our total wafers ... internally"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "TI's own end-market breakdown mixes multiple product categories (e.g., Personal electronics covers PCs, phones, TVs, etc.) without sub-percentages, so these were grouped as 'other' rather than split among specific markets."
+ }
+}

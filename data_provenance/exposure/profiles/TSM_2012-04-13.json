@@ -1,0 +1,43 @@
+{
+ "key": "TSM_2012-04-13",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2011-12-31",
+  "revenue_usd_millions": 14543,
+  "sells": [
+   {
+    "market": "foundry wafers, leading edge",
+    "product_in_report": "28/40/45/65-nanometer advanced process technology wafers",
+    "share_of_revenue_pct": 56,
+    "share_is": "computed from stated figures",
+    "evidence": "28-nanometer 1%, 40/45-nanometer 26%, 65-nanometer 29% of wafer revenue"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "product_in_report": "90-nanometer and larger (0.11 micron to \u22650.5 micron) process wafers",
+    "share_of_revenue_pct": 44,
+    "share_is": "computed from stated figures",
+    "evidence": "90-nanometer 9%, 0.11/0.13 8%, 0.18 12%, 0.25 4%, 0.35 3%, \u22650.5 2%"
+   }
+  ],
+  "buys": [
+   {
+    "market": "semiconductor equipment",
+    "what": "scanners, cleaners, etchers, furnaces, implanters, sputterers, CVD equipment, testers and probers",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "We expect to make significant purchases of equipment required for semiconductor manufacturing"
+   },
+   {
+    "market": "other",
+    "what": "silicon wafers, chemicals, gases and precious metals",
+    "share_of_cost_pct": 12.6,
+    "share_is": "stated in the report",
+    "evidence": "Raw materials costs constituted 13.0% of our net sales in 2010 and 12.6% of our net sales in 2011"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "TSMC is a pure-play foundry; revenue is reported by process node and circuit type (logic, mixed-signal, memory, BiCMOS), not by end-product market, so mapping to listed markets is approximate via node classification."
+ }
+}

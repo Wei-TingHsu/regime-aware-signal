@@ -1,0 +1,31 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.7,
+ "fcf_outlook": 0.3,
+ "uncertainty": -0.5,
+ "own_stock": 0.5,
+ "market": 0.1,
+ "affected": [
+  {
+   "company": "AT&T",
+   "relation": "competitor",
+   "direction": -0.3,
+   "reason": "stronger combined T-Mobile/Sprint scale and spectrum"
+  },
+  {
+   "company": "VZ",
+   "relation": "competitor",
+   "direction": -0.3,
+   "reason": "stronger combined T-Mobile/Sprint scale and spectrum"
+  },
+  {
+   "company": "Sprint",
+   "relation": "peer",
+   "direction": 0.5,
+   "reason": "merger clears key hurdle, dilution shareholders protected"
+  }
+ ],
+ "evidence": "T-Mobile and Sprint currently anticipate that the Merger Transactions will close as early as April 1, 2020.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

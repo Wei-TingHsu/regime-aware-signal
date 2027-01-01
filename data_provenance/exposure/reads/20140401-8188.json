@@ -1,0 +1,56 @@
+{
+ "key": "20140401-8188",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -1.56,
+    "period": "2H March 2014 vs 2H February 2014",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "lowered",
+    "evidence": "a 1.56% decrease compared to the second half of February"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "going forward",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "DRAM contract prices will continue to remain on a slight downtrend"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "volume",
+    "direction": "flat",
+    "change_pct": 0,
+    "period": "2014",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "this year's total PC shipments likely to be approximately 0%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "flat",
+    "change_pct": 0,
+    "period": "past three years",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "the DRAM industry has not implemented any official capacity expansions in three years"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron",
+   "Apple"
+  ],
+  "summary": "DRAM contract prices fell 1.56% in 2H March amid flat PC demand and unchanged DRAM capacity, with a continued downtrend expected."
+ }
+}

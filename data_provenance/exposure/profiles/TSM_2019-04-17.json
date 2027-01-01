@@ -1,0 +1,50 @@
+{
+ "key": "TSM_2019-04-17",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2018-12-31",
+  "revenue_usd_millions": 33697,
+  "sells": [
+   {
+    "market": "foundry wafers, leading edge",
+    "product_in_report": "7-nanometer, 10-nanometer, 16/20-nanometer wafer revenue",
+    "share_of_revenue_pct": 37.8,
+    "share_is": "computed from stated figures",
+    "evidence": "7-nanometer $81,680.7; 10-nanometer 96,989.5; 16/20-nanometer 210,989.0 (NT$ millions)"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "product_in_report": "28-nanometer and below-28nm (40/45nm, 65nm, 90nm, 0.11-0.25 micron and above) wafer revenue",
+    "share_of_revenue_pct": 50.6,
+    "share_is": "computed from stated figures",
+    "evidence": "28-nanometer $178,440.4; 40/45-nanometer 101,801.0; 65-nanometer 76,122.3 (NT$ millions)"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Others (non-wafer revenue, e.g. mask making and other services)",
+    "share_of_revenue_pct": 11.7,
+    "share_is": "computed from stated figures",
+    "evidence": "Wafer $911,296.4; Others 120,177.2; $1,031,473.6 (NT$ millions)"
+   }
+  ],
+  "buys": [
+   {
+    "market": "semiconductor equipment",
+    "what": "equipment and related services from a limited number of suppliers for fab expansion",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "our ability to obtain an appropriate amount of equipment and related services from a limited number of suppliers"
+   },
+   {
+    "market": "other",
+    "what": "raw materials such as silicon wafers, gases, chemicals, and photoresist",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "we obtain adequate supplies of raw materials, such as silicon wafers, gases, chemicals, and photoresist"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "TSMC is a pure-play foundry; revenue split by process node used to approximate leading-edge vs mature wafer markets. No cost-of-revenue breakdown by input category is given; buy-side shares are unquantified."
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "event_type": "accounting",
+ "material": 0.15,
+ "fcf_outlook": 0.0,
+ "uncertainty": 0.25,
+ "own_stock": -0.1,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "Red Hat",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "Acquisition accounting integration referenced"
+  }
+ ],
+ "evidence": "IBM is unable to provide, without unreasonable efforts, certain forward looking information on a GAAP basis... because at this time it is unable to determine, with reasonable certainty, the purchase accounting valuations that will be utilized to establish the finite-lived intangible assets for the Red Hat acquisition",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

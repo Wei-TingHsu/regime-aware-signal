@@ -1,0 +1,60 @@
+{
+ "key": "20240410-12113",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": -1,
+    "period": "Q2 2024",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "earthquake\u2019s effect on DRAM production for the second quarter will be limited to a manageable 1%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 5.5,
+    "period": "Q2 2024",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "seasonal contract price increase for Q2 mobile DRAM of approximately 3\u20138%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "Q2 2024",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "final sale prices for Micron\u2019s server DRAM could rise, though the exact direction of future prices awaits further observation"
+   },
+   {
+    "market": "high-bandwidth memory (HBM)",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": 0,
+    "period": "current",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "leading to stable supply levels and unchanged prices"
+   }
+  ],
+  "companies_named": [
+   "Micron",
+   "Nanya",
+   "PSMC",
+   "Winbond",
+   "Samsung",
+   "SK hynix",
+   "Kingston",
+   "ADATA"
+  ],
+  "summary": "Earthquake's impact on Q2 DRAM output limited to ~1%; mobile DRAM contract prices expected up 3\u20138%, HBM prices stable."
+ }
+}

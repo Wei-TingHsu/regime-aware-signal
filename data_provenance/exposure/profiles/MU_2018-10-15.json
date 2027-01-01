@@ -1,0 +1,50 @@
+{
+ "key": "MU_2018-10-15",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2018-08-30",
+  "revenue_usd_millions": 30391,
+  "sells": [
+   {
+    "market": "DRAM",
+    "product_in_report": "DRAM",
+    "share_of_revenue_pct": 69.9,
+    "share_is": "stated in the report",
+    "evidence": "DRAM $21,232 ... of total net sales"
+   },
+   {
+    "market": "NAND flash",
+    "product_in_report": "Trade NAND and Non-Trade (NAND and 3D XPoint) products",
+    "share_of_revenue_pct": 27.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Trade NAND $7,843 ... Non-Trade $554 ... manufactured and sold to Intel through IMFT"
+   },
+   {
+    "market": "other",
+    "product_in_report": "NOR and trade 3D XPoint memory products",
+    "share_of_revenue_pct": 2.5,
+    "share_is": "stated in the report",
+    "evidence": "Other includes sales of NOR and trade 3D XPoint memory products."
+   }
+  ],
+  "buys": [
+   {
+    "market": "semiconductor equipment",
+    "what": "semiconductor manufacturing equipment, generally replaced every five to seven years",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "A significant portion of our semiconductor equipment is generally replaced every five to seven years"
+   },
+   {
+    "market": "other",
+    "what": "raw materials and components such as chemicals, silicon wafers, gases, photoresist, controllers, substrates, lead frames, printed circuit boards",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "materials or components such as chemicals, silicon wafers, gases, photoresist, controllers, substrates, lead frames"
+   }
+  ],
+  "priced_by_market": true,
+  "note": "Revenue split is by product type (DRAM/NAND) not by end-market; no numeric breakdown by cloud, PC, mobile, auto, etc. Buy-side costs for raw materials/equipment are not quantified. Inotera DRAM purchase data pertains to 2016-2017, not FY2018."
+ }
+}

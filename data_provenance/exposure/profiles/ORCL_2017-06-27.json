@@ -1,0 +1,56 @@
+{
+ "key": "ORCL_2017-06-27",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2017-05-31",
+  "revenue_usd_millions": 37728,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Cloud software as a service (SaaS)",
+    "share_of_revenue_pct": 8.9,
+    "share_is": "computed from stated figures",
+    "evidence": "Cloud software as a service $3,375"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Cloud platform as a service and infrastructure as a service (PaaS/IaaS)",
+    "share_of_revenue_pct": 3.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Cloud platform as a service and infrastructure as a service 1,366"
+   },
+   {
+    "market": "other",
+    "product_in_report": "New software licenses",
+    "share_of_revenue_pct": 17.0,
+    "share_is": "computed from stated figures",
+    "evidence": "New software licenses 6,418"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Software license updates and product support",
+    "share_of_revenue_pct": 51.0,
+    "share_is": "computed from stated figures",
+    "evidence": "Software license updates and product support 19,230"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "Hardware products including Oracle Engineered Systems, servers, storage and industry-specific products",
+    "share_of_revenue_pct": 11.0,
+    "share_is": "stated in the report",
+    "evidence": "our hardware business...represented 11%...of our total revenues in fiscal 2017"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Services (consulting/support for deployments)",
+    "share_of_revenue_pct": 8.9,
+    "share_is": "computed from stated figures",
+    "evidence": "our services business...represented 9% of our total revenues"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Oracle is a software/hardware/services company, not a semiconductor or hardware component producer; none of the listed product markets (NAND, DRAM, HBM, foundry, etc.) apply except loosely 'general servers' for its hardware segment. No cost-of-goods breakdown by component market is disclosed."
+ }
+}

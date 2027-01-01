@@ -1,0 +1,25 @@
+{
+ "event_type": "restructuring",
+ "material": 0.4,
+ "fcf_outlook": 0.1,
+ "uncertainty": 0.3,
+ "own_stock": 0.05,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "Walgreens",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "CVS store closures cede retail footprint/pharmacy share"
+  },
+  {
+   "company": "Amazon",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "Accelerating shift to omnichannel/digital health benefits e-commerce rivals"
+  }
+ ],
+ "evidence": "authorized the closing of approximately 900 stores over the next three years... total impairment charges of approximately $1.0 billion to $1.2 billion",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

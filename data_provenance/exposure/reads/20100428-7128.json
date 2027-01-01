@@ -1,0 +1,53 @@
+{
+ "key": "20100428-7128",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2H'10",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "will likely result in the mild shortage in 2H\u201910"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 60,
+    "period": "2010",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "2010 total iPhone shipment will be up 60% to 40M units from 25M units in 2009"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 131,
+    "period": "FY2Q10",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "iPhone shipment is record at 8.75M units with 131% YoY growth rate"
+   },
+   {
+    "market": "other",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2010",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "7M~8M units will be targeted for 2010"
+   }
+  ],
+  "companies_named": [
+   "Apple Inc."
+  ],
+  "summary": "DRAMeXchange expects Apple's iPad and iPhone demand to cause a mild NAND Flash shortage in 2H'10, with strong iPhone and iPad shipment growth."
+ }
+}

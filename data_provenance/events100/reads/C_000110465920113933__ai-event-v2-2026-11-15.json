@@ -1,0 +1,37 @@
+{
+ "event_type": "legal or regulatory",
+ "material": 0.45,
+ "fcf_outlook": -0.15,
+ "uncertainty": 0.6,
+ "own_stock": -0.35,
+ "market": -0.05,
+ "affected": [
+  {
+   "company": "JPM",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "competitor benefits from Citi's regulatory distraction"
+  },
+  {
+   "company": "BAC",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "competitor benefits from Citi's regulatory distraction"
+  },
+  {
+   "company": "WFC",
+   "relation": "peer",
+   "direction": 0.05,
+   "reason": "peer bank also under consent orders, comparative scrutiny"
+  },
+  {
+   "company": "GS",
+   "relation": "peer",
+   "direction": 0.05,
+   "reason": "peer large bank, relative reputational advantage"
+  }
+ ],
+ "evidence": "Citibank also entered into a Consent Order with the OCC to pay a civil money penalty of $400 million.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

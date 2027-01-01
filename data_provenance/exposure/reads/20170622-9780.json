@@ -1,0 +1,50 @@
+{
+ "key": "20170622-9780",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "other",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 20,
+    "period": "3Q17",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "prices of NOR Flash will rise by about 20% sequentially in this third quarter"
+   },
+   {
+    "market": "other",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "next several quarters",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the undersupply situation will persist in the next several quarters"
+   },
+   {
+    "market": "other",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "current period",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "demand exceeds supply in the short term"
+   }
+  ],
+  "companies_named": [
+   "Cypress",
+   "GigaDevice",
+   "ISSI",
+   "Winbond",
+   "Macronix",
+   "Powerchip",
+   "Micron",
+   "ESMT"
+  ],
+  "summary": "NOR Flash prices to rise ~20% in 3Q17 amid persistent supply shortage driven by AMOLED, TDDI, IoT demand growth."
+ }
+}

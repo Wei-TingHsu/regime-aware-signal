@@ -1,0 +1,28 @@
+{
+ "key": "ORCL_2026-06-22",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2026-05-31",
+  "revenue_usd_millions": 67357,
+  "sells": [
+   {
+    "market": "general servers",
+    "product_in_report": "Oracle Engineered Systems, servers, storage and industry-specific products",
+    "share_of_revenue_pct": 5,
+    "share_is": "stated in the report",
+    "evidence": "Hardware ... 3,084 ... 5% ... Total revenues by Business"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Cloud and software (cloud applications, cloud infrastructure, software license, software support) and services revenues",
+    "share_of_revenue_pct": 95,
+    "share_is": "computed from stated figures",
+    "evidence": "Cloud and software $58,530 ... Services $5,743 ... 87% and 8% of total revenues"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Oracle is primarily a software/cloud services company; its revenue (cloud, license, support, services) does not map to the listed commodity hardware/semiconductor markets. Hardware segment (servers/storage) roughly matches 'general servers'. No specific component purchases (chips, memory, GPUs) are itemized, so no reliable 'buys' mapping could be made."
+ }
+}

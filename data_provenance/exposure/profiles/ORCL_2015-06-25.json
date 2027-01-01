@@ -1,0 +1,50 @@
+{
+ "key": "ORCL_2015-06-25",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2015-05-31",
+  "revenue_usd_millions": 38226,
+  "sells": [
+   {
+    "market": "general servers",
+    "product_in_report": "hardware systems products (servers, storage, networking, Oracle Engineered Systems)",
+    "share_of_revenue_pct": 8,
+    "share_is": "stated in the report",
+    "evidence": "Our hardware systems products revenues represented 8% of our total revenues in each of fiscal 2015, 2014 and 2013."
+   },
+   {
+    "market": "other",
+    "product_in_report": "software and cloud (new licenses, SaaS/PaaS, IaaS, license updates & support) plus hardware systems support and services (consulting, advanced support, education)",
+    "share_of_revenue_pct": 92,
+    "share_is": "computed from stated figures",
+    "evidence": "Our software and cloud business represented 77% ... hardware systems support ... services business represented 9%."
+   }
+  ],
+  "buys": [
+   {
+    "market": "general servers",
+    "what": "third party manufacturers that build certain hardware systems products, delivered via third party logistics providers",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "we will continue to depend on third party manufacturers to build certain hardware systems products and third party logistics providers to deliver our products"
+   },
+   {
+    "market": "DRAM",
+    "what": "DRAM and flash-based caches used as components in Oracle ZFS Storage Appliance",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "combining our advanced storage operating system with high-performance controllers, DRAM and flash-based caches and disks"
+   },
+   {
+    "market": "NAND flash",
+    "what": "flash-based caches and disks used in storage appliances",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "high-performance controllers, DRAM and flash-based caches and disks"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Oracle is an enterprise software/cloud/hardware/services company; most revenue (software, support, services) doesn't map to listed hardware commodity markets, so grouped as 'other'. Hardware segment bundles servers, storage, networking without separate revenue breakdown."
+ }
+}

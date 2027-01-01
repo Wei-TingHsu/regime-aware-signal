@@ -1,0 +1,19 @@
+{
+ "event_type": "financing or capital return",
+ "material": 0.6,
+ "fcf_outlook": -0.3,
+ "uncertainty": 0.2,
+ "own_stock": -0.1,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "Allergan",
+   "relation": "customer",
+   "direction": 0.2,
+   "reason": "financing enables completion of AbbVie's acquisition of Allergan"
+  }
+ ],
+ "evidence": "AbbVie agreed to issue and sell to the Initial Purchasers $30 billion aggregate principal amount of its senior unsecured notes",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

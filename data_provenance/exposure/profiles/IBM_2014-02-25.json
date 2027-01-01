@@ -1,0 +1,35 @@
+{
+ "key": "IBM_2014-02-25",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2013-12-31",
+  "revenue_usd_millions": null,
+  "sells": [
+   {
+    "market": "general servers",
+    "product_in_report": "Systems\u2014System z, Power Systems and System x ... typically the core technology in data centers",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "general purpose and integrated systems designed and optimized for specific business, public and scientific computing needs"
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "product_in_report": "Microelectronics: semiconductor design and manufacturing primarily for use in IBM systems ... and external clients",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "semiconductor design and manufacturing primarily for use in IBM systems and storage products as well as ... external clients"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Global Services (GTS/GBS consulting, outsourcing), Software (middleware, OS), Storage, Global Financing",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "The company's global capabilities include services, software, systems, fundamental research and related financing"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "This excerpt (business/strategy overview) lacks the segment revenue tables (incorporated by reference, pages 141-146 of Annual Report) needed to quantify product mix; most of IBM's revenue is from services/software not covered by the given market list, so mappings to hardware/semiconductor markets are only loosely supported and unquantified."
+ }
+}

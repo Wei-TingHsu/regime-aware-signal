@@ -1,0 +1,79 @@
+{
+ "key": "20150811-8943",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "down",
+    "change_pct": -4.8,
+    "period": "Q2 2015 vs previous quarter",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "global DRAM industry revenue reached US$11.4 billion in the second quarter, down by 4.8%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -10,
+    "period": "Q2 2015 vs previous quarter",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "an about 10% quarterly decline in the average contract price"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "Q2 2015",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Industry revenue fell despite bit supply growth"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "next few quarters",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAMeXchange therefore expects the decline of DRAM prices to extend further in the future"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "current/upcoming quarters",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Weak demands persist in the notebook and smartphone markets"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "current/upcoming quarters",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Weak demands persist in the notebook and smartphone markets"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron",
+   "Nanya",
+   "Inotera",
+   "Powerchip",
+   "Winbond"
+  ],
+  "summary": "Q2 2015 DRAM revenue fell 4.8% on ~10% contract price drop despite rising bit supply; further price declines expected amid weak PC/smartphone demand."
+ }
+}

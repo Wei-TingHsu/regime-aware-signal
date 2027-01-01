@@ -1,0 +1,85 @@
+{
+ "key": "QCOM_2026-11-04",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2026-09-27",
+  "revenue_usd_millions": 43120,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "QCT Handsets revenues (Snapdragon/Dragonwing platforms, RF front-end, chipsets for mobile devices)",
+    "share_of_revenue_pct": 55.8,
+    "share_is": "computed from stated figures",
+    "evidence": "Handsets $24,072 ... Total revenues $37,208"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "QCT Automotive revenues (Snapdragon Digital Chassis, connectivity, digital cockpit, ADAS/AD)",
+    "share_of_revenue_pct": 13.9,
+    "share_is": "computed from stated figures",
+    "evidence": "Automotive $6,004 ... higher automotive revenues, due to a $1.3 billion increase in revenues per unit"
+   },
+   {
+    "market": "other",
+    "product_in_report": "QCT IoT revenues (personal AI and compute, industrial, networking and robotics devices)",
+    "share_of_revenue_pct": 16.5,
+    "share_is": "computed from stated figures",
+    "evidence": "IoT (internet of things) $7,132 ... higher IoT revenues, primarily due to an increase in revenues per unit"
+   },
+   {
+    "market": "other",
+    "product_in_report": "QTL licensing revenues (patents and other intellectual property rights for wireless products)",
+    "share_of_revenue_pct": 12.9,
+    "share_is": "computed from stated figures",
+    "evidence": "QTL: Revenues $5,556 ... Licensing revenues"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "product_in_report": "Data Center (nonreportable segment) revenues from Dragonfly CPUs, AI accelerators and connectivity products",
+    "share_of_revenue_pct": 1.1,
+    "share_is": "estimated from the description",
+    "evidence": "higher equipment and services revenues from our Data Center business, primarily driven by our acquisition of Alphawave"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "wafers purchased from semiconductor manufacturing foundries for digital, analog/mixed-signal, RF and PM integrated circuits",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "primary foundry suppliers ... include Taiwan Semiconductor Manufacturing Company (TSMC), Samsung Electronics and GlobalFoundries"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "wafers from foundries for analog/mixed-signal and RF integrated circuits",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "primary foundry suppliers ... include ... Samsung Electronics and GlobalFoundries"
+   },
+   {
+    "market": "DRAM",
+    "what": "volatile (LPDDR4, 5, 6) memory and related controllers purchased from Micron and Samsung",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "We primarily purchase memory components for certain of our products ... from Micron Technology and Samsung Electronics"
+   },
+   {
+    "market": "NAND flash",
+    "what": "non-volatile (eMMC & UFS) memory and related controllers purchased from Micron and Samsung",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "volatile (LPDDR4, 5, 6) and non-volatile (eMMC & UFS) memory and related controllers"
+   },
+   {
+    "market": "other",
+    "what": "semiconductor assembly, packaging and test services from Amkor, ASE, SPIL and STATS ChipPAC",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "primary semiconductor assembly and test suppliers are Amkor Technology, Advanced Semiconductor Engineering, Siliconware Precision Industries and STATS ChipPAC"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "QCT product revenue is only split by application (handsets/automotive/IoT), not by specific chip/market type; IoT and licensing revenue don't map cleanly to the given market list. No cost-share percentages are disclosed for suppliers."
+ }
+}

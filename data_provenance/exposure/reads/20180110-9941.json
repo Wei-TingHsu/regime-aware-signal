@@ -1,0 +1,45 @@
+{
+ "key": "20180110-9941",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 4,
+    "period": "1Q18 quarterly growth",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "a quarterly 3-5% growth compared with 4Q17"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "1H18",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "resulting in tight supply and continuing price soar, at least in the first half of this year"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "3Q17 onward",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "The demand has soared beyond expectation, leading to a price hike"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron"
+  ],
+  "summary": "Server DRAM prices to keep rising in 1Q18 amid tight supply driven by North American data center demand."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "key": "20181105-10065",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -20,
+    "period": "2019 YoY",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "ASP in the whole DRAM market is forecast to fall by as much as around 20% YoY in 2019"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "current (4Q18)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Since the DRAM market has just entered oversupply"
+   }
+  ],
+  "companies_named": [],
+  "summary": "PC DRAM contract prices fell ~10% QoQ in 4Q18 amid oversupply; DRAMeXchange forecasts DRAM ASP to drop ~20% YoY in 2019."
+ }
+}

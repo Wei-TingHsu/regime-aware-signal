@@ -1,0 +1,57 @@
+{
+ "key": "QCOM_2024-11-06",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2024-09-29",
+  "revenue_usd_millions": 38962,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "Handsets (QCT) and QTL licensing revenues from OFDMA-based multimode devices",
+    "share_of_revenue_pct": 78.1,
+    "share_is": "computed from stated figures",
+    "evidence": "Handsets $24,863... vast majority of QTL revenues...sales of OFDMA-based products...such as smartphones"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive - connectivity, digital cockpit and ADAS/AD",
+    "share_of_revenue_pct": 7.5,
+    "share_is": "computed from stated figures",
+    "evidence": "Includes revenues from products sold for use in automobiles, including connectivity, digital cockpit and ADAS/AD"
+   },
+   {
+    "market": "other",
+    "product_in_report": "IoT: consumer (PCs, tablets, XR), edge networking, industrial; plus QSI and nonreportable segments",
+    "share_of_revenue_pct": 14.4,
+    "share_is": "computed from stated figures",
+    "evidence": "Primarily includes products sold for use in...consumer...edge networking...industrial"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "digital integrated circuits manufactured by foundries such as TSMC",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "primary foundry suppliers for our various digital...integrated circuits include...TSMC, Global Foundries, Samsung...SMIC"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "analog/mixed-signal, RF and PM integrated circuits from foundries",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "primary foundry suppliers for our...analog/mixed-signal, RF and PM integrated circuits include TSMC, Global Foundries, Samsung"
+   },
+   {
+    "market": "other",
+    "what": "semiconductor assembly and test services from third parties",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "primary semiconductor assembly and test suppliers are Advanced Semiconductor Engineering, Amkor Technology, Siliconware Precision Industries"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "QCT revenue streams (handsets/automotive/IoT) and QTL licensing give clear % splits; IoT bundles PCs, networking and industrial so can't be separated further. No cost-of-goods breakdown by supplier/node is disclosed."
+ }
+}

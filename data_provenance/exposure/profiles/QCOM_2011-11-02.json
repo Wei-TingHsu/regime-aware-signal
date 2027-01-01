@@ -1,0 +1,50 @@
+{
+ "key": "QCOM_2011-11-02",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2011-09-25",
+  "revenue_usd_millions": 14957,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "integrated circuits and system software (MSM, Snapdragon) for use in wireless devices such as mobile phones, tablets, data cards",
+    "share_of_revenue_pct": 59.2,
+    "share_is": "stated in the report",
+    "evidence": "QCT revenues comprised 59%... of total consolidated revenues in fiscal 2011"
+   },
+   {
+    "market": "other",
+    "product_in_report": "QTL licensing of CDMA/OFDMA patent portfolio (fixed license fees and royalties)",
+    "share_of_revenue_pct": 36.25,
+    "share_is": "stated in the report",
+    "evidence": "QTL revenues comprised 36%... of total consolidated revenues in fiscal 2011"
+   },
+   {
+    "market": "other",
+    "product_in_report": "QWI - wireless internet software/services, enterprise asset tracking, government services, mobile commerce (Firethorn)",
+    "share_of_revenue_pct": 4.38,
+    "share_is": "stated in the report",
+    "evidence": "QWI revenues comprised 4%... of total consolidated revenues in fiscal 2011"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Other/reconciling nonreportable segment revenues (e.g., QMT display technology)",
+    "share_of_revenue_pct": 0.13,
+    "share_is": "computed from stated figures",
+    "evidence": "Other nonreportable segments $23 million; reconciling revenue items $20 million"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "purchase of silicon wafers and die from third-party semiconductor foundries (e.g., TSMC, Samsung, GlobalFoundries) under fabless/IFM model",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we purchase wafers and die from semiconductor manufacturing foundries and contract with separate third-party manufacturers"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "QCT chip revenue mapped to 'smartphones' as closest market though it also covers tablets, laptops, infrastructure. QTL licensing and QWI services don't fit listed product markets, classified as 'other'. Foundry wafer purchases not split by leading/mature node."
+ }
+}

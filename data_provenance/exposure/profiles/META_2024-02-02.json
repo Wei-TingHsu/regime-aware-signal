@@ -1,0 +1,43 @@
+{
+ "key": "META_2024-02-02",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2023-12-31",
+  "revenue_usd_millions": 134902,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Advertising revenue from Facebook, Instagram, Messenger and third-party apps",
+    "share_of_revenue_pct": 97.8,
+    "share_is": "computed from stated figures",
+    "evidence": "Advertising $131,948 ... Family of Apps 133,006 ... Total revenue $134,902"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Reality Labs consumer hardware (VR/AR devices such as Meta Quest, Ray-Ban Meta smart glasses), software and content",
+    "share_of_revenue_pct": 1.4,
+    "share_is": "computed from stated figures",
+    "evidence": "RL generates revenue from sales of consumer hardware products, software, and content."
+   }
+  ],
+  "buys": [
+   {
+    "market": "cloud capital spending",
+    "what": "Data centers and technical infrastructure investments supporting apps and AI efforts",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "FoA investments...include expenses relating to headcount, data centers and technical infrastructure"
+   },
+   {
+    "market": "general servers",
+    "what": "Technical infrastructure/server capacity built and operated for data centers",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "a substantial portion of our technical infrastructure is also provided by third parties"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Meta is an advertising/consumer-hardware company; none of the semiconductor/component product markets correspond to its revenue streams, so sells are coded as 'other'. No detailed breakdown of hardware/chip purchases (e.g., GPUs, servers) by cost percentage is given in the excerpted text."
+ }
+}

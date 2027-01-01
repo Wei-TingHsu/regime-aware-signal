@@ -1,0 +1,39 @@
+{
+ "key": "20200210-10220",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "general servers",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 120,
+    "period": "2020 (this year)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "projected to grow 120% YoY, reaching 300,000 units"
+   },
+   {
+    "market": "general servers",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 20,
+    "period": "2020 (this year)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "expected to reach 330,000 units this year, with a 20% increase YoY"
+   }
+  ],
+  "companies_named": [
+   "Inspur",
+   "Huawei",
+   "ZTE",
+   "Tencent",
+   "ByteDance",
+   "Alibaba Cloud",
+   "Baidu"
+  ],
+  "summary": "TrendForce sees minimal coronavirus impact on Chinese server supply; demand from telecom 5G and internet firms like Tencent to grow strongly in 2020."
+ }
+}

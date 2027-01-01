@@ -1,0 +1,47 @@
+{
+ "key": "20201222-10611",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 17.5,
+    "period": "1Q21 contracts",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "potential increases in prices of controller ICs ... estimated to be the range of 15-20%"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "1Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "prices of those eMMC solutions that are in high demand could rise slightly in 1Q21"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "current",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "the whole NAND Flash market is still in oversupply right now"
+   }
+  ],
+  "companies_named": [
+   "TSMC",
+   "UMC",
+   "Phison",
+   "Silicon Motion",
+   "Samsung"
+  ],
+  "summary": "TrendForce: NAND Flash controller IC prices to rise 15-20% in 1Q21 on foundry capacity shortage; eMMC prices up slightly; overall NAND market still oversupplied."
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "event_type": "guidance update",
+ "material": 0.4,
+ "fcf_outlook": 0.2,
+ "uncertainty": -0.1,
+ "own_stock": 0.3,
+ "market": 0.1,
+ "affected": [
+  {
+   "company": "ORCL",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "strategic partnership mentioned"
+  },
+  {
+   "company": "MSFT",
+   "relation": "partner/competitor",
+   "direction": 0.1,
+   "reason": "Azure partnership growth"
+  },
+  {
+   "company": "AMZN",
+   "relation": "partner/competitor",
+   "direction": 0.1,
+   "reason": "AWS partnership growth"
+  },
+  {
+   "company": "GOOG",
+   "relation": "competitor",
+   "direction": -0.05,
+   "reason": "hybrid cloud competition"
+  }
+ ],
+ "evidence": "we expect mid-single digit revenue growth before Kyndryl and currency, and ten to ten-and-a-half billion dollars of free cash flow for the year",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

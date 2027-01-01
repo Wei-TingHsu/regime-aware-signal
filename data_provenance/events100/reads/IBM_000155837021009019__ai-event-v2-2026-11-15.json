@@ -1,0 +1,31 @@
+{
+ "event_type": "guidance update",
+ "material": 0.35,
+ "fcf_outlook": 0.2,
+ "uncertainty": 0.0,
+ "own_stock": 0.2,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "MSFT",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "hybrid cloud platform gaining enterprise clients"
+  },
+  {
+   "company": "AMZN",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "IBM hybrid cloud competing with AWS"
+  },
+  {
+   "company": "ORCL",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "enterprise cloud/AI competition"
+  }
+ ],
+ "evidence": "we remain on track to achieve our financial expectations for the year: revenue growth at actual rates and 11 to 12 billion dollars of adjusted free cash flow",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

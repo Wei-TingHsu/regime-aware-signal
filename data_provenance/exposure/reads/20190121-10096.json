@@ -1,0 +1,53 @@
+{
+ "key": "20190121-10096",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -50,
+    "period": "full year 2019",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "server DRAM price decline may be moderated in 3Q19 and 4Q19, bringing the annual price fall to almost 50%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 33.3,
+    "period": "1Q19",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "fulfillment rate has improved from 90% in 4Q18 to 120% in 1Q19, indicating an oversupply in the market"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "1Q19",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "the server DRAM market is now seeing a tapering of its own demand growth"
+   },
+   {
+    "market": "general servers",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2Q19",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "demand for servers will recover since 2Q19, with increased shipments to Chinese data centers and branded server makers worldwide"
+   }
+  ],
+  "companies_named": [
+   "Intel"
+  ],
+  "summary": "TrendForce reports server DRAM oversupply and tapering demand, forecasting steep 1Q19 price drop and ~50% annual decline, with server demand recovery expected 2Q19."
+ }
+}

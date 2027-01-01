@@ -1,0 +1,43 @@
+{
+ "event_type": "guidance update",
+ "material": 0.5,
+ "fcf_outlook": 0.3,
+ "uncertainty": 0.2,
+ "own_stock": 0.3,
+ "market": 0.1,
+ "affected": [
+  {
+   "company": "MSFT",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "competing AI/CRM agentic offerings"
+  },
+  {
+   "company": "ORCL",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "enterprise software/AI competition"
+  },
+  {
+   "company": "GOOG",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "AI agent platform competition"
+  },
+  {
+   "company": "AMZN",
+   "relation": "peer",
+   "direction": 0.05,
+   "reason": "cloud/AI ecosystem demand read-through"
+  },
+  {
+   "company": "NVDA",
+   "relation": "supplier",
+   "direction": 0.1,
+   "reason": "AI infrastructure demand growth"
+  }
+ ],
+ "evidence": "Salesforce Announces New FY30 Revenue Target of $60B+, 10% organic FY26-FY30 CAGR",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

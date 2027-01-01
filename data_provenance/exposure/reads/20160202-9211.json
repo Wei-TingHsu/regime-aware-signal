@@ -1,0 +1,36 @@
+{
+ "key": "20160202-9211",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -6.15,
+    "period": "January 2016 vs December 2015",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "average contract price for DDR3 4GB was down 6.15% in January compared with the prior month"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": -20,
+    "period": "first quarter of 2016",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "We expect notebook shipments to have a quarterly decline of 20% in the first quarter of 2016"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron",
+   "Intel"
+  ],
+  "summary": "TrendForce reports January PC DRAM price drops (DDR3 -6.15%, DDR4 -8.82%) and forecasts 20% Q1 notebook shipment decline, pressuring prices further."
+ }
+}

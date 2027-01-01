@@ -1,0 +1,71 @@
+{
+ "key": "20200313-10235",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2H20",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "2H20 DRAM prices will, at worst, exhibit limited growth rather than a decline"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 13,
+    "period": "2020",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "limited supply growth in 2020, at 13%... YoY"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2H20",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "NAND Flash prices may be expected to take a quick nosedive in 2H20"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 32,
+    "period": "2020",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "limited supply growth in 2020, at... 32% YoY"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "current",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "smartphone production will undergo the greatest magnitude of cutbacks"
+   },
+   {
+    "market": "general servers",
+    "quantity": "demand",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "current",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "demand for servers has not been noticeably impacted by the pandemic"
+   }
+  ],
+  "companies_named": [],
+  "summary": "TrendForce warns COVID-19 pandemic may slow memory demand, limiting DRAM growth and causing a NAND Flash price decline in 2H20."
+ }
+}

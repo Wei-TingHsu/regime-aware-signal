@@ -1,0 +1,38 @@
+{
+ "key": "20100914-7164",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 38,
+    "period": "2010",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "smartphone indicate stronger momentum with 38% YoY shipment growth"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 40,
+    "period": "2011",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "NAND Flash consumption of mobile handset is expected to exceed 40% in 2011"
+   }
+  ],
+  "companies_named": [
+   "Nokia",
+   "Samsung",
+   "HTC",
+   "HP",
+   "Acer",
+   "Asus"
+  ],
+  "summary": "DRAMeXchange forecasts strong 2010 smartphone shipment growth, driving NAND flash demand, especially via mobile handset applications in 2011."
+ }
+}

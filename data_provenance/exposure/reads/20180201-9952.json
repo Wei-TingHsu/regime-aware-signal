@@ -1,0 +1,43 @@
+{
+ "key": "20180201-9952",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "1Q18",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "intervention is expected to moderate the price increases of mobile DRAM in 1Q18"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "1Q18",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "DRAM still faces a tight supply, but the price growth will be moderated"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "compared with last year",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "3D NAND Flash in suppliers\u2019 product mix will continue to increase, which has largely eased the tight supply"
+   }
+  ],
+  "companies_named": [
+   "Samsung Electronics"
+  ],
+  "summary": "NDRC-Samsung MOU may moderate mobile DRAM price rises in 1Q18; DRAM supply stays tight while NAND supply eases via 3D NAND growth."
+ }
+}

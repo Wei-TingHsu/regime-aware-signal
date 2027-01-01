@@ -1,0 +1,43 @@
+{
+ "key": "ORCL_2023-06-20",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2023-05-31",
+  "revenue_usd_millions": 49954,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Cloud services, license support, and cloud/on-premise licenses (applications and infrastructure technologies)",
+    "share_of_revenue_pct": 83,
+    "share_is": "stated in the report",
+    "evidence": "cloud and license business...represented 83%...of our total revenues in fiscal 2023"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "Oracle Engineered Systems, servers, storage, industry-specific hardware offerings",
+    "share_of_revenue_pct": 6,
+    "share_is": "stated in the report",
+    "evidence": "hardware business, which represented 6%...of our total revenues in fiscal 2023"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Consulting services and advanced customer services",
+    "share_of_revenue_pct": 11,
+    "share_is": "stated in the report",
+    "evidence": "services business, which represented 11%...of our total revenues in fiscal 2023"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "technology components used in manufacturing hardware products, subject to supply chain constraints",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "global supply chain constraints for certain technology components...resulted in certain manufacturing delays"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Oracle is a software/cloud/enterprise hardware company; its revenue mix (software licenses, cloud subscriptions, support, consulting) does not map cleanly onto semiconductor/component product markets except its small hardware segment (servers/storage). No specific chip, memory, or component purchase data disclosed."
+ }
+}

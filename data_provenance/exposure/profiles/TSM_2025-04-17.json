@@ -1,0 +1,57 @@
+{
+ "key": "TSM_2025-04-17",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2024-12-31",
+  "revenue_usd_millions": 88268,
+  "sells": [
+   {
+    "market": "AI accelerators and AI servers",
+    "product_in_report": "High Performance Computing platform (includes AI applications)",
+    "share_of_revenue_pct": 51,
+    "share_is": "stated in the report",
+    "evidence": "High Performance Computing 1,476,891 51%"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "Smartphone platform",
+    "share_of_revenue_pct": 35,
+    "share_is": "stated in the report",
+    "evidence": "Smartphone 1,005,130 35%"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive platform",
+    "share_of_revenue_pct": 5,
+    "share_is": "stated in the report",
+    "evidence": "Automotive 139,323 5%"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Internet of Things, Digital Consumer Electronics and Others platforms",
+    "share_of_revenue_pct": 9,
+    "share_is": "computed from stated figures",
+    "evidence": "Internet of Things 165,516 6%; Digital Consumer Electronics 47,961 1%; Others 59,487 2%"
+   }
+  ],
+  "buys": [
+   {
+    "market": "semiconductor equipment",
+    "what": "equipment necessary for us to remain competitive, available from a limited number of suppliers",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "obtain necessary equipment and related services available from a limited number of suppliers"
+   },
+   {
+    "market": "other",
+    "what": "raw materials such as silicon wafers, gases, chemicals, and photoresist",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "raw materials, such as silicon wafers, gases, chemicals, and photoresist"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "TSMC is a pure-play foundry; revenue is reported by end-use 'platform' (HPC, Smartphone, IoT, Automotive, DCE, Others), not by specific market products like AI servers vs PCs, so the HPC-to-AI mapping is approximate. Separate wafer-revenue-by-process-node data (3nm-0.25um) also exists but not used here to avoid double counting. USD figure converted at the report's stated NT$32.79/US$ convenience rate."
+ }
+}

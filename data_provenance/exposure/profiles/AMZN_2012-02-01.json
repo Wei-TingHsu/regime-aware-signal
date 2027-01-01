@@ -1,0 +1,35 @@
+{
+ "key": "AMZN_2012-02-01",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2011-12-31",
+  "revenue_usd_millions": 48077,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Electronics and other general merchandise",
+    "share_of_revenue_pct": 59.7,
+    "share_is": "computed from stated figures",
+    "evidence": "Electronics and other general merchandise $28,712"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Media",
+    "share_of_revenue_pct": 37.0,
+    "share_is": "computed from stated figures",
+    "evidence": "Media $17,779"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Other (includes AWS, marketing, co-branded credit card)",
+    "share_of_revenue_pct": 3.3,
+    "share_is": "computed from stated figures",
+    "evidence": "Includes non-retail activities, such as AWS, miscellaneous marketing and promotional activities"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Amazon in 2011 is a general retailer/e-commerce and early cloud (AWS) business; report gives only broad categories (Media, Electronics/general merchandise, Other) with no breakdown into semiconductor/hardware product markets, so none of the specific listed markets apply beyond 'other'."
+ }
+}

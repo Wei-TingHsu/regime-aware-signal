@@ -1,0 +1,35 @@
+{
+ "key": "ORCL_2012-06-26",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2012-05-31",
+  "revenue_usd_millions": 37121,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Software (new software licenses and software license updates and product support)",
+    "share_of_revenue_pct": 70,
+    "share_is": "stated in the report",
+    "evidence": "Software, Hardware Systems and Services businesses represented 70%, 17% and 13% of our total revenues"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "Hardware Systems products (servers, storage, networking) and hardware systems support",
+    "share_of_revenue_pct": 17,
+    "share_is": "stated in the report",
+    "evidence": "Hardware Systems ... represented ... 17% ... of our total revenues"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Services (consulting, managed cloud services, education)",
+    "share_of_revenue_pct": 13,
+    "share_is": "stated in the report",
+    "evidence": "Services ... represented ... 13% ... of our total revenues"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Oracle is primarily an enterprise software/hardware systems/services company; none of the listed hardware commodity markets (NAND, DRAM, HDD, foundry, etc.) are directly discussed as inputs or outputs in this text."
+ }
+}

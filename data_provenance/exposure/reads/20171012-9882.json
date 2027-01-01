@@ -1,0 +1,48 @@
+{
+ "key": "20171012-9882",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 12.5,
+    "period": "4Q17 (sequential)",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "mobile (LPDDR) DRAM products will see sequentially quarterly price increases in the average range of 10~15%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2018",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "supply will be tight for all DRAM applications during much of 2018"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "1Q18",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "chances of declining contract prices for DRAM products in next year\u2019s first quarter will be low"
+   }
+  ],
+  "companies_named": [
+   "Google",
+   "Facebook",
+   "Amazon",
+   "Microsoft",
+   "Intel",
+   "Apple"
+  ],
+  "summary": "TrendForce forecasts mobile DRAM prices up 10-15% in 4Q17, tight DRAM supply through 2018, and low chance of price decline in 1Q18."
+ }
+}

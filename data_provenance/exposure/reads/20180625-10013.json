@@ -1,0 +1,55 @@
+{
+ "key": "20180625-10013",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 10,
+    "period": "first half 2018",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "following the 10% sequential hike in contract prices in the first half"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 1.5,
+    "period": "Q3 2018",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "prices of 32 GB server modules to be shipped to the first-tier firms in Q3 may advance by 1-2% to US$320"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "second half 2018",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "shortfall in the supply of server DRAM may ease in the second half"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "second half 2018",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "sustaining the demands for server DRAM... stocking-up demands for Intel's new solutions will remain robust"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Intel",
+   "AMD"
+  ],
+  "summary": "Server DRAM supply improving; Q3 contract price hikes limited to 1-2% after 10% H1 rise, demand stays robust."
+ }
+}

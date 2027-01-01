@@ -1,0 +1,59 @@
+{
+ "key": "20200203-10218",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "1Q20",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "maintains its previous forecast of a slight QoQ increase in 1Q20 DRAM and NAND flash contract prices"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "1Q20",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "maintains its previous forecast of a slight QoQ increase in 1Q20 DRAM and NAND flash contract prices"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "current/short run",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "no substantial impact on DRAM production"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "current/short run",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "limited direct impact on market supply"
+   }
+  ],
+  "companies_named": [
+   "CXMT",
+   "JHICC",
+   "SK Hynix",
+   "YMTC",
+   "XMC",
+   "Samsung",
+   "Intel"
+  ],
+  "summary": "TrendForce says China memory fabs operate normally despite coronavirus; maintains forecast of slight 1Q20 DRAM/NAND price increases."
+ }
+}

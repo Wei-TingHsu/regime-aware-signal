@@ -1,0 +1,65 @@
+{
+ "key": "20220210-11116",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -7.5,
+    "period": "Q1 2022",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "the Q1 price drop will diminish to 5~10%"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 7.5,
+    "period": "Q2 2022",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "push the price of NAND Flash in Q2 to spike 5~10%"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "Q2 2022",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "subsequent supply will inevitably be hampered"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "Q2 2022",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "a Q2 decline in enterprise SSD product pricing will be largely restrained"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "Q2 2022",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "client SSD prices may remain resistant to decline"
+   }
+  ],
+  "companies_named": [
+   "WDC",
+   "Kioxia",
+   "Samsung"
+  ],
+  "summary": "TrendForce raises NAND flash price outlook after WDC/Kioxia contamination cuts supply, forecasting smaller Q1 drop and Q2 price spike of 5-10%."
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "key": "20210223-10672",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "automotive chips",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 30,
+    "period": "next three years",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "average DRAM content of cars will continue to grow in the next three years, with a CAGR of more than 30%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2021",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "average DRAM content of cars will reach around 4GB in 2021"
+   }
+  ],
+  "companies_named": [
+   "Tesla",
+   "Nvidia",
+   "Micron",
+   "Nanya Tech",
+   "Winbond"
+  ],
+  "summary": "TrendForce forecasts automotive DRAM content to grow over 30% CAGR over three years, reaching ~4GB per car in 2021."
+ }
+}

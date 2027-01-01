@@ -1,0 +1,29 @@
+{
+ "key": "MSFT_2010-07-30",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2010-06-30",
+  "revenue_usd_millions": 62142,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "software products and services (operating systems, server applications, productivity applications, business solutions, games, and related services) and some hardware (Xbox 360, Zune, PC hardware)",
+    "share_of_revenue_pct": 100,
+    "share_is": "estimated from the description",
+    "evidence": "develop, manufacture, license, and support a wide range of software products and services ... and we also design and sell hardware"
+   }
+  ],
+  "buys": [
+   {
+    "market": "DRAM",
+    "what": "embedded dynamic random access memory chips supplied for the Xbox 360 console",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "the supporting embedded dynamic random access memory chips are purchased from Taiwan Semiconductor Manufacturing Company"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Microsoft is a software/services company; none of the listed hardware/semiconductor product markets apply to its revenue. Only a minor component purchase (DRAM via TSMC for Xbox 360) is mentioned as a 'buy'. Revenue figure is inferred from R&D expense being 14% of revenue."
+ }
+}

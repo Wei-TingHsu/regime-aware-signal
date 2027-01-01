@@ -1,0 +1,35 @@
+{
+ "key": "20250325-12528",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -2.5,
+    "period": "2Q25",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "conventional DRAM prices are expected to decline by just 0\u20135% QoQ"
+   },
+   {
+    "market": "high-bandwidth memory (HBM)",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 5.5,
+    "period": "2Q25",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "average DRAM pricing including HBM is forecast to rise by 3\u20138%, driven by increasing shipments of HBM3e 12hi"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK hynix",
+   "NVIDIA"
+  ],
+  "summary": "TrendForce forecasts 2Q25 conventional DRAM prices down 0-5% QoQ, while blended DRAM pricing with HBM rises 3-8% on HBM3e demand."
+ }
+}

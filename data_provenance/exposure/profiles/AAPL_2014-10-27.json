@@ -1,0 +1,50 @@
+{
+ "key": "AAPL_2014-10-27",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2014-09-27",
+  "revenue_usd_millions": 182795,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "iPhone",
+    "share_of_revenue_pct": 55.8,
+    "share_is": "computed from stated figures",
+    "evidence": "iPhone... $101,991... Percentage of total net sales 56%"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Mac",
+    "share_of_revenue_pct": 13.2,
+    "share_is": "computed from stated figures",
+    "evidence": "Mac is the Company's line of desktop and portable personal computers"
+   },
+   {
+    "market": "other",
+    "product_in_report": "iPad, iPod, iTunes/Software/Services, Accessories",
+    "share_of_revenue_pct": 31.0,
+    "share_is": "computed from stated figures",
+    "evidence": "iPad $30,283; iPod $2,286; iTunes, Software and Services $18,063; Accessories $6,093"
+   }
+  ],
+  "buys": [
+   {
+    "market": "NAND flash",
+    "what": "flash-memory-based iPod touch component",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "iPod touch... is a flash-memory-based iPod"
+   },
+   {
+    "market": "other",
+    "what": "components obtained from single or limited sources, manufactured by outsourcing partners in Asia",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "a number of components are currently obtained from single or limited sources"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Report gives no cost or component-level breakdown by market (e.g., no DRAM/display/foundry cost shares); buy-side data is largely qualitative, limiting precision of cost mapping."
+ }
+}

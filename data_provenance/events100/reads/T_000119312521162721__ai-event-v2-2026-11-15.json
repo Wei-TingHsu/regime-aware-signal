@@ -1,0 +1,31 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.9,
+ "fcf_outlook": 0.1,
+ "uncertainty": 0.6,
+ "own_stock": -0.3,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "GOOG",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "new combined WarnerMedia-Discovery streaming rival"
+  },
+  {
+   "company": "AMZN",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "larger streaming competitor emerges"
+  },
+  {
+   "company": "META",
+   "relation": "peer",
+   "direction": 0.0,
+   "reason": "media/ad market shift, limited direct effect"
+  }
+ ],
+ "evidence": "entered into certain definitive agreements with Discovery, Inc... and Drake Subsidiary, Inc.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

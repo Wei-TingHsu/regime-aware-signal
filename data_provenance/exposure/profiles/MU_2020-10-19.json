@@ -1,0 +1,43 @@
+{
+ "key": "MU_2020-10-19",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2020-09-03",
+  "revenue_usd_millions": 21435,
+  "sells": [
+   {
+    "market": "DRAM",
+    "product_in_report": "DRAM",
+    "share_of_revenue_pct": 67.7,
+    "share_is": "stated in the report",
+    "evidence": "DRAM $14,510 ... $21,435 (Revenue by technology)"
+   },
+   {
+    "market": "NAND flash",
+    "product_in_report": "NAND",
+    "share_of_revenue_pct": 28.6,
+    "share_is": "stated in the report",
+    "evidence": "NAND 6,131 ... Revenue by technology"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Other (primarily 3D XPoint memory and NOR)",
+    "share_of_revenue_pct": 3.7,
+    "share_is": "stated in the report",
+    "evidence": "Other (primarily 3D XPoint memory and NOR) 794"
+   }
+  ],
+  "buys": [
+   {
+    "market": "semiconductor equipment",
+    "what": "expenditures for property, plant, and equipment (manufacturing/technology equipment)",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "capital expenditures in 2021 ... approximately $9 billion, focused on technology transitions"
+   }
+  ],
+  "priced_by_market": true,
+  "note": "Revenue split shown is by memory technology (DRAM/NAND/Other), not by end-market; a separate 'Certain Concentrations' table gives end-market % (mobile, client/graphics, enterprise/cloud, SSD/storage, automotive) but overlaps with technology split, so not used to avoid double counting. No cost-of-goods breakdown by input market is disclosed; only capex for equipment is noted."
+ }
+}

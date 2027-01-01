@@ -1,0 +1,56 @@
+{
+ "key": "20131205-7955",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 12,
+    "period": "2014",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "next year's DRAM market value will rise by 12% YoY to US$ 39.5 billion"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2014",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "ASP, meanwhile, is anticipated to decline on a gradual basis as manufacturing costs improve"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2014",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "the industry bit supply growth is expected to slow down"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 36,
+    "period": "2014",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "Mobile DRAM will account for nearly 36% of the DRAM market in the output bases"
+   }
+  ],
+  "companies_named": [
+   "SK Hynix",
+   "Samsung",
+   "Micron",
+   "Elpida"
+  ],
+  "summary": "TrendForce forecasts 12% DRAM revenue growth in 2014, gradual price declines, slowing bit supply growth, and rising Mobile DRAM share amid oligopoly stability."
+ }
+}

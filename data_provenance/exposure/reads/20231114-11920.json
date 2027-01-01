@@ -1,0 +1,78 @@
+{
+ "key": "20231114-11920",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "other",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 3,
+    "period": "2023",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "demand for MLCCs in 2023 is estimated to be around 4.193 trillion units, with a modest annual growth rate of about 3%"
+   },
+   {
+    "market": "other",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 3,
+    "period": "2024",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "a slight increase of 3% in MLCC demand expected in 2024, reaching approximately 4.331 trillion pieces"
+   },
+   {
+    "market": "other",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -1.2,
+    "period": "November 2023",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "MLCC demand in November is expected to decrease to 405 billion units, with the BB ratio dropping to 0.92"
+   },
+   {
+    "market": "other",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -4,
+    "period": "1Q24 quarterly",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Samsung and Yageo have also significantly reduced the prices... with an average quarterly price reduction of about 3\u20135%"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "third quarter 2023",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Benefiting from a slight stabilization in PC/notebook demand in the third quarter"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "fourth quarter 2023",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "The launch of new smartphone models in the fourth quarter has led to an increase in shipments of related components"
+   }
+  ],
+  "companies_named": [
+   "Murata",
+   "Taiyo Yuden",
+   "Samsung",
+   "Yageo",
+   "AWSC",
+   "MediaTek"
+  ],
+  "summary": "TrendForce forecasts modest 3% MLCC demand growth in 2024, with price cuts by Samsung/Yageo and mixed smartphone/PC demand signals."
+ }
+}

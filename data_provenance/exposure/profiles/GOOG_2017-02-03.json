@@ -1,0 +1,35 @@
+{
+ "key": "GOOG_2017-02-03",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2016-12-31",
+  "revenue_usd_millions": 90272,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "advertising (performance and brand advertising via AdWords, AdSense, YouTube, Google Network)",
+    "share_of_revenue_pct": 87.9,
+    "share_is": "computed from stated figures",
+    "evidence": "Google advertising revenues $79,383 / consolidated revenues $90,272"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Google other revenues: digital content, apps, cloud offerings, and hardware products (e.g., Pixel phone, Google Home)",
+    "share_of_revenue_pct": 11.2,
+    "share_is": "computed from stated figures",
+    "evidence": "Google other revenues 10,080 ... Google segment revenues 89,463"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Other Bets revenues: internet/TV services (Google Fiber), Nest products/services, Verily licensing and R&D",
+    "share_of_revenue_pct": 0.9,
+    "share_is": "computed from stated figures",
+    "evidence": "Other Bets revenues $809 ... Consolidated revenues $90,272"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Alphabet/Google is an internet advertising and services company; none of the listed hardware/semiconductor product markets apply. Revenue is mostly advertising (not a listed market) plus an undisaggregated 'other' bucket covering cloud, content, apps, and hardware (Pixel, Google Home, Chromebook) with no breakdown by specific product market. No input/purchase categories (chips, memory, servers) are disclosed."
+ }
+}

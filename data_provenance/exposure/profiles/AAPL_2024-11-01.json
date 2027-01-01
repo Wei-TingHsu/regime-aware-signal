@@ -1,0 +1,43 @@
+{
+ "key": "AAPL_2024-11-01",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2024-09-28",
+  "revenue_usd_millions": 391035,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "iPhone",
+    "share_of_revenue_pct": 51.4,
+    "share_is": "computed from stated figures",
+    "evidence": "iPhone $201,183 ... Total net sales $391,035"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Mac",
+    "share_of_revenue_pct": 7.7,
+    "share_is": "computed from stated figures",
+    "evidence": "Mac net sales $29,984"
+   },
+   {
+    "market": "other",
+    "product_in_report": "iPad, Wearables/Home/Accessories, and Services",
+    "share_of_revenue_pct": 40.9,
+    "share_is": "computed from stated figures",
+    "evidence": "iPad $26,694; Wearables $37,005; Services $96,169"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "components for hardware products, some single- or limited-sourced and custom, manufactured by outsourcing partners",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "certain components are currently obtained from single or limited sources ... subject to ... commodity pricing fluctuations"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Apple's 10-K reports revenue by product category (iPhone, Mac, iPad, Wearables, Services), not by component/semiconductor market; no cost-of-sales breakdown by component type is given, so buy-side mapping is approximate."
+ }
+}

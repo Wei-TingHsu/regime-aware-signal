@@ -1,0 +1,56 @@
+{
+ "key": "20200611-10347",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 30,
+    "period": "2Q20",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "TSMC posted revenue growth of more than 30% YoY in 2Q20"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 23.9,
+    "period": "2Q20",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "UMC's revenue is expected to reach a double-digit YoY increase of 23.9% in 2Q20"
+   },
+   {
+    "market": "automotive chips",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2Q20",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "GlobalFoundries, however, was affected by the waning demand for automotive chips and microprocessors"
+   }
+  ],
+  "companies_named": [
+   "TSMC",
+   "Samsung",
+   "GlobalFoundries",
+   "UMC",
+   "SMIC",
+   "TowerJazz",
+   "PSMC",
+   "VIS",
+   "Hua Hong",
+   "DB HiTek",
+   "AMD",
+   "MediaTek",
+   "NVIDIA",
+   "Qualcomm"
+  ],
+  "summary": "Top-10 foundry revenue rose over 20% YoY in 2Q20, led by TSMC and UMC gains, though automotive demand weakened and 2H20 outlook uncertain."
+ }
+}

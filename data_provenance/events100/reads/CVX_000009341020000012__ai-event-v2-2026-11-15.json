@@ -1,0 +1,37 @@
+{
+ "event_type": "guidance update",
+ "material": 0.7,
+ "fcf_outlook": -0.5,
+ "uncertainty": 0.7,
+ "own_stock": -0.4,
+ "market": -0.2,
+ "affected": [
+  {
+   "company": "XOM",
+   "relation": "peer",
+   "direction": -0.4,
+   "reason": "Sector-wide oil price collapse hits capex and margins"
+  },
+  {
+   "company": "COP",
+   "relation": "peer",
+   "direction": -0.4,
+   "reason": "Same commodity price shock affects production economics"
+  },
+  {
+   "company": "SLB",
+   "relation": "supplier",
+   "direction": -0.6,
+   "reason": "Lower capex spending reduces oilfield services demand"
+  },
+  {
+   "company": "HAL",
+   "relation": "supplier",
+   "direction": -0.6,
+   "reason": "Capex cuts reduce drilling and services contracts"
+  }
+ ],
+ "evidence": "Reduces 2020 capital spending plan by $4 billion, or 20%",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

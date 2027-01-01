@@ -1,0 +1,33 @@
+{
+ "key": "20101129-7200",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2H11",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "US$1-$1.2 can be reachable in 2H11"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "1H11",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "1H11 DRAM market will be still over-supply"
+   }
+  ],
+  "companies_named": [
+   "Samsung"
+  ],
+  "summary": "DRAMeXchange reports sharp DDR3 price declines in 4Q10, expects continued oversupply into 1H11, with prices possibly bottoming near $1-1.2 by 2H11."
+ }
+}

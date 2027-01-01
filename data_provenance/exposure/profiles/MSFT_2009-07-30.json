@@ -1,0 +1,36 @@
+{
+ "key": "MSFT_2009-07-30",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2009-06-30",
+  "revenue_usd_millions": null,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "software products and services (Windows, Office, Server and Tools, Online Services, Entertainment and Devices) and related hardware (Xbox 360, Zune)",
+    "share_of_revenue_pct": 100,
+    "share_is": "estimated from the description",
+    "evidence": "We generate revenue by developing, manufacturing, licensing, and supporting a wide range of software products and services"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "graphics chips and embedded DRAM for the Xbox 360 graphics processing unit purchased from Taiwan Semiconductor Manufacturing Company",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "graphics chips and embedded dynamic random access memory chips for the graphics processing unit are purchased from Taiwan Semiconductor Manufacturing Company"
+   },
+   {
+    "market": "other",
+    "what": "Xbox 360 central processing unit purchased from IBM",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "The central processing unit is purchased from IBM"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Microsoft is a software/services company; none of the listed semiconductor/hardware product markets correspond to its revenue lines, which are not broken out by dollar share in this excerpt. Only component purchases for Xbox 360 relate to semiconductor markets."
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "key": "20170110-9634",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 25,
+    "period": "Q1 2017 vs Q4 2016",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "contract prices of server DRAM modules have already increased by over 25% on average from the same point in the prior quarter"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "2017",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAM supply will generally remain tight as leading DRAM makers have decided to firmly limit the increase in their production capacity"
+   }
+  ],
+  "companies_named": [
+   "Intel",
+   "AMD",
+   "Qualcomm"
+  ],
+  "summary": "TrendForce reports server DRAM module contract prices rose over 25% sequentially in Q1 2017 amid tight supply and capacity limits."
+ }
+}

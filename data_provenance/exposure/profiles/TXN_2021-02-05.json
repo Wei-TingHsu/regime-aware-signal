@@ -1,0 +1,64 @@
+{
+ "key": "TXN_2021-02-05",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2020-12-31",
+  "revenue_usd_millions": 14461,
+  "sells": [
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive (Infotainment & cluster, ADAS, powertrain, etc.)",
+    "share_of_revenue_pct": 20,
+    "share_is": "stated in the report",
+    "evidence": "Automotive ... (20% of TI revenue)"
+   },
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Communications equipment (wireless infrastructure, wired networking, broadband, datacom module)",
+    "share_of_revenue_pct": 8,
+    "share_is": "estimated from the description",
+    "evidence": "Communications equipment Wireless infrastructure ... (8% of TI revenue)"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "Data center & enterprise computing, enterprise systems",
+    "share_of_revenue_pct": 6,
+    "share_is": "estimated from the description",
+    "evidence": "Enterprise systems Data center & enterprise computing ... (6% of TI revenue)"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Industrial, Personal electronics (mobile phones, PC & notebooks, TVs, tablets, wearables, etc.), and Other (calculators)",
+    "share_of_revenue_pct": 66,
+    "share_is": "computed from stated figures",
+    "evidence": "Industrial (37%), Personal electronics (27%), Other (2%) of TI revenue"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "wafers sourced from external foundries",
+    "share_of_cost_pct": 20,
+    "share_is": "stated in the report",
+    "evidence": "we sourced about 20% of our total wafers from external foundries"
+   },
+   {
+    "market": "semiconductor equipment",
+    "what": "manufacturing equipment to support new technology and capacity",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "obtain manufacturing equipment to support new technology developments and revenue growth"
+   },
+   {
+    "market": "other",
+    "what": "assembly/test services from subcontractors",
+    "share_of_cost_pct": 40,
+    "share_is": "stated in the report",
+    "evidence": "about 40% of our assembly/test services from subcontractors"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "TI's revenue is reported by end-market sectors (industrial, automotive, personal electronics, communications, enterprise) rather than by the listed product-market categories; mapping to markets like servers/networking is approximate since no further product-level breakdown is given."
+ }
+}

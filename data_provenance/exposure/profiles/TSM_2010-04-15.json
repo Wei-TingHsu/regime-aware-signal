@@ -1,0 +1,50 @@
+{
+ "key": "TSM_2010-04-15",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2009-12-31",
+  "revenue_usd_millions": 8998,
+  "sells": [
+   {
+    "market": "foundry wafers, leading edge",
+    "product_in_report": "Wafer fabrication using 40-nanometer and 65-nanometer Nexsys\u00ae advanced process technologies",
+    "share_of_revenue_pct": 29.05,
+    "share_is": "computed from stated figures",
+    "evidence": "40 nanometer...4%; 65 nanometer...29%... Wafer fabrication $260,386.0 of $295,742.2 total net sales"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "product_in_report": "Wafer fabrication at 90-nanometer and larger process nodes (0.13 micron to \u22650.5 micron)",
+    "share_of_revenue_pct": 58.99,
+    "share_is": "computed from stated figures",
+    "evidence": "90 nanometer 20%; 0.13 micron 14%; 0.15 micron 4%; 0.18 micron 17%; 0.25 micron 5%; 0.35 micron 4%; \u22650.5 micron 3%"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Mask making and other foundry-related services (e.g., testing, design)",
+    "share_of_revenue_pct": 11.95,
+    "share_is": "stated in the report",
+    "evidence": "Mask making $17,333.3; Others $18,022.9; total net sales $295,742.2"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "Silicon wafers, chemicals, gases and various types of precious metals used in manufacturing",
+    "share_of_cost_pct": 10.9,
+    "share_is": "stated in the report",
+    "evidence": "Raw materials costs constituted 11.1% of our net sales in 2008 and 10.9% of our net sales in 2009"
+   },
+   {
+    "market": "semiconductor equipment",
+    "what": "Scanners, steppers, etchers, furnaces, implanters, CVD equipment and other fabrication tools purchased for capacity expansion",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we expect to make significant purchases of equipment required for semiconductor manufacturing"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "TSMC is a pure-play foundry; revenue is reported by wafer-fab technology node and semiconductor type, not by end-market (e.g., PCs, phones). Leading-edge vs mature split is estimated from node data; no end-use market percentages are disclosed."
+ }
+}

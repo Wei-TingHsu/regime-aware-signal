@@ -1,0 +1,67 @@
+{
+ "key": "20151001-9003",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -3,
+    "period": "September 2015",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "average contract price of DDR3 4GB fell 3% from US$19 in August to US$18.5 in September"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "first half of 2016",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAMeXchange expects price decline in the DRAM chip market to become more severe than the current slide"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "third quarter 2015",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Notebook shipments in the third quarter fall short of what is expected for a traditional peak season"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "not specified",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "projected shipments of smartphones and servers have been marked down"
+   },
+   {
+    "market": "general servers",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "not specified",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "projected shipments of smartphones and servers have been marked down"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron",
+   "Elpida",
+   "Inotera"
+  ],
+  "summary": "DRAM contract prices fell 3% in September 2015; TrendForce expects steeper declines into H1 2016 amid weaker notebook, smartphone, and server demand."
+ }
+}

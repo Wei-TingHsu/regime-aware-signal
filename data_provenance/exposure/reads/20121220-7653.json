@@ -1,0 +1,44 @@
+{
+ "key": "20121220-7653",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 1.675,
+    "period": "1HDec",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "4GB ASP has risen by 1.64%... while the 2GB prices climbed 1.71%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 15,
+    "period": "December 2012",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "spot prices have rallied, and now exceed the previous lowest mark by 15%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "capital spending",
+    "direction": "down",
+    "change_pct": -21,
+    "period": "2013",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "total amount of invested capital for DRAM in 2013 will be approximately 21% less than it is this year"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Micron"
+  ],
+  "summary": "DRAM contract and spot prices rose in Dec 2012; 2013 DRAM capex forecast to fall ~21% industry-wide."
+ }
+}

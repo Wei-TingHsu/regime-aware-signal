@@ -1,0 +1,50 @@
+{
+ "key": "AMD_2023-02-27",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2022-12-31",
+  "revenue_usd_millions": 23601,
+  "sells": [
+   {
+    "market": "general servers",
+    "product_in_report": "Data Center segment: server CPUs and GPUs, DPUs, FPGAs, and Adaptive SoC products for data centers",
+    "share_of_revenue_pct": 25.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Data Center net revenue of $6 billion in 2022...driven by higher sales of our EPYC server processors"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Client segment: CPUs, APUs, and chipsets for desktop and notebook personal computers",
+    "share_of_revenue_pct": 26.3,
+    "share_is": "computed from stated figures",
+    "evidence": "Client segment, which primarily includes CPUs...and chipsets for desktop and notebook personal computers"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Gaming segment: discrete GPUs, semi-custom SoC products and development services",
+    "share_of_revenue_pct": 28.8,
+    "share_is": "computed from stated figures",
+    "evidence": "Gaming segment, which primarily includes discrete GPUs, semi-custom SoC products and development services"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Embedded segment: embedded CPUs, GPUs, APUs, FPGAs and Adaptive SoC products",
+    "share_of_revenue_pct": 19.3,
+    "share_is": "computed from stated figures",
+    "evidence": "Embedded segment, which primarily includes embedded CPUs and GPUs, FPGAs, and Adaptive SoC products"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "Assembly, test, mark and packaging (ATMP) services from the ATMP joint venture",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "Company's purchases from the ATMP JV during 2022 and 2021 amounted to $1.7 billion and $1.1 billion"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "AMD's four segments (Data Center, Client, Gaming, Embedded) mix multiple product lines (e.g., AI accelerators within Data Center) without sub-segment revenue breakdowns, so mapping to specific product markets like AI accelerators or automotive chips is imprecise; Gaming and Embedded assigned to 'other' due to lack of exact category match."
+ }
+}

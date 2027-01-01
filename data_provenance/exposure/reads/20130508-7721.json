@@ -1,0 +1,67 @@
+{
+ "key": "20130508-7721",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 13,
+    "period": "month-over-month (April 2013)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "mainstream DDR3 4GB price reached a high of US$27, a 13% monthly increase"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "currently",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "market supply and demand is balanced at the moment"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 80,
+    "period": "2013 (yearly)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "expected to see a nearly 80% yearly increase in 2013"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 4.1,
+    "period": "second quarter",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "notebook shipments will only experience 4.1% growth in the second quarter"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 30,
+    "period": "this year",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "smartphone and tablet shipments are expected to see over 30% growth this year"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Elpida",
+   "Micron",
+   "Intel"
+  ],
+  "summary": "TrendForce reports rising DRAM prices on PC OEM inventory buildup, mobile DRAM output surging, and modest forecasts for notebook and smartphone growth in 2013."
+ }
+}

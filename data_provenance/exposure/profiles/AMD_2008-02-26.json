@@ -1,0 +1,35 @@
+{
+ "key": "AMD_2008-02-26",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2007-12-29",
+  "revenue_usd_millions": 6013,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Computing Solutions segment: microprocessor products for desktop and mobile PCs, servers and workstations and AMD chipset products",
+    "share_of_revenue_pct": 78.2,
+    "share_is": "computed from stated figures",
+    "evidence": "Computing Solutions Net revenue $4,702 ... decreased 12 percent due to lower average selling prices for our microprocessor products"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Graphics segment: graphics, video and multimedia products and related revenue",
+    "share_of_revenue_pct": 15.0,
+    "share_is": "computed from stated figures",
+    "evidence": "the Graphics segment, which includes graphics, video and multimedia products and related revenue"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Consumer Electronics segment: products used in handheld devices, digital televisions and other consumer electronics products, plus game console royalties",
+    "share_of_revenue_pct": 6.8,
+    "share_is": "computed from stated figures",
+    "evidence": "the Consumer Electronics segment, which includes products used in handheld devices, digital televisions and other consumer electronics products"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": true,
+  "note": "Segment revenue (Computing Solutions, Graphics, Consumer Electronics) does not map cleanly to the listed product-market taxonomy; no cost/input breakdown by market provided in excerpt, so buys list is empty."
+ }
+}

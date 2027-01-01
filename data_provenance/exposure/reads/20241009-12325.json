@@ -1,0 +1,43 @@
+{
+ "key": "20241009-12325",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 10.5,
+    "period": "Q4 2024 (QoQ)",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "the average price of overall DRAM is projected to rise 8\u201313%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": null,
+    "period": "Q4 2024",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "overall server DRAM bit shipments will improve in Q4"
+   },
+   {
+    "market": "high-bandwidth memory (HBM)",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "Q4 2024",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "HBM production displacing conventional DRAM capacity"
+   }
+  ],
+  "companies_named": [
+   "CXMT"
+  ],
+  "summary": "TrendForce forecasts Q4 2024 DRAM price growth slowing to 8\u201313% overall, driven by HBM share gains amid weak consumer demand."
+ }
+}

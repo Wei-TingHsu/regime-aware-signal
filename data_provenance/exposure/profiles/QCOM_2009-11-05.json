@@ -1,0 +1,57 @@
+{
+ "key": "QCOM_2009-11-05",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2009-09-27",
+  "revenue_usd_millions": 10416,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "CDMA-based integrated circuits (chips/chipsets) and system software used in mobile devices, particularly mobile phones",
+    "share_of_revenue_pct": 59,
+    "share_is": "stated in the report",
+    "evidence": "QCT revenues comprised 59%, 60% and 59% of total consolidated revenues in fiscal 2009, 2008 and 2007"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Licensing fees and royalties on CDMA/OFDMA intellectual property (QTL)",
+    "share_of_revenue_pct": 35,
+    "share_is": "stated in the report",
+    "evidence": "QTL revenues comprised 35%, 33% and 31% of total consolidated revenues in fiscal 2009"
+   },
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Equipment, software and services for wireless connectivity (QWI: QES, QIS, QGOV, Firethorn)",
+    "share_of_revenue_pct": 6,
+    "share_is": "stated in the report",
+    "evidence": "QWI revenues comprised 6%, 7% and 9% of total consolidated revenues in fiscal 2009"
+   },
+   {
+    "market": "other",
+    "product_in_report": "QSI strategic initiatives including FLO TV",
+    "share_of_revenue_pct": 0.3,
+    "share_is": "computed from stated figures",
+    "evidence": "QSI Revenues $29 million of total $10,416 million consolidated revenues"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "Die cut from silicon wafers purchased from semiconductor manufacturing foundries under IFM and turnkey models",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we purchase die from semiconductor manufacturing foundries and contract with separate third-party manufacturers for back-end assembly and test services"
+   },
+   {
+    "market": "semiconductor equipment",
+    "what": "Back-end semiconductor assembly and test services from third-party suppliers (ASE, Amkor, STATSChipPAC)",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "Advanced Semiconductor Engineering Inc., Amkor Technology Inc. and STATSChipPAC Ltd. are the primary back-end semiconductor assembly and test suppliers"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Qualcomm is primarily a fabless IC designer and IP licensor for CDMA/OFDMA wireless technology, not a commodity memory/foundry/PC/server supplier; most product markets in the list do not apply. Revenue split based on segment disclosures (QCT, QTL, QWI, QSI); cost shares for die/foundry purchases not quantified."
+ }
+}

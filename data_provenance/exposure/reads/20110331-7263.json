@@ -1,0 +1,49 @@
+{
+ "key": "20110331-7263",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 10,
+    "period": "March",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Average selling price of mainstream NAND Flash increased 5 to 15% in March"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": -4,
+    "period": "2Q",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "will likely cause up to 4% decrease in global NAND Flash bit output in 2Q"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2Q and 3Q",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the sales of NAND Flash end-products will likely decrease in 2Q and 3Q"
+   }
+  ],
+  "companies_named": [
+   "Toshiba",
+   "SanDisk",
+   "Shin-Etsu Chemical",
+   "SUMCO",
+   "MEMC",
+   "Mitsubishi Gas Chemical",
+   "Hitachi Chemical"
+  ],
+  "summary": "NAND Flash prices surged in March after Japan quake damaged Toshiba/SanDisk output; 2Q supply and demand both expected to weaken."
+ }
+}

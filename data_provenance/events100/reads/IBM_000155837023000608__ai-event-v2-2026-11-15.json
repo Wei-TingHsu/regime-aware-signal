@@ -1,0 +1,31 @@
+{
+ "event_type": "guidance update",
+ "material": 0.5,
+ "fcf_outlook": 0.3,
+ "uncertainty": -0.2,
+ "own_stock": 0.3,
+ "market": 0.1,
+ "affected": [
+  {
+   "company": "MSFT",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "cloud partnership strength"
+  },
+  {
+   "company": "AMZN",
+   "relation": "partner",
+   "direction": 0.1,
+   "reason": "AWS marketplace expansion"
+  },
+  {
+   "company": "ORCL",
+   "relation": "competitor",
+   "direction": -0.05,
+   "reason": "hybrid cloud competition"
+  }
+ ],
+ "evidence": "For 2023, we see revenue growth in line with our mid-single digit model range, and about ten-and-a-half billion dollars of free cash flow.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

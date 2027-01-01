@@ -1,0 +1,35 @@
+{
+ "key": "20151001-9002",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "by 2016",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "128GB SSD and 500GB HDD will become indistinguishable in pricing"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 10,
+    "period": "2016",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "penetration rate of SSD-equipped models ... 26% this year ... climb to almost 36% in 2016"
+   }
+  ],
+  "companies_named": [
+   "Tsinghua Unigroup",
+   "Western Digital",
+   "Apple"
+  ],
+  "summary": "TrendForce forecasts SSD prices converging with HDD prices by 2016 and rising SSD penetration in notebooks, driven by 3D-NAND growth."
+ }
+}

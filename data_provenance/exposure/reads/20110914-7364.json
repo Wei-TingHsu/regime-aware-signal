@@ -1,0 +1,36 @@
+{
+ "key": "20110914-7364",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": 0,
+    "period": "1HSep",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "DDR3 2GB contract price stayed flat at an average US$10.75"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": -12,
+    "period": "1H11 to current",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "average wafer start volume decreased from 1H11\u2019s 1300K to approximately 1150K, a reduction of around 12%"
+   }
+  ],
+  "companies_named": [
+   "ProMOS",
+   "Powerchip",
+   "Nanya",
+   "Inotera"
+  ],
+  "summary": "DRAM contract prices stabilized in early September after wafer-start cuts (~12%) eased oversupply, though market remains oversupplied overall."
+ }
+}

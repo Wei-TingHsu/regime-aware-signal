@@ -1,0 +1,36 @@
+{
+ "key": "AMD_2018-02-27",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2017-12-30",
+  "revenue_usd_millions": 5329,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "desktop and notebook processors and chipsets, discrete and integrated GPUs",
+    "share_of_revenue_pct": 56.8,
+    "share_is": "computed from stated figures",
+    "evidence": "Computing and Graphics net revenue $3,029 million of total $5,329 million net revenue"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "server and embedded processors, semi-custom SoC products, technology for game consoles",
+    "share_of_revenue_pct": 43.2,
+    "share_is": "computed from stated figures",
+    "evidence": "Enterprise, Embedded and Semi-Custom net revenue $2,300 million of total $5,329 million"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "wafer supply agreement with GF with obligations to purchase microprocessor, APU and certain GPU product requirements",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "AMD has a wafer supply agreement with GF with obligations to purchase all of its microprocessor and APU product requirements"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Segment revenue split between Computing/Graphics and Enterprise/Embedded/Semi-Custom given, but no granular product-market breakdown (e.g., GPU vs CPU) or cost-of-goods detail by supplier beyond GF wafer agreement."
+ }
+}

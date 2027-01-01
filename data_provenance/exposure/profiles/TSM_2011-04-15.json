@@ -1,0 +1,50 @@
+{
+ "key": "TSM_2011-04-15",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2010-12-31",
+  "revenue_usd_millions": 13323,
+  "sells": [
+   {
+    "market": "foundry wafers, leading edge",
+    "product_in_report": "wafer fabrication revenue from 40/45-nanometer and 65-nanometer process technologies",
+    "share_of_revenue_pct": 41.1,
+    "share_is": "computed from stated figures",
+    "evidence": "net sales of advanced semiconductors with a resolution of 65-nanometer and below"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "product_in_report": "wafer fabrication revenue from 90-nanometer and larger (0.11 to \u22650.5 micron) process technologies",
+    "share_of_revenue_pct": 48.3,
+    "share_is": "computed from stated figures",
+    "evidence": "Percentages represent wafer revenue by technology as a percentage of total revenue from wafer sales"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Mask making and other services (testing, design, etc.)",
+    "share_of_revenue_pct": 10.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Mask making $19,796.9; Others $24,680.2 (in millions) of total net sales $419,537.9"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "silicon wafers, chemicals, gases and various types of precious metals (raw materials)",
+    "share_of_cost_pct": 13.0,
+    "share_is": "stated in the report",
+    "evidence": "Raw materials costs constituted 10.9% of our net sales in 2009 and 13.0% of our net sales in 2010"
+   },
+   {
+    "market": "semiconductor equipment",
+    "what": "scanners, steppers, cleaners, etchers, furnaces, implanters, CVD equipment, testers and probers",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "capital expenditures in 2010 were NT$186,944 million (US$5,936 million)"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Technology-node revenue table was partly garbled in OCR; leading-edge/mature split reconstructed from visible percentages summing to 100%. No disclosed selling-price linkage to commodity indices; firm explicitly avoids commodity memory pricing exposure."
+ }
+}

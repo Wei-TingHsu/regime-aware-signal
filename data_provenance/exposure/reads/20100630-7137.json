@@ -1,0 +1,42 @@
+{
+ "key": "20100630-7137",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -30,
+    "period": "2011 (YoY)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "2011 DRAM price will likely decline 30% YoY"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "capital spending",
+    "direction": "up",
+    "change_pct": 63.6,
+    "period": "2010",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "Samsung planed to revise up their CAPEX for memory business to KRW 9 trillion ... from original KRW 5.5 trillion"
+   }
+  ],
+  "companies_named": [
+   "Hynix",
+   "Micron",
+   "Nanya",
+   "Inotera",
+   "Elpida",
+   "Rexchip",
+   "PSC",
+   "Winbond",
+   "ProMOS",
+   "Samsung"
+  ],
+  "summary": "DRAMeXchange expects 2011 DRAM prices to fall 30% YoY while Samsung sharply raises 2010 capex, intensifying competition."
+ }
+}

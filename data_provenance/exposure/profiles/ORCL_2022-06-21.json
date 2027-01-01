@@ -1,0 +1,28 @@
+{
+ "key": "ORCL_2022-06-21",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2022-05-31",
+  "revenue_usd_millions": 42440,
+  "sells": [
+   {
+    "market": "general servers",
+    "product_in_report": "enterprise hardware products ... including Oracle Engineered Systems, servers, storage, industry-specific hardware offerings",
+    "share_of_revenue_pct": 7,
+    "share_is": "stated in the report",
+    "evidence": "hardware business, which represented 7% ... of our total revenues in fiscal 2022"
+   },
+   {
+    "market": "other",
+    "product_in_report": "cloud and license business (cloud services, license support, cloud/on-premise license revenues) and services business (consulting and advanced customer services)",
+    "share_of_revenue_pct": 93,
+    "share_is": "computed from stated figures",
+    "evidence": "cloud and license business, which represented 85% ... services business, which represented 8%"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Oracle is an enterprise software/cloud/services company; none of the semiconductor or hardware commodity product markets (NAND, DRAM, foundry, etc.) are mentioned as inputs or cost drivers in the report, so no buys could be identified."
+ }
+}

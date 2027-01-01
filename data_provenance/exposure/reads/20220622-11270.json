@@ -1,0 +1,48 @@
+{
+ "key": "20220622-11270",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": 8,
+    "period": "2023",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "annual growth rate of global wafer foundry capacity to shrink to 8% in 2023"
+   },
+   {
+    "market": "semiconductor equipment",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2022",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "lowered",
+    "evidence": "lead time of remaining machinery will be extended to 18-30 months"
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "supply",
+    "direction": "flat",
+    "change_pct": 95,
+    "period": "2023",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "maintain capacity utilization rates at close to 95% of full load"
+   }
+  ],
+  "companies_named": [
+   "TSMC",
+   "UMC",
+   "PSMC",
+   "Vanguard",
+   "SMIC",
+   "GlobalFoundries"
+  ],
+  "summary": "TrendForce cuts 2023 foundry capacity growth forecast to 8% due to equipment and material delays, expects ~95% utilization."
+ }
+}

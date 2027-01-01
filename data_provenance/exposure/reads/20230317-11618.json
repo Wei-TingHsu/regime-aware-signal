@@ -1,0 +1,59 @@
+{
+ "key": "20230317-11618",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -12.5,
+    "period": "1Q23",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the drop in NAND Flash ASP should shrink to around 10\u201315%"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 5.3,
+    "period": "4Q22",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "NAND Flash bit shipments rose by a mere 5.3% as ASP fell 22.8%"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "market revenue",
+    "direction": "down",
+    "change_pct": -8.1,
+    "period": "1Q23",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "TrendForce predicts NAND Flash revenue will continue to see a decrease of 8.1% in 1Q23"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -25.5,
+    "period": "4Q22",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Enterprise SSD took the brunt of the fall with prices plummeting 23\u201328%"
+   }
+  ],
+  "companies_named": [
+   "Kioxia",
+   "Micron",
+   "Samsung",
+   "SK Group (SK hynix & Solidigm)",
+   "SK hynix",
+   "Solidigm",
+   "Western Digital (WDC)"
+  ],
+  "summary": "NAND Flash revenue fell 25% QoQ in 4Q22 on ASP declines; TrendForce forecasts further 1Q23 revenue drop of 8.1% amid slowing price declines."
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.35,
+ "fcf_outlook": 0.2,
+ "uncertainty": 0.3,
+ "own_stock": 0.1,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "T-Mobile",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "Verizon gains scale in prepaid/value segment"
+  },
+  {
+   "company": "AT&T",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "Stronger prepaid competitor emerges"
+  }
+ ],
+ "evidence": "Verizon will acquire all of the stock of TracFone for $3.125 billion in cash and $3.125 billion in shares of Verizon common stock",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

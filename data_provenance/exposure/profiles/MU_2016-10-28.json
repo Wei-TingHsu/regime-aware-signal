@@ -1,0 +1,50 @@
+{
+ "key": "MU_2016-10-28",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2016-09-01",
+  "revenue_usd_millions": 12399,
+  "sells": [
+   {
+    "market": "DRAM",
+    "product_in_report": "DRAM products (DDR3, DDR4, LPDRAM, specialty DRAM)",
+    "share_of_revenue_pct": 58,
+    "share_is": "stated in the report",
+    "evidence": "Sales of DRAM products were 58%... of our total net sales in 2016"
+   },
+   {
+    "market": "NAND flash",
+    "product_in_report": "NAND Flash / Trade and Non-Trade Non-Volatile Memory (incl. 3D XPoint, SSDs, MCPs)",
+    "share_of_revenue_pct": 37,
+    "share_is": "stated in the report",
+    "evidence": "NAND Flash sales were 37%... of our total net sales in 2016"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Other products, primarily NOR Flash",
+    "share_of_revenue_pct": 4,
+    "share_is": "stated in the report",
+    "evidence": "Other products included primarily NOR Flash... Other $553 4%"
+   }
+  ],
+  "buys": [
+   {
+    "market": "DRAM",
+    "what": "DRAM wafers purchased from Inotera (equity-method JV partner) under margin-sharing formula",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "price for DRAM products purchased by us is based on a formula that equally shares margin between Inotera and us"
+   },
+   {
+    "market": "other",
+    "what": "Raw materials (silicon wafers, photomasks, chemicals, gases, photoresist, lead frames, molding compound) and wafer probe/testing services from Tera Probe",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "raw materials such as silicon wafers, photomasks, chemicals, gases, photoresist, lead frames, and molding compound"
+   }
+  ],
+  "priced_by_market": true,
+  "note": "Figures are product-line shares (DRAM/NAND/Other) from the Product Sales table; end-market concentration percentages (compute, mobile, SSD, embedded, server) are given separately but not mapped since they overlap products. No HBM, HDD, or foundry-wafer disclosures; buy-side cost shares not quantified."
+ }
+}

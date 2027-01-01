@@ -1,0 +1,54 @@
+{
+ "key": "20230621-11728",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "high-bandwidth memory (HBM)",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 30,
+    "period": "2024",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "This momentum is projected to sustain at a rate of 30% or more into 2024."
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 35,
+    "period": "2024",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "a projected growth of 30~40% in advanced packaging capacity"
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 50,
+    "period": "since the onset of 2023",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "The demand for CoWoS has surged by almost 50% since the onset of 2023"
+   }
+  ],
+  "companies_named": [
+   "Microsoft",
+   "Google",
+   "AWS",
+   "Baidu",
+   "ByteDance",
+   "Nvidia",
+   "AMD",
+   "Intel",
+   "Broadcom",
+   "TSMC",
+   "Samsung",
+   "Amkor"
+  ],
+  "summary": "TrendForce forecasts strong 2023-2024 growth in HBM capacity and TSMC's CoWoS advanced packaging capacity due to surging AI server/chip demand."
+ }
+}

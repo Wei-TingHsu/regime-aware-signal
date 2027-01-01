@@ -1,0 +1,54 @@
+{
+ "key": "20201214-10599",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -12.5,
+    "period": "1Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "a 10-15% QoQ decline in NAND Flash ASP in 1Q21"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 6,
+    "period": "1Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "a forecasted 6% QoQ increase in NAND Flash bit output"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -12.5,
+    "period": "1Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "enterprise SSD prices are expected to decrease by 10-15% QoQ in 1Q21"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "YMTC",
+   "SK Hynix",
+   "Intel",
+   "Kioxia",
+   "WDC",
+   "TSMC",
+   "UMC",
+   "OPPO",
+   "Vivo",
+   "Xiaomi",
+   "Honor"
+  ],
+  "summary": "TrendForce forecasts continued NAND Flash oversupply, with ASP and enterprise SSD prices falling 10-15% QoQ in 1Q21 amid rising bit output."
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "key": "MU_2014-10-27",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2014-08-28",
+  "revenue_usd_millions": 16358,
+  "sells": [
+   {
+    "market": "DRAM",
+    "product_in_report": "DRAM",
+    "share_of_revenue_pct": 68,
+    "share_is": "stated in the report",
+    "evidence": "DRAM $ 11,164 68 %"
+   },
+   {
+    "market": "NAND flash",
+    "product_in_report": "NAND Flash",
+    "share_of_revenue_pct": 27,
+    "share_is": "stated in the report",
+    "evidence": "NAND Flash 4,468 27 %"
+   },
+   {
+    "market": "other",
+    "product_in_report": "NOR Flash and Other",
+    "share_of_revenue_pct": 5,
+    "share_is": "computed from stated figures",
+    "evidence": "NOR Flash 505 3 % Other 221 2 %"
+   }
+  ],
+  "buys": [
+   {
+    "market": "DRAM",
+    "what": "DRAM wafers purchased from Inotera joint venture under supply agreement",
+    "share_of_cost_pct": 24.5,
+    "share_is": "computed from stated figures",
+    "evidence": "we purchased $2.68 billion ... of DRAM products in 2014"
+   }
+  ],
+  "priced_by_market": true,
+  "note": "Revenue split is by product (DRAM/NAND/NOR/Other) per MD&A table; end-market concentration data (compute, mobile, storage, embedded, server) given separately but not mapped due to overlap with product categories."
+ }
+}

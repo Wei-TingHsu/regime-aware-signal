@@ -1,0 +1,33 @@
+{
+ "key": "20230710-11755",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -1,
+    "period": "2Q23",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "suspended shipments in 2Q23 account for less than 1% of the total volume of Intel DP server CPUs"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2023",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "adoption rate for server DDR5 in 2023 will be approximately 13.4%"
+   }
+  ],
+  "companies_named": [
+   "Intel"
+  ],
+  "summary": "Intel halted some Sapphire Rapids CPU shipments; impact minor. Server DDR5 adoption forecast at 13.4% for 2023, trailing DDR4 until 2024."
+ }
+}

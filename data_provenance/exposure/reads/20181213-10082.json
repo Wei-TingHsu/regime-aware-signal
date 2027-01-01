@@ -1,0 +1,27 @@
+{
+ "key": "20181213-10082",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 1.5,
+    "period": "2021",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "The penetration rate is estimated to reach 1.5% in 2021."
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Huawei",
+   "LG",
+   "Google",
+   "Lenovo"
+  ],
+  "summary": "TrendForce forecasts foldable smartphones reaching 0.1% of market in 2019, rising to 1.5% penetration by 2021."
+ }
+}

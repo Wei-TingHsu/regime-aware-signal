@@ -1,0 +1,37 @@
+{
+ "key": "20170405-9692",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "other",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 5,
+    "period": "every quarter in 2017",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "prices of NOR Flash will go up sequentially by at least 5% on average for every quarter in 2017"
+   },
+   {
+    "market": "displays and panels",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 66.7,
+    "period": "this year (2017)",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "Annual shipments of AMOLED smartphone panels surpassed 300 million units...may reach 500 million units this year"
+   }
+  ],
+  "companies_named": [
+   "Micron",
+   "GigaDevice",
+   "Cypress Semiconductor",
+   "Winbond",
+   "Macronix"
+  ],
+  "summary": "TrendForce forecasts NOR Flash prices rising 5%+ quarterly in 2017 due to tight supply and booming AMOLED/TDDI demand."
+ }
+}

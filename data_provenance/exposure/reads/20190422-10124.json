@@ -1,0 +1,68 @@
+{
+ "key": "20190422-10124",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 3.9,
+    "period": "2019",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "this year's server shipment growth has shrunk slightly compared to 2018, coming to 3.9%"
+   },
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 2,
+    "period": "second season (Q2 2019)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "we may still see seasonal growth of around 1%-3%, bringing market shares up to 26.6%"
+   },
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -20,
+    "period": "first quarter 2019 vs previous quarter",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Brands were hit by the offseason in the first quarter, with their shipments falling by over 20% compared to last quarter"
+   },
+   {
+    "market": "cloud capital spending",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": -15,
+    "period": "this year (2019)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "China's top cloud service providers will drop by about 15% YoY in server purchases this year"
+   },
+   {
+    "market": "cloud capital spending",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 7.5,
+    "period": "this year (2019)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "their purchases projected to keep growing by 5%-10%"
+   }
+  ],
+  "companies_named": [
+   "Dell EMC",
+   "HPE",
+   "H3C",
+   "Inspur",
+   "Bytedance",
+   "NetApp"
+  ],
+  "summary": "TrendForce forecasts 2019 server shipment growth of 3.9%, peaking in 2020; mixed cloud provider demand trends in China vs North America."
+ }
+}

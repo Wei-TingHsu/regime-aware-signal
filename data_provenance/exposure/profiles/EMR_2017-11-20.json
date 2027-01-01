@@ -1,0 +1,29 @@
+{
+ "key": "EMR_2017-11-20",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2017-09-30",
+  "revenue_usd_millions": null,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "measurement/analytical instrumentation, valves, industrial solutions, process control systems, climate technologies (compressors, HVAC/refrigeration), tools and appliance solutions",
+    "share_of_revenue_pct": 100,
+    "share_is": "estimated from the description",
+    "evidence": "diversified global leader...providing innovative solutions...industrial, commercial and consumer markets"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "steel, copper, cast iron, electronics, rare earth metals, aluminum and brass, plastics and petroleum-based chemicals",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "major requirements for basic raw materials include steel, copper, cast iron, electronics, rare earth metals, aluminum and brass"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Emerson is a diversified industrial conglomerate (automation, climate control, tools/appliances); none of the listed semiconductor/tech product markets apply, so all sales/purchases are classified as 'other'. No total revenue figure given in excerpt."
+ }
+}

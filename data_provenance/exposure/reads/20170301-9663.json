@@ -1,0 +1,46 @@
+{
+ "key": "20170301-9663",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 10,
+    "period": "2017 (annual)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "annual increase in ASP surpassing 10%"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 7.5,
+    "period": "second quarter 2017",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "moderate sequential hike of 5~10% on average in the second quarter"
+   },
+   {
+    "market": "displays and panels",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "second half of 2017",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "prices of AMOLED panels will most likely stay on an uptrend in the second half of 2017"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Apple",
+   "Samsung Display (SDC)",
+   "WitsView"
+  ],
+  "summary": "TrendForce forecasts rising 2017 prices for mobile DRAM, NAND/eMMC/UFS, and AMOLED panels, squeezing smartphone makers' profit margins."
+ }
+}

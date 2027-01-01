@@ -1,0 +1,66 @@
+{
+ "key": "20171116-9915",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 25.2,
+    "period": "third quarter 2017 vs second quarter",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Revenue of the top three DRAM server suppliers ... rose 25.2% for the third quarter"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 8,
+    "period": "fourth quarter 2017 vs third quarter",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "contract prices of server memory modules for the year's final quarter are projected to increase by 6% to 10%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "third quarter 2017",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Strained DRAM supply was even more evident during the third quarter"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "third quarter 2017",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "robust demand from data centers in North America"
+   },
+   {
+    "market": "general servers",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "fourth quarter 2017",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "shipments of server systems will remain brisk in the fourth quarter"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron",
+   "Intel"
+  ],
+  "summary": "Server DRAM revenue for top suppliers jumped 25.2% QoQ in Q3 2017; tight supply and strong data-center demand expected to push Q4 prices up 6-10%."
+ }
+}

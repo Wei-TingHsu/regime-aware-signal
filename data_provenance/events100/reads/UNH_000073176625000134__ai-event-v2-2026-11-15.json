@@ -1,0 +1,37 @@
+{
+ "event_type": "leadership change",
+ "material": 0.95,
+ "fcf_outlook": -0.7,
+ "uncertainty": 0.9,
+ "own_stock": -0.85,
+ "market": -0.15,
+ "affected": [
+  {
+   "company": "CVS",
+   "relation": "competitor",
+   "direction": 0.3,
+   "reason": "Medicare Advantage peer may gain relative positioning"
+  },
+  {
+   "company": "HUM",
+   "relation": "competitor",
+   "direction": 0.3,
+   "reason": "benefits from UNH cost/credibility issues"
+  },
+  {
+   "company": "CI",
+   "relation": "competitor",
+   "direction": 0.2,
+   "reason": "peer managed care insurer"
+  },
+  {
+   "company": "ELV",
+   "relation": "competitor",
+   "direction": 0.2,
+   "reason": "peer managed care insurer"
+  }
+ ],
+ "evidence": "Company suspends 2025 outlook as medical expenditures expected to be higher than anticipated",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

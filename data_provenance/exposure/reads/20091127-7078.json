@@ -1,0 +1,44 @@
+{
+ "key": "20091127-7078",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -15,
+    "period": "two weeks from mid-Nov 2009",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "DDR2 1Gb has sharply shrunk 15% to US$2.22 from US$2.62 in two weeks"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "2H Nov 2009",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "2H'Nov. contract price has announced to be remain flat"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -7.5,
+    "period": "Dec 2009",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "DRAMeXchange expects the Dec. contract price will initiate downward pricing trend with estimated 5%-10% price decline"
+   }
+  ],
+  "companies_named": [
+   "PSC",
+   "Nanya"
+  ],
+  "summary": "DDR2 spot price fell 15% from mid-Nov peak; contract price flat in 2H Nov, forecast to drop 5-10% in December."
+ }
+}

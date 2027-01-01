@@ -1,0 +1,52 @@
+{
+ "key": "20120807-7577",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 12,
+    "period": "second quarter 2012 (QoQ)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "global DRAM industry revenue increased by 12% QoQ in the second quarter"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 20,
+    "period": "second quarter 2012 (QoQ)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "commodity DRAM ASP rose by nearly 20% in the second quarter"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "second half of the year",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "has adjusted its PC shipment forecast downwards"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Elpida",
+   "Micron",
+   "Powerchip",
+   "Rexchip",
+   "Nanya",
+   "Inotera",
+   "ProMOS",
+   "Winbond"
+  ],
+  "summary": "Q2 2012 DRAM revenue rose 12% QoQ as ASP rebounded ~20%; Micron-Elpida merger narrows gap with Samsung and SK Hynix."
+ }
+}

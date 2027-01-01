@@ -1,0 +1,58 @@
+{
+ "key": "20240403-12104",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "short-term (immediate aftermath)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "there may be a slight short-term increase in DRAM spot prices"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "several weeks prior to earthquake",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "the spot market for DRAM and NAND Flash memory had been showing signs of weak demand for several weeks"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "several weeks prior to earthquake",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "the spot market for DRAM and NAND Flash memory had been showing signs of weak demand for several weeks"
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "supply",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "near-term, post-earthquake",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "these operations can be quickly resumed with minimal impact on supply"
+   }
+  ],
+  "companies_named": [
+   "Micron",
+   "Samsung",
+   "SK hynix",
+   "TSMC",
+   "NVIDIA",
+   "Nanya"
+  ],
+  "summary": "Earthquake caused minimal initial damage to Taiwan DRAM and foundry lines; slight short-term DRAM price uptick possible amid weak demand."
+ }
+}

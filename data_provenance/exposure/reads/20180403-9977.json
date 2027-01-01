@@ -1,0 +1,45 @@
+{
+ "key": "20180403-9977",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 5,
+    "period": "1Q18 vs 4Q17",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "contract prices of PC DRAM have seen an average increase of around 5% in 1Q18 compared with 4Q17"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 3,
+    "period": "2Q18 vs 1Q18",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "contract prices of PC DRAM will go up again in 2Q18 by 3% from 1Q18"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "late March to first half of April",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "going to prolong the tight supply situation in the whole DRAM market"
+   }
+  ],
+  "companies_named": [
+   "Micron",
+   "Micron Memory Taiwan",
+   "Air Products and Chemicals (San Fu)"
+  ],
+  "summary": "Micron Memory Taiwan nitrogen outage worsens DRAM tightness; PC DRAM contract prices rose 5% in 1Q18, forecast up 3% in 2Q18."
+ }
+}

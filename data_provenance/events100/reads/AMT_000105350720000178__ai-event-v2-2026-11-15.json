@@ -1,0 +1,25 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.4,
+ "fcf_outlook": 0.3,
+ "uncertainty": 0.1,
+ "own_stock": 0.3,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "Crown Castle",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "AMT gains scale in US tower assets"
+  },
+  {
+   "company": "SBA Communications",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "increased competitive density from acquired sites"
+  }
+ ],
+ "evidence": "immediately accretive transaction and expect to quickly begin driving new leasing activity on these high-quality, well-located assets",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

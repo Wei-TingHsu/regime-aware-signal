@@ -1,0 +1,25 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.2,
+ "fcf_outlook": 0.1,
+ "uncertainty": 0.1,
+ "own_stock": 0.05,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "CVS",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "Specialty pharmacy rival loses independent asset to OptumRx"
+  },
+  {
+   "company": "Cigna",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "Express Scripts faces stronger OptumRx specialty/infusion rival"
+  }
+ ],
+ "evidence": "UnitedHealth Group will acquire all outstanding shares of Diplomat in a cash tender offer and subsequent merger",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

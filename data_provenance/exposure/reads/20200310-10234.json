@@ -1,0 +1,45 @@
+{
+ "key": "20200310-10234",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 20,
+    "period": "2Q20 (QoQ)",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "raised its previous forecast of 2Q20 server DRAM price trend from a 15% increase QoQ up to a 20% increase QoQ"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 12.5,
+    "period": "2Q20 (QoQ)",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "previous forecast of a 5-10% increase QoQ now corrected up to a 10-15% increase QoQ"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2Q20",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the supply of NAND Flash will remain very constricted in 2Q20"
+   }
+  ],
+  "companies_named": [
+   "Alibaba",
+   "Tencent",
+   "ByteDance"
+  ],
+  "summary": "TrendForce raises 2Q20 server DRAM and enterprise SSD price forecasts amid tight supply, strong demand, and COVID-19-driven uncertainty for 2H20."
+ }
+}

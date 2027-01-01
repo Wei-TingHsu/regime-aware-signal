@@ -1,0 +1,55 @@
+{
+ "key": "20140116-8030",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -2.9,
+    "period": "1H'Jan",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "highest price for mainstream 4GB modules has already fallen from US$35 to US$34"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2Q14",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "converge with the market spot prices by the end of the first quarter, and then begin to fall during 2Q14"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "February",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "SK Hynix's supplies are anticipated to return to normal levels during February"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -30,
+    "period": "February",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "shipment for Notebooks in February is expected to drop by nearly 30% MoM"
+   }
+  ],
+  "companies_named": [
+   "SK Hynix",
+   "Samsung",
+   "Micron"
+  ],
+  "summary": "TrendForce reports DRAM contract prices falling in January, expects convergence with spot by Q1 end, further drop in 2Q14 amid SK Hynix recovery."
+ }
+}

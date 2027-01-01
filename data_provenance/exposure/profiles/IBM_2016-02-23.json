@@ -1,0 +1,36 @@
+{
+ "key": "IBM_2016-02-23",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2015-12-31",
+  "revenue_usd_millions": null,
+  "sells": [
+   {
+    "market": "general servers",
+    "product_in_report": "Servers: a range of high-performing systems... z Systems... and Power Systems",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "a range of high-performing systems designed to address capacity, security, speed and compute power needs"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Global Technology Services, Global Business Services, Software (middleware/operating systems), Storage, Global Financing",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "major operations consists of five business segments...Global Services, Software, Systems Hardware and Global Financing"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "advanced semiconductor devices designed and procured for use in company's systems",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "IBM Systems also designs and procures advanced semiconductor devices for use in the company's systems"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "IBM's 10-K text provided is a general business/strategy description with no segment revenue tables or financial figures included; it does not map cleanly onto the listed semiconductor/hardware product markets, as IBM is primarily a diversified IT services, software, and enterprise hardware/financing company."
+ }
+}

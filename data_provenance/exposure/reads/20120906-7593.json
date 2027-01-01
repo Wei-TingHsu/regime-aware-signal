@@ -1,0 +1,45 @@
+{
+ "key": "20120906-7593",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2H12",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "total smartphone chips shipments for the second half of the year is forecasted to be approximately 50 million units"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "next year",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "competition within the eMCP market will grow fiercer next year"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 30,
+    "period": "2H13",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "proportion of eMCP relative to general mobile memory chips is likely to grow by around 30%"
+   }
+  ],
+  "companies_named": [
+   "MediaTek",
+   "Samsung",
+   "SK Hynix"
+  ],
+  "summary": "TrendForce forecasts rising eMCP demand and share in mobile memory chips, driven by MediaTek's new chipsets and 2H12 smartphone shipment growth."
+ }
+}

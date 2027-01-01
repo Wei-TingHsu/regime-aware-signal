@@ -1,0 +1,43 @@
+{
+ "key": "20180806-10033",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "June to July 2018",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "prices have not changed noticeably between June and July"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "3Q18",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "overall price trend for specialty DRAM is projected to be relatively stable in 3Q18"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2H18",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "anticipated demand surge and price hike in 2H18 for DDR3 1Gb chips... is unlikely to happen"
+   }
+  ],
+  "companies_named": [
+   "Bitmain"
+  ],
+  "summary": "Specialty DRAM prices seen stable in 3Q18; DDR3 to keep dominating on cost; expected DDR3 1Gb demand surge from Ether mining unlikely."
+ }
+}

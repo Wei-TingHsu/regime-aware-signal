@@ -1,0 +1,25 @@
+{
+ "event_type": "accounting",
+ "material": 0.5,
+ "fcf_outlook": -0.15,
+ "uncertainty": 0.3,
+ "own_stock": -0.2,
+ "market": 0.05,
+ "affected": [
+  {
+   "company": "XOM",
+   "relation": "peer",
+   "direction": -0.1,
+   "reason": "shared lower gas price outlook, impairment risk for Appalachia-type assets"
+  },
+  {
+   "company": "COP",
+   "relation": "competitor",
+   "direction": 0.05,
+   "reason": "possible acquirer of divested Appalachia/Kitimat assets"
+  }
+ ],
+ "evidence": "these actions are estimated to result in non-cash, after tax impairment charges of $10 billion to $11 billion in its fourth quarter 2019 results",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

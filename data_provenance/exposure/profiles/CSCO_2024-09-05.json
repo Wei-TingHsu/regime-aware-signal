@@ -1,0 +1,28 @@
+{
+ "key": "CSCO_2024-09-05",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2024-07-27",
+  "revenue_usd_millions": 53803,
+  "sells": [
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Networking (switching, routing, wireless, and servers)",
+    "share_of_revenue_pct": 54.3,
+    "share_is": "computed from stated figures",
+    "evidence": "Networking consists of our core networking technologies of switching, routing, wireless, and servers."
+   },
+   {
+    "market": "other",
+    "product_in_report": "Security, Collaboration, Observability product categories and Services revenue",
+    "share_of_revenue_pct": 45.7,
+    "share_is": "computed from stated figures",
+    "evidence": "Security 5,075 Collaboration 4,113 Observability 837 ... Services 14,550"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Cisco is a networking/security/software equipment vendor; its 'Networking' category bundles switching, routing, wireless, and servers with no separate server revenue disclosed, so general servers cannot be isolated. No component/semiconductor purchase breakdown by market is given."
+ }
+}

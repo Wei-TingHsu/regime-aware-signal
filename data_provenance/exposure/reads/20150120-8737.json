@@ -1,0 +1,68 @@
+{
+ "key": "20150120-8737",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -3,
+    "period": "January 2015 (month-on-month)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "unlikely that the month-on-month price decline will exceed 6%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": 0,
+    "period": "January 2015",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "price for mobile DRAM has come out steady and there is no sign of decline"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -2,
+    "period": "January 2015 (month-on-month)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "price of server DRAM for this month also falls but only slightly by 1-3% MoM"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "since the last half of 2014",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "ongoing and robust demands translate to price increase rather than the opposite"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "second quarter 2015",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAM price will recover and stabilize in the second quarter"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron",
+   "Powerchip",
+   "Inotera",
+   "Nanya"
+  ],
+  "summary": "TrendForce expects Q1 2015 DRAM price softness for PC segment, flat mobile, slight server decline, specialty price up; recovery seen in Q2."
+ }
+}

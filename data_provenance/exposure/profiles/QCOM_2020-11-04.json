@@ -1,0 +1,85 @@
+{
+ "key": "QCOM_2020-11-04",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2020-09-27",
+  "revenue_usd_millions": 23531,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "Handsets \u2013 MSM, RF, PM and wireless connectivity chipsets for mobile devices",
+    "share_of_revenue_pct": 44.5,
+    "share_is": "computed from stated figures",
+    "evidence": "Handsets $10,461 ... Total QCT revenues $16,493"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "RFFE (radio frequency front-end) integrated circuit products, substantially all used in handsets",
+    "share_of_revenue_pct": 10.0,
+    "share_is": "computed from stated figures",
+    "evidence": "Includes all revenues from sales of RFFE integrated circuit products (substantially all of which are used in handsets)"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive \u2013 chipsets for automotive systems for telematics and infotainment",
+    "share_of_revenue_pct": 2.7,
+    "share_is": "computed from stated figures",
+    "evidence": "Automotive $644 ... Total QCT revenues $16,493"
+   },
+   {
+    "market": "other",
+    "product_in_report": "IoT \u2013 products for consumer, computing, industrial, fixed wireless broadband, voice/music and wireless networking devices",
+    "share_of_revenue_pct": 12.9,
+    "share_is": "computed from stated figures",
+    "evidence": "IoT revenues primarily include products sold for use in cellular and non-cellular connected devices"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "QTL licensing royalties from licensees' sales of mobile handsets and other CDMA/OFDMA-based wireless products",
+    "share_of_revenue_pct": 21.4,
+    "share_is": "computed from stated figures",
+    "evidence": "The vast majority of QTL revenues have been generated through our licensees' sales of ... smartphones and feature phones"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "Unallocated licensing revenue from Huawei and Apple settlement agreements tied to handset sales",
+    "share_of_revenue_pct": 8.4,
+    "share_is": "computed from stated figures",
+    "evidence": "$1.8 billion in licensing revenues from Huawei ... resulting from the settlement agreement and royalties for sales"
+   },
+   {
+    "market": "other",
+    "product_in_report": "QSI strategic investment revenues including development contracts with an investee (OneWeb)",
+    "share_of_revenue_pct": 0.15,
+    "share_is": "computed from stated figures",
+    "evidence": "QSI segment results include revenues and related costs associated with development contracts with one of our investees"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "Digital, analog/mixed-signal integrated circuits manufactured by third-party foundries (Global Foundries, Samsung, SMIC, TSMC, UMC)",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "primary foundry suppliers for our various digital, analog/mixed-signal, RF and PM integrated circuits are Global Foundries, Samsung ... TSMC"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "RF and power-management integrated circuits manufactured by third-party foundries",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "RF and PM integrated circuits are Global Foundries, Samsung Electronics, SMIC, TSMC and United Microelectronics"
+   },
+   {
+    "market": "other",
+    "what": "Semiconductor assembly and test services from Advanced Semiconductor Engineering, Amkor, Siliconware, STATSChipPAC",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "primary semiconductor assembly and test suppliers are Advanced Semiconductor Engineering, Amkor Technology, Siliconware Precision Industries and STATSChipPAC"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Revenue split derived from QCT revenue-stream table and segment reconciling items; QTL/licensing revenue mapped to smartphones since royalties track licensee handset sales, not a traded commodity price. No cost breakdown percentages given for foundry/assembly suppliers."
+ }
+}

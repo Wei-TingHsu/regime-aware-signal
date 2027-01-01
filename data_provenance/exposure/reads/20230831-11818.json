@@ -1,0 +1,57 @@
+{
+ "key": "20230831-11818",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 10,
+    "period": "late August 2023 (wafer contract renegotiation)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "new wafer contract that successfully boosted the price of 512 Gb wafers by approximately 10%"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "short-term (current spot market)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "contributed to a short-term surge in the wafer spot market"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": 35,
+    "period": "4Q23",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "Samsung initially reduced its production by 25%, and this figure is expected to increase to 35% by 4Q23"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "near-term (end-product/SSD pricing)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "growing trend among these companies to announce their intentions to raise the prices of end products, particularly in the SSD segment"
+   }
+  ],
+  "companies_named": [
+   "Kioxia",
+   "Micron",
+   "Samsung",
+   "Kingston",
+   "Phison"
+  ],
+  "summary": "NAND Flash wafer contract prices rose ~10%, sparking a short-term spot price surge; Samsung deepening output cuts to 35% by 4Q23."
+ }
+}

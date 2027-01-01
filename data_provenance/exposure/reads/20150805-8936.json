@@ -1,0 +1,54 @@
+{
+ "key": "20150805-8936",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "third quarter 2015",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAM prices will certainly sink below US$20 in the third quarter."
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "current",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "the bit output from original DRAM suppliers keeps rising"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "current",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "the weak global economy has lowered bit consumption"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -8.3,
+    "period": "full year 2015",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "2015 annual notebook shipments have been significantly marked down and will suffer a record drop of 8.3%"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Micron"
+  ],
+  "summary": "DRAM prices fell sharply in July and are forecast to drop further in Q3 amid oversupply and weak demand; notebook shipments expected to decline 8.3% in 2015."
+ }
+}

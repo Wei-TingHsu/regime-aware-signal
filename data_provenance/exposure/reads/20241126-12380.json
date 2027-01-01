@@ -1,0 +1,68 @@
+{
+ "key": "20241126-12380",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 13.6,
+    "period": "3Q24",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "global DRAM industry revenue reached US$26.02 billion in 3Q24, marking a 13.6% QoQ increase"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 10.5,
+    "period": "3Q24",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "contract prices rising by 8% to 13%, further supported by HBM\u2019s displacement of conventional DRAM production"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": null,
+    "period": "4Q24",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "TrendForce projects a QoQ increase in overall DRAM bit shipments"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "4Q24",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "contract prices for conventional DRAM and blended prices for conventional DRAM and HBM are expected to decline"
+   },
+   {
+    "market": "high-bandwidth memory (HBM)",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "3Q24",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "growing demand for DDR5 and HBM in data centers"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK hynix",
+   "Micron",
+   "Nanya Technology",
+   "Winbond",
+   "PSMC"
+  ],
+  "summary": "3Q24 DRAM revenue rose 13.6% QoQ on HBM/server demand; 4Q24 bit shipments to rise but prices expected to fall."
+ }
+}

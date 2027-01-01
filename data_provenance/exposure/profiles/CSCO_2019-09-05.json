@@ -1,0 +1,36 @@
+{
+ "key": "CSCO_2019-09-05",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2019-07-27",
+  "revenue_usd_millions": 51904,
+  "sells": [
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Infrastructure Platforms (switching, routing, wireless, and data center products)",
+    "share_of_revenue_pct": 58.2,
+    "share_is": "computed from stated figures",
+    "evidence": "Infrastructure Platforms consist of our core networking technologies of switching, routing, wireless, and data center products"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Applications, Security, Other Products, and Services",
+    "share_of_revenue_pct": 41.8,
+    "share_is": "computed from stated figures",
+    "evidence": "Applications ... Security ... Other Products ... Services ... Total $51,904"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "components purchased from a variety of semiconductor and other suppliers, including memory components from a single supplier",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "certain products sold in prior fiscal years containing memory components manufactured by a single supplier"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Cisco is a networking equipment maker; its product categories (Infrastructure Platforms, Applications, Security) do not map cleanly onto the listed semiconductor/memory/server markets. Only 'networking and optical parts' fits; rest classified as 'other'. No cost-of-goods breakdown by component type is given."
+ }
+}

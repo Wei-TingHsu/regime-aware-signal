@@ -1,0 +1,44 @@
+{
+ "key": "20260514-13044",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 76.5,
+    "period": "2Q26 QoQ",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "LPDDR4X ... jump by at least 70-75% QoQ ... LPDDR5X ... surge of 78-83%"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2026",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "brands are expected not only to reduce total smartphone production in 2026"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 10,
+    "period": "2026",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Average smartphone DRAM capacity is still projected to increase to 8.5GB in 2026\u2014representing annual growth of 10%"
+   }
+  ],
+  "companies_named": [
+   "Samsung Electronics",
+   "SK hynix"
+  ],
+  "summary": "Mobile DRAM contract prices surge 70-83% QoQ in 2Q26, squeezing smartphone makers, likely cutting 2026 production despite rising per-device DRAM content."
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "key": "20240627-12207",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 10.5,
+    "period": "Q3 2024",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "the ASP of DRAM in the third quarter is expected to continue rising, with an anticipated increase of 8\u201313%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": null,
+    "period": "Q3 2024",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "smartphones and servers will drive an increase in memory shipments in the third quarter"
+   },
+   {
+    "market": "general servers",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "second half of 2024",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "a recovery in demand for general servers"
+   },
+   {
+    "market": "high-bandwidth memory (HBM)",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2025",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "increased production share of HBM by suppliers"
+   }
+  ],
+  "companies_named": [],
+  "summary": "TrendForce forecasts DRAM ASP to rise 8\u201313% in Q3 2024, driven by server demand recovery and growing HBM production share."
+ }
+}

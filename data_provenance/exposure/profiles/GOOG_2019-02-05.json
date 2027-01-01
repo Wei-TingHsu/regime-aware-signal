@@ -1,0 +1,29 @@
+{
+ "key": "GOOG_2019-02-05",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2018-12-31",
+  "revenue_usd_millions": 136819,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Google advertising revenues (performance and brand advertising) and Google other revenues (apps, in-app purchases, digital content, hardware, cloud and licensing fees) plus Other Bets",
+    "share_of_revenue_pct": 100,
+    "share_is": "computed from stated figures",
+    "evidence": "Google advertising revenues $116,318... Google other revenues $19,906... Other Bets revenues $595"
+   }
+  ],
+  "buys": [
+   {
+    "market": "cloud capital spending",
+    "what": "capital expenditures for technical infrastructure (data centers, servers) supporting Google segment",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Capital expenditures were $25.1 billion ... Our technical infrastructure is also included in Google"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Alphabet is an advertising/internet services company; none of the listed hardware/semiconductor product markets correspond to its disclosed revenue lines, which are not broken out by device or component type. Capex is not itemized by equipment type."
+ }
+}

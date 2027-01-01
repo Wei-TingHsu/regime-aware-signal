@@ -1,0 +1,19 @@
+{
+ "event_type": "financing or capital return",
+ "material": 0.35,
+ "fcf_outlook": -0.15,
+ "uncertainty": 0.2,
+ "own_stock": -0.1,
+ "market": 0,
+ "affected": [
+  {
+   "company": "Allergan",
+   "relation": "customer",
+   "direction": 0.3,
+   "reason": "financing enables acquisition close"
+  }
+ ],
+ "evidence": "AbbVie expects to use the net proceeds from the Offering to fund a portion of the aggregate cash consideration due to Allergan shareholders",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

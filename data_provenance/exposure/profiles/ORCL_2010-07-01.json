@@ -1,0 +1,36 @@
+{
+ "key": "ORCL_2010-07-01",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2010-05-31",
+  "revenue_usd_millions": 26820,
+  "sells": [
+   {
+    "market": "general servers",
+    "product_in_report": "hardware systems products (servers and storage products, networking components)",
+    "share_of_revenue_pct": 9,
+    "share_is": "stated in the report",
+    "evidence": "Our hardware systems products represented 6% of our total revenues in fiscal 2010"
+   },
+   {
+    "market": "other",
+    "product_in_report": "software (new licenses, license updates and product support) and services (consulting, On Demand, education)",
+    "share_of_revenue_pct": 91,
+    "share_is": "computed from stated figures",
+    "evidence": "Our software, hardware systems and services businesses represented 77%, 9% and 14% of our total revenues"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "materials, supplies, product subassemblies and full assemblies from third party manufacturing partners for hardware products",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we purchase materials, supplies, product subassemblies and full assemblies from a number of vendors"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Oracle is an enterprise software/hardware/services company; its product lines (software, servers, storage, services) do not align well with the semiconductor/component market taxonomy provided, so most revenue is categorized as 'other'."
+ }
+}

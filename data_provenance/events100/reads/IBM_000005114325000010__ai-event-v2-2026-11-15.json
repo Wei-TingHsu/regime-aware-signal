@@ -1,0 +1,25 @@
+{
+ "event_type": "guidance update",
+ "material": 0.2,
+ "fcf_outlook": 0.1,
+ "uncertainty": 0.0,
+ "own_stock": 0.1,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "MSFT",
+   "relation": "competitor",
+   "direction": 0.0,
+   "reason": "Cloud/AI strategy overlap"
+  },
+  {
+   "company": "ORCL",
+   "relation": "competitor",
+   "direction": 0.0,
+   "reason": "Enterprise software/hybrid cloud rivalry"
+  }
+ ],
+ "evidence": "IBM held an Investor Day, hosted by IBM's Chairman, President and Chief Executive Officer, Arvind Krishna... to discuss the company's strategy and key initiatives",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

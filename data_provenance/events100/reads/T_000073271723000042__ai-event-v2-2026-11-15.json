@@ -1,0 +1,25 @@
+{
+ "event_type": "legal or regulatory",
+ "material": 0.35,
+ "fcf_outlook": -0.25,
+ "uncertainty": 0.5,
+ "own_stock": -0.35,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "VZ",
+   "relation": "peer",
+   "direction": -0.3,
+   "reason": "shared exposure to legacy lead-sheathed cable liability"
+  },
+  {
+   "company": "LUMN",
+   "relation": "peer",
+   "direction": -0.3,
+   "reason": "same legacy telecom infrastructure risk"
+  }
+ ],
+ "evidence": "Item 8.01 Other Events",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

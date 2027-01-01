@@ -1,0 +1,64 @@
+{
+ "key": "20190801-10168",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 24,
+    "period": "since the start of July",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "spot prices have increased by 24% on average since the start of July"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -10.5,
+    "period": "July, MoM",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "a 10.5% decline MoM from US$28.5"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": -4.8,
+    "period": "annual",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "total annual PC shipments (including NB) will drop by 4.8%"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": -5,
+    "period": "annual",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "total annual smartphone production volume will drop by about 5%"
+   },
+   {
+    "market": "general servers",
+    "quantity": "demand",
+    "direction": "flat",
+    "change_pct": 0,
+    "period": "annual",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "total annual server shipments will register flat growth (a downward correction from a YoY growth of 3.9%)"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix"
+  ],
+  "summary": "TrendForce reports DRAM spot prices up 24% on oversupply anxiety, but contract prices fell 10.5% in July amid weak PC, smartphone, and server demand."
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.7,
+ "fcf_outlook": -0.3,
+ "uncertainty": 0.5,
+ "own_stock": -0.2,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "Airbus",
+   "relation": "competitor",
+   "direction": 0.2,
+   "reason": "Spirit's Airbus work packages being divested, reducing Boeing supply chain overlap"
+  },
+  {
+   "company": "SPR",
+   "relation": "supplier",
+   "direction": 0.3,
+   "reason": "Spirit AeroSystems acquired by Boeing, stockholders get stock consideration"
+  }
+ ],
+ "evidence": "the Company may terminate the Merger Agreement if, before the Spirit Stockholder Approval has been obtained, the Spirit Board of Directors changes its recommendation",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

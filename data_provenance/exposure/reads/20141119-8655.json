@@ -1,0 +1,50 @@
+{
+ "key": "20141119-8655",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 6,
+    "period": "third quarter",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "mobile DRAM revenue increased by 6% to US$3.46 billion in the third quarter"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -3,
+    "period": "fourth quarter",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "8Gb and 16Gb LPDDR2 and LPDDR3 prices are forecast to fall by around 3%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "third quarter",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "global DRAM supply remains tight"
+   }
+  ],
+  "companies_named": [
+   "Apple",
+   "Samsung",
+   "SK Hynix",
+   "Micron",
+   "Nanya",
+   "Winbond",
+   "TrendForce",
+   "DRAMeXchange"
+  ],
+  "summary": "Mobile DRAM revenue rose 6% in Q3 on tight supply; Q4 prices for key LPDDR specs forecast to fall ~3%, others flat."
+ }
+}

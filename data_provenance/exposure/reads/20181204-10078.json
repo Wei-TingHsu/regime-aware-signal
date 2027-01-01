@@ -1,0 +1,53 @@
+{
+ "key": "20181204-10078",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -10,
+    "period": "1Q19",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "prices to decline by over 10% QoQ in 1Q19"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "1Q19",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the supply will keep ramping up because of the increased share of products on the 1Ynm process"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "1Q19",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the demand momentum from smartphone shipments in 1Q19 tends to be weaker than in previous years"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -2.6,
+    "period": "next year (2019)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "a slowdown of 2.6% YoY in the global smartphone production volume next year"
+   }
+  ],
+  "companies_named": [
+   "Samsung"
+  ],
+  "summary": "TrendForce forecasts DRAM contract prices to fall sharply in 1Q19 amid rising supply and weak PC, server, and mobile demand, with smartphone output also slowing."
+ }
+}

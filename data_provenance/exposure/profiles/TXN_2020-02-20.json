@@ -1,0 +1,57 @@
+{
+ "key": "TXN_2020-02-20",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2019-12-31",
+  "revenue_usd_millions": 14383,
+  "sells": [
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive (Infotainment & cluster, ADAS, passive safety, hybrid/electric & powertrain, body electronics & lighting)",
+    "share_of_revenue_pct": 21,
+    "share_is": "stated in the report",
+    "evidence": "(21% of TI revenue)"
+   },
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Communications equipment (Wireless infrastructure, Wired networking, Broadband fixed line access, Datacom module)",
+    "share_of_revenue_pct": 11,
+    "share_is": "stated in the report",
+    "evidence": "(11% of TI revenue)"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "Enterprise systems: Data center & enterprise computing, enterprise projectors, enterprise machine",
+    "share_of_revenue_pct": 6,
+    "share_is": "estimated from the description",
+    "evidence": "Data center & enterprise computing ... (6% of TI revenue)"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Industrial (factory automation, building automation, grid, medical, aerospace, test & measurement, etc.), Personal electronics (mobile phones, PCs, tablets, TVs, wearables, data storage), and calculators/other",
+    "share_of_revenue_pct": 62,
+    "share_is": "computed from stated figures",
+    "evidence": "(36% of TI revenue) ... (23% of TI revenue) ... (3% of TI revenue)"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "wafers sourced from external foundries, most supporting Embedded Processing",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "we sourced about 20% of our total wafers from external foundries"
+   },
+   {
+    "market": "semiconductor equipment",
+    "what": "manufacturing equipment and new 300-millimeter wafer fabrication facility investment",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we are moving forward with our plan to build our new 300-millimeter wafer fabrication facility"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "TI reports revenue by end-market percentages (industrial, automotive, personal electronics, communications, enterprise systems, other), not by the specific product markets listed; mapping to categories like servers/networking is approximate since sectors are mixed and not separately quantified."
+ }
+}

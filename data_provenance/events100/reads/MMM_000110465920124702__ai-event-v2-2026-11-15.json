@@ -1,0 +1,25 @@
+{
+ "event_type": "monthly revenue",
+ "material": 0.15,
+ "fcf_outlook": 0.1,
+ "uncertainty": 0.05,
+ "own_stock": 0.1,
+ "market": 0.05,
+ "affected": [
+  {
+   "company": "HON",
+   "relation": "competitor",
+   "direction": 0.05,
+   "reason": "industrial peer sales read-through"
+  },
+  {
+   "company": "GE",
+   "relation": "competitor",
+   "direction": 0.05,
+   "reason": "industrial conglomerate peer"
+  }
+ ],
+ "evidence": "Total sales for October increased 3 percent year-on-year to $2.9 billion.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

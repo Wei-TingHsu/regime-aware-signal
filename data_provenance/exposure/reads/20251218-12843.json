@@ -1,0 +1,33 @@
+{
+ "key": "20251218-12843",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "4Q25",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "raised",
+    "evidence": "4Q25 server DDR5 contract prices have risen substantially above market expectations"
+   },
+   {
+    "market": "high-bandwidth memory (HBM)",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2026",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "TrendForce expects HBM3e ASPs to see a slight increase in 2026"
+   }
+  ],
+  "companies_named": [
+   "Nvidia"
+  ],
+  "summary": "Tight DRAM supply drove sharp DDR5 price gains in 4Q25, narrowing the gap with HBM3e, which TrendForce expects to rise slightly in 2026."
+ }
+}

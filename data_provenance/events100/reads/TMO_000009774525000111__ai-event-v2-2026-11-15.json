@@ -1,0 +1,25 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.4,
+ "fcf_outlook": 0.2,
+ "uncertainty": 0.15,
+ "own_stock": 0.2,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "SOLV",
+   "relation": "peer",
+   "direction": -0.1,
+   "reason": "divested filtration unit, loses $750M revenue business"
+  },
+  {
+   "company": "DHR",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "bioprocessing rival facing stronger TMO portfolio"
+  }
+ ],
+ "evidence": "Thermo Fisher Scientific Inc. ... today announced the completion of its acquisition of the Purification & Filtration business of Solventum ... for approximately $4.0 billion in cash",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

@@ -1,0 +1,48 @@
+{
+ "key": "20160811-9485",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -5,
+    "period": "second quarter (2016)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "global average sales price (ASP) of DRAM for all applications fell by more than 5%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 6.3,
+    "period": "second quarter (2016)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "global DRAM revenue for the second quarter rose 6.3% sequentially to US$9.1 billion"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": null,
+    "period": "third quarter (2016)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAMeXchange expects global DRAM revenue to increase significantly in the third quarter"
+   }
+  ],
+  "companies_named": [
+   "Micron",
+   "SK Hynix",
+   "Samsung",
+   "Nanya",
+   "Powerchip",
+   "Winbond"
+  ],
+  "summary": "Q2 2016 DRAM ASP fell over 5%, but revenue rose 6.3% on bit supply growth; Q3 revenue expected to rise significantly."
+ }
+}

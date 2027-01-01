@@ -1,0 +1,43 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.95,
+ "fcf_outlook": 0.15,
+ "uncertainty": 0.85,
+ "own_stock": -0.3,
+ "market": 0.05,
+ "affected": [
+  {
+   "company": "WBD",
+   "relation": "peer",
+   "direction": 0.4,
+   "reason": "target receives cash+stock premium, deal consummation risk"
+  },
+  {
+   "company": "AMZN",
+   "relation": "competitor",
+   "direction": -0.15,
+   "reason": "larger combined Netflix-WBD content library intensifies streaming competition"
+  },
+  {
+   "company": "GOOG",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "YouTube faces stronger premium content rival"
+  },
+  {
+   "company": "META",
+   "relation": "competitor",
+   "direction": -0.05,
+   "reason": "attention/ad competition from bigger streaming player"
+  },
+  {
+   "company": "DIS",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "Disney+ faces scaled-up Netflix with WBD studios/IP"
+  }
+ ],
+ "evidence": "each share of WBD Common Stock... shall be converted into the right to receive... an amount in cash equal to $23.25... and such number of validly issued... shares of Buyer Common Stock",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

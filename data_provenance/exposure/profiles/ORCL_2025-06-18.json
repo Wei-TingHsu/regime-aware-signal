@@ -1,0 +1,36 @@
+{
+ "key": "ORCL_2025-06-18",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2025-05-31",
+  "revenue_usd_millions": 57399,
+  "sells": [
+   {
+    "market": "general servers",
+    "product_in_report": "Oracle Engineered Systems, servers, storage products and industry-specific hardware offerings",
+    "share_of_revenue_pct": 5,
+    "share_is": "stated in the report",
+    "evidence": "hardware business...represented 5%...of our total revenues in fiscal 2025"
+   },
+   {
+    "market": "other",
+    "product_in_report": "cloud services, cloud license and on-premise license, license support, and consulting/advanced customer services",
+    "share_of_revenue_pct": 95,
+    "share_is": "computed from stated figures",
+    "evidence": "cloud and license business...represented 86%...services business...represented 9%...of our total revenues"
+   }
+  ],
+  "buys": [
+   {
+    "market": "general servers",
+    "what": "materials and labor used to produce hardware products by internal manufacturing operations or third-party manufacturers; capital expenditures for data center capacity",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "expenses for materials and labor used to produce these products by our internal manufacturing operations or by third-party manufacturers"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Oracle is a software/cloud/hardware enterprise vendor; its revenue (mainly cloud subscriptions and software licenses) does not map to semiconductor/hardware commodity markets except the small hardware segment (servers/storage). No component-level purchase data (chips, memory) is disclosed."
+ }
+}

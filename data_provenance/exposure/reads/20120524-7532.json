@@ -1,0 +1,37 @@
+{
+ "key": "20120524-7532",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 5,
+    "period": "1HMay",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "4GB price... at US$21.25... representing increases of 5%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": -8,
+    "period": "2012 vs. last year",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "PC DRAM output will only account for 45%... an 8% decrease compared to last year's 53%"
+   }
+  ],
+  "companies_named": [
+   "Micron",
+   "Elpida",
+   "Hynix",
+   "Samsung",
+   "Inotera"
+  ],
+  "summary": "DRAM contract prices rose modestly in 1HMay while makers shift capacity to mobile/server DRAM, shrinking PC DRAM's 2012 production share."
+ }
+}

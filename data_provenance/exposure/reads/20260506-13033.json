@@ -1,0 +1,51 @@
+{
+ "key": "20260506-13033",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "cloud capital spending",
+    "quantity": "capital spending",
+    "direction": "up",
+    "change_pct": 79,
+    "period": "2026",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "annual growth rate raised from 61% to 79%"
+   },
+   {
+    "market": "cloud capital spending",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 29,
+    "period": "2026",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "total installed power capacity expected to reach approximately 155 GW in 2026 (~+29% YoY)"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2026",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "AI servers are also projected to surpass general-purpose servers in total electricity consumption in 2026"
+   }
+  ],
+  "companies_named": [
+   "Google",
+   "AWS",
+   "Meta",
+   "Microsoft",
+   "Oracle",
+   "ByteDance",
+   "Tencent",
+   "Alibaba",
+   "Baidu"
+  ],
+  "summary": "TrendForce raises 2026 CapEx forecast for top nine CSPs to $830B (79% YoY growth), driven by AI data center expansion and rising power capacity."
+ }
+}

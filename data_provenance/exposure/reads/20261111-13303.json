@@ -1,0 +1,51 @@
+{
+ "key": "20261111-13303",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 15.5,
+    "period": "4Q26 (QoQ)",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "PC DRAM contract prices will rise 13\u201318% QoQ in 4Q26, with increases slowing from the previous quarter"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2027",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "memory manufacturers have tentatively plan cuts to PC DRAM supply in 2027"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 5,
+    "period": "4Q26 (QoQ)",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "client SSD contract prices to rise by less than 5% QoQ in 4Q26, marking a notable moderation"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -15.8,
+    "period": "3Q26 QoQ",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Notebook shipments fell 15.8% QoQ in 3Q26, with a further single-digit percentage decline possible in 4Q26"
+   }
+  ],
+  "companies_named": [],
+  "summary": "TrendForce reports PC DRAM prices to rise 13-18% QoQ in 4Q26, client SSD under 5%, amid weak notebook demand and 2027 supply cuts."
+ }
+}

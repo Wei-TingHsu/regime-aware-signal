@@ -1,0 +1,92 @@
+{
+ "key": "TSM_2021-04-16",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2020-12-31",
+  "revenue_usd_millions": 47694,
+  "sells": [
+   {
+    "market": "foundry wafers, leading edge",
+    "product_in_report": "Wafer revenue by resolution (5nm, 7nm, 10nm, 16nm nodes)",
+    "share_of_revenue_pct": 51.3,
+    "share_is": "computed from stated figures",
+    "evidence": "5-nanometer $90,934.5; 7-nanometer $394,837.0; 16-nanometer $197,959.0; 10-nanometer $3,403.1"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "product_in_report": "Wafer revenue by resolution (20nm and below to 0.25 micron and above)",
+    "share_of_revenue_pct": 36.7,
+    "share_is": "computed from stated figures",
+    "evidence": "28-nanometer $149,367.7; 40/45-nanometer $103,176.5; 65-nanometer $61,226.7; 90-nanometer $29,380.4"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Others (non-wafer revenue, e.g., design services, masks)",
+    "share_of_revenue_pct": 12.0,
+    "share_is": "computed from stated figures",
+    "evidence": "Others $160,798.5 million out of total net revenue $1,339,254.8 million"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "Smartphone platform net revenue",
+    "share_of_revenue_pct": 48,
+    "share_is": "stated in the report",
+    "evidence": "Smartphone $645,304 48%"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "High Performance Computing platform net revenue",
+    "share_of_revenue_pct": 33,
+    "share_is": "stated in the report",
+    "evidence": "High Performance Computing $439,810 33%"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Internet of Things platform net revenue",
+    "share_of_revenue_pct": 8,
+    "share_is": "stated in the report",
+    "evidence": "Internet of Things $110,355 8%"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive platform net revenue",
+    "share_of_revenue_pct": 3,
+    "share_is": "stated in the report",
+    "evidence": "Automotive $44,367 3%"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Digital Consumer Electronics platform net revenue",
+    "share_of_revenue_pct": 4,
+    "share_is": "stated in the report",
+    "evidence": "Digital Consumer Electronics $54,556 4%"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Others platform net revenue",
+    "share_of_revenue_pct": 4,
+    "share_is": "stated in the report",
+    "evidence": "Others $44,863 4%"
+   }
+  ],
+  "buys": [
+   {
+    "market": "semiconductor equipment",
+    "what": "Equipment and related services needed for fab capacity expansion",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we would need to build new facilities, purchase additional equipment and hire and train personnel"
+   },
+   {
+    "market": "other",
+    "what": "Raw materials such as silicon wafers, gases, chemicals, and photoresist",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "silicon wafers, gases, chemicals, and photoresist, on a timely basis and at commercially reasonable prices"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "TSMC is a pure-play foundry; revenue split by technology node and end-market platform is given, but leading-edge vs mature split computed by categorizing nodes \u226416nm as leading edge. No cost-of-sales breakdown by input category is provided."
+ }
+}

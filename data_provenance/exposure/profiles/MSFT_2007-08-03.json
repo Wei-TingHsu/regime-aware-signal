@@ -1,0 +1,43 @@
+{
+ "key": "MSFT_2007-08-03",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2007-06-30",
+  "revenue_usd_millions": null,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "software products (operating systems, server software, productivity applications, business solutions), services, and devices such as Xbox 360, Zune, and PC hardware peripherals",
+    "share_of_revenue_pct": 100,
+    "share_is": "estimated from the description",
+    "evidence": "we develop, manufacture, license, and support a wide range of software products for many computing devices"
+   }
+  ],
+  "buys": [
+   {
+    "market": "DRAM",
+    "what": "embedded dynamic random access memory chips for the graphics processing unit",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "embedded dynamic random access memory chips for the graphics processing unit are purchased from... NEC Corporation"
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "graphics chips for the Xbox 360 graphics processing unit",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "the graphics chips... for the graphics processing unit are purchased from Taiwan Semiconductor Manufacturing Company"
+   },
+   {
+    "market": "other",
+    "what": "central processing unit for Xbox 360 purchased from IBM",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "The central processing unit is purchased from IBM"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Microsoft is a diversified software/services/devices company; none of the listed commodity hardware markets reflect its actual revenue streams, which are software licenses and services not disclosed with market-based pricing or unit shares."
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "key": "20200902-10469",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -2.5,
+    "period": "4Q20 QoQ",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "narrowed its forecasted QoQ decline in consumer DRAM prices for 4Q20 from the previous range of 10-15% to the current 0-5%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "4Q20",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "this increased procurement is inadequate to change their current oversupply situations"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "near future",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "A price rally will unlikely happen in the near future, especially as the competition intensifies"
+   }
+  ],
+  "companies_named": [
+   "Huawei"
+  ],
+  "summary": "TrendForce sees temporary DRAM spot price rebound, continued oversupply pressure, narrower Q4 consumer DRAM price decline; NAND flash market stays weak."
+ }
+}

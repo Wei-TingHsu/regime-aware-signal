@@ -1,0 +1,25 @@
+{
+ "event_type": "financing or capital return",
+ "material": 0.3,
+ "fcf_outlook": 0.15,
+ "uncertainty": -0.2,
+ "own_stock": 0.4,
+ "market": 0.05,
+ "affected": [
+  {
+   "company": "MS",
+   "relation": "peer",
+   "direction": 0.2,
+   "reason": "CCAR pass signals sector capital strength"
+  },
+  {
+   "company": "JPM",
+   "relation": "peer",
+   "direction": 0.2,
+   "reason": "positive read-through on bank capital returns"
+  }
+ ],
+ "evidence": "The firm intends to increase its common dividend from $4.50 to $5.00 per share beginning July 1, 2026, representing an increase of 11% from current levels",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

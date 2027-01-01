@@ -1,0 +1,49 @@
+{
+ "key": "20201124-10565",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "smartphones",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "1Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the entire smartphone supply chain may experience tight supply in 1Q21"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "until 2H21",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "wafer capacities for AP chip bundles, including PMICs and display driver ICs, are in short supply"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "1Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Prices may increase for certain components even in the traditional off-season"
+   }
+  ],
+  "companies_named": [
+   "Huawei",
+   "Honor",
+   "Apple",
+   "Xiaomi",
+   "OPPO",
+   "Vivo",
+   "HiSilicon"
+  ],
+  "summary": "TrendForce forecasts tight foundry supply for AP chips/PMICs/display drivers into 2021, raising smartphone component prices and constraining new Honor's output."
+ }
+}

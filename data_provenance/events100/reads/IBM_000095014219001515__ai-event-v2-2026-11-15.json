@@ -1,0 +1,37 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.8,
+ "fcf_outlook": -0.2,
+ "uncertainty": 0.6,
+ "own_stock": -0.4,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "MSFT",
+   "relation": "competitor",
+   "direction": 0.2,
+   "reason": "cloud rival gains relative ground as IBM integrates Red Hat"
+  },
+  {
+   "company": "AMZN",
+   "relation": "competitor",
+   "direction": 0.2,
+   "reason": "cloud competitor benefits from IBM distraction/leverage constraints"
+  },
+  {
+   "company": "GOOG",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "cloud rival"
+  },
+  {
+   "company": "ORCL",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "enterprise software peer watching hybrid cloud consolidation"
+  }
+ ],
+ "evidence": "IBM suspended its share repurchase program at the time of closing",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

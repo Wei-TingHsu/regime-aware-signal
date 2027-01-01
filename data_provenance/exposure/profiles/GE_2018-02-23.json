@@ -1,0 +1,56 @@
+{
+ "key": "GE_2018-02-23",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2017-12-31",
+  "revenue_usd_millions": 122100,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Power (gas turbines, power generation equipment and services)",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Power revenues were $36.0 billion, with service revenues down 6% and equipment revenues up 2%"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Aviation (aircraft engines)",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "aircraft engines, power generation and oil and gas production equipment to medical imaging"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Oil & Gas (Baker Hughes, a GE company)",
+    "share_of_revenue_pct": 14,
+    "share_is": "computed from stated figures",
+    "evidence": "Oil & Gas reported revenues of $17.2 billion, an increase of 34% versus the year ended December 31, 2016"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Healthcare (medical imaging)",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "aircraft engines, power generation and oil and gas production equipment to medical imaging, financing and industrial products"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Renewable Energy (wind turbines)",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "completed the acquisition of LM Wind Power, one of the world's largest wind turbine blade manufacturers"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Transportation, Lighting, and Capital (financial services)",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "financing and industrial products, we serve customers in over 180 countries"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "GE is a diversified industrial/financial conglomerate (aviation, power, healthcare, oil & gas, renewables, transportation, lighting, capital financing); none of its products fit the listed semiconductor/tech/commodity product markets, so no close matches apply beyond 'other'."
+ }
+}

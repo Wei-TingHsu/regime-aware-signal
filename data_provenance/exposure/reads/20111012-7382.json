@@ -1,0 +1,61 @@
+{
+ "key": "20111012-7382",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": 0,
+    "period": "1H October 2011",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "DDR3 4GB contract price stayed flat in 1HOct"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -2.3,
+    "period": "1H October 2011",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "lowered",
+    "evidence": "DDR3 2Gb contract price fell slightly, by US$0.25 to US$10.50"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -47,
+    "period": "since May 2011 to present",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "lowered",
+    "evidence": "the current price of US$19.5 representing a nearly 47% decrease"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 3,
+    "period": "4Q 2011 vs 3Q",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "global NB content per box to gradually increase from 3.5GB in 3Q to 3.7GB in 4Q, representing a 3% growth"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "4Q 2011",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DDR3 4GB shipment volume will surpass that of DDR3 2GB"
+   }
+  ],
+  "companies_named": [],
+  "summary": "DRAMeXchange reports flat DDR3 4GB contract price, falling DDR3 2Gb price, and forecasts 4GB DRAM shipments to overtake 2GB in 4Q 2011."
+ }
+}

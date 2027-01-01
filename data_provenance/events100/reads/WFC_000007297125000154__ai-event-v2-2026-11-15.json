@@ -1,0 +1,31 @@
+{
+ "event_type": "regulatory",
+ "material": 0.8,
+ "fcf_outlook": 0.6,
+ "uncertainty": -0.8,
+ "own_stock": 0.7,
+ "market": 0.1,
+ "affected": [
+  {
+   "company": "JPM",
+   "relation": "peer",
+   "direction": -0.1,
+   "reason": "loses relative regulatory advantage as WFC can now grow"
+  },
+  {
+   "company": "BAC",
+   "relation": "peer",
+   "direction": -0.1,
+   "reason": "increased competition for balance sheet growth"
+  },
+  {
+   "company": "C",
+   "relation": "peer",
+   "direction": -0.1,
+   "reason": "increased competition for balance sheet growth"
+  }
+ ],
+ "evidence": "the Board of Governors of the Federal Reserve System has determined that Wells Fargo has met all conditions required to eliminate the limits on growth in total assets imposed in its 2018 consent order",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

@@ -1,0 +1,31 @@
+{
+ "event_type": "leadership change",
+ "material": 0.6,
+ "fcf_outlook": 0.1,
+ "uncertainty": 0.4,
+ "own_stock": 0.05,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "MSFT",
+   "relation": "competitor",
+   "direction": 0.05,
+   "reason": "cloud rival may benefit from IBM CEO transition uncertainty"
+  },
+  {
+   "company": "AMZN",
+   "relation": "competitor",
+   "direction": 0.05,
+   "reason": "cloud rival may benefit from IBM CEO transition uncertainty"
+  },
+  {
+   "company": "ORCL",
+   "relation": "competitor",
+   "direction": 0.05,
+   "reason": "enterprise IT competitor"
+  }
+ ],
+ "evidence": "Arvind is the right CEO to lead IBM",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

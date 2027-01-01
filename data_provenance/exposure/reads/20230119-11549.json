@@ -1,0 +1,69 @@
+{
+ "key": "20230119-11549",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "other",
+    "quantity": "market revenue",
+    "direction": "down",
+    "change_pct": -4,
+    "period": "2023",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "global foundry revenue will drop by around 4% YoY for 2023"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "supply",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "1Q23 to 2Q23",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "8-inch wafer foundries' capacity utilization rates will remain mostly constant between 1Q23 and 2Q23"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "supply",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "1H23",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "mostly retain a capacity utilization rate of 75~85% in 1H23"
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2H23",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "TSMC should be able to raise the rate of its 7nm node in 2H23"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "3Q23",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "capacity utilization rate will climb more noticeably in both the 8- and 12-inch wafer segments"
+   }
+  ],
+  "companies_named": [
+   "TSMC",
+   "Samsung",
+   "UMC",
+   "GlobalFoundries",
+   "Qualcomm",
+   "NVIDIA",
+   "Vanguard"
+  ],
+  "summary": "TrendForce forecasts 2023 global foundry revenue down ~4% YoY, with mature-node utilization steady near 75-85% and advanced-node recovery expected later in 2023."
+ }
+}

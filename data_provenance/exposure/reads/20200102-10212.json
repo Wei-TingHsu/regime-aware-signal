@@ -1,0 +1,55 @@
+{
+ "key": "20200102-10212",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 10,
+    "period": "1Q20 (wafer contract price, QoQ)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "1Q20 prices are expected to rise by more than 10% QoQ"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 30,
+    "period": "2020 YoY bit shipment",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "bit shipment in 2020 is projected to be an increase of slightly over 30% YoY"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2020",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the 2020 supply and demand of NAND Flash is expected to show a stronger market shortage"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "4Q19/1Q20",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "The contract price of enterprise SSD is thus expected to hold up"
+   }
+  ],
+  "companies_named": [
+   "Kioxia",
+   "WDC",
+   "Apple"
+  ],
+  "summary": "TrendForce forecasts rising NAND Flash and wafer prices in 1Q20 amid tight supply and strong demand from servers and smartphones."
+ }
+}

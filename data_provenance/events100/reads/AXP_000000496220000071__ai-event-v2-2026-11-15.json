@@ -1,0 +1,25 @@
+{
+ "event_type": "financing or capital return",
+ "material": 0.3,
+ "fcf_outlook": -0.1,
+ "uncertainty": 0.4,
+ "own_stock": -0.1,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "MA",
+   "relation": "peer",
+   "direction": -0.1,
+   "reason": "Fed capital constraints apply broadly to card/financial issuers"
+  },
+  {
+   "company": "V",
+   "relation": "peer",
+   "direction": -0.1,
+   "reason": "similar regulatory capital uncertainty for payments peers"
+  }
+ ],
+ "evidence": "Future decisions on capital distributions will depend on various factors, including: the company\u2019s capital levels and regulatory capital requirements (including the SCB effective October 1, 2020); actual and forecasted business results; economic and market conditions; revisions to, or revocation of, the Federal Reserve\u2019s authorization of the company\u2019s capital plan; and the CCAR process.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

@@ -1,0 +1,37 @@
+{
+ "event_type": "guidance update",
+ "material": 0.45,
+ "fcf_outlook": 0.35,
+ "uncertainty": -0.25,
+ "own_stock": 0.4,
+ "market": 0.15,
+ "affected": [
+  {
+   "company": "MSFT",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "hybrid cloud/AI demand strength signals broader enterprise IT spend"
+  },
+  {
+   "company": "AMZN",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "cloud demand read-through"
+  },
+  {
+   "company": "GOOG",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "cloud demand read-through"
+  },
+  {
+   "company": "ORCL",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "enterprise software peer benefiting from similar demand trends"
+  }
+ ],
+ "evidence": "we are taking up our revenue expectations for the year, and now expect 2022 revenue above our mid-single digit model",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

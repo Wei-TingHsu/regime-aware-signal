@@ -1,0 +1,57 @@
+{
+ "key": "TXN_2025-02-14",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2024-12-31",
+  "revenue_usd_millions": 15641,
+  "sells": [
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive (Infotainment & cluster, ADAS, Hybrid/EV/powertrain, Body electronics, Passive safety)",
+    "share_of_revenue_pct": 35,
+    "share_is": "stated in the report",
+    "evidence": "Automotive ... (35% of TI revenue)"
+   },
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Communications equipment (Wireless infrastructure, Wired networking, Broadband fixed line access, Datacom module)",
+    "share_of_revenue_pct": 4,
+    "share_is": "stated in the report",
+    "evidence": "Communications equipment Wireless infrastructure ... (4% of TI revenue)"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "Enterprise systems (Data center & enterprise computing, Enterprise projectors, Enterprise machine)",
+    "share_of_revenue_pct": 5,
+    "share_is": "estimated from the description",
+    "evidence": "Enterprise systems ... Data center & enterprise computing ... (5% of TI revenue)"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Industrial, Personal electronics (mobile phones, PC & notebooks, tablets, etc.), and Other (calculators, etc.)",
+    "share_of_revenue_pct": 56,
+    "share_is": "computed from stated figures",
+    "evidence": "Industrial (34%)... Personal electronics ... (20%)... Other (calculators and other) (2% of TI revenue)"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "outside foundries and subcontractors supplementing internal wafer fabrication and assembly/test",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we selectively use the capacity of outside suppliers, commonly known as foundries and subcontractors"
+   },
+   {
+    "market": "semiconductor equipment",
+    "what": "manufacturing equipment for 300mm wafer fabrication facilities and new technology developments",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "obtain manufacturing equipment to support new technology developments and revenue growth"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "TI is an analog/embedded-processing chipmaker; its products and end-markets (industrial, automotive, personal electronics, etc.) don't map cleanly to the given commodity/product-market list, so several categories (NAND, DRAM, HBM, foundry leading-edge, etc.) are not applicable."
+ }
+}

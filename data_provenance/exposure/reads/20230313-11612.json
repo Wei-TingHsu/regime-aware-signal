@@ -1,0 +1,53 @@
+{
+ "key": "20230313-11612",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "market revenue",
+    "direction": "down",
+    "change_pct": -4.7,
+    "period": "4Q22 (QoQ)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "first statement",
+    "evidence": "quarterly total revenue of the top 10 foundries came to US$33,530 million, reflecting a drop of 4.7% from 3Q22"
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "market revenue",
+    "direction": "down",
+    "change_pct": null,
+    "period": "1Q23",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "TrendForce projects that the quarterly total revenue of the top 10 will show an even steeper drop"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "market revenue",
+    "direction": "down",
+    "change_pct": -47,
+    "period": "4Q22 (QoQ)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "0.35/0.25\u03bcm nodes had the worse revenue performance with a QoQ decline coming to 47%"
+   }
+  ],
+  "companies_named": [
+   "TSMC",
+   "GlobalFoundries",
+   "Samsung",
+   "UMC",
+   "SMIC",
+   "VIS",
+   "Nexchip",
+   "DB Hitek",
+   "Tower",
+   "HuaHong Group",
+   "PSMC"
+  ],
+  "summary": "Top-10 foundries' total revenue fell 4.7% QoQ in 4Q22, first decline in 13 quarters; TrendForce forecasts a steeper drop in 1Q23."
+ }
+}

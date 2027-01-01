@@ -1,0 +1,33 @@
+{
+ "key": "20120307-7478",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 9.9,
+    "period": "2011 to 2012",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "SSD NAND Flash consumption volume is expected to increase from 5.1% in 2011 to 15% in 2012"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2H12",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "unit cost may fall below US$1 \u2013 the pricing sweet spot the market has been anticipating"
+   }
+  ],
+  "companies_named": [
+   "Intel"
+  ],
+  "summary": "DRAMeXchange forecasts DDR3 dominance until 2014, SSD cost dropping below $1 in 2H12, and NAND Flash SSD consumption share rising sharply in 2012."
+ }
+}

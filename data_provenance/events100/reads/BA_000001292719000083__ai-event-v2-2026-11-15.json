@@ -1,0 +1,31 @@
+{
+ "event_type": "restructuring",
+ "material": 0.7,
+ "fcf_outlook": -0.6,
+ "uncertainty": 0.7,
+ "own_stock": -0.6,
+ "market": -0.1,
+ "affected": [
+  {
+   "company": "SPR",
+   "relation": "supplier",
+   "direction": -0.8,
+   "reason": "737 fuselage supplier hit by production halt"
+  },
+  {
+   "company": "GE",
+   "relation": "supplier",
+   "direction": -0.3,
+   "reason": "engine supplier for 737 MAX"
+  },
+  {
+   "company": "Airbus",
+   "relation": "competitor",
+   "direction": 0.4,
+   "reason": "benefits from Boeing's MAX grounding woes"
+  }
+ ],
+ "evidence": "We will provide financial information regarding the production suspension in connection with our 4Q19 earnings release in late January.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

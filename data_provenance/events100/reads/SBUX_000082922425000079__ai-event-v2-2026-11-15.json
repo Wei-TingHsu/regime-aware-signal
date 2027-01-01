@@ -1,0 +1,25 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.7,
+ "fcf_outlook": 0.4,
+ "uncertainty": 0.2,
+ "own_stock": 0.4,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "MCD",
+   "relation": "competitor",
+   "direction": 0.0,
+   "reason": "China coffee/QSR competitor unaffected directly"
+  },
+  {
+   "company": "LKNCY",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "Local Chinese coffee rival faces reinvigorated Starbucks expansion push"
+  }
+ ],
+ "evidence": "Starbucks expects the total value of its China retail business to exceed $13 billion, composed of three sources: proceeds from the sale of a controlling interest in the joint venture to Boyu, the value of Starbucks retained interest in the joint venture, and the net present value of ongoing licensing economics payable to Starbucks over the next decade or longer.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

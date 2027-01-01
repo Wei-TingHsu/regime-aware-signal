@@ -1,0 +1,43 @@
+{
+ "key": "QCOM_2008-11-06",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2008-09-28",
+  "revenue_usd_millions": 11142,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "CDMA-based integrated circuits (chipsets) and system software used in mobile devices such as handsets and modem cards",
+    "share_of_revenue_pct": 60,
+    "share_is": "stated in the report",
+    "evidence": "QCT revenues comprised 60%, 59% and 58% of total consolidated revenues in fiscal 2008"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "license fees and royalties on CDMA, WCDMA, GSM/GPRS/EDGE and OFDMA patents used in wireless products",
+    "share_of_revenue_pct": 33,
+    "share_is": "stated in the report",
+    "evidence": "QTL revenues comprised 33%, 31% and 33% of total consolidated revenues in fiscal 2008"
+   },
+   {
+    "market": "other",
+    "product_in_report": "equipment, software and services for asset tracking, BREW internet services, government technologies and mobile commerce (QWI)",
+    "share_of_revenue_pct": 7,
+    "share_is": "stated in the report",
+    "evidence": "QWI revenues comprised 7%, 9% and 10% of total consolidated revenues in fiscal 2008"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "silicon wafers and die purchased from independent semiconductor foundries (TSMC, UMC, Samsung, IBM, Chartered) under fabless/IFM model",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Die cut from silicon wafers are the essential components of all of our integrated circuits and a significant portion of the total integrated circuit cost"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "QCT and QTL both relate to CDMA wireless devices broadly (phones, data cards, infrastructure); report does not separately quantify smartphone-only share or wafer cost percentage, so these are approximations."
+ }
+}

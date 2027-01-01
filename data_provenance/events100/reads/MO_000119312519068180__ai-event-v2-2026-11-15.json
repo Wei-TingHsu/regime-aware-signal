@@ -1,0 +1,19 @@
+{
+ "event_type": "accounting",
+ "material": 0.2,
+ "fcf_outlook": -0.1,
+ "uncertainty": 0.3,
+ "own_stock": -0.1,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "Cronos Group",
+   "relation": "peer",
+   "direction": 0.2,
+   "reason": "Altria equity investment, one-quarter lag accounting introduces earnings volatility"
+  }
+ ],
+ "evidence": "Altria will record changes in the fair value of the warrant as gains or losses in Altria's consolidated statements of earnings in the periods in which the changes occur and exclude these amounts from Altria's adjusted results.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

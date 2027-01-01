@@ -1,0 +1,51 @@
+{
+ "key": "20150521-8856",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 20,
+    "period": "2015",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "resulting in a yearly shipment growth of 20%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 2,
+    "period": "2015",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "around an additional 2% of it will be given to the production of the next iPhone's memory"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 18,
+    "period": "this year",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "approximately 18% of all NAND flash consumption this year will come from iPhones"
+   }
+  ],
+  "companies_named": [
+   "Apple",
+   "Samsung",
+   "SK Hynix",
+   "Analog Devices Inc.",
+   "SanDisk",
+   "Qualcomm",
+   "ARM",
+   "Intel",
+   "Broadcom"
+  ],
+  "summary": "TrendForce forecasts 2015 iPhone shipment growth of 20%, with next-gen model driving higher DRAM and NAND flash demand."
+ }
+}

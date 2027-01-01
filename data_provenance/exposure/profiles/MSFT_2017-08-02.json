@@ -1,0 +1,28 @@
+{
+ "key": "MSFT_2017-08-02",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2017-06-30",
+  "revenue_usd_millions": 89950,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Devices, including Microsoft Surface, PC accessories, and other intelligent devices",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Devices, including Microsoft Surface, PC accessories, and other intelligent devices"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Office, Office 365, Azure, Windows licensing, LinkedIn, Dynamics, Xbox gaming, search advertising, enterprise services",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "operating systems; cross-device productivity applications; server applications; business solution applications...devices"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "MSFT is primarily a software/cloud/services company; report gives no component-level purchase data (chips, memory, servers) or precise hardware revenue splits, so most listed hardware markets cannot be supported by the text."
+ }
+}

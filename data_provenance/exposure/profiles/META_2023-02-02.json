@@ -1,0 +1,43 @@
+{
+ "key": "META_2023-02-02",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2022-12-31",
+  "revenue_usd_millions": 116609,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "advertising placements on our family of apps to marketers (Family of Apps segment)",
+    "share_of_revenue_pct": 98.1,
+    "share_is": "computed from stated figures",
+    "evidence": "Family of Apps $114,450 ... generate substantially all of our revenue from selling advertising placements"
+   },
+   {
+    "market": "other",
+    "product_in_report": "sales of consumer hardware products, software and content (Reality Labs - Meta Quest devices)",
+    "share_of_revenue_pct": 1.9,
+    "share_is": "computed from stated figures",
+    "evidence": "RL reflects our efforts to develop the metaverse and generates revenue from sales of consumer hardware products, software and content"
+   }
+  ],
+  "buys": [
+   {
+    "market": "general servers",
+    "what": "servers and network assets used in data centers and technical infrastructure",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "extended the estimated average useful lives of a majority of the servers and network assets from four years to 4.5 years"
+   },
+   {
+    "market": "networking and optical parts",
+    "what": "network assets within data center and technical infrastructure investments",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "servers and network assets ... due to expected longer refresh cycles in our data centers"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Meta's revenue comes almost entirely from advertising (not a listed product market) plus small Reality Labs hardware/software sales; no commodity component revenue. Capex/cost details on specific chip, server, or networking purchases are not broken out in the provided text, so buy-side shares are only qualitatively supported."
+ }
+}

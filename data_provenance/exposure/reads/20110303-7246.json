@@ -1,0 +1,44 @@
+{
+ "key": "20110303-7246",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "2H'February",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "2H\u2019February NAND Flash contract price remained steady"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "March",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "otherwise mildly decline in March"
+   },
+   {
+    "market": "other",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2011",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "expected shipment to reach 55 million units"
+   }
+  ],
+  "companies_named": [
+   "Apple",
+   "Toshiba"
+  ],
+  "summary": "Trendforce forecasts iPad2 capturing over 70% of the 2011 tablet market; NAND Flash prices steady, mildly declining in March."
+ }
+}

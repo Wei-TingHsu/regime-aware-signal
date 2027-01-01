@@ -1,0 +1,42 @@
+{
+ "key": "AMD_2026-02-04",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2025-12-27",
+  "revenue_usd_millions": 34639,
+  "sells": [
+   {
+    "market": "AI accelerators and AI servers",
+    "product_in_report": "AI accelerators, microprocessors (CPUs) for servers, GPUs, APUs, DPUs, AI NICs, FPGAs and adaptive SoC products for data centers",
+    "share_of_revenue_pct": 48.03,
+    "share_is": "computed from stated figures",
+    "evidence": "Data Center net revenue of $16.6 billion in 2025 increased by 32%"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "CPUs, APUs, chipsets for desktops and notebooks",
+    "share_of_revenue_pct": 30.72,
+    "share_is": "computed from stated figures",
+    "evidence": "Client net revenue of $10.6 billion in 2025 increased by 51%... Ryzen processors"
+   },
+   {
+    "market": "other",
+    "product_in_report": "discrete GPUs, and semi-custom SoC products and development services (Gaming)",
+    "share_of_revenue_pct": 11.29,
+    "share_is": "computed from stated figures",
+    "evidence": "Gaming net revenue of $3.9 billion... higher semi-custom revenue and strong demand of our Radeon gaming GPUs"
+   },
+   {
+    "market": "other",
+    "product_in_report": "embedded CPUs, APUs, FPGAs, SOMs, and adaptive SoC products (Embedded segment)",
+    "share_of_revenue_pct": 9.97,
+    "share_is": "computed from stated figures",
+    "evidence": "Embedded net revenue of $3.5 billion decreased by 3% compared to net revenue of $3.6 billion"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Data Center segment combines AI accelerators, server CPUs, DPUs, AI NICs and FPGAs without separate revenue split, so mapped entirely to AI accelerators and AI servers; Gaming/Embedded mapped to other as no closer category fits; no input-cost or supplier breakdown disclosed in provided text."
+ }
+}

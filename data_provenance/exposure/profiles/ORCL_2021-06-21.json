@@ -1,0 +1,43 @@
+{
+ "key": "ORCL_2021-06-21",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2021-05-31",
+  "revenue_usd_millions": 40479,
+  "sells": [
+   {
+    "market": "general servers",
+    "product_in_report": "Oracle hardware products include Oracle Engineered Systems, servers, storage and industry-specific products",
+    "share_of_revenue_pct": 8,
+    "share_is": "stated in the report",
+    "evidence": "Hardware $3,359 ... % Revenues by Business: Hardware 8%"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Cloud and license (SaaS/IaaS, cloud license and on-premise license, license support) and Services",
+    "share_of_revenue_pct": 92,
+    "share_is": "computed from stated figures",
+    "evidence": "Cloud and license 84% ... Services 8% ... % Revenues by Business"
+   }
+  ],
+  "buys": [
+   {
+    "market": "cloud capital spending",
+    "what": "increasing existing data center capacity and adding additional data centers in new geographic locations",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "accelerate cloud services and license support expenses...expand the Oracle Cloud by increasing existing data center capacity"
+   },
+   {
+    "market": "general servers",
+    "what": "hardware products and support expenses tied to servers and storage used in Oracle's own cloud/hardware offerings",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Hardware products and support (1) 945 -13% -14% 1,084"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Oracle is an enterprise software/cloud/hardware company; it does not disclose purchases of semiconductors, memory, or components, so buy-side links to chip/hardware markets are inferred only from data-center expansion language, not quantified."
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.5,
+ "fcf_outlook": 0.1,
+ "uncertainty": -0.2,
+ "own_stock": 0.2,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "Elanco",
+   "relation": "peer",
+   "direction": -0.1,
+   "reason": "split-off creates independent animal health company, loses Lilly backing"
+  }
+ ],
+ "evidence": "Lilly accepted 65,000,775 shares of Lilly common stock from its shareholders in exchange for the remaining 293,290,000 shares...of Elanco common stock that it owned",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

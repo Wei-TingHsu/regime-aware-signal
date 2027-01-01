@@ -1,0 +1,36 @@
+{
+ "key": "TXN_2009-02-24",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2008-12-31",
+  "revenue_usd_millions": null,
+  "sells": [
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive end market (body, chassis, powertrain, safety systems)",
+    "share_of_revenue_pct": 6,
+    "share_is": "stated in the report",
+    "evidence": "Automotive (6% of product revenue)"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Analog, Embedded Processing, Wireless and Other segment products sold into Communications, Computing, Industrial, Consumer Electronics and Education end markets",
+    "share_of_revenue_pct": 94,
+    "share_is": "computed from stated figures",
+    "evidence": "Communications (48%), Computing (22%), Industrial (10%), Consumer Electronics (10%), Education (4%)"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "external foundries provided about 50 percent of the fabricated wafers for our advanced logic manufacturing needs",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "external foundries provided about 50 percent of the fabricated wafers for our advanced logic manufacturing needs"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "TI's products (analog, embedded processing, wireless chips) do not map to most listed memory/AI/PC markets except automotive chips; remainder classified as other due to lack of fit with given taxonomy. No total revenue figure provided in excerpt."
+ }
+}

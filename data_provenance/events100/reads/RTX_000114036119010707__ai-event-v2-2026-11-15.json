@@ -1,0 +1,37 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.95,
+ "fcf_outlook": 0.3,
+ "uncertainty": 0.6,
+ "own_stock": 0.1,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "LMT",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "larger combined aerospace/defense rival emerges"
+  },
+  {
+   "company": "NOC",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "scale disadvantage vs merged entity"
+  },
+  {
+   "company": "BA",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "aerospace supply chain consolidation"
+  },
+  {
+   "company": "GD",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "defense market share pressure"
+  }
+ ],
+ "evidence": "the merger of Merger Sub with and into Raytheon...with Raytheon surviving the Merger as a wholly owned subsidiary of the Company",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

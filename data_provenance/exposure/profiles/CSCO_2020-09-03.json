@@ -1,0 +1,64 @@
+{
+ "key": "CSCO_2020-09-03",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2020-07-25",
+  "revenue_usd_millions": 49301,
+  "sells": [
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Infrastructure Platforms (switching, routing, wireless, and data center products)",
+    "share_of_revenue_pct": 55.0,
+    "share_is": "computed from stated figures",
+    "evidence": "Infrastructure Platforms $27,122 ... Total Product 35,978"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Applications (software and hardware offerings built on core networking/data center platforms)",
+    "share_of_revenue_pct": 11.3,
+    "share_is": "computed from stated figures",
+    "evidence": "Applications 5,568 5,803 5,036"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Security (security hardware/software including Duo and Umbrella)",
+    "share_of_revenue_pct": 6.4,
+    "share_is": "computed from stated figures",
+    "evidence": "Security 3,154 2,821 2,388"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Other Products (including divested SPVSS business)",
+    "share_of_revenue_pct": 0.3,
+    "share_is": "computed from stated figures",
+    "evidence": "Other Products 135 281 999"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Services (software maintenance, support, and related services)",
+    "share_of_revenue_pct": 27.0,
+    "share_is": "computed from stated figures",
+    "evidence": "Services 13,323 12,899 12,621"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "memory components purchased for use in products (cited as driver of 'memory cost savings')",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Productivity improvements were driven by memory cost savings and other cost reductions"
+   },
+   {
+    "market": "other",
+    "what": "components purchased from a variety of suppliers, including semiconductor market suppliers, via contract manufacturers",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Industry consolidation occurring within one or more component supplier markets, such as the semiconductor market"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Cisco is a networking/IT equipment and software company; its product categories (Infrastructure Platforms, Applications, Security, Other) do not map precisely to the listed commodity product markets, so most revenue is classified as 'other' or approximated as networking parts. No commodity component purchase shares are disclosed."
+ }
+}

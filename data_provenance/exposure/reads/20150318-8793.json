@@ -1,0 +1,39 @@
+{
+ "key": "20150318-8793",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 20,
+    "period": "full year 2015",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "surpassing the original estimate by 20%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -5,
+    "period": "second quarter 2015",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "PC DRAM price drop off for the second quarter will be reduced to nearly 5%, from the estimated range of 7~9%"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Samsung Semiconductor",
+   "Qualcomm",
+   "Xiaomi",
+   "HTC",
+   "MediaTek",
+   "Apple"
+  ],
+  "summary": "TrendForce says Galaxy S6's 3GB LPDDR4 demand tightens mobile DRAM supply, moderating Q2 DRAM price declines and raising S6 shipment forecasts."
+ }
+}

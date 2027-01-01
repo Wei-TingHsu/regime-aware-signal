@@ -1,0 +1,37 @@
+{
+ "key": "20120823-7588",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -8,
+    "period": "August",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAM contract price is expected to see an 8% monthly decline for the month of August"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "beginning in August",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "one supplier has made a small capacity cut of 40K wafers per month, beginning in August"
+   }
+  ],
+  "companies_named": [
+   "TrendForce",
+   "DRAMeXchange",
+   "Samsung",
+   "SK Hynix",
+   "Nanya"
+  ],
+  "summary": "DRAM contract prices are falling sharply, forecast down 8% in August; one supplier cuts capacity amid oversupply."
+ }
+}

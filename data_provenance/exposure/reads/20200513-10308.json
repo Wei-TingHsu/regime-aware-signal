@@ -1,0 +1,68 @@
+{
+ "key": "20200513-10308",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 2.5,
+    "period": "1Q20",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "overall DRAM ASP rose by about 0-5% QoQ"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "down",
+    "change_pct": -4.6,
+    "period": "1Q20",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "global DRAM revenue decreased by 4.6% QoQ, reaching US$14.8 billion"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 20,
+    "period": "2Q20",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "TrendForce forecasts a QoQ increase of more than 20% in overall DRAM revenue"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2Q20",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the magnitude of QoQ increase in DRAM ASP expands"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "capital spending",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2020",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "dominant DRAM suppliers are continuing to dial back their CAPEX"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron",
+   "Nanya",
+   "Winbond",
+   "Powerchip"
+  ],
+  "summary": "DRAM prices rose slightly in 1Q20 but revenue fell on lower shipments; TrendForce forecasts strong 2Q20 revenue growth amid restrained capex."
+ }
+}

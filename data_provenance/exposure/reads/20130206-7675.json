@@ -1,0 +1,39 @@
+{
+ "key": "20130206-7675",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 30,
+    "period": "fourth quarter of 2012",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "DDR3 1600Mhz 2Gb spot price rose from US$0.82 to US$1.05 in the fourth quarter, a nearly 30% increase"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 7,
+    "period": "fourth quarter of 2012",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "the value of the DRAM industry increased by nearly 7% QoQ in the fourth quarter"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Elpida",
+   "Micron",
+   "Nanya",
+   "Powerchip",
+   "Winbond"
+  ],
+  "summary": "DRAM spot prices jumped ~30% QoQ and industry revenue rose 7% in 4Q12; further price gains seen entering Q1 2013."
+ }
+}

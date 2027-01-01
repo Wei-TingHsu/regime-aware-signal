@@ -1,0 +1,70 @@
+{
+ "key": "20170313-9674",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "first quarter 2017",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "continuing undersupply in the NAND Flash market"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "first quarter 2017",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "smartphone clients are also maintaining strong demand for storage components"
+   },
+   {
+    "market": "other",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 13,
+    "period": "first quarter 2017 vs fourth quarter 2016",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "prices of TLC-based products are expected to increase by 10~16% sequentially"
+   },
+   {
+    "market": "other",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -7.5,
+    "period": "first quarter 2017",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "shipments of client-grade SSDs are projected to suffer a sequential drop of 7~8%"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "demand",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "second quarter 2017",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "end device sales are anticipated to be relatively flat"
+   }
+  ],
+  "companies_named": [
+   "Western Digital",
+   "SanDisk",
+   "Liteon",
+   "SK Hynix",
+   "Toshiba",
+   "Micron",
+   "Intel",
+   "Samsung"
+  ],
+  "summary": "TrendForce reports tight NAND supply driving client SSD contract prices up 10-16% in Q1 2017, while shipments fall 7-8% sequentially."
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.4,
+ "fcf_outlook": 0.4,
+ "uncertainty": -0.1,
+ "own_stock": 0.3,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "BHGE",
+   "relation": "peer",
+   "direction": -0.3,
+   "reason": "secondary offering and buyback create stock overhang, governance shift"
+  }
+ ],
+ "evidence": "BHGE and BHGE LLC have agreed to repurchase from GE and its affiliates 65,000,000 shares of Class B common stock... subject to a maximum aggregate repurchase price of approximately $1.5 billion",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

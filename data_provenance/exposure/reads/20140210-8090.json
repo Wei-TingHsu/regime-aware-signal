@@ -1,0 +1,56 @@
+{
+ "key": "20140210-8090",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -7.5,
+    "period": "January",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Mobile DRAM contract prices dropped by 5~10% in January"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -12.5,
+    "period": "January",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "overall decline in their contract prices, depending on their specific densities, ranged from 5~20%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "ongoing, following SK Hynix recovery",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "supplies, in particular, are anticipated to become increasingly stable as SK Hynix gradually recovers its DRAM production"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2Q14",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the LPDDR3 demand momentum will likely increase rapidly as Qualcomm releases its LPDDR3 compatible chips"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Micron",
+   "SK Hynix",
+   "Qualcomm"
+  ],
+  "summary": "Mobile DRAM contract prices fell 5-20% in January on inventory buildup; supply stabilizing; LPDDR3 demand to surge in 2Q14."
+ }
+}

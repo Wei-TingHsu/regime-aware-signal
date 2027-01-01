@@ -1,0 +1,37 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.95,
+ "fcf_outlook": -0.3,
+ "uncertainty": 0.2,
+ "own_stock": -0.1,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "Warner Bros. Discovery",
+   "relation": "customer",
+   "direction": 0.3,
+   "reason": "receives all-cash consideration, removes stock-price risk for WBD holders"
+  },
+  {
+   "company": "Disney",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "streaming rival may benefit from NFLX debt load and integration risk"
+  },
+  {
+   "company": "Comcast",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "media rival could gain competitive edge during NFLX integration"
+  },
+  {
+   "company": "Paramount",
+   "relation": "competitor",
+   "direction": 0.05,
+   "reason": "streaming competitor benefits from rival distraction"
+  }
+ ],
+ "evidence": "the $27.75 per share merger consideration to be paid to WBD stockholders in the Merger ... will be paid entirely in cash, instead of a combination of cash and shares of Netflix common stock",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

@@ -1,0 +1,43 @@
+{
+ "key": "TXN_2018-02-22",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2017-12-31",
+  "revenue_usd_millions": 14961,
+  "sells": [
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive (19% of TI revenue) \u2013 Infotainment and cluster, ADAS, hybrid/electric vehicle and powertrain, body electronics and lighting",
+    "share_of_revenue_pct": 19,
+    "share_is": "stated in the report",
+    "evidence": "Automotive (19% of TI revenue)"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Industrial, Personal electronics, Communications equipment, Enterprise systems, and Other (calculators and other) end markets",
+    "share_of_revenue_pct": 81,
+    "share_is": "computed from stated figures",
+    "evidence": "Industrial (35%)... Personal electronics (25%)... Communications equipment (12%)... Enterprise systems (6%)... Other (3%)"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "wafers sourced from external foundries to supplement in-house manufacturing",
+    "share_of_cost_pct": 20,
+    "share_is": "stated in the report",
+    "evidence": "we sourced about 20 percent of our total wafers from external foundries"
+   },
+   {
+    "market": "other",
+    "what": "assembly/test services from subcontractors and general materials, parts and supplies from various suppliers",
+    "share_of_cost_pct": 40,
+    "share_is": "stated in the report",
+    "evidence": "about 40 percent of our assembly/test services from subcontractors"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "TI sells differentiated analog and embedded-processing chips across broad end markets (industrial, automotive, personal electronics, communications, enterprise); only automotive share is explicitly quantified, so most revenue is bucketed as 'other'. No NAND/DRAM/foundry-leading-edge products mentioned."
+ }
+}

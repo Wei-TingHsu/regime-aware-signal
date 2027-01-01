@@ -1,0 +1,31 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.9,
+ "fcf_outlook": 0.2,
+ "uncertainty": 0.8,
+ "own_stock": -0.3,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "Norfolk Southern",
+   "relation": "peer",
+   "direction": 0.6,
+   "reason": "acquisition target, premium expected"
+  },
+  {
+   "company": "CSX",
+   "relation": "competitor",
+   "direction": -0.3,
+   "reason": "rival railroad faces larger combined competitor"
+  },
+  {
+   "company": "Berkshire Hathaway (BNSF)",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "transcontinental rail rival to new combined network"
+  }
+ ],
+ "evidence": "providing for the acquisition of Norfolk Southern by the Company",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

@@ -1,0 +1,57 @@
+{
+ "key": "AAPL_2020-10-30",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2020-09-26",
+  "revenue_usd_millions": 274515,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "iPhone, the Company\u2019s line of smartphones based on its iOS operating system",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "iPhone\u00ae is the Company\u2019s line of smartphones based on its iOS operating system."
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Mac, the Company\u2019s line of personal computers based on its macOS operating system",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Mac\u00ae is the Company\u2019s line of personal computers based on its macOS\u00ae operating system."
+   },
+   {
+    "market": "other",
+    "product_in_report": "iPad, the Company's line of multi-purpose tablets",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "iPad\u00ae is the Company\u2019s line of multi-purpose tablets based on its iPadOS\u00ae operating system."
+   },
+   {
+    "market": "other",
+    "product_in_report": "Wearables, Home and Accessories (AirPods, Apple Watch, HomePod, etc.)",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Wearables, Home and Accessories includes AirPods\u00ae, Apple TV\u00ae, Apple Watch\u00ae, Beats\u00ae products..."
+   },
+   {
+    "market": "other",
+    "product_in_report": "Services (App Store, AppleCare, Cloud, Advertising, Payment Services)",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Services net sales increased during 2020 compared to 2019 due primarily to higher net sales from the App Store, advertising and cloud services."
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "Components used in hardware products, some single- or limited-sourced, manufactured mostly by outsourcing partners in Asia",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "certain components are currently obtained from single or limited sources... manufactured by outsourcing partners that are located primarily in Asia"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Excerpt lacks the detailed product-category revenue table (iPhone, Mac, iPad, Wearables, Services dollar figures) and specific component markets (e.g., NAND, DRAM, displays), so shares and buy-side detail could not be quantified from text alone."
+ }
+}

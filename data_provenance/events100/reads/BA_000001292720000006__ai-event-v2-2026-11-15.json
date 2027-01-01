@@ -1,0 +1,43 @@
+{
+ "event_type": "regulatory",
+ "material": 0.7,
+ "fcf_outlook": -0.5,
+ "uncertainty": 0.6,
+ "own_stock": -0.6,
+ "market": -0.1,
+ "affected": [
+  {
+   "company": "Spirit AeroSystems",
+   "relation": "supplier",
+   "direction": -0.6,
+   "reason": "fuselage supplier hit by extended production pause"
+  },
+  {
+   "company": "Southwest Airlines",
+   "relation": "customer",
+   "direction": -0.3,
+   "reason": "delayed delivery of MAX jets hurts capacity plans"
+  },
+  {
+   "company": "American Airlines",
+   "relation": "customer",
+   "direction": -0.3,
+   "reason": "extended grounding delays fleet plans"
+  },
+  {
+   "company": "United Airlines",
+   "relation": "customer",
+   "direction": -0.3,
+   "reason": "extended grounding delays fleet plans"
+  },
+  {
+   "company": "Airbus",
+   "relation": "competitor",
+   "direction": 0.4,
+   "reason": "gains market share as MAX return delayed further"
+  }
+ ],
+ "evidence": "we are currently estimating that the ungrounding of the 737 MAX will begin during mid-2020",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

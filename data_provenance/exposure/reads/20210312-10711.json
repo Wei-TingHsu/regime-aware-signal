@@ -1,0 +1,45 @@
+{
+ "key": "20210312-10711",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "2021 (full year)",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "maintaining the previous forecast of 1.36 billion units produced for 2021"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": -1.5,
+    "period": "2021 (5G penetration rate)",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "lower the penetration rate of 5G smartphones in 2021 from 38%...to 36.5%"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "until end of March 2021",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "capacity utilization rate for the entire fab is not expected to climb back to over 90% until the end of March"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Qualcomm",
+   "Apple"
+  ],
+  "summary": "Winter-storm outage at Samsung's Austin fab cuts RFIC/DDIC supply, trimming 2Q21 smartphone output ~5%, 5G output ~30%, lowering 2021 5G penetration forecast."
+ }
+}

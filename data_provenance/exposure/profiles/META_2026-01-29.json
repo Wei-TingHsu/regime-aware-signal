@@ -1,0 +1,43 @@
+{
+ "key": "META_2026-01-29",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2025-12-31",
+  "revenue_usd_millions": 200966,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "advertising on Facebook, Instagram, Messenger, Threads, and WhatsApp",
+    "share_of_revenue_pct": 98.9,
+    "share_is": "computed from stated figures",
+    "evidence": "We generate substantially all of our revenue from advertising"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Reality Labs consumer hardware (Meta Quest, AI glasses), software, and content",
+    "share_of_revenue_pct": 1.1,
+    "share_is": "computed from stated figures",
+    "evidence": "RL generates revenue from sales of consumer hardware products, software, and content"
+   }
+  ],
+  "buys": [
+   {
+    "market": "cloud capital spending",
+    "what": "data centers and technical infrastructure",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we have designed and built our own data centers and key portions of our technical infrastructure"
+   },
+   {
+    "market": "semiconductor equipment",
+    "what": "components, power, and network capacity for technical infrastructure",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "depends on the continued availability of components, power, and network capacity"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Meta is an ad-driven internet platform, not a hardware/semiconductor producer; its revenue does not map to listed product markets. Buys are inferred only generally from infrastructure/data center spend language, with no cost breakdown by component given."
+ }
+}

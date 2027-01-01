@@ -1,0 +1,49 @@
+{
+ "key": "20190909-10184",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "flat",
+    "change_pct": 0,
+    "period": "2019 (full year, vs 2018)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "this year\u2019s global server shipments will be roughly on par with the level of the previous year"
+   },
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -4,
+    "period": "2019 (China, full year, YoY)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "total annual server shipments in China for 2019 will drop by about 4% YoY"
+   },
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2020 (hyperscale share of total shipments)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "This share figure is expected to reach the 40% level in 2020"
+   }
+  ],
+  "companies_named": [
+   "Microsoft Azure",
+   "Google",
+   "AWS",
+   "Facebook",
+   "Huawei",
+   "Sugon",
+   "Inspur"
+  ],
+  "summary": "TrendForce expects 2019 global server shipments flat YoY, China shipments down ~4%, and hyperscale server share rising toward 40% by 2020."
+ }
+}

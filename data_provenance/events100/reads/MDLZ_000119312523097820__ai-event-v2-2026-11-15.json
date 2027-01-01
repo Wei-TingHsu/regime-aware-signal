@@ -1,0 +1,19 @@
+{
+ "event_type": "accounting",
+ "material": 0.15,
+ "fcf_outlook": 0.05,
+ "uncertainty": 0.05,
+ "own_stock": 0.0,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "Keurig Dr Pepper",
+   "relation": "peer",
+   "direction": 0.0,
+   "reason": "MDLZ reduced stake below 5% triggering accounting change"
+  }
+ ],
+ "evidence": "This reduction in ownership, to below 5.0% of the outstanding shares of KDP, resulted in a change in accounting for our KDP investment, from equity method investment accounting to accounting for our KDP shares as marketable securities.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

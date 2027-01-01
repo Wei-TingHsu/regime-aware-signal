@@ -1,0 +1,81 @@
+{
+ "key": "20230106-11529",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "other",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 4.7,
+    "period": "1H23",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "global production capacity for power management ICs will increase by 4.7% YoY for 1H23"
+   },
+   {
+    "market": "other",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -7.5,
+    "period": "1H23",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "quotes for power management IC orders are projected to register a sequential drop of 5~10% during 1H23"
+   },
+   {
+    "market": "automotive chips",
+    "quantity": "demand",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "1H23",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "demand remains stable for automotive products thanks to the trend of vehicle electrification"
+   },
+   {
+    "market": "other",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -6.5,
+    "period": "3Q22",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "prices of power management ICs for consumer electronics...began to drop in 3Q22, with the QoQ decline coming to 3~10%"
+   },
+   {
+    "market": "other",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -7.5,
+    "period": "4Q22",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "In 4Q22, prices fell by another 5~10% QoQ for a wide range of consumer power management ICs"
+   }
+  ],
+  "companies_named": [
+   "Texas Instruments",
+   "TI",
+   "ADI",
+   "Infineon",
+   "Renesas",
+   "Onsemi",
+   "STMicroelectronics",
+   "ST",
+   "NXP",
+   "Qualcomm",
+   "MPS",
+   "MediaTek",
+   "Anpec",
+   "GMT",
+   "Leadtrend",
+   "Weltrend",
+   "Silergy",
+   "BPS",
+   "SG Micro"
+  ],
+  "summary": "TrendForce forecasts 4.7% YoY growth in PMIC production capacity for 1H23, with prices falling 5-10% except stable automotive demand."
+ }
+}

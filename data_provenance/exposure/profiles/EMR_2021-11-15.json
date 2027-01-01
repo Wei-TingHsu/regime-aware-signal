@@ -1,0 +1,29 @@
+{
+ "key": "EMR_2021-11-15",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2021-09-30",
+  "revenue_usd_millions": null,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Automation Solutions (measurement & analytical instrumentation, valves, industrial solutions, systems & software) and Commercial & Residential Solutions (climate technologies, tools & home products)",
+    "share_of_revenue_pct": 100,
+    "share_is": "estimated from the description",
+    "evidence": "designs and manufactures products...for customers in a wide range of industrial, commercial and consumer markets"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "steel, copper, cast iron, electronics, rare earth metals, aluminum and brass; plastics and petroleum-based chemicals",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "major requirements for basic raw materials include steel, copper, cast iron, electronics, rare earth metals, aluminum and brass"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Emerson is a diversified industrial automation and climate/tools manufacturer; none of its described products (valves, instrumentation, compressors, tools, appliances) correspond to the listed semiconductor/tech product markets, so no specific market match applies beyond 'other'."
+ }
+}

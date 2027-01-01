@@ -1,0 +1,64 @@
+{
+ "key": "20230830-11812",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 13,
+    "period": "2024 (YoY)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "anticipates YoY bit demand growth rates for DRAM and NAND Flash to be 13% and 16%"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 16,
+    "period": "2024 (YoY)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "anticipates YoY bit demand growth rates for DRAM and NAND Flash to be 13% and 16%"
+   },
+   {
+    "market": "general servers",
+    "quantity": "capital spending",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2024",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "capital expenditure for general-purpose servers is expected to be weakened due to competition from AI servers"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 2.2,
+    "period": "2024",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "annual production growth rate for smartphones in 2024 is estimated to be a modest 2.2%"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 14.7,
+    "period": "2024",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "estimated annual growth rate of average capacity stands at 14.7%"
+   }
+  ],
+  "companies_named": [
+   "Intel",
+   "Apple"
+  ],
+  "summary": "TrendForce forecasts 2024 bit demand growth of 13% (DRAM) and 16% (NAND Flash), modest smartphone production growth, and weaker general-server capex due to AI servers."
+ }
+}

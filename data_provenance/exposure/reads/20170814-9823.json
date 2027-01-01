@@ -1,0 +1,45 @@
+{
+ "key": "20170814-9823",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 30.1,
+    "period": "Q2 2017 vs Q1 2017",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "total server DRAM revenue of the global top three DRAM makers ... jumped by 30.1% compared with the prior quarter"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "Q2 2017",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "ASPs of server DRAM products remained high on continuing undersupply"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "remainder of 2017",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "server DRAM supply is expected remain tight throughout the remainder of 2017"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron"
+  ],
+  "summary": "Top three suppliers' server DRAM revenue rose 30.1% QoQ in Q2 2017 on high ASPs; tight supply expected to persist through 2017."
+ }
+}

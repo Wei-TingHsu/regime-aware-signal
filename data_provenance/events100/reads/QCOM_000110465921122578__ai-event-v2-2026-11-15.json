@@ -1,0 +1,31 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.4,
+ "fcf_outlook": -0.2,
+ "uncertainty": 0.3,
+ "own_stock": -0.1,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "Veoneer (Tier-1 auto supplier, private post-deal)",
+   "relation": "peer",
+   "direction": 0.3,
+   "reason": "shareholders receive cash buyout premium"
+  },
+  {
+   "company": "INTC",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "Mobileye rival ADAS tech gains scale via Qualcomm/Arriver"
+  },
+  {
+   "company": "NVDA",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "competes in autonomous driving compute/software stack"
+  }
+ ],
+ "evidence": "will be converted into the right to receive $37.00 per share in cash",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

@@ -1,0 +1,45 @@
+{
+ "key": "20161102-9577",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 20.7,
+    "period": "October 2016 (month-over-month)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "average contract price of 4GB PC DRAM modules increased over 20% between September and October"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 20,
+    "period": "2017",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "global DRAM industry will post an annual bit supply growth rate of less than 20% for 2017, an eight-year low"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "capital spending",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "2017",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "top three suppliers will either keep their capital expenditures for 2017 at the same level as this year or lower their spending"
+   }
+  ],
+  "companies_named": [
+   "Micron",
+   "SK Hynix",
+   "Samsung"
+  ],
+  "summary": "TrendForce reports October PC DRAM contract prices jumped over 20%, with 2017 DRAM bit supply growth and capex expected to slow."
+ }
+}

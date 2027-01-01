@@ -1,0 +1,49 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.5,
+ "fcf_outlook": 0.3,
+ "uncertainty": 0.25,
+ "own_stock": 0.3,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "RTX",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "aerospace engine supply chain peer, castings demand tightness"
+  },
+  {
+   "company": "Boeing",
+   "relation": "customer",
+   "direction": 0.1,
+   "reason": "commercial aircraft OEM benefits from improved castings supply"
+  },
+  {
+   "company": "Safran",
+   "relation": "peer",
+   "direction": 0.05,
+   "reason": "CFM partner, LEAP engine castings supply relevant"
+  },
+  {
+   "company": "Howmet",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "competing castings/forgings supplier loses exclusivity as GE vertically integrates"
+  },
+  {
+   "company": "Berkshire Partners",
+   "relation": "peer",
+   "direction": 0.0,
+   "reason": "seller, private equity exit"
+  },
+  {
+   "company": "Warburg Pincus",
+   "relation": "peer",
+   "direction": 0.0,
+   "reason": "seller, private equity exit"
+  }
+ ],
+ "evidence": "expected to be accretive -a) to adjusted EPS* and free cash flow* in the first year",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

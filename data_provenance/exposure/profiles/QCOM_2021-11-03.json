@@ -1,0 +1,64 @@
+{
+ "key": "QCOM_2021-11-03",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2021-09-26",
+  "revenue_usd_millions": 33566,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "QCT Handsets revenue (chipsets, Snapdragon platforms, modems for mobile handsets)",
+    "share_of_revenue_pct": 50.1,
+    "share_is": "computed from stated figures",
+    "evidence": "Includes revenues from products sold for use in mobile handsets, excluding RFFE components"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "QCT RFFE (radio frequency front-end) products, substantial portion sold for mobile handsets",
+    "share_of_revenue_pct": 12.4,
+    "share_is": "computed from stated figures",
+    "evidence": "revenues from sales of 4G, 5G sub-6 and mmWave RFFE products, a substantial portion...sold for use in mobile handsets"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "QTL licensing revenues from royalties on CDMA/OFDMA-based device sales",
+    "share_of_revenue_pct": 20.3,
+    "share_is": "computed from stated figures",
+    "evidence": "vast majority of QTL revenues generated through licensees' sales...such as smartphones and other devices"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "QCT Automotive revenue (telematics, connectivity, digital cockpit)",
+    "share_of_revenue_pct": 2.9,
+    "share_is": "computed from stated figures",
+    "evidence": "Includes revenues from products sold for use in automobiles, including telematics, connectivity and digital cockpit"
+   },
+   {
+    "market": "other",
+    "product_in_report": "QCT IoT revenue (consumer, industrial, edge networking products)",
+    "share_of_revenue_pct": 15.1,
+    "share_is": "computed from stated figures",
+    "evidence": "products sold for use in consumer (including computing, voice and music and XR), industrial...and edge networking"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "Fabless purchase of advanced digital/SoC integrated circuits from foundries including TSMC and Samsung",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "primary foundry suppliers...are Global Foundries, Samsung Electronics, SMIC, Taiwan Semiconductor Manufacturing Company and United Microelectronics"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "Analog/mixed-signal, RF and PM integrated circuits fabricated at GlobalFoundries, SMIC, UMC",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "primary foundry suppliers for our various digital, analog/mixed-signal, RF and PM integrated circuits are Global Foundries...SMIC...UMC"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Revenue shares computed from QCT revenue-stream table and consolidated Equipment/Licensing lines; QCT categories (Handsets, RFFE, Automotive, IoT) don't map cleanly to standard product markets, and no cost-of-revenue breakdown by foundry node is disclosed."
+ }
+}

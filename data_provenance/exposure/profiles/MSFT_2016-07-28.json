@@ -1,0 +1,43 @@
+{
+ "key": "MSFT_2016-07-28",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2016-06-30",
+  "revenue_usd_millions": 85320,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Microsoft Surface (\"Surface\") ... and PC accessories",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Devices, including Microsoft Surface (\"Surface\"), phones, and PC accessories."
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "phones (Lumia/Windows Phone)",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "We began manufacturing and selling Microsoft Lumia phones ... streamline our smartphone hardware business."
+   },
+   {
+    "market": "other",
+    "product_in_report": "Office, Windows licensing, server products and cloud services (Azure), Enterprise Services, Gaming, search advertising",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "We develop, license, and support a wide range of software products, services, and devices."
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "third-party contract manufacturers for devices; own manufacturing of phones in Vietnam",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Our devices, other than phones, are primarily manufactured by third-party contract manufacturers."
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Microsoft is primarily a software/cloud/services company; the listed hardware/component markets (NAND, DRAM, servers, chips, etc.) are largely inapplicable. No quantitative revenue or cost breakdown by device/component type is disclosed in this filing."
+ }
+}

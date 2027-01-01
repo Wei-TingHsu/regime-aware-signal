@@ -1,0 +1,37 @@
+{
+ "event_type": "financing or capital return",
+ "material": 0.35,
+ "fcf_outlook": 0.2,
+ "uncertainty": -0.3,
+ "own_stock": 0.5,
+ "market": 0.1,
+ "affected": [
+  {
+   "company": "GS",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "read-through to peer bank capital returns"
+  },
+  {
+   "company": "BAC",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "read-through to peer bank capital returns"
+  },
+  {
+   "company": "MS",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "read-through to peer bank capital returns"
+  },
+  {
+   "company": "WFC",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "read-through to peer bank capital returns"
+  }
+ ],
+ "evidence": "authorized a new common share repurchase program of $50 billion",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

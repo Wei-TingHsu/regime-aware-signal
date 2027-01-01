@@ -1,0 +1,71 @@
+{
+ "key": "INTC_2008-02-20",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2007-12-29",
+  "revenue_usd_millions": null,
+  "sells": [
+   {
+    "market": "general servers",
+    "product_in_report": "Digital Enterprise Group \u2014 microprocessors, chipsets, and motherboards for desktop, enterprise computing, communications infrastructure, and networked storage",
+    "share_of_revenue_pct": 53,
+    "share_is": "stated in the report",
+    "evidence": "Net revenue for the DEG operating segment constituted 53% of our consolidated net revenue in 2007"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Mobility Group \u2014 microprocessors and chipsets designed for the notebook market segment and ultra-mobile devices",
+    "share_of_revenue_pct": 38,
+    "share_is": "stated in the report",
+    "evidence": "Net revenue for the Mobility Group operating segment constituted 38% of our consolidated net revenue in 2007"
+   },
+   {
+    "market": "NAND flash",
+    "product_in_report": "NAND flash memory products primarily used in digital audio players, memory cards, and solid-state drives",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "We offer NAND flash memory products primarily used in digital audio players, memory cards, and system-level applications"
+   },
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Communications infrastructure products\u2014network processors, communications boards, and optical transponders",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "other communications infrastructure products\u2014including network processors, communications boards, and optical transponders"
+   },
+   {
+    "market": "other",
+    "product_in_report": "NOR flash memory, software products/services, and other smaller product lines not separately quantified",
+    "share_of_revenue_pct": 9,
+    "share_is": "computed from stated figures",
+    "evidence": "Residual after DEG (53%) and Mobility (38%) segment shares of consolidated net revenue"
+   }
+  ],
+  "buys": [
+   {
+    "market": "NAND flash",
+    "what": "Manufactured output of IM Flash Technologies (IMFT), a NAND joint venture with Micron",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "We currently purchase 49% of the manufactured output of IMFT"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "Third-party foundries used to manufacture wafers for chipset, networking, and communications products",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we use third-party manufacturing companies (foundries) to manufacture wafers for certain components, including chipset, networking, and communications products"
+   },
+   {
+    "market": "semiconductor equipment",
+    "what": "Capital equipment investments to increase fabrication facility capacity",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we expect to increase the capacity of certain facilities listed above through additional investments in capital equipment"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Report gives segment revenue shares (DEG 53%, Mobility 38%) but no total revenue figure or product-level cost breakdown; many product/market links (e.g., NAND, foundry purchases) are qualitative only."
+ }
+}

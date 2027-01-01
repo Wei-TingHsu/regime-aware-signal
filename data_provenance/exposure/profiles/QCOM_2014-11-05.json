@@ -1,0 +1,50 @@
+{
+ "key": "QCOM_2014-11-05",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2014-09-28",
+  "revenue_usd_millions": 26487,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "QCT integrated circuits and system software for wireless devices, particularly mobile phones, tablets",
+    "share_of_revenue_pct": 70,
+    "share_is": "stated in the report",
+    "evidence": "QCT revenues comprised 70% ... of total consolidated revenues in fiscal 2014"
+   },
+   {
+    "market": "other",
+    "product_in_report": "QTL licensing of CDMA/OFDMA patent portfolio, royalties on wireless devices",
+    "share_of_revenue_pct": 29,
+    "share_is": "stated in the report",
+    "evidence": "As a percent of total 70% 29% ... QTL $7,569"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Nonreportable segments (QMT, Pixtronix, Small Cells, other services)",
+    "share_of_revenue_pct": 1,
+    "share_is": "computed from stated figures",
+    "evidence": "Nonreportable segments $258 ... Intersegment eliminations (5) $253"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "silicon wafers and die purchased from semiconductor manufacturing foundries under fabless model",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we do not own or operate foundries for the production of silicon wafers from which our integrated circuits are made"
+   },
+   {
+    "market": "semiconductor equipment",
+    "what": "third-party suppliers for wafer bump, probe, assembly and final test manufacturing services",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "contract with separate third-party suppliers for manufacturing services such as wafer bump, probe, assembly and final test"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "QCT sells wireless/application-processor chipsets (not a named product market like NAND/DRAM); mapped to 'smartphones' as closest listed market per end-use. QTL licensing royalties don't fit any listed product market, grouped as 'other'."
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "key": "20240829-12276",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -30,
+    "period": "Q2 2024 vs Q1 2024",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Q2 prices dropping over 30% compared to Q1"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -40,
+    "period": "2Q24 YoY",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "40% YoY decline in shipments through retail channels for consumer NAND Flash"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "ongoing",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "ongoing increase in NAND Flash wafer prices"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2025, each quarter",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAM prices are expected to rise gradually each quarter"
+   }
+  ],
+  "companies_named": [],
+  "summary": "TrendForce reports weak H1 2024 memory demand, falling DRAM/NAND spot prices, and expects gradual 2025 DRAM price gains led by HBM3e."
+ }
+}

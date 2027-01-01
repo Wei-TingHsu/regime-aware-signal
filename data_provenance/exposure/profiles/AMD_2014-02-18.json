@@ -1,0 +1,43 @@
+{
+ "key": "AMD_2014-02-18",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2013-12-28",
+  "revenue_usd_millions": 5299,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Computing Solutions segment: x86 microprocessors, APUs, chipsets, embedded processors and dense servers",
+    "share_of_revenue_pct": 58.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Computing Solutions $3,104 ... Total net revenue $5,299"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "embedded processors and dense servers",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "the Computing Solutions segment, comprised of x86 microprocessors ... embedded processors and dense servers"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Graphics and Visual Solutions segment: GPUs, professional graphics, semi-custom SOC products, development services and game console royalties",
+    "share_of_revenue_pct": 41.4,
+    "share_is": "computed from stated figures",
+    "evidence": "Graphics and Visual Solutions $2,193 ... Total net revenue $5,299"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "wafers purchased from GLOBALFOUNDRIES under the Wafer Supply Agreement (WSA)",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "our requirements for wafers will be less than the fixed number of wafers that we agreed to purchase from GF"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "No explicit market-pricing statement; wafer purchase and GPU/CPU segment splits lack finer product-market breakdowns beyond the two reportable segments disclosed."
+ }
+}

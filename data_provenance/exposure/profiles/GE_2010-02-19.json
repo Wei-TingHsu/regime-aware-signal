@@ -1,0 +1,49 @@
+{
+ "key": "GE_2010-02-19",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2009-12-31",
+  "revenue_usd_millions": 84300,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Energy Infrastructure (wind turbines, gas/steam turbines, oil & gas equipment, water treatment)",
+    "share_of_revenue_pct": 23.7,
+    "share_is": "stated in the report",
+    "evidence": "Energy Infrastructure (23.7%, 21.1% and 17.8% of consolidated revenues in 2009, 2008 and 2007"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Technology Infrastructure (aircraft engines, healthcare imaging, transportation locomotives, enterprise solutions)",
+    "share_of_revenue_pct": 27.1,
+    "share_is": "stated in the report",
+    "evidence": "Technology Infrastructure (27.1%, 25.4% and 24.8% of consolidated revenues in 2009, 2008 and 2007"
+   },
+   {
+    "market": "other",
+    "product_in_report": "NBC Universal (media, entertainment, broadcast)",
+    "share_of_revenue_pct": 9.8,
+    "share_is": "stated in the report",
+    "evidence": "NBC Universal (NBCU) (9.8%, 9.3% and 8.9% of consolidated revenues in 2009, 2008 and 2007"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Capital Finance (commercial loans, leases, consumer finance)",
+    "share_of_revenue_pct": 32.3,
+    "share_is": "stated in the report",
+    "evidence": "Capital Finance (32.3%, 36.7% and 38.4% of consolidated revenues in 2009, 2008 and 2007"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Consumer & Industrial (home appliances, lighting, electrical equipment)",
+    "share_of_revenue_pct": 6.2,
+    "share_is": "stated in the report",
+    "evidence": "Consumer & Industrial (6.2%, 6.4% and 7.3% of consolidated revenues in 2009, 2008 and 2007"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "GE in 2009 was a diversified conglomerate (energy, aviation, healthcare, media, financial services, appliances); none of its products/segments correspond to the listed semiconductor/tech product markets, so no mapping to those categories is possible."
+ }
+}

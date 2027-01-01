@@ -1,0 +1,29 @@
+{
+ "key": "MSFT_2020-07-30",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2020-06-30",
+  "revenue_usd_millions": 143015,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "software, cloud services, devices, gaming, search, and other technology products",
+    "share_of_revenue_pct": 100,
+    "share_is": "estimated from the description",
+    "evidence": "develop and support software, services, devices, and solutions that deliver new value for customers"
+   }
+  ],
+  "buys": [
+   {
+    "market": "cloud capital spending",
+    "what": "continued investment in datacenters and other hybrid and edge infrastructure to support our services",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "Our strategy requires continued investment in datacenters and other hybrid and edge infrastructure to support our services"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Microsoft's reported businesses (software, cloud services, devices, gaming, search) do not map to the listed semiconductor/hardware commodity markets; no revenue or cost breakdown by those specific product markets is disclosed."
+ }
+}

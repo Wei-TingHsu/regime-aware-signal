@@ -1,0 +1,36 @@
+{
+ "key": "MSFT_2012-07-26",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2012-06-30",
+  "revenue_usd_millions": 75379,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "software products and services (Windows, Server and Tools, Online Services, Microsoft Business Division/Office) and entertainment/devices (Xbox 360, Kinect, Windows Phone)",
+    "share_of_revenue_pct": 100,
+    "share_is": "estimated from the description",
+    "evidence": "develop and market software, services, and hardware... delivering relevant online advertising"
+   }
+  ],
+  "buys": [
+   {
+    "market": "DRAM",
+    "what": "supporting embedded dynamic random access memory chips are purchased from Taiwan Semiconductor Manufacturing Company",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "embedded dynamic random access memory chips are purchased from Taiwan Semiconductor Manufacturing Company"
+   },
+   {
+    "market": "other",
+    "what": "integrated central processing unit/graphics processing unit purchased from IBM for Xbox 360",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "The integrated central processing unit/graphics processing unit is purchased from IBM"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Microsoft is a diversified software/services/hardware company; none of its segments correspond directly to the listed commodity hardware/semiconductor markets, so revenue is classified as 'other'. Revenue figure derived indirectly from R&D-as-% disclosure, not stated directly."
+ }
+}

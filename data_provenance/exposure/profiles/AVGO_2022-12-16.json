@@ -1,0 +1,85 @@
+{
+ "key": "AVGO_2022-12-16",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2022-10-30",
+  "revenue_usd_millions": 33203,
+  "sells": [
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Ethernet switching and routing merchant silicon, optical and copper PHYs, fiber optic transmitter and receiver components",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Ethernet switching and routing merchant silicon ... Optical and copper PHYs ... Fiber optic transmitter and receiver components"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "SAS and RAID controllers and adapters, PCIe switches, Ethernet NIC for Servers and Storage Systems",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Servers and Storage Systems ... SAS and RAID controllers and adapters, PCIe switches, Ethernet NIC"
+   },
+   {
+    "market": "hard disk drives",
+    "product_in_report": "Read channel-based SoCs and preamplifiers sold to HDD OEMs",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "We provide read channel-based SoCs and preamplifiers to HDD OEMs."
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "product_in_report": "Custom flash controllers sold to SSD OEMs",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "We also provide custom flash controllers to SSD OEMs."
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "RF front end modules and filters, Wi-Fi/Bluetooth/GPS SoCs, touch controllers for mobile devices",
+    "share_of_revenue_pct": 20,
+    "share_is": "stated in the report",
+    "evidence": "aggregate sales to Apple Inc. ... accounted for approximately 20% of our net revenue"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive Ethernet products, including PHYs, switches and camera microcontrollers",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "automotive Ethernet products, including PHYs, switches and camera microcontrollers, to meet growing consumer demand"
+   },
+   {
+    "market": "displays and panels",
+    "product_in_report": "Products used in electronic displays",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "used in end products such as ... set-top boxes ... and electronic displays"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Infrastructure software (mainframe, distributed, cyber security, FC SAN)",
+    "share_of_revenue_pct": 22,
+    "share_is": "stated in the report",
+    "evidence": "Infrastructure software 7,385 ... 22% ... Total net revenue 100%"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "Front-end wafer manufacturing outsourced to external foundries including TSMC",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "majority of our front-end wafer manufacturing operations is outsourced to external foundries, including ... TSMC"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "Outsourcing of commodity CMOS processes to foundries",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "outsourcing commodity processes such as standard CMOS"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Report gives only segment-level revenue split (semiconductor solutions 78%, infrastructure software 22%); no per-product-market revenue or cost percentages are disclosed, so most shares are unquantified estimates."
+ }
+}

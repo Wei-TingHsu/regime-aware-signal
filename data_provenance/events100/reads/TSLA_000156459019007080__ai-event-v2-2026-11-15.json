@@ -1,0 +1,25 @@
+{
+ "event_type": "guidance update",
+ "material": 0.3,
+ "fcf_outlook": -0.1,
+ "uncertainty": 0.5,
+ "own_stock": -0.3,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "GM",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "Tesla price hikes reduce EV price competitiveness"
+  },
+  {
+   "company": "F",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "Tesla price hikes reduce EV price competitiveness"
+  }
+ ],
+ "evidence": "we will only close about half as many stores, but the cost savings are therefore only about half",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

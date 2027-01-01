@@ -1,0 +1,39 @@
+{
+ "key": "20170927-9876",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 42.9,
+    "period": "2018",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "the global NAND Flash bit supply growth rate is currently projected at 42.9%"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 37.7,
+    "period": "2018",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "the bit demand growth rate is projected at 37.7%"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Toshiba",
+   "Western Digital",
+   "Micron",
+   "Intel",
+   "Bain Capital"
+  ],
+  "summary": "TrendForce forecasts 2018 NAND Flash bit supply up 42.9% and demand up 37.7%, rebalancing the market after 2017 undersupply."
+ }
+}

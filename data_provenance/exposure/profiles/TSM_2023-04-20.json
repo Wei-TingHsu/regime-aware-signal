@@ -1,0 +1,50 @@
+{
+ "key": "TSM_2023-04-20",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2022-12-31",
+  "revenue_usd_millions": 73670,
+  "sells": [
+   {
+    "market": "foundry wafers, leading edge",
+    "product_in_report": "Wafer revenue by technology resolution: 5-nanometer, 7-nanometer, 10-nanometer, 16-nanometer",
+    "share_of_revenue_pct": 57.5,
+    "share_is": "computed from stated figures",
+    "evidence": "5-nanometer $508,689.9; 7-nanometer $535,153.8; 16-nanometer $258,544.3 (NT$ millions) of Wafer revenue"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "product_in_report": "Wafer revenue by technology resolution: 20-nanometer down to 0.25 micron and above",
+    "share_of_revenue_pct": 30.5,
+    "share_is": "computed from stated figures",
+    "evidence": "28-nanometer $206,611.9; 40/45-nanometer $145,546.2; 0.25 micron and above $26,395.3 (NT$ millions)"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Others (non-wafer revenue, e.g., mask making and other services)",
+    "share_of_revenue_pct": 12.0,
+    "share_is": "computed from stated figures",
+    "evidence": "Wafer $1,991,855.9; Others $272,035.4 (NT$ millions) of total net revenue"
+   }
+  ],
+  "buys": [
+   {
+    "market": "semiconductor equipment",
+    "what": "equipment necessary for manufacturing, obtained from a limited number of suppliers",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "obtain...equipment that is necessary for us to remain competitive...available from a limited number of suppliers"
+   },
+   {
+    "market": "other",
+    "what": "raw materials such as silicon wafers, gases, chemicals, and photoresist",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "raw materials, such as silicon wafers, gases, chemicals, and photoresist, on a timely basis"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "TSMC sells foundry wafer fabrication services; revenue also disclosed by end-market platform (HPC, smartphone, IoT, automotive) not reproduced here to avoid double counting with node-based wafer data."
+ }
+}

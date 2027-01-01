@@ -1,0 +1,28 @@
+{
+ "key": "GOOG_2022-02-02",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2021-12-31",
+  "revenue_usd_millions": 257637,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "Hardware generates revenues from sales of Fitbit wearable devices, Google Nest home products, Pixel phones, and other devices.",
+    "share_of_revenue_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "Hardware generates revenues from sales of ... Pixel phones, and other devices."
+   },
+   {
+    "market": "other",
+    "product_in_report": "Advertising (Search, YouTube, Network), Google Play, Google Cloud (GCP, Workspace), Other Bets (health technology, internet services)",
+    "share_of_revenue_pct": 95,
+    "share_is": "estimated from the description",
+    "evidence": "Google Services generates revenues primarily by delivering both performance and brand advertising"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Alphabet is an internet/advertising/cloud-services company, not a semiconductor or hardware-component maker; none of the listed chip/hardware markets apply except a small Pixel phone hardware line with no disclosed revenue share. No cost/purchase breakdown by these markets is given."
+ }
+}

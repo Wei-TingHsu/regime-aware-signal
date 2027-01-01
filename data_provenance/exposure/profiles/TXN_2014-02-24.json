@@ -1,0 +1,43 @@
+{
+ "key": "TXN_2014-02-24",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2013-12-31",
+  "revenue_usd_millions": 12200,
+  "sells": [
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive end market using Analog, Embedded Processing and other TI semiconductors",
+    "share_of_revenue_pct": 13,
+    "share_is": "stated in the report",
+    "evidence": "Automotive (13% of product revenue)"
+   },
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Communications equipment market: enterprise switching, residential gateway, telecom infrastructure, wireless infrastructure",
+    "share_of_revenue_pct": 16,
+    "share_is": "estimated from the description",
+    "evidence": "Communications equipment (16% of product revenue)"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Industrial, Personal electronics, Enterprise systems, Calculators markets (analog, embedded, DLP, ASIC, legacy wireless, royalties)",
+    "share_of_revenue_pct": 71,
+    "share_is": "computed from stated figures",
+    "evidence": "Industrial (24%)... Personal electronics (37%)... Enterprise systems (6%)... Calculators (4%)"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "Wafers sourced from external foundries to supplement internal fabrication capacity",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "we sourced about 20 percent of our total wafers from external foundries"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "TI's products are analog/embedded chips sold across broad end markets (industrial, personal electronics, communications, enterprise, automotive, calculators); only automotive and communications map cleanly to the given product-market list. No cost-share data for foundry wafers by technology node."
+ }
+}

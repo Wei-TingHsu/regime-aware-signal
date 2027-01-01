@@ -1,0 +1,43 @@
+{
+ "key": "AMD_2013-02-21",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2012-12-29",
+  "revenue_usd_millions": 5422,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "microprocessors for desktop PCs and notebook PCs, chipsets and embedded processors",
+    "share_of_revenue_pct": 74,
+    "share_is": "estimated from the description",
+    "evidence": "Computing Solutions net revenue of $4.0 billion in 2012 decreased by 20%"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "microprocessors for servers",
+    "share_of_revenue_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "Unit shipments and average selling price of our microprocessors for servers decreased"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Graphics segment: graphics, video and multimedia products, game console revenue",
+    "share_of_revenue_pct": 26,
+    "share_is": "computed from stated figures",
+    "evidence": "Graphics $1,417 million net revenue in 2012"
+   }
+  ],
+  "buys": [
+   {
+    "market": "semiconductor equipment",
+    "what": "GLOBALFOUNDRIES Inc. wafer supply agreement for manufacturing",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "future payments to GLOBALFOUNDRIES Inc. (GF) under the wafer supply agreement (WSA)"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Revenue split only by segment (Computing Solutions, Graphics), not by precise product market categories like CPUs vs servers; estimates approximate."
+ }
+}

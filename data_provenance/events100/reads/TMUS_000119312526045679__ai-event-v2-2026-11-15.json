@@ -1,0 +1,31 @@
+{
+ "event_type": "guidance update",
+ "material": 0.7,
+ "fcf_outlook": 0.6,
+ "uncertainty": -0.3,
+ "own_stock": 0.6,
+ "market": 0.1,
+ "affected": [
+  {
+   "company": "VZ",
+   "relation": "competitor",
+   "direction": -0.3,
+   "reason": "TMUS share gains and network leadership pressure rivals"
+  },
+  {
+   "company": "AMZN",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "growth in edge/AI/advertising businesses"
+  },
+  {
+   "company": "GOOG",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "TMUS advertising expansion competes with ad platforms"
+  }
+ ],
+ "evidence": "raised the bar on what customers, stockholders, and the industry can expect from the Un-carrier",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

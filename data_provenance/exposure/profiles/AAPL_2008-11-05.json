@@ -1,0 +1,64 @@
+{
+ "key": "AAPL_2008-11-05",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2008-09-27",
+  "revenue_usd_millions": 32479,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Total Mac net sales (Desktops and Portables)",
+    "share_of_revenue_pct": 43.95,
+    "share_is": "computed from stated figures",
+    "evidence": "Total Mac net sales 14,276 ... Total net sales $32,479"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "iPhone and related products and services",
+    "share_of_revenue_pct": 5.68,
+    "share_is": "computed from stated figures",
+    "evidence": "iPhone and related products and services (e) 1,844"
+   },
+   {
+    "market": "other",
+    "product_in_report": "iPod, other music related products and services, peripherals, software/service and other sales",
+    "share_of_revenue_pct": 50.37,
+    "share_is": "computed from stated figures",
+    "evidence": "iPod 9,153; Other music related products and services 3,340; Peripherals 1,659; Software, service, and other 2,207"
+   }
+  ],
+  "buys": [
+   {
+    "market": "NAND flash",
+    "what": "NAND flash memory used in iPods and iPhones",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "key components ... including ... NAND flash memory ... subject at times to industry-wide shortages and significant commodity pricing fluctuations"
+   },
+   {
+    "market": "DRAM",
+    "what": "dynamic random access memory (DRAM) used in Macs",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "dynamic random access memory (\u201cDRAM\u201d) ... subject at times to industry-wide shortages and significant commodity pricing fluctuations"
+   },
+   {
+    "market": "displays and panels",
+    "what": "certain LCDs used in Macs, iPods, and displays",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "certain key components including ... certain LCDs ... currently obtained ... from single or limited sources"
+   },
+   {
+    "market": "other",
+    "what": "microprocessors, enclosures, optical drives, and application-specific integrated circuits (ASICs)",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "certain key components including, but not limited to microprocessors, enclosures, certain optical drives, and ... ASICs"
+   }
+  ],
+  "priced_by_market": true,
+  "note": "Revenue breakdown uses the 10-K's 'Net sales by Product' table; iPod/peripherals/software mapped to 'other' as no closer category exists. Buy-side shares not quantified in report."
+ }
+}

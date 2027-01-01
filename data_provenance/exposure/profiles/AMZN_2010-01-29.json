@@ -1,0 +1,29 @@
+{
+ "key": "AMZN_2010-01-29",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2009-12-31",
+  "revenue_usd_millions": 24509,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "millions of unique products sold by us and third parties across dozens of product categories; retail websites in North America and International segments",
+    "share_of_revenue_pct": 100,
+    "share_is": "stated in the report",
+    "evidence": "offers Earth's Biggest Selection... enable millions of unique products to be sold by us and by third parties across dozens of product categories"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "products for resale through retail websites; no specific component or semiconductor purchases disclosed",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Cost of sales $18,978 million"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Amazon in FY2009 is an e-commerce retailer (plus nascent AWS and Kindle hardware); none of the listed semiconductor/tech hardware product markets apply. Report gives no breakdown by product category, only North America/International segments."
+ }
+}

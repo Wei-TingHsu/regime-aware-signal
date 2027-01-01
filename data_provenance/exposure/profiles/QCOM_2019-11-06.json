@@ -1,0 +1,57 @@
+{
+ "key": "QCOM_2019-11-06",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2019-09-29",
+  "revenue_usd_millions": 24273,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "QCT integrated circuits (MSM, Snapdragon, RF, PM, connectivity) for mobile devices, primarily smartphones",
+    "share_of_revenue_pct": 60,
+    "share_is": "computed from stated figures",
+    "evidence": "use in a broad range of devices... including mobile devices (primarily smartphones), tablets, laptops... QCT $14,639 / 60% of total"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "QTL patent licensing royalties on CDMA2000-, WCDMA- and LTE-based wireless products",
+    "share_of_revenue_pct": 19,
+    "share_is": "computed from stated figures",
+    "evidence": "vast majority of QTL revenues have been generated through our licensees' sales of... such as smartphones and feature phones"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "Licensing revenues from Apple settlement (device royalties)",
+    "share_of_revenue_pct": 19,
+    "share_is": "computed from stated figures",
+    "evidence": "Other unallocated revenues in fiscal 2019 were comprised of licensing revenues resulting from the settlement with Apple"
+   },
+   {
+    "market": "other",
+    "product_in_report": "QSI strategic investment and development-contract revenues; QGOV and other nonreportable segments",
+    "share_of_revenue_pct": 2,
+    "share_is": "computed from stated figures",
+    "evidence": "QSI $152 million, 1% of total; nonreportable segments $168 million"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "Digital/application-processor die purchased in wafer or die form from foundries such as TSMC and Samsung",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "primary foundry suppliers...Samsung Electronics...Taiwan Semiconductor Manufacturing Company (TSMC)"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "Analog/mixed-signal, RF and PM integrated circuits from GlobalFoundries, SMIC and UMC",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "primary foundry suppliers for our various digital, analog/mixed-signal, RF and PM integrated circuits are Global Foundries...UMC"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Report gives segment-level revenue splits (QCT, QTL, QSI) but not product/market-level percentages; smartphone share is inferred from qualitative 'primarily smartphones' language, not an explicit figure."
+ }
+}

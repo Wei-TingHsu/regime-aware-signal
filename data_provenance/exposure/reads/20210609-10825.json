@@ -1,0 +1,43 @@
+{
+ "key": "20210609-10825",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 10.5,
+    "period": "3Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "graphics DRAM contract prices are expected to rise by 8-13% QoQ"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "3Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "undersupply situation is expected to persist through 3Q21"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "3Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Demand from miners for graphics cards are expected to be relatively muted"
+   }
+  ],
+  "companies_named": [
+   "Nvidia"
+  ],
+  "summary": "TrendForce forecasts graphics DRAM contract prices to rise 8-13% QoQ in 3Q21 amid tight supply, while spot prices fall due to weaker crypto-driven demand."
+ }
+}

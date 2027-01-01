@@ -1,0 +1,28 @@
+{
+ "key": "AMD_2020-02-04",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2019-12-28",
+  "revenue_usd_millions": 6731,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "desktop and notebook processors and chipsets, discrete and integrated graphics processing units (GPUs)",
+    "share_of_revenue_pct": 70,
+    "share_is": "computed from stated figures",
+    "evidence": "Computing and Graphics $4,709 million net revenue of $6,731 million total"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "server and embedded processors, semi-custom System-on-Chip (SoC) products...for game consoles",
+    "share_of_revenue_pct": 30,
+    "share_is": "computed from stated figures",
+    "evidence": "Enterprise, Embedded and Semi-Custom $2,022 million net revenue of $6,731 million total"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Report gives only two broad segment totals (Computing & Graphics; Enterprise, Embedded & Semi-Custom) mixing CPUs, GPUs, servers, and console SoCs without further product-level revenue split; no supplier/cost breakdown or market-pricing statement is provided."
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "key": "CSCO_2021-09-09",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2021-07-31",
+  "revenue_usd_millions": 49818,
+  "sells": [
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Infrastructure Platforms (switching, routing, wireless, data center products)",
+    "share_of_revenue_pct": 54.4,
+    "share_is": "computed from stated figures",
+    "evidence": "Infrastructure Platforms $27,109 ... Total $49,818"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Applications, Security, Other Products, and Services",
+    "share_of_revenue_pct": 45.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Applications 5,504; Security 3,382; Other Products 19; Services 13,804"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "component costs, including semiconductors, amid supply chain constraints",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "increased costs (i.e. component costs, broker fees, expedited freight...) including semiconductors"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Cisco is a networking equipment maker; revenue is reported by product category (Infrastructure Platforms, Applications, Security, Other) and geography, not by the semiconductor/memory/foundry markets listed, so most categories map to 'other'. No cost breakdown by component type is given."
+ }
+}

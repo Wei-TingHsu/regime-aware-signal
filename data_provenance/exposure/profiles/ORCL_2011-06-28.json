@@ -1,0 +1,78 @@
+{
+ "key": "ORCL_2011-06-28",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2011-05-31",
+  "revenue_usd_millions": 35622,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "new software licenses (database, middleware, applications)",
+    "share_of_revenue_pct": 26,
+    "share_is": "stated in the report",
+    "evidence": "New software license revenues represented 26%, 28%, and 31% of total revenues in fiscal 2011"
+   },
+   {
+    "market": "other",
+    "product_in_report": "software license updates and product support",
+    "share_of_revenue_pct": 42,
+    "share_is": "stated in the report",
+    "evidence": "software license updates and product support revenues represented 42%, 49% and 50% of our total revenues"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "hardware systems products (servers and storage products, networking components)",
+    "share_of_revenue_pct": 12,
+    "share_is": "stated in the report",
+    "evidence": "Our hardware systems products represented 12% and 6% of our total revenues in fiscal 2011 and 2010"
+   },
+   {
+    "market": "other",
+    "product_in_report": "hardware systems support",
+    "share_of_revenue_pct": 7,
+    "share_is": "stated in the report",
+    "evidence": "Our hardware systems support revenues represented 7% and 3% of our total revenues in fiscal 2011 and 2010"
+   },
+   {
+    "market": "other",
+    "product_in_report": "consulting services",
+    "share_of_revenue_pct": 8,
+    "share_is": "stated in the report",
+    "evidence": "Consulting revenues represented 8%, 10% and 14% of total revenues in fiscal 2011"
+   },
+   {
+    "market": "cloud capital spending",
+    "product_in_report": "Cloud Services (managed services, Advanced Customer Services)",
+    "share_of_revenue_pct": 4,
+    "share_is": "stated in the report",
+    "evidence": "Cloud Services revenues represented 4% of total revenues in fiscal 2011"
+   },
+   {
+    "market": "other",
+    "product_in_report": "education/training services",
+    "share_of_revenue_pct": 1,
+    "share_is": "stated in the report",
+    "evidence": "Education revenues represented 1% of total revenues in each of fiscal 2011 and 2010"
+   }
+  ],
+  "buys": [
+   {
+    "market": "semiconductor equipment",
+    "what": "SPARC microprocessor components via long-standing relationship with Fujitsu for server manufacturing",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "long-standing relationship with Fujitsu Limited for the development, manufacturing and marketing of certain of our SPARC server components"
+   },
+   {
+    "market": "other",
+    "what": "x86 server microprocessor platforms from Intel Corporation",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "x86 servers are primarily based on microprocessor platforms from Intel Corporation"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Oracle is a software/hardware systems/services company, not a component-level semiconductor or hardware commodity producer; listed product markets map poorly to its segments. Figures reflect broad business-segment revenue shares, not specific product-market categories in the taxonomy."
+ }
+}

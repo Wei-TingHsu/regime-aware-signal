@@ -1,0 +1,19 @@
+{
+ "event_type": "regulatory",
+ "material": 0.4,
+ "fcf_outlook": 0.3,
+ "uncertainty": -0.2,
+ "own_stock": 0.4,
+ "market": 0.05,
+ "affected": [
+  {
+   "company": "Discover (part of COF)",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "similar CCAR regime"
+  }
+ ],
+ "evidence": "the Company\u2019s preliminary Stress Capital Buffer Requirement ... is 4.5 percent, effective October 1, 2025... previously disclosed SCB of 5.5 percent",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

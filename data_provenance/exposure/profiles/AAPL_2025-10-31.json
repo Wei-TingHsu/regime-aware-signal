@@ -1,0 +1,57 @@
+{
+ "key": "AAPL_2025-10-31",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2025-09-27",
+  "revenue_usd_millions": 416161,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "iPhone",
+    "share_of_revenue_pct": 50.4,
+    "share_is": "computed from stated figures",
+    "evidence": "iPhone $209,586 ... Total net sales $416,161"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Mac",
+    "share_of_revenue_pct": 8.1,
+    "share_is": "computed from stated figures",
+    "evidence": "Mac net sales $33,708 million of total net sales $416,161"
+   },
+   {
+    "market": "other",
+    "product_in_report": "iPad",
+    "share_of_revenue_pct": 6.7,
+    "share_is": "computed from stated figures",
+    "evidence": "iPad net sales $28,023 million"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Wearables, Home and Accessories",
+    "share_of_revenue_pct": 8.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Wearables, Home and Accessories net sales $35,686 million"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Services (advertising, AppleCare, cloud, digital content, payment)",
+    "share_of_revenue_pct": 26.2,
+    "share_is": "computed from stated figures",
+    "evidence": "Services net sales $109,158 million, 14% increase"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "components for hardware products, some single- or limited-sourced, subject to commodity pricing fluctuations",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "many components used by the Company ... are at times subject to industry-wide shortage and significant commodity pricing fluctuations"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Apple's 10-K discloses only device/service category revenue (iPhone, Mac, iPad, Wearables, Services) and geographic segments; no breakdown of underlying chip/component markets (NAND, DRAM, foundry, etc.) is provided, so buy-side market mapping is highly uncertain."
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "key": "20260428-13023",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "other",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2H26",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "support a transition from price stability to moderate price increases in 2H26"
+   },
+   {
+    "market": "other",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 3.37,
+    "period": "April 2026",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "book-to-bill (BB) ratio improved from 0.89 in March to 0.92 in April"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2H26",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Demand allocations between 1H and 2H are now likely to shift toward 55:45"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2Q26",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Strong demand from AI servers has prompted Japanese and Korean manufacturers to reallocate capacity"
+   }
+  ],
+  "companies_named": [
+   "Dell",
+   "HP",
+   "Quanta",
+   "Wistron",
+   "Compal",
+   "Taiyo Yuden",
+   "YAGEO",
+   "Walsin Technology Corporation (WTC)",
+   "Murata",
+   "Samsung Electro-Mechanics"
+  ],
+  "summary": "MLCC market splits: strong AI-server demand lifts capacity use and prices, while weak consumer/PC demand risks a softer 2H26 peak season."
+ }
+}

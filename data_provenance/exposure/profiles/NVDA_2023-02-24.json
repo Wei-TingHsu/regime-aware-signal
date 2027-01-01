@@ -1,0 +1,71 @@
+{
+ "key": "NVDA_2023-02-24",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2023-01-29",
+  "revenue_usd_millions": 26974,
+  "sells": [
+   {
+    "market": "AI accelerators and AI servers",
+    "product_in_report": "Data Center accelerated computing platform (GPUs, DPUs, networking, CUDA software) for AI/HPC",
+    "share_of_revenue_pct": 55.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Data Center $ 15,005 ... Total revenue $ 26,974"
+   },
+   {
+    "market": "other",
+    "product_in_report": "GeForce RTX/GTX GPUs for gaming desktop and laptop PCs, GeForce NOW, SHIELD",
+    "share_of_revenue_pct": 33.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Gaming 9,067 ... Total revenue $ 26,974"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Quadro/NVIDIA RTX GPUs for professional visualization, vGPU software, Omniverse",
+    "share_of_revenue_pct": 5.7,
+    "share_is": "computed from stated figures",
+    "evidence": "Professional Visualization 1,544 ... Total revenue $ 26,974"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive AI Cockpit, autonomous driving development, DRIVE Hyperion platform",
+    "share_of_revenue_pct": 3.3,
+    "share_is": "computed from stated figures",
+    "evidence": "Automotive 903 ... Total revenue $ 26,974"
+   },
+   {
+    "market": "other",
+    "product_in_report": "OEM & Other revenue (including CMP and other products)",
+    "share_of_revenue_pct": 1.7,
+    "share_is": "computed from stated figures",
+    "evidence": "OEM & Other 455 ... Total revenue $ 26,974"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "semiconductor wafers produced by TSMC and Samsung Electronics",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we utilize suppliers, such as Taiwan Semiconductor Manufacturing Company Limited and Samsung Electronics ... to produce our semiconductor wafers"
+   },
+   {
+    "market": "DRAM",
+    "what": "memory purchased from Micron, Samsung, and SK Hynix",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we purchase ... memory from Micron Technology, Samsung Semiconductor, Inc., ... and SK Hynix"
+   },
+   {
+    "market": "semiconductor equipment",
+    "what": "test equipment from Advantest and Chroma ATE for incoming quality assurance",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "test equipment purchased from industry-leading suppliers such as Advantest America Inc. and Chroma ATE Inc."
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Revenue split by 'specialized markets' table; GPU/graphics products lack exact category matches so mapped to 'other'. Memory type (DRAM vs HBM) and wafer node (leading vs mature) not specified; no cost-share percentages given for purchases."
+ }
+}

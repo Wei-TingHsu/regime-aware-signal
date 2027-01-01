@@ -1,0 +1,43 @@
+{
+ "key": "AAPL_2019-10-31",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2019-09-28",
+  "revenue_usd_millions": 260174,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "iPhone",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from description",
+    "evidence": "iPhone is the Company\u2019s line of smartphones based on its iOS operating system"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Mac",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from description",
+    "evidence": "Mac is the Company\u2019s line of personal computers based on its macOS operating system"
+   },
+   {
+    "market": "other",
+    "product_in_report": "iPad, Wearables, Home and Accessories, and Services (App Store, AppleCare, iCloud, licensing, Apple Music, etc.)",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from description",
+    "evidence": "iPad is the Company\u2019s line of multi-purpose tablets... Services... sells a variety of related services"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "components from single or limited source suppliers; custom components; manufacturing by outsourcing partners located primarily in Asia",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from description",
+    "evidence": "certain components are currently obtained from single or limited sources... manufactured by outsourcing partners... located primarily in Asia"
+   }
+  ],
+  "priced_by_market": true,
+  "note": "Report provides no numeric revenue breakdown by product/service line in the excerpt, only by geographic segment; product shares are qualitative only, not quantifiable from text."
+ }
+}

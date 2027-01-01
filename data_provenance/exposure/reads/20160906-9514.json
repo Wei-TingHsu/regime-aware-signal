@@ -1,0 +1,72 @@
+{
+ "key": "20160906-9514",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 10,
+    "period": "fourth quarter 2016 (sequential)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAM contract prices in particular will post another sequential increase of over 10%."
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "fourth quarter 2016",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "NAND Flash prices will continue to go up in the fourth quarter."
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "third quarter 2016",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Demand has started to outpace supply in the NAND Flash market during the third quarter."
+   },
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 20,
+    "period": "second half of 2016 vs first half",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Server orders going to Taiwan-based OEMs in the second half of 2016 have increased by almost 20%."
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 8,
+    "period": "third quarter 2016 (sequential)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "HP and Dell have increased their respective notebook shipments by more than 8% sequentially."
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Toshiba",
+   "SanDisk",
+   "Micron",
+   "HP",
+   "Dell",
+   "Apple",
+   "Huawei",
+   "Vivo",
+   "OPPO"
+  ],
+  "summary": "TrendForce forecasts Q4 DRAM and NAND Flash price rises amid strong mobile, server, and notebook demand growth."
+ }
+}

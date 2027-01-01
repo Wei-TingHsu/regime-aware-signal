@@ -1,0 +1,46 @@
+{
+ "key": "20151104-9068",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 3.7,
+    "period": "Q4 2015 vs Q3 2015",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "around 345.9 million smartphones will be shipped this fourth quarter, up 3.7% from the third quarter"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -5,
+    "period": "fourth quarter 2015",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "limit the decline of its average selling price to within 5% during the fourth quarter"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -7,
+    "period": "first half of 2016",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "mobile DRAM is forecast to again experience quarterly price declines of 6~8% due to falling demand and increasing supply"
+   }
+  ],
+  "companies_named": [
+   "Apple",
+   "Samsung",
+   "SK Hynix",
+   "Micron"
+  ],
+  "summary": "Smartphone shipments to rise in Q4 2015, limiting mobile DRAM price decline to 5%; steeper 6-8% declines forecast for H1 2016."
+ }
+}

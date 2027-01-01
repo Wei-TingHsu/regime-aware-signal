@@ -1,0 +1,50 @@
+{
+ "key": "TSM_2020-04-15",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2019-12-31",
+  "revenue_usd_millions": 35774,
+  "sells": [
+   {
+    "market": "foundry wafers, leading edge",
+    "product_in_report": "Wafer revenue by resolution \u2014 7-nanometer and 10-nanometer",
+    "share_of_revenue_pct": 25.5,
+    "share_is": "computed from stated figures",
+    "evidence": "7-nanometer $249,548.1 ... 10-nanometer $23,266.4 ... Wafer revenue $927,317.3"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "product_in_report": "Wafer revenue by resolution \u2014 16nm down to 0.25 micron and above",
+    "share_of_revenue_pct": 61.2,
+    "share_is": "computed from stated figures",
+    "evidence": "16-nanometer $186,700.9 ... 0.25 micron and above $19,935.1 ... Wafer revenue $927,317.3"
+   },
+   {
+    "market": "other",
+    "product_in_report": "\"Others\" non-wafer product revenue (e.g., mask making, packaging/testing services)",
+    "share_of_revenue_pct": 13.3,
+    "share_is": "computed from stated figures",
+    "evidence": "Wafer $927,317.3 Others $142,668.1 $1,069,985.4"
+   }
+  ],
+  "buys": [
+   {
+    "market": "semiconductor equipment",
+    "what": "equipment and related services obtained from a limited number of suppliers",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "ability to obtain an appropriate amount of equipment and related services from a limited number of suppliers"
+   },
+   {
+    "market": "other",
+    "what": "raw materials such as silicon wafers, gases, chemicals, and photoresist",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "obtain adequate supplies of raw materials, such as silicon wafers, gases, chemicals, and photoresist"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "TSMC is a foundry; revenue broken out by process node (resolution) and separately by end-use platform (smartphone, HPC, IoT, automotive, DCE). Only the node-based wafer breakdown was used for 'sells' to avoid double counting; no percentages are given for purchased raw materials or equipment."
+ }
+}

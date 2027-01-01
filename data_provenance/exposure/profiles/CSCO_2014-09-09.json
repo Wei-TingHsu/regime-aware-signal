@@ -1,0 +1,43 @@
+{
+ "key": "CSCO_2014-09-09",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2014-07-26",
+  "revenue_usd_millions": 47142,
+  "sells": [
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Switching, NGN Routing, Service Provider Video, Collaboration, Wireless, and Security product categories",
+    "share_of_revenue_pct": 70.5,
+    "share_is": "computed from stated figures",
+    "evidence": "Switching $14,056M; NGN Routing $7,662M; Service Provider Video $3,969M; Collaboration $3,734M; Wireless $2,265M; Security $1,566M"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "Data Center (Cisco Unified Computing System products)",
+    "share_of_revenue_pct": 5.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Data Center $2,640 ... sales growth of our Cisco Unified Computing System products across all geographic segments"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Service revenue and Other Products category (emerging technology products, Linksys, etc.)",
+    "share_of_revenue_pct": 23.9,
+    "share_is": "computed from stated figures",
+    "evidence": "Service $10,970; Other Products $280; percentage of product revenue 0.7%"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "memory components manufactured by a single supplier used in products sold between 2005 and 2010",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "products sold in prior fiscal years containing memory components manufactured by a single supplier between 2005 and 2010"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Cisco reports revenue by geographic segment and by networking product category, not by component market; mapping to listed markets (e.g., general servers, networking parts) is approximate and based on product descriptions, not explicit market-share disclosures."
+ }
+}

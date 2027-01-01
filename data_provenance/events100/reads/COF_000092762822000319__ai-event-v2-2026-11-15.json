@@ -1,0 +1,25 @@
+{
+ "event_type": "monthly revenue",
+ "material": 0.1,
+ "fcf_outlook": -0.1,
+ "uncertainty": 0.1,
+ "own_stock": -0.1,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "Synchrony Financial",
+   "relation": "peer",
+   "direction": -0.05,
+   "reason": "credit card charge-off trends shared across issuers"
+  },
+  {
+   "company": "Discover Financial",
+   "relation": "peer",
+   "direction": -0.05,
+   "reason": "similar consumer credit exposure"
+  }
+ ],
+ "evidence": "Domestic ... $297 2.93% net charge-off rate",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

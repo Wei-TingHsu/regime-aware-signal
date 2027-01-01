@@ -1,0 +1,50 @@
+{
+ "key": "MU_2017-10-26",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2017-08-31",
+  "revenue_usd_millions": 20322,
+  "sells": [
+   {
+    "market": "DRAM",
+    "product_in_report": "DRAM products (DDR3, DDR4, LPDRAM, GDDR, etc.)",
+    "share_of_revenue_pct": 64,
+    "share_is": "stated in the report",
+    "evidence": "Sales of DRAM products were 64%, 58%, and 64% of our total net sales in 2017, 2016, and 2015"
+   },
+   {
+    "market": "NAND flash",
+    "product_in_report": "Trade NAND and Non-Trade NAND/3D XPoint products",
+    "share_of_revenue_pct": 34,
+    "share_is": "computed from stated figures",
+    "evidence": "Trade NAND 31%... Non-Trade 3%... NAND sales were 32%... of our total net sales"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Other (NOR Flash and trade 3D XPoint products)",
+    "share_of_revenue_pct": 3,
+    "share_is": "stated in the report",
+    "evidence": "Other includes sales of NOR and trade 3D XPoint products"
+   }
+  ],
+  "buys": [
+   {
+    "market": "semiconductor equipment",
+    "what": "sophisticated manufacturing facilities and equipment, replaced every five to seven years",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "A significant portion of our semiconductor equipment is generally replaced every five to seven years"
+   },
+   {
+    "market": "other",
+    "what": "raw materials such as silicon wafers, chemicals, gases, photoresist, controllers, substrates, lead frames, printed circuit boards, targets, reticle glass blanks",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "chemicals, silicon wafers, gases, photoresist, controllers, substrates, lead frames, printed circuit boards, targets, and reticle glass blanks"
+   }
+  ],
+  "priced_by_market": true,
+  "note": "Segment/product data reflect 2017 fiscal year totals; shares computed from stated percentages, rounding may cause slight sum deviation from 100%. No HBM, foundry, or device-market (PC/server/smartphone) revenue breakdown given beyond end-market sales mix (compute 20%, mobile 20%, storage 20%, embedded 15%, server 15%), which is end-use not product-market based."
+ }
+}

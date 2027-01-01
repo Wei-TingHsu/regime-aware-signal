@@ -1,0 +1,25 @@
+{
+ "key": "20230328-11626",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -12.5,
+    "period": "2Q23",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "price decline is predicted to slow down to 10~15% next quarter"
+   }
+  ],
+  "companies_named": [
+   "Micron",
+   "SK hynix",
+   "Samsung"
+  ],
+  "summary": "TrendForce says DRAM ASP fell 20% in 1Q23; decline to narrow to 10-15% in 2Q23 amid production cuts."
+ }
+}

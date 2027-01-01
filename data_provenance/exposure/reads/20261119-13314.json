@@ -1,0 +1,81 @@
+{
+ "key": "20261119-13314",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -2.5,
+    "period": "1Q27",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "overall NAND Flash contract prices will decline by 0\u20135% QoQ in the first quarter"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 10.5,
+    "period": "4Q26",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "TrendForce has lowered its forecast for quarterly contract price increases to 8\u201313%"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -20,
+    "period": "recently",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "triggering a sharp correction of more than 20% in spot prices recently"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "capital spending",
+    "direction": "up",
+    "change_pct": 26.7,
+    "period": "2027",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "global NAND Flash industry CapEx will increase 26.7% YoY to US$29.9 billion in 2027"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 27.5,
+    "period": "2027",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "global NAND Flash bit supply is still projected to grow by somewhere between 25\u201330% YoY in 2027"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2027",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "U.S.-based CSPs have recently raised their 2027 demand forecasts again"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2027",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "Chinese CSPs ... have reduced their total enterprise SSD orders for 2027"
+   }
+  ],
+  "companies_named": [],
+  "summary": "TrendForce expects NAND Flash oversupply in 2027, price declines starting 1Q27, rising CapEx, and diverging enterprise SSD demand between U.S. and Chinese CSPs."
+ }
+}

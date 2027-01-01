@@ -1,0 +1,64 @@
+{
+ "key": "AAPL_2026-11-03",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2026-09-26",
+  "revenue_usd_millions": 478834,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "iPhone",
+    "share_of_revenue_pct": 53.1,
+    "share_is": "computed from stated figures",
+    "evidence": "iPhone $254,098 ... Total net sales $478,834"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Mac",
+    "share_of_revenue_pct": 7.9,
+    "share_is": "computed from stated figures",
+    "evidence": "Mac $37,929 ... Total net sales $478,834"
+   },
+   {
+    "market": "other",
+    "product_in_report": "iPad, Wearables/Home/Accessories, and Services (AppleCare, Cloud, App Store, advertising, etc.)",
+    "share_of_revenue_pct": 39.0,
+    "share_is": "computed from stated figures",
+    "evidence": "iPad $27,929; Wearables $35,577; Services $123,301 of total net sales $478,834"
+   }
+  ],
+  "buys": [
+   {
+    "market": "DRAM",
+    "what": "memory ... components",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "supply constraints and rising costs driven by ... imbalances for key components, including ... memory and storage"
+   },
+   {
+    "market": "NAND flash",
+    "what": "storage ... components",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "key components, including advanced semiconductors, memory and storage"
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "advanced semiconductors",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "supply-demand imbalances for key components, including advanced semiconductors, memory and storage"
+   },
+   {
+    "market": "cloud capital spending",
+    "what": "data center infrastructure and third-party cloud compute/storage services",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "Investment in data center capacity involves significant expenditures and long-term commitments, including for components and equipment"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Apple sets its own product prices; only component costs (memory, semiconductors) are described as subject to commodity pricing. iPad, Wearables and Services lack a matching market category, so grouped as 'other'. No explicit supplier/market names or cost shares given."
+ }
+}

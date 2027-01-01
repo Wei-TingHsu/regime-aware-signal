@@ -1,0 +1,41 @@
+{
+ "key": "20111214-7427",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -6,
+    "period": "1HDec. 2011",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Average DDR3 4GB price fell to US$16.5, a decrease of approximately 6%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": -33,
+    "period": "2012",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "global DRAM wafer start volume has fallen ... to a forecasted low of 1000K starts per month in 2012, representing a decrease of 33%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": -4,
+    "period": "1H12",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "the forecasted sufficiency ratio for the global DRAM industry in 1H12 has been adjusted downward, from 17% to 13%"
+   }
+  ],
+  "companies_named": [],
+  "summary": "TrendForce reports falling DRAM contract and spot prices amid oversupply, with 2012 capacity cuts expected to tighten the market."
+ }
+}

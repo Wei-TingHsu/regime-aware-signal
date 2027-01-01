@@ -1,0 +1,35 @@
+{
+ "key": "AMZN_2013-01-30",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2012-12-31",
+  "revenue_usd_millions": 61093,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Electronics and other general merchandise",
+    "share_of_revenue_pct": 63.2,
+    "share_is": "computed from stated figures",
+    "evidence": "Electronics and other general merchandise $38,628"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Media",
+    "share_of_revenue_pct": 32.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Media $19,942"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Other (includes AWS, advertising services, co-branded credit card agreements)",
+    "share_of_revenue_pct": 4.1,
+    "share_is": "computed from stated figures",
+    "evidence": "Includes sales from non-retail activities, such as AWS...advertising services"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Amazon is a retailer/e-commerce and cloud services company; report gives no detail on semiconductor, memory, hardware component or chip markets, so none of the specified product markets apply except as 'other'."
+ }
+}

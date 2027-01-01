@@ -1,0 +1,61 @@
+{
+ "key": "20251014-12744",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "hard disk drives",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 24,
+    "period": "current (recent price shift)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "average price per GB has increased from US$0.012\u20130.013 to US$0.015\u20130.016"
+   },
+   {
+    "market": "hard disk drives",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "current",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "a notable supply shortage in the HDD market"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "current/near-term",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "NAND Flash vendors are fast-tracking... increasing production of ultra-high-capacity nearline SSDs"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "long-term",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "helps mitigate previous concerns about long-term demand"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": null,
+    "period": "by 2026",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "2Tb QLC chips are projected to reach mass production by 2026, significantly contributing to lower costs for nearline SSDs"
+   }
+  ],
+  "companies_named": [],
+  "summary": "TrendForce reports HDD price rises amid supply shortage, while NAND makers ramp nearline SSD output and QLC tech to challenge HDDs for AI storage."
+ }
+}

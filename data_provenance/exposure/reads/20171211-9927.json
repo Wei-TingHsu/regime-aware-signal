@@ -1,0 +1,47 @@
+{
+ "key": "20171211-9927",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": -2.5,
+    "period": "1Q18 vs 4Q17",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "overall bit demand is projected to drop by 0-5% compared with 4Q17"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 5,
+    "period": "1Q18 vs 4Q17",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the bit output will grow by more than 5% compared with 4Q17"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "1Q18",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "contract prices of SSD, NAND Flash chips and wafer, etc. will drop"
+   }
+  ],
+  "companies_named": [
+   "Huawei",
+   "OPPO",
+   "Vivo",
+   "Toshiba",
+   "Apple"
+  ],
+  "summary": "TrendForce forecasts 1Q18 NAND Flash oversupply: demand down 0-5%, output up over 5%, contract prices to fall versus 4Q17."
+ }
+}

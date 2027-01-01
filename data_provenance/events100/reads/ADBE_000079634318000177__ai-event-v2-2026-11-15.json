@@ -1,0 +1,25 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.35,
+ "fcf_outlook": -0.1,
+ "uncertainty": 0.25,
+ "own_stock": -0.05,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "MSFT",
+   "relation": "competitor",
+   "direction": -0.05,
+   "reason": "competes in marketing/CRM cloud space"
+  },
+  {
+   "company": "ORCL",
+   "relation": "competitor",
+   "direction": -0.05,
+   "reason": "Oracle Marketing Cloud rival now facing stronger Adobe B2B offering"
+  }
+ ],
+ "evidence": "The aggregate purchase price paid by Adobe for Marketo was approximately $4.75 billion, subject to certain purchase price adjustments",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

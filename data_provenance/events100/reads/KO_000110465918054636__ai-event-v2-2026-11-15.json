@@ -1,0 +1,25 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.4,
+ "fcf_outlook": 0.2,
+ "uncertainty": 0.3,
+ "own_stock": 0.2,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "Starbucks",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "Coca-Cola enters coffee category via Costa"
+  },
+  {
+   "company": "PEP",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "rival beverage giant facing expanded Coca-Cola portfolio"
+  }
+ ],
+ "evidence": "Because Coca-Cola expects the transaction to close in the first half of 2019, there is no change to 2018 guidance.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

@@ -1,0 +1,54 @@
+{
+ "key": "20150319-8795",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "first half of 2015",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "excess supply will be the trend for the first half of 2015"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "start of the third quarter (3Q15)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "demands will start to pick up by the start of the third quarter"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -12.5,
+    "period": "1Q15 vs 4Q15",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "the shipments of these products in 1Q15 respectively declined between 10% to above 15%"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -12.5,
+    "period": "1Q15 vs 4Q15",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "the shipments of these products in 1Q15 respectively declined between 10% to above 15%"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Apple"
+  ],
+  "summary": "TrendForce reports NAND flash oversupply in 1H15, weak demand until 3Q15 pickup, and Q1 declines in smartphone and notebook shipments."
+ }
+}

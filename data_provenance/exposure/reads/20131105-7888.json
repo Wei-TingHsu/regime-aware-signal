@@ -1,0 +1,34 @@
+{
+ "key": "20131105-7888",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -5,
+    "period": "2H'Oct vs 1H'Oct",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "2H\u2019Oct NAND Flash contract prices have dropped by 2-8% (compared to 1H\u2019Oct)"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "4Q13",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "capacity adjustments are expected to contribute to lowered NAND Flash supplies in 4Q13"
+   }
+  ],
+  "companies_named": [
+   "SK Hynix",
+   "Samsung"
+  ],
+  "summary": "TrendForce reports NAND Flash contract prices fell 2-8% in 2H'Oct on weak demand, despite capacity cuts expected to tighten 4Q13 supply."
+ }
+}

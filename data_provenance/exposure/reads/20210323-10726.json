@@ -1,0 +1,39 @@
+{
+ "key": "20210323-10726",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "automotive chips",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "going forward",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the tight supply of automotive MCUs will be further exacerbated going forward"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "currently",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "existing wafer-start capacity crunch across the foundry industry"
+   }
+  ],
+  "companies_named": [
+   "Renesas",
+   "TSMC",
+   "STMicroelectronics",
+   "Infineon",
+   "NXP",
+   "TI",
+   "Microchip"
+  ],
+  "summary": "Fire at Renesas\u2019s Naka fab will worsen already tight automotive MCU supply; foundry capacity crunch limits other fabs\u2019 ability to offset shortfall."
+ }
+}

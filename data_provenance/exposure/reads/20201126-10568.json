@@ -1,0 +1,91 @@
+{
+ "key": "20201126-10568",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 0.3,
+    "period": "3Q20",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Total NAND Flash revenue reached US$14.5 billion in 3Q20, a 0.3% increase QoQ"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 9,
+    "period": "3Q20",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "total NAND Flash bit shipment rose by 9% QoQ"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -9,
+    "period": "3Q20",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "the ASP fell by 9% QoQ"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "market revenue",
+    "direction": "down",
+    "change_pct": null,
+    "period": "4Q20",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "TrendForce expects the continuing decline in prices to lead to a QoQ decline in total NAND Flash revenue in 4Q20"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "4Q20",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the continuing decline in prices to lead to a QoQ decline in total NAND Flash revenue in 4Q20"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "4Q20",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the overall demand will still be rather sluggish"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "4Q20",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Samsung and YMTC still intend to continue raising production output, thereby worsening the glut"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Kioxia",
+   "Western Digital (WDC)",
+   "SK Hynix",
+   "Micron",
+   "Intel",
+   "Huawei",
+   "YMTC",
+   "Lite-On"
+  ],
+  "summary": "TrendForce reports 3Q20 NAND Flash revenue flat (+0.3% QoQ) on higher bit shipments but falling ASP; forecasts revenue decline and oversupply in 4Q20."
+ }
+}

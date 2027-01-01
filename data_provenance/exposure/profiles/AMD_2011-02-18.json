@@ -1,0 +1,43 @@
+{
+ "key": "AMD_2011-02-18",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2010-12-25",
+  "revenue_usd_millions": 6494,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Computing Solutions segment, which includes microprocessors, chipsets and embedded processors and related revenue",
+    "share_of_revenue_pct": 74.2,
+    "share_is": "computed from stated figures",
+    "evidence": "Computing Solutions $4,817 million ... Total net revenue $6,494 million"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Graphics segment, which includes graphics, video and multimedia products and related revenue",
+    "share_of_revenue_pct": 25.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Graphics $1,663 million; includes revenue from sale of game console systems incorporating graphics technology"
+   },
+   {
+    "market": "other",
+    "product_in_report": "All Other category, including Handheld business unit",
+    "share_of_revenue_pct": 0.2,
+    "share_is": "computed from stated figures",
+    "evidence": "All Other $14 million"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "wafer purchase agreement with GLOBALFOUNDRIES Inc. (GF) for front end wafer manufacturing",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "our future payments to GLOBALFOUNDRIES Inc., or GF, under the wafer purchase agreement"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Segment data covers microprocessors/chipsets (Computing Solutions) and graphics/console revenue (Graphics); no finer product-level breakdown (e.g., servers, PCs, smartphones) or cost-of-sales composition by input is disclosed."
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "key": "20180913-10050",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "smartphones",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "after new iPhone launch",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "prices of older versions of iPhone...are adjusted downwards to US$449 and US$599"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "following price cuts on older iPhones",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "may create higher-than-expected demand for the older models"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "demand",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "for new iPhone Xs and Xs Max",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "less likely to boost the demand significantly due to the higher-than-expected prices"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 50,
+    "period": "of the new iPhone series production",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "will account for nearly 50% in the production capacity of the new iPhone series"
+   }
+  ],
+  "companies_named": [
+   "Apple"
+  ],
+  "summary": "TrendForce comments on new iPhones: high prices may limit demand for premium models, LCD iPhone XR could drive volume, older iPhone price cuts may boost demand."
+ }
+}

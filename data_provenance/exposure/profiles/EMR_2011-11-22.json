@@ -1,0 +1,57 @@
+{
+ "key": "EMR_2011-11-22",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2011-09-30",
+  "revenue_usd_millions": null,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Process Management (measurement, control, automation, valves, software for industrial processes)",
+    "share_of_revenue_pct": 28,
+    "share_is": "stated in the report",
+    "evidence": "Process Management 28 percent, Industrial Automation 21 percent, Network Power 27 percent"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Industrial Automation (motors, drives, power transmission, fluid control, materials joining)",
+    "share_of_revenue_pct": 21,
+    "share_is": "stated in the report",
+    "evidence": "Industrial Automation 21 percent"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Network Power (power conditioning, UPS, embedded power/computing, precision cooling)",
+    "share_of_revenue_pct": 27,
+    "share_is": "stated in the report",
+    "evidence": "Network Power 27 percent, Climate Technologies 16 percent"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Climate Technologies (air conditioning compressors, refrigeration, thermostats)",
+    "share_of_revenue_pct": 16,
+    "share_is": "stated in the report",
+    "evidence": "Climate Technologies 16 percent, and Tools and Storage 8 percent"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Tools and Storage (professional/DIY tools, storage products, appliances)",
+    "share_of_revenue_pct": 8,
+    "share_is": "stated in the report",
+    "evidence": "Tools and Storage 8 percent"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "steel, copper, cast iron, electronics, rare earth metals, aluminum, brass, plastics, petroleum-based chemicals",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "major requirements for basic raw materials include steel, copper, cast iron, electronics, rare earth metals, aluminum, brass"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Emerson is a diversified industrial conglomerate (process automation, industrial equipment, power/climate systems, tools); none of the listed semiconductor/tech product markets apply, so all segments classified as 'other'. No consolidated revenue figure was given in the excerpted text."
+ }
+}

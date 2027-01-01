@@ -1,0 +1,25 @@
+{
+ "event_type": "restructuring",
+ "material": 0.45,
+ "fcf_outlook": -0.3,
+ "uncertainty": 0.3,
+ "own_stock": -0.2,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "McDonald's",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "coffee/QSR competitor gains as SBUX closes stores"
+  },
+  {
+   "company": "Dunkin'",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "potential customer migration from closed SBUX stores"
+  }
+ ],
+ "evidence": "The Company estimates that it will incur approximately $1 billion related to the store closures, support organization transformation, and other restructuring activities",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

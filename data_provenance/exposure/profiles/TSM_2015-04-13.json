@@ -1,0 +1,43 @@
+{
+ "key": "TSM_2015-04-13",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2014-12-31",
+  "revenue_usd_millions": 25173,
+  "sells": [
+   {
+    "market": "foundry wafers, leading edge",
+    "product_in_report": "20-nanometer and 28-nanometer wafer revenue",
+    "share_of_revenue_pct": 42,
+    "share_is": "computed from stated figures",
+    "evidence": "20-nanometer 9% 28-nanometer 33% ... percentages represent wafer revenue by technology"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "product_in_report": "40/45-nanometer through \u22650.5 micron wafer revenue",
+    "share_of_revenue_pct": 58,
+    "share_is": "computed from stated figures",
+    "evidence": "40/45-nanometer 16% 65-nanometer 14% ... 0.18 micron 10% ... total 100%"
+   }
+  ],
+  "buys": [
+   {
+    "market": "semiconductor equipment",
+    "what": "scanners, etchers, furnaces, CVD and CMP equipment for manufacturing",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we expect to make significant purchases of equipment required for semiconductor manufacturing"
+   },
+   {
+    "market": "other",
+    "what": "silicon wafers, chemicals, gases and precious metals used as raw materials",
+    "share_of_cost_pct": 13.2,
+    "share_is": "stated in the report",
+    "evidence": "Raw materials costs constituted 13.6%, 12.5% and 13.2% of our net revenue in 2012, 2013 and 2014"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Report gives no revenue breakdown by end-use market (e.g., smartphones, PCs, servers); only by process node, customer type, and geography. Node percentages are of wafer revenue, excluding mask/design/royalty income."
+ }
+}

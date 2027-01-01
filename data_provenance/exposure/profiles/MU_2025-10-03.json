@@ -1,0 +1,106 @@
+{
+ "key": "MU_2025-10-03",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2025-08-28",
+  "revenue_usd_millions": 37378,
+  "sells": [
+   {
+    "market": "DRAM",
+    "product_in_report": "DRAM products (including DDR, LPDDR, GDDR, HBM)",
+    "share_of_revenue_pct": 76.5,
+    "share_is": "stated in the report",
+    "evidence": "Total reported DRAM revenue was $28.58 billion in 2025"
+   },
+   {
+    "market": "NAND flash",
+    "product_in_report": "NAND products (including SSDs, managed NAND, components)",
+    "share_of_revenue_pct": 22.75,
+    "share_is": "stated in the report",
+    "evidence": "Total reported NAND revenue was $8.50 billion in 2025"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Other (primarily NOR)",
+    "share_of_revenue_pct": 0.8,
+    "share_is": "stated in the report",
+    "evidence": "Other (primarily NOR) $297 million of $37,378 million total revenue"
+   },
+   {
+    "market": "high-bandwidth memory (HBM)",
+    "product_in_report": "HBM3E/HBM4 products within CMBU",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "CMBU revenue increase...driven by accelerating AI demand...for HBM, high-capacity DIMMs"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "product_in_report": "Memory/HBM sold to cloud server customers for AI workloads (CMBU)",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Cloud servers supporting AI and data-centric workloads require significantly increasing quantities of DRAM, including HBM"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "DRAM/NAND and SSDs sold to mid-tier cloud, enterprise, OEM data center customers (CDBU)",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "CDBU...focused on memory solutions for mid-tier cloud, enterprise, and OEM data center customers"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "product_in_report": "Data center SSDs (5400, 6500 ION, 7450, 7500, 9550 series)",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "CDBU sales to the data center SSD market in 2025 consisted primarily of our...9550 series SSDs"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "Mobile memory and storage (LPDDR, managed NAND) sold to smartphone/mobile markets",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "MCBU sales to the mobile market in 2025 consisted primarily of LPDDR5 and LPDDR4 DRAM and managed NAND solutions"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Client PC DRAM and client/consumer SSDs",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "MCBU sales to the client and consumer SSD markets in 2025 consisted primarily of our 2500, 2550...series SSDs"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive, industrial, and consumer embedded memory/storage (AEBU)",
+    "share_of_revenue_pct": 13,
+    "share_is": "stated in the report",
+    "evidence": "Total reported AEBU revenue was $4.75 billion in 2025... automotive, industrial, and consumer markets"
+   }
+  ],
+  "buys": [
+   {
+    "market": "semiconductor equipment",
+    "what": "Advanced semiconductor manufacturing equipment, including EUV lithography equipment",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "cost and sophistication of manufacturing equipment...investments in EUV lithography equipment"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "Controllers and analog integrated circuits from outsourced semiconductor foundries",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "relationships with third-party manufacturers of controllers, analog integrated circuits...and outsourced semiconductor foundries"
+   },
+   {
+    "market": "other",
+    "what": "Chemicals, silicon wafers, gases, photoresists, substrates, lead frames, printed circuit boards, targets, reticle glass blanks",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "availability of materials...such as chemicals, silicon wafers, gases, photoresists, semiconductors, substrates"
+   }
+  ],
+  "priced_by_market": true,
+  "note": "Primary quantified split is by technology (DRAM/NAND/Other) and by business unit, both stated in report. End-use markets (AI servers, smartphones, PCs, automotive, enterprise SSDs) are described qualitatively but not separately quantified, so shares are null; business-unit revenue shares overlap with technology shares."
+ }
+}

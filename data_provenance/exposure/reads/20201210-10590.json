@@ -1,0 +1,45 @@
+{
+ "key": "20201210-10590",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "1Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "The overall ASP of DRAM products is now forecasted to stay generally flat or slightly up for 1Q21."
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -9,
+    "period": "1Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "total NB production is expected to decline by 9% QoQ to reach 52.7 million units in 1Q20"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -6,
+    "period": "1Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the QoQ decline is now forecasted to come to just around 6% with the total volume coming to nearly 330 million units"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron"
+  ],
+  "summary": "TrendForce expects DRAM ASP to stabilize or rise slightly in 1Q21 amid tight supply, while PC and smartphone output ease moderately."
+ }
+}

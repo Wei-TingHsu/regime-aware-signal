@@ -1,0 +1,37 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.9,
+ "fcf_outlook": -0.3,
+ "uncertainty": 0.6,
+ "own_stock": -0.4,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "UNH",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "CVS-Aetna combination creates vertically integrated rival"
+  },
+  {
+   "company": "WBA",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "Pharmacy/PBM competitor faces stronger combined CVS-Aetna"
+  },
+  {
+   "company": "CI",
+   "relation": "peer",
+   "direction": -0.1,
+   "reason": "Insurer peer facing new integrated competitor"
+  },
+  {
+   "company": "Barclays",
+   "relation": "supplier",
+   "direction": 0.1,
+   "reason": "Administrative agent on large new debt financing"
+  }
+ ],
+ "evidence": "CVS Health issued approximately 274.4 million shares of Common Stock and paid an aggregate of approximately $48.1 billion in cash ... resulting in aggregate merger consideration ... of approximately $70 billion",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

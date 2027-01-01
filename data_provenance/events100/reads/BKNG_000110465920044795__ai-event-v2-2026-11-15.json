@@ -1,0 +1,25 @@
+{
+ "event_type": "financing or capital return",
+ "material": 0.6,
+ "fcf_outlook": -0.25,
+ "uncertainty": 0.5,
+ "own_stock": -0.2,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "EXPE",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "peer travel co also facing liquidity strain, signals sector stress"
+  },
+  {
+   "company": "ABNB",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "private peer benefits if BKNG capital cost rises"
+  }
+ ],
+ "evidence": "Booking Holdings estimates that the net proceeds from the Offering will be approximately $3.23 billion",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

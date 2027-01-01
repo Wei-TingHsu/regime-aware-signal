@@ -1,0 +1,48 @@
+{
+ "key": "20240305-12060",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 29.6,
+    "period": "4Q23 (QoQ)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "29.6% QoQ in DRAM industry revenue for 4Q23, reaching US$17.46 billion"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 20,
+    "period": "1Q24",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "projected near 20% increase in DRAM contract prices"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": null,
+    "period": "1Q24",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "a slight decrease in shipment volumes to the traditional off-season"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK hynix",
+   "Micron",
+   "Nanya",
+   "Winbond",
+   "PSMC"
+  ],
+  "summary": "TrendForce reports 4Q23 DRAM revenue rose 29.6% QoQ; forecasts ~20% contract price rise in 1Q24 with slightly lower shipment volumes."
+ }
+}

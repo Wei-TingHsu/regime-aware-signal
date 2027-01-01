@@ -1,0 +1,49 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.6,
+ "fcf_outlook": 0.2,
+ "uncertainty": 0.3,
+ "own_stock": 0.1,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "CRWD",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "Cisco gains security/observability scale via Splunk"
+  },
+  {
+   "company": "MSFT",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "Observability/security software competition"
+  },
+  {
+   "company": "ORCL",
+   "relation": "peer",
+   "direction": 0.0,
+   "reason": "Enterprise software market shift"
+  },
+  {
+   "company": "AMZN",
+   "relation": "peer",
+   "direction": 0.0,
+   "reason": "Cloud/security adjacency"
+  },
+  {
+   "company": "GOOG",
+   "relation": "peer",
+   "direction": 0.0,
+   "reason": "Cloud/security adjacency"
+  },
+  {
+   "company": "INTC",
+   "relation": "supplier",
+   "direction": 0.0,
+   "reason": "Networking hardware supply chain"
+  }
+ ],
+ "evidence": "With Splunk, Cisco becomes one of the largest software companies globally",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

@@ -1,0 +1,92 @@
+{
+ "key": "MU_2015-10-27",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2015-09-03",
+  "revenue_usd_millions": 16192,
+  "sells": [
+   {
+    "market": "DRAM",
+    "product_in_report": "DRAM products (DDR3, DDR4, LPDRAM, specialty DRAM)",
+    "share_of_revenue_pct": 64,
+    "share_is": "stated in the report",
+    "evidence": "Sales of DRAM products were 64%...of our total net sales in 2015"
+   },
+   {
+    "market": "NAND flash",
+    "product_in_report": "Non-Volatile Memory (substantially all NAND Flash, incl. SSDs, e-MMC, Lexar)",
+    "share_of_revenue_pct": 33,
+    "share_is": "stated in the report",
+    "evidence": "NAND Flash sales were 33%...of our total net sales in 2015"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Other products, primarily NOR Flash",
+    "share_of_revenue_pct": 4,
+    "share_is": "stated in the report",
+    "evidence": "Other products included primarily NOR Flash...fast read times...used in wireless and embedded applications"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "product_in_report": "Client and enterprise SSDs using NAND Flash",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "We offer enterprise SSDs with both PCIe and SATA interfaces and capacities up to 1.4 terabytes"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "Memory products sold into mobile market (smartphones, tablets)",
+    "share_of_revenue_pct": 25,
+    "share_is": "stated in the report",
+    "evidence": "25% for mobile"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Compute and graphics (desktop PCs, notebooks, workstations)",
+    "share_of_revenue_pct": 25,
+    "share_is": "stated in the report",
+    "evidence": "25% for compute and graphics (including desktop PCs, notebooks, and workstations)"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "Server market sales",
+    "share_of_revenue_pct": 15,
+    "share_is": "stated in the report",
+    "evidence": "15% for server"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive, industrial, medical, other embedded",
+    "share_of_revenue_pct": 10,
+    "share_is": "stated in the report",
+    "evidence": "10% for automotive, industrial, medical, and other embedded"
+   }
+  ],
+  "buys": [
+   {
+    "market": "DRAM",
+    "what": "DRAM wafer output purchased from Inotera joint venture",
+    "share_of_cost_pct": 35,
+    "share_is": "stated in the report",
+    "evidence": "DRAM products acquired from Inotera accounted for 35% of our aggregate DRAM gigabit production for 2015"
+   },
+   {
+    "market": "other",
+    "what": "Photomasks purchased from MP Mask joint venture",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "We purchase a substantial majority of the photomasks produced by MP Mask pursuant to a supply arrangement"
+   },
+   {
+    "market": "other",
+    "what": "Raw materials: silicon wafers, chemicals, gases, photoresist, lead frames, molding compound",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "raw materials such as silicon wafers, photomasks, chemicals, gases, photoresist, lead frames, and molding compound"
+   }
+  ],
+  "priced_by_market": true,
+  "note": "Two overlapping revenue breakdowns exist (product-type DRAM/NAND/Other and end-market compute/mobile/server/storage); both shown but may double-count. No HBM, AI, or foundry-wafer activity disclosed."
+ }
+}

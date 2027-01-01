@@ -1,0 +1,61 @@
+{
+ "key": "20221018-11428",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 3.7,
+    "period": "2023",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "annual growth rate of server shipments in 2023 is estimated to be only 3.7%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 7,
+    "period": "2023",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "average annual content of server DRAM in 2023 is estimated to increase by only 7%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2023",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "this downward price trend will continue in 2023"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -17.5,
+    "period": "4Q22",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the 4Q22 price drop expands to 15-20%"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 26.4,
+    "period": "2023",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "annual growth rate of average enterprise SSD content is estimated to increase to 26.4% in 2023"
+   }
+  ],
+  "companies_named": [],
+  "summary": "TrendForce forecasts slower 2023 server shipment growth, modest DRAM content growth, falling DRAM and SSD prices, and rising enterprise SSD content."
+ }
+}

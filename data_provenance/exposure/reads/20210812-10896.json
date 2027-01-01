@@ -1,0 +1,50 @@
+{
+ "key": "20210812-10896",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 30,
+    "period": "4Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "share in the server market is expected to surpass 30% in 4Q21"
+   },
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 15,
+    "period": "2022",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "AMD CPUs to reach a 15% share in the global server market in 2022"
+   },
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "flat",
+    "change_pct": 97,
+    "period": "currently",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "x86 processors, which currently account for 97% of total server processor shipment"
+   }
+  ],
+  "companies_named": [
+   "Intel",
+   "AMD",
+   "AWS",
+   "Ampere",
+   "Marvell",
+   "Google Cloud Platform",
+   "Microsoft Azure",
+   "Tencent"
+  ],
+  "summary": "TrendForce forecasts Ice Lake CPUs to exceed 30% server share by 4Q21, AMD to reach 15% in 2022; x86 still dominates at 97%."
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "key": "20130905-7799",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "4Q13",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "price uptrend of PC DRAM and mobile DRAM to continue throughout 4Q13"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "following SK Hynix fire, near-term",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "A considerable shortage in PC DRAM supply can be expected"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": null,
+    "period": "within the span of a month",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "the shipment of nearly 11 million notebooks ... will be affected within the span of a month"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": null,
+    "period": "within the span of a month",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "10 million smartphone units will be affected within the span of a month"
+   }
+  ],
+  "companies_named": [
+   "SK Hynix",
+   "UMC",
+   "Winbond"
+  ],
+  "summary": "SK Hynix fire at Wuxi DRAM plant threatens global supply, expected to push PC and mobile DRAM prices up through 4Q13."
+ }
+}

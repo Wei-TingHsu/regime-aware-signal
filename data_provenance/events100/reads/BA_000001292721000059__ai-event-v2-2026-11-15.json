@@ -1,0 +1,25 @@
+{
+ "event_type": "product or technology",
+ "material": 0.45,
+ "fcf_outlook": -0.4,
+ "uncertainty": 0.5,
+ "own_stock": -0.4,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "airlines/787 customers",
+   "relation": "customer",
+   "direction": -0.2,
+   "reason": "delayed deliveries of ordered 787s"
+  },
+  {
+   "company": "Airbus",
+   "relation": "competitor",
+   "direction": 0.2,
+   "reason": "widebody delivery disruption benefits rival"
+  }
+ ],
+ "evidence": "Boeing now expects to deliver fewer than half of the 787s currently in inventory this year.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

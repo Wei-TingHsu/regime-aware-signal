@@ -1,0 +1,55 @@
+{
+ "key": "20190102-10087",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -10,
+    "period": "4Q18 QoQ",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "contract prices of DRAM products turned downward sharply in 4Q18 by 10% QoQ"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -5,
+    "period": "2H19, each quarter",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "for 2H19, the prices would continue to fall by 5% each quarter unless the demand is significantly improved"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "capital spending",
+    "direction": "down",
+    "change_pct": -10,
+    "period": "2019",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "total capital expenditure for DRAM production is forecast at about $18 billion, an annual decrease of 10%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "1Q19 and beyond",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "first quarter of 2019 will witness the weakest demand of the year due to holidays and seasonal headwinds"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron"
+  ],
+  "summary": "TrendForce expects DRAM prices and capex to fall in 2019 as manufacturers curb output amid weak PC, server, and smartphone demand."
+ }
+}

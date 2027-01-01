@@ -1,0 +1,19 @@
+{
+ "event_type": "accounting",
+ "material": 0.15,
+ "fcf_outlook": 0.05,
+ "uncertainty": -0.05,
+ "own_stock": 0.05,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "Celgene",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "target financials disclosed as part of pending merger"
+  }
+ ],
+ "evidence": "Celgene's unaudited condensed consolidated financial statements... and the unaudited pro forma condensed combined financial information of Bristol-Myers Squibb giving effect to the acquisition of Celgene",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

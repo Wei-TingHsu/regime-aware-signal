@@ -1,0 +1,85 @@
+{
+ "key": "AVGO_2023-12-14",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2023-10-29",
+  "revenue_usd_millions": 35819,
+  "sells": [
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Ethernet switching and routing silicon, custom silicon, PHYs, fiber optic components",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "We provide semiconductor solutions for managing the movement of data in data center, service provider, and enterprise networking applications."
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "SAS and RAID controllers and adapters, PCIe switches, Ethernet NIC for servers and storage systems",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Servers and Storage Systems \u2022 SAS and RAID controllers and adapters"
+   },
+   {
+    "market": "hard disk drives",
+    "product_in_report": "read channel-based SoCs and preamplifiers to HDD OEMs",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "We provide read channel-based SoCs and preamplifiers to HDD OEMs."
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "product_in_report": "custom flash controllers to SSD OEMs",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "We also provide custom flash controllers to SSD OEMs."
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "RF front end modules and filters, Wi-Fi/Bluetooth/GPS SoCs, custom touch controllers for Mobile Device Connectivity",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Wireless \u2022 Mobile Device Connectivity \u2022 RF front end modules and filters"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "automotive Ethernet PHYs, switches and camera microcontrollers; vehicle subsystems",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we also offer a range of automotive Ethernet products, including PHYs, switches and camera microcontrollers"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "product_in_report": "custom silicon (ASIC) solutions targeting data center compute offload",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "advanced technology and IP platforms for customers to design...ASICs, targeting data center compute offload"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Infrastructure software segment (mainframe, distributed, cyber security, FC SAN) and broadband/STB products",
+    "share_of_revenue_pct": 21,
+    "share_is": "stated in the report",
+    "evidence": "Infrastructure software 7,637 ... 21% ... Total net revenue 100%"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "front-end wafer manufacturing outsourced to external foundries including TSMC",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "The majority of our front-end wafer manufacturing operations is outsourced to external foundries, including...TSMC"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "outsourcing commodity CMOS processes",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "outsourcing commodity processes such as standard CMOS"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Report gives only segment-level revenue split (semiconductor solutions 79%, software 21%); no finer product/end-market revenue percentages are disclosed, so market-level shares are estimates based on qualitative descriptions only."
+ }
+}

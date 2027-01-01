@@ -1,0 +1,31 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.85,
+ "fcf_outlook": -0.25,
+ "uncertainty": 0.3,
+ "own_stock": -0.2,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "NXPI",
+   "relation": "peer",
+   "direction": 0.4,
+   "reason": "receives $2B termination fee, deal collapse frees NXP strategically"
+  },
+  {
+   "company": "AVGO",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "rival chipmaker benefits from QCOM's loss of diversification via NXP"
+  },
+  {
+   "company": "INTC",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "competitor in automotive/IoT space QCOM sought via NXP"
+  }
+ ],
+ "evidence": "Buyer will pay NXP termination compensation of $2,000,000,000 in cash in accordance with the terms of the Purchase Agreement.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

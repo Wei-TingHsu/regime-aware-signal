@@ -1,0 +1,48 @@
+{
+ "key": "20180502-9986",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "3Q18",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the overall trend of contract prices in 3Q18 will not deviate noticeably from 2Q18"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2Q18",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "due to the slide in NAND Flash prices"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 7.5,
+    "period": "3Q18",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "total smartphone production volume will increase by 5-10% QoQ ahead of the traditional busy season"
+   }
+  ],
+  "companies_named": [
+   "SK Hynix",
+   "Micron",
+   "Huawei",
+   "Xiaomi",
+   "OPPO",
+   "Vivo"
+  ],
+  "summary": "Mobile DRAM contract prices expected flat in 3Q18; NAND Flash prices sliding; smartphone production forecast up 5-10% QoQ."
+ }
+}

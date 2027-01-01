@@ -1,0 +1,43 @@
+{
+ "event_type": "guidance update",
+ "material": 0.6,
+ "fcf_outlook": 0.3,
+ "uncertainty": -0.2,
+ "own_stock": 0.3,
+ "market": 0.1,
+ "affected": [
+  {
+   "company": "ORCL",
+   "relation": "partner",
+   "direction": 0.2,
+   "reason": "watsonx/Oracle collaboration"
+  },
+  {
+   "company": "MSFT",
+   "relation": "partner",
+   "direction": 0.2,
+   "reason": "watsonx/Microsoft collaboration"
+  },
+  {
+   "company": "AMZN",
+   "relation": "partner",
+   "direction": 0.1,
+   "reason": "AWS integration with watsonx"
+  },
+  {
+   "company": "AVGO",
+   "relation": "peer",
+   "direction": 0.0,
+   "reason": "enterprise infrastructure peer"
+  },
+  {
+   "company": "INTC",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "IBM Z/Power compute strength vs x86"
+  }
+ ],
+ "evidence": "we delivered solid results across revenue, profit, and cash, exceeding our expectations",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

@@ -1,0 +1,31 @@
+{
+ "event_type": "leadership change",
+ "material": 0.7,
+ "fcf_outlook": -0.1,
+ "uncertainty": 0.6,
+ "own_stock": -0.4,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "JPM",
+   "relation": "competitor",
+   "direction": 0.2,
+   "reason": "possible customer/market share shift amid WFC leadership turmoil"
+  },
+  {
+   "company": "BAC",
+   "relation": "competitor",
+   "direction": 0.2,
+   "reason": "possible beneficiary of WFC instability"
+  },
+  {
+   "company": "C",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "possible beneficiary of WFC instability"
+  }
+ ],
+ "evidence": "Timothy J. Sloan has stepped down as Chief Executive Officer and President, and as a director of the Company",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

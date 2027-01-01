@@ -1,0 +1,49 @@
+{
+ "event_type": "guidance update",
+ "material": 0.7,
+ "fcf_outlook": -0.5,
+ "uncertainty": 0.8,
+ "own_stock": -0.5,
+ "market": -0.4,
+ "affected": [
+  {
+   "company": "MSFT",
+   "relation": "peer",
+   "direction": -0.2,
+   "reason": "shared China supply chain/demand exposure"
+  },
+  {
+   "company": "TSM",
+   "relation": "supplier",
+   "direction": -0.3,
+   "reason": "manufacturing partner ramp slowed by COVID disruption"
+  },
+  {
+   "company": "NVDA",
+   "relation": "peer",
+   "direction": -0.2,
+   "reason": "shared reliance on China supply chains"
+  },
+  {
+   "company": "AMD",
+   "relation": "peer",
+   "direction": -0.2,
+   "reason": "similar exposure to China manufacturing disruption"
+  },
+  {
+   "company": "INTC",
+   "relation": "peer",
+   "direction": -0.1,
+   "reason": "broader tech supply chain concern"
+  },
+  {
+   "company": "GOOG",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "potential relative demand shift if Apple supply constrained"
+  }
+ ],
+ "evidence": "we do not expect to meet the revenue guidance we provided for the March quarter due to two main factors",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

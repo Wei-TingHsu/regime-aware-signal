@@ -1,0 +1,53 @@
+{
+ "key": "20111130-7419",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "PCs and notebooks",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 8.8,
+    "period": "2012",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "expected to spur an 8.8% YoY growth for the notebook industry in 2012"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 1,
+    "period": "2011",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "the notebook industry sees a mere 1% YoY growth in 2011"
+   },
+   {
+    "market": "other",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -17,
+    "period": "2012",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "netbook\u2019s shipment volume is expected to fall from 22.4M in 2011 to 18.6M in 2012, representing a 17% decrease"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -30.1,
+    "period": "2H12",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "Intel aims to lower the price of Ultrabook from US$1000 to US$699 by 2H12"
+   }
+  ],
+  "companies_named": [
+   "Intel"
+  ],
+  "summary": "TrendForce forecasts 8.8% notebook shipment growth in 2012, driven by Ultrabooks, with Intel targeting a $699 price by 2H12."
+ }
+}

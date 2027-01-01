@@ -1,0 +1,68 @@
+{
+ "key": "20250603-12603",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "down",
+    "change_pct": -5.5,
+    "period": "1Q25",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "global revenue for the DRAM industry reached US$27.01 billion in 1Q25, marking a 5.5% QoQ decline"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2Q25",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "both conventional DRAM and combined DRAM (including HBM) contract prices expected to rise"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2Q25",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "This will drive notable increases in supplier shipment volumes"
+   },
+   {
+    "market": "high-bandwidth memory (HBM)",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": null,
+    "period": "1Q25",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "a contraction in HBM shipment volumes"
+   },
+   {
+    "market": "high-bandwidth memory (HBM)",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2Q25",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "combined DRAM (including HBM) contract prices expected to rise"
+   }
+  ],
+  "companies_named": [
+   "SK hynix",
+   "Samsung",
+   "Micron",
+   "Nanya",
+   "Winbond",
+   "PSMC"
+  ],
+  "summary": "1Q25 DRAM revenue fell 5.5% on weaker HBM shipments and prices; TrendForce forecasts 2Q25 volume and price rebounds."
+ }
+}

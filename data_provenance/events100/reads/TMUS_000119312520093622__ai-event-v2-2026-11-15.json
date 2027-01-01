@@ -1,0 +1,37 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.95,
+ "fcf_outlook": 0.5,
+ "uncertainty": 0.2,
+ "own_stock": 0.4,
+ "market": 0.1,
+ "affected": [
+  {
+   "company": "AT&T",
+   "relation": "competitor",
+   "direction": -0.3,
+   "reason": "T-Mobile scale and spectrum gains from Sprint merger"
+  },
+  {
+   "company": "VZ",
+   "relation": "competitor",
+   "direction": -0.3,
+   "reason": "Combined TMUS/Sprint stronger network competitor"
+  },
+  {
+   "company": "INTC",
+   "relation": "supplier",
+   "direction": 0.1,
+   "reason": "Network buildout equipment demand"
+  },
+  {
+   "company": "AMZN",
+   "relation": "peer",
+   "direction": 0.0,
+   "reason": "Cloud/edge partnership potential for 5G"
+  }
+ ],
+ "evidence": "the completion on April 1, 2020 ... of the previously announced business combination between T-Mobile US, Inc. ... and Sprint Corporation",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

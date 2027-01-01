@@ -1,0 +1,57 @@
+{
+ "key": "ORCL_2013-06-26",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2013-05-31",
+  "revenue_usd_millions": 37180,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "software (new software licenses, cloud subscriptions, license updates and product support)",
+    "share_of_revenue_pct": 74,
+    "share_is": "stated in the report",
+    "evidence": "Software, Hardware Systems and Services businesses represented 74%, 14% and 12% of our total revenues"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "hardware systems products (servers, storage, networking, including SPARC and x86 servers)",
+    "share_of_revenue_pct": 8,
+    "share_is": "stated in the report",
+    "evidence": "Our hardware systems products represented 8%, 10% and 12% of our total revenues in fiscal 2013"
+   },
+   {
+    "market": "other",
+    "product_in_report": "hardware systems support",
+    "share_of_revenue_pct": 6,
+    "share_is": "stated in the report",
+    "evidence": "Our hardware systems support revenues represented 6% of our total revenues in fiscal 2013"
+   },
+   {
+    "market": "other",
+    "product_in_report": "services (consulting, managed cloud services, education)",
+    "share_of_revenue_pct": 12,
+    "share_is": "stated in the report",
+    "evidence": "Our services business represented 12% of our total revenues in fiscal 2013"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "x86 server microprocessors purchased from Intel",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "x86 servers are based on microprocessor platforms from Intel Corporation (Intel)"
+   },
+   {
+    "market": "other",
+    "what": "materials, supplies, product subassemblies and full assemblies from third party vendors for hardware manufacturing",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "we purchase materials, supplies, product subassemblies and full assemblies from a number of vendors"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Oracle is primarily an enterprise software/hardware/services company; hardware systems revenue mixes servers, storage, and networking without sub-splits, so market mapping to listed commodity categories is approximate."
+ }
+}

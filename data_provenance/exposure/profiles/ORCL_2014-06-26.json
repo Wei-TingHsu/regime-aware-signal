@@ -1,0 +1,57 @@
+{
+ "key": "ORCL_2014-06-26",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2014-05-31",
+  "revenue_usd_millions": 38275,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Software and Cloud (database, middleware, application software, SaaS/PaaS, software license updates and product support)",
+    "share_of_revenue_pct": 76,
+    "share_is": "stated in the report",
+    "evidence": "Our software and cloud...businesses represented 76%...of our total revenues...in fiscal 2014"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "Hardware systems products (servers, storage, networking, virtualization software)",
+    "share_of_revenue_pct": 8,
+    "share_is": "stated in the report",
+    "evidence": "Our hardware systems products revenues represented 8% of our total revenues in each of fiscal 2014 and 2013"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Hardware systems support",
+    "share_of_revenue_pct": 6,
+    "share_is": "stated in the report",
+    "evidence": "Our hardware systems support revenues represented 6% of our total revenues in each of fiscal 2014 and 2013"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Services (consulting, advanced customer support, education)",
+    "share_of_revenue_pct": 10,
+    "share_is": "stated in the report",
+    "evidence": "Our services business represented 10% of our total revenues in fiscal 2014"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "Microprocessors purchased from Intel Corporation for x86 servers",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "We also offer servers using microprocessor platforms from Intel Corporation (Intel)"
+   },
+   {
+    "market": "other",
+    "what": "Third-party manufacturers build certain hardware systems products",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "our expectation to continue to depend on third party manufacturers to build certain hardware systems products"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Oracle is an enterprise software/hardware/services company; listed semiconductor/commodity markets (NAND, DRAM, foundry, etc.) are not applicable products it sells. Hardware revenue not broken down by server/storage/networking subcomponent."
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "key": "20240520-12143",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "high-bandwidth memory (HBM)",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 35,
+    "period": "by the end of 2024",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "HBM is expected to account for 35% of advanced process wafer input by the end of this year"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 40,
+    "period": "by the end of the year",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "wafer input for 1alpha nm and above processes will account for approximately 40% of total DRAM wafer input"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 50,
+    "period": "by the end of the year",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DDR5 penetration is expected to exceed 50% by the end of the year"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "this year",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "could lead to a DRAM supply shortage if there isn\u2019t sufficient expansion of advanced process capacities"
+   }
+  ],
+  "companies_named": [
+   "SK hynix",
+   "Micron",
+   "Samsung",
+   "NVIDIA",
+   "Intel",
+   "AMD"
+  ],
+  "summary": "TrendForce forecasts HBM3e wafer-input share rising to 35%, DRAM advanced-node share ~40%, DDR5 penetration over 50% by end-2024, risking DRAM supply shortage."
+ }
+}

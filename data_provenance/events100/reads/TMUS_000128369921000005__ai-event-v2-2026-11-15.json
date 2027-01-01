@@ -1,0 +1,25 @@
+{
+ "event_type": "guidance update",
+ "material": 0.3,
+ "fcf_outlook": 0.3,
+ "uncertainty": -0.1,
+ "own_stock": 0.4,
+ "market": 0.05,
+ "affected": [
+  {
+   "company": "Verizon",
+   "relation": "competitor",
+   "direction": -0.3,
+   "reason": "T-Mobile 5G and net-add leadership outpaces Verizon"
+  },
+  {
+   "company": "AT&T",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "Losing postpaid share to T-Mobile"
+  }
+ ],
+ "evidence": "T-Mobile Adds 5.5 Million Postpaid Customers in 2020 \u2013 the Most in Company History",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

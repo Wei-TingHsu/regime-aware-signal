@@ -1,0 +1,56 @@
+{
+ "key": "20110215-7234",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 3.28,
+    "period": "1H'February 2011",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "session low contract price increased 3.23% ... DDR3 4GB ... increased 3.33%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 100,
+    "period": "2011",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "expected to double mobile DRAM demand year-over-year"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 10,
+    "period": "2011",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "2011 worldwide PC growth rate will be 10%"
+   },
+   {
+    "market": "general servers",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 60,
+    "period": "2011",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "average server content per box from 20GB to 32GB"
+   }
+  ],
+  "companies_named": [
+   "DRAMeXchange",
+   "TrendForce",
+   "Google",
+   "Facebook"
+  ],
+  "summary": "DRAM contract prices hit bottom, rebounding; 2011 demand growth expected from mobile, server, and PC markets."
+ }
+}

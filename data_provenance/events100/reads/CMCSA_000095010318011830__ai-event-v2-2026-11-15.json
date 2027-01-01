@@ -1,0 +1,25 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.75,
+ "fcf_outlook": -0.2,
+ "uncertainty": 0.3,
+ "own_stock": -0.1,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "DIS",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "Fox/Disney lost Sky to Comcast"
+  },
+  {
+   "company": "T",
+   "relation": "peer",
+   "direction": -0.05,
+   "reason": "media M&A rival raising leverage risk sector-wide"
+  }
+ ],
+ "evidence": "completed its previously announced acquisition of 672,783,139 ordinary shares of Sky plc ... for \u00a317.28 per share, or \u00a311,625,692,641.92 in the aggregate",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

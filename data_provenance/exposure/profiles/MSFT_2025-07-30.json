@@ -1,0 +1,43 @@
+{
+ "key": "MSFT_2025-07-30",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2025-06-30",
+  "revenue_usd_millions": 281724,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "software, services, devices, and solutions... operating systems, cross-device productivity and collaboration applications, server applications, business solution applications... PCs, tablets, gaming and entertainment consoles",
+    "share_of_revenue_pct": 100,
+    "share_is": "estimated from the description",
+    "evidence": "We develop and support software, services, devices, and solutions that deliver new value for customers"
+   }
+  ],
+  "buys": [
+   {
+    "market": "general servers",
+    "what": "other receivables related to activities to facilitate the purchase of server components",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "other receivables related to activities to facilitate the purchase of server components were $8.2 billion"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "what": "rapidly expanding portfolio of AI cloud services ... and hardware, which includes custom-built silicon and strong partnerships with chip manufacturers",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "complemented by our rapidly expanding portfolio of AI cloud services...and hardware, which includes custom-built silicon"
+   },
+   {
+    "market": "cloud capital spending",
+    "what": "finance and operating leases for datacenters and certain equipment used to build cloud infrastructure",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "We have operating and finance leases for datacenters, corporate offices, research and development facilities... and certain equipment"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Microsoft is a software/cloud company; report gives no revenue breakdown mapping to semiconductor-defined product markets (NAND, DRAM, HDDs, etc.). Its exposure is mainly as a buyer of servers, chips, and datacenter capacity for Azure/AI, described qualitatively without cost percentages."
+ }
+}

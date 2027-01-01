@@ -1,0 +1,78 @@
+{
+ "key": "AVGO_2025-12-18",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2025-11-02",
+  "revenue_usd_millions": 63887,
+  "sells": [
+   {
+    "market": "AI accelerators and AI servers",
+    "product_in_report": "custom accelerators or XPUs and AI networking products",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Net revenue ... increased due to strong demand for our networking solutions, primarily custom AI accelerators and AI networking products"
+   },
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Ethernet switching & routing, NIC controllers, PHYs, fiber optic components",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "We offer a broad set of Ethernet switching and routing products ... optical components for the Ethernet networking ... markets"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "RF front-end modules, filters, Wi-Fi/Bluetooth chips for wireless devices",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Our solutions are designed for use in wireless devices including smartphones, tablets and wearable products"
+   },
+   {
+    "market": "hard disk drives",
+    "product_in_report": "HDD SoC and preamplifiers for read channel and head interface",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "We provide read channel-based system-on-chip (SoC) and preamplifiers that are the critical chips required to read, write and protect data"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "product_in_report": "custom flash controllers that manage underlying flash memory in SSDs",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "We also provide custom flash controllers that manage the underlying flash memory in SSDs"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "automotive Ethernet PHYs, switches, camera microcontrollers; automotive electronic solutions",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "We also offer a range of automotive Ethernet products ... for in-vehicle connectivity and smart vision"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Infrastructure software (VMware Cloud Foundation, mainframe, cybersecurity, enterprise software, FC SAN) plus broadband, set-top box and industrial semiconductor solutions",
+    "share_of_revenue_pct": 42,
+    "share_is": "stated in the report",
+    "evidence": "Infrastructure software 27,029 ... 42% of net revenue"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "front-end wafer manufacturing outsourced to external foundries including TSMC",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "The majority of our front-end wafer manufacturing operations is outsourced to external foundries, including Taiwan Semiconductor Manufacturing Company Limited"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "commodity CMOS processes outsourced externally",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "outsourcing commodity processes such as standard CMOS"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Report discloses only two broad reportable segments (semiconductor solutions 58%, infrastructure software 42%) with revenue dollars; no numeric breakdown by individual product/end-market is given, so product-level shares are qualitative estimates only."
+ }
+}

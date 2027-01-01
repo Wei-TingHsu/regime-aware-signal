@@ -1,0 +1,58 @@
+{
+ "key": "20251113-12780",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "capital spending",
+    "direction": "up",
+    "change_pct": 14,
+    "period": "2026",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "rise to $61.3 billion in 2026, representing about 14% YoY growth"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "capital spending",
+    "direction": "up",
+    "change_pct": 5,
+    "period": "2026",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "rise from $21.1 billion in 2025 to $22.2 billion in 2026, a roughly 5% increase"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2026",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "TrendForce predicts the NAND Flash market will remain in tight supply throughout 2026"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2026",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "leading CSPs to reallocate orders to enterprise SSDs"
+   }
+  ],
+  "companies_named": [
+   "Micron",
+   "SK Hynix",
+   "Samsung",
+   "Kioxia/SanDisk",
+   "YMTC",
+   "Solidigm"
+  ],
+  "summary": "TrendForce forecasts modest 2026 capex growth for DRAM (+14%) and NAND (+5%), with limited bit-supply impact and continued tight NAND supply."
+ }
+}

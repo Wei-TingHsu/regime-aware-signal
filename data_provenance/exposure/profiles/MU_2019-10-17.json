@@ -1,0 +1,43 @@
+{
+ "key": "MU_2019-10-17",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2019-08-29",
+  "revenue_usd_millions": 23406,
+  "sells": [
+   {
+    "market": "DRAM",
+    "product_in_report": "DRAM",
+    "share_of_revenue_pct": 65.1,
+    "share_is": "computed from stated figures",
+    "evidence": "DRAM $15,247 ... $23,406 (revenue by product type)"
+   },
+   {
+    "market": "NAND flash",
+    "product_in_report": "NAND (MCP revenue is reported within NAND)",
+    "share_of_revenue_pct": 29.7,
+    "share_is": "computed from stated figures",
+    "evidence": "NAND (1) 6,946 ... (1) MCP revenue is reported within NAND"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Other (primarily 3D XPoint memory and NOR)",
+    "share_of_revenue_pct": 5.2,
+    "share_is": "computed from stated figures",
+    "evidence": "Other (primarily 3D XPoint memory and NOR) 1,213"
+   }
+  ],
+  "buys": [
+   {
+    "market": "semiconductor equipment",
+    "what": "sophisticated facilities and equipment; advanced semiconductor manufacturing techniques",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Semiconductor manufacturing is extremely capital intensive, requiring large investments in sophisticated facilities and equipment"
+   }
+  ],
+  "priced_by_market": true,
+  "note": "Report gives exact revenue split by product type (DRAM/NAND/Other) used for shares; a separate end-market concentration table (mobile, client/graphics, enterprise/cloud server, SSD, automotive) was not used to avoid double counting."
+ }
+}

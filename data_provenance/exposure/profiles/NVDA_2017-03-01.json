@@ -1,0 +1,71 @@
+{
+ "key": "NVDA_2017-03-01",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2017-01-29",
+  "revenue_usd_millions": 6910,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "GeForce GPUs for PC gaming",
+    "share_of_revenue_pct": 58.8,
+    "share_is": "computed from stated figures",
+    "evidence": "Gaming $4,060 ... Total revenue $6,910"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Quadro GPUs for professional visualization/workstations",
+    "share_of_revenue_pct": 12.1,
+    "share_is": "computed from stated figures",
+    "evidence": "Professional Visualization $835 ... Total revenue $6,910"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "product_in_report": "Tesla, NVIDIA GRID, and DGX-1 datacenter products for deep learning and AI",
+    "share_of_revenue_pct": 12.0,
+    "share_is": "computed from stated figures",
+    "evidence": "Datacenter $830 ... reflecting strong demand for deep learning training for AI"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "Tegra automotive systems, DRIVE PX infotainment and self-driving modules",
+    "share_of_revenue_pct": 7.0,
+    "share_is": "computed from stated figures",
+    "evidence": "Automotive $487 ... driven by an increase ... in sales of Tegra products...serving automotive systems"
+   },
+   {
+    "market": "other",
+    "product_in_report": "OEM GPU/Tegra sales and Intel patent cross-license revenue",
+    "share_of_revenue_pct": 10.1,
+    "share_is": "computed from stated figures",
+    "evidence": "OEM & IP $698 ... License revenue from the patent cross licensing arrangement...with Intel"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "semiconductor wafers from TSMC and Samsung Electronics",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we utilize industry-leading suppliers, such as Taiwan Semiconductor Manufacturing Company Limited and Samsung Electronics"
+   },
+   {
+    "market": "DRAM",
+    "what": "memory purchased from Samsung Semiconductor and SK Hynix",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "we purchase...memory from Samsung Semiconductor, Inc. and SK Hynix"
+   },
+   {
+    "market": "other",
+    "what": "substrates from Ibiden, Nanya Technology, and Unimicron; assembly/test subcontractors",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "We purchase substrates from IbidenCo. Ltd., Nanya Technology Corporation, and Unimicron Technology Corporation"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Revenue broken out by specialized market (Gaming, Prof Vis, Datacenter, Automotive, OEM&IP) in Note 16; mapped approximately to listed categories. Cost shares not disclosed; buy-side items inferred qualitatively from supplier descriptions only."
+ }
+}

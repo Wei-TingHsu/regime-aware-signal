@@ -1,0 +1,78 @@
+{
+ "key": "AVGO_2020-12-18",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2020-11-01",
+  "revenue_usd_millions": 23888,
+  "sells": [
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Ethernet switching and routing merchant silicon, SerDes ASICs, PHYs, fiber optic transmitter and receiver components for data center, telecom, enterprise and embedded networking",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "We provide semiconductor solutions for managing the movement of data in data center, telecom, enterprise and embedded networking"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "RF front end modules, filters, power amplifiers, Wi-Fi/Bluetooth/GPS SoCs and custom touch controllers for mobile handsets",
+    "share_of_revenue_pct": 15,
+    "share_is": "estimated from the description",
+    "evidence": "aggregate sales to Apple Inc., through all channels, accounted for approximately 15%...of our net revenue for fiscal years 2020"
+   },
+   {
+    "market": "hard disk drives",
+    "product_in_report": "read channel-based SoCs and preamplifiers to HDD OEMs",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "We provide read channel-based SoCs and preamplifiers to HDD OEMs"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "product_in_report": "custom flash controllers to SSD OEMs",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "We also provide custom flash controllers to SSD OEMs"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "automotive Ethernet products and optocouplers used in automotive systems including hybrid engines",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "range of automotive Ethernet products to meet growing consumer demand for in-vehicle connectivity"
+   },
+   {
+    "market": "displays and panels",
+    "product_in_report": "LED products and optocouplers used with plasma displays",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Displays and lighting \u2022 Light emitting diode (\"LEDs\")"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Infrastructure software (mainframe, BizOps, Symantec cyber security, FC SAN) plus broadband/STB and industrial semiconductor products",
+    "share_of_revenue_pct": 28,
+    "share_is": "stated in the report",
+    "evidence": "Infrastructure software 6,621 ... 28 % ... Total net revenue 100%"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "front-end wafer manufacturing outsourced to external foundries such as TSMC on advanced CMOS process technologies for leading edge geometries",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "majority of our front-end wafer manufacturing operations is outsourced to external foundries, including...TSMC"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "outsourcing commodity processes such as standard CMOS",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "outsourcing commodity processes such as standard CMOS"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Report gives only segment-level revenue split (semiconductor vs infrastructure software); no quantified revenue breakdown by end-market/product line, so most market shares are unquantified estimates based on descriptive text."
+ }
+}

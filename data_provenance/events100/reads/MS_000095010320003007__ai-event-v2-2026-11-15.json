@@ -1,0 +1,25 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.6,
+ "fcf_outlook": 0.3,
+ "uncertainty": 0.3,
+ "own_stock": -0.1,
+ "market": 0.05,
+ "affected": [
+  {
+   "company": "Charles Schwab",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "consolidation creates stronger scaled rival in retail brokerage/wealth management"
+  },
+  {
+   "company": "Goldman Sachs",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "rival bank expands wealth management scale via acquisition"
+  }
+ ],
+ "evidence": "Morgan Stanley has agreed to acquire E*TRADE",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

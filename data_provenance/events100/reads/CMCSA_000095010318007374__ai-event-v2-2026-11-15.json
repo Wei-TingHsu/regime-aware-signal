@@ -1,0 +1,25 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.8,
+ "fcf_outlook": -0.4,
+ "uncertainty": 0.6,
+ "own_stock": -0.4,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "DIS",
+   "relation": "competitor",
+   "direction": -0.3,
+   "reason": "rival all-stock bid undercut by higher all-cash offer"
+  },
+  {
+   "company": "T",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "AT&T/Time Warner ruling cited as enabling precedent for media consolidation"
+  }
+ ],
+ "evidence": "$35.00 Per Share Proposal Provides Premium of Approximately 19% to Current Value of Disney\u2019s All-Stock Offer",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

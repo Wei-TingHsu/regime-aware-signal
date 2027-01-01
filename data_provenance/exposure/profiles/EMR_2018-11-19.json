@@ -1,0 +1,36 @@
+{
+ "key": "EMR_2018-11-19",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2018-09-30",
+  "revenue_usd_millions": null,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Automation Solutions (measurement & analytical instrumentation, valves, actuators & regulators, industrial solutions, process control systems)",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Automation Solutions...measurement and analytical instrumentation, industrial valves and equipment, and process control systems"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Commercial & Residential Solutions (Climate Technologies and Tools & Home Products)",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "heating, air conditioning and refrigeration technology, as well as a broad range of tools and appliance solutions"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "steel, copper, cast iron, electronics, rare earth metals, aluminum and brass; plastics and petroleum-based chemicals",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "major requirements for basic raw materials include steel, copper, cast iron, electronics, rare earth metals, aluminum and brass"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Emerson's businesses (industrial automation, climate/HVAC, tools) do not map to the listed semiconductor/tech product markets; no applicable 'sells' market exists among the given options, so entries use 'other'. No segment revenue breakdown or market-indexed pricing disclosed."
+ }
+}

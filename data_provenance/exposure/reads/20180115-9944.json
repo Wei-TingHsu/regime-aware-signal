@@ -1,0 +1,55 @@
+{
+ "key": "20180115-9944",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "since 2H17",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "They have raised the quotes for 200mm wafer, and also reduced the input of drive IC"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": -20,
+    "period": "Q417 to Q118",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "foundries will lower the input of driver ICs by around 20% from Q417 to Q118"
+   },
+   {
+    "market": "displays and panels",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 7.5,
+    "period": "1Q18",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "fabless IC companies may also raise their quotes to panel makers by 5~10%"
+   },
+   {
+    "market": "displays and panels",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "1Q18",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "panel shipments may also be influenced by tight supply of driver IC in 1Q18"
+   }
+  ],
+  "companies_named": [
+   "AU Optronics",
+   "Innolux Corporation",
+   "BOE"
+  ],
+  "summary": "Foundries cut 200mm driver IC output to favor PMIC/MCU, raising driver IC and panel prices; 1Q18 panel shipments may tighten."
+ }
+}

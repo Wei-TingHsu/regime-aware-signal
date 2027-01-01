@@ -1,0 +1,50 @@
+{
+ "key": "MU_2013-10-28",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2013-08-29",
+  "revenue_usd_millions": 9073,
+  "sells": [
+   {
+    "market": "DRAM",
+    "product_in_report": "DRAM",
+    "share_of_revenue_pct": 48.1,
+    "share_is": "stated in the report",
+    "evidence": "DRAM $4,361 48% ... of net sales"
+   },
+   {
+    "market": "NAND flash",
+    "product_in_report": "NAND Flash",
+    "share_of_revenue_pct": 39.6,
+    "share_is": "stated in the report",
+    "evidence": "NAND Flash $3,589 40% of net sales"
+   },
+   {
+    "market": "other",
+    "product_in_report": "NOR Flash and Other (incl. CMOS image sensors)",
+    "share_of_revenue_pct": 12.4,
+    "share_is": "computed from stated figures",
+    "evidence": "NOR Flash $792 9% ... Other $331 3%"
+   }
+  ],
+  "buys": [
+   {
+    "market": "DRAM",
+    "what": "DRAM wafers/output purchased from Inotera joint venture under supply agreement",
+    "share_of_cost_pct": 17.4,
+    "share_is": "computed from stated figures",
+    "evidence": "Our cost for product purchased from Inotera under the supply agreements was $1,260 million for 2013"
+   },
+   {
+    "market": "semiconductor equipment",
+    "what": "capital expenditures for property, plant and equipment (fab/manufacturing equipment)",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "cash expenditures of $1,244 million for property, plant and equipment"
+   }
+  ],
+  "priced_by_market": true,
+  "note": "Report's product categories are DRAM, NAND Flash, NOR Flash, Other; NOR Flash/Other mapped to 'other' since not in given market list. Inotera purchase price explicitly market/discount-based; DRAM/NAND ASPs described as market-driven, supporting priced_by_market=true."
+ }
+}

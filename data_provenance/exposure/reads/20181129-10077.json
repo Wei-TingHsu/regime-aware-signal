@@ -1,0 +1,39 @@
+{
+ "key": "20181129-10077",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 8,
+    "period": "3Q18 vs 2Q18",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "total volume for 3Q18 grew by 8% from 2Q18 to around 380 million"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "flat",
+    "change_pct": 0,
+    "period": "4Q18",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "total production volume for 4Q18 will be roughly similar to that of 3Q18, coming to around 380 million units"
+   }
+  ],
+  "companies_named": [
+   "Apple",
+   "Huawei",
+   "HiSilicon",
+   "Samsung",
+   "Xiaomi",
+   "OPPO",
+   "Vivo"
+  ],
+  "summary": "TrendForce reports 3Q18 smartphone production rose 8% QoQ to ~380M units; expects flat 4Q18 volume amid weak demand."
+ }
+}

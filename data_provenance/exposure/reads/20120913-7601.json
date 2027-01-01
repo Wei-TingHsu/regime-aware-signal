@@ -1,0 +1,57 @@
+{
+ "key": "20120913-7601",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "PCs and notebooks",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -2.5,
+    "period": "2H12",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "PC shipment growth... has been adjusted to -2.5% during the second half of 2012"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -5.9,
+    "period": "2HSep 2012",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "it is likely that 2HSep. contract prices may decline to as low as 16 USD"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 7,
+    "period": "2013",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "2013 DRAM market supply will still likely exceed demand by about 7%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 18,
+    "period": "2012",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "the 2012 memory content per PC will be at around 4.7GB, a mere 18% growth"
+   }
+  ],
+  "companies_named": [
+   "Micron",
+   "Elpida",
+   "Samsung",
+   "SK Hynix",
+   "Nanya"
+  ],
+  "summary": "DRAM prices keep falling amid oversupply; 2013 supply seen exceeding demand by ~7% unless top makers align production cuts."
+ }
+}

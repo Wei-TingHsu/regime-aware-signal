@@ -1,0 +1,68 @@
+{
+ "key": "20121119-7641",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -7.5,
+    "period": "4Q12",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "LPDDR 2 prices dropping at somewhere within the 5%~10% range"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -5,
+    "period": "4Q12",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "lowered",
+    "evidence": "shrinking from 10% during 3Q12 to around 5% this quarter"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": 0,
+    "period": "4Q12 vs previous year",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "contract prices have remain largely unchanged from the amount during the previous year"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 9.3,
+    "period": "4Q12",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "4Q12 global smartphone shipments are estimated to arrive at around 196 M, which is approximately 9.3% higher"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 8,
+    "period": "2013",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "mobile DRAM's global production proportion will climb from 22% in 2012 to around 30% in 2013"
+   }
+  ],
+  "companies_named": [
+   "Apple",
+   "Samsung",
+   "Google",
+   "MediaTek",
+   "SK Hynix",
+   "Intel"
+  ],
+  "summary": "Mobile DRAM price declines ease in 4Q12 amid tight supply and rising smartphone shipments; mobile DRAM production share set to grow sharply in 2013."
+ }
+}

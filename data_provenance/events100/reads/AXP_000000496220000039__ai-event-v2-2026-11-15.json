@@ -1,0 +1,25 @@
+{
+ "event_type": "guidance update",
+ "material": 0.7,
+ "fcf_outlook": -0.5,
+ "uncertainty": 0.8,
+ "own_stock": -0.6,
+ "market": -0.3,
+ "affected": [
+  {
+   "company": "MA",
+   "relation": "competitor",
+   "direction": -0.3,
+   "reason": "Shared exposure to global spend slowdown from COVID-19"
+  },
+  {
+   "company": "V",
+   "relation": "competitor",
+   "direction": -0.3,
+   "reason": "Payments network exposed to same travel/spend declines"
+  }
+ ],
+ "evidence": "American Express is not able to forecast its future financial results beyond the first quarter at this time",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

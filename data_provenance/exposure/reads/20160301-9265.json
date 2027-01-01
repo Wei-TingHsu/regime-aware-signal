@@ -1,0 +1,38 @@
+{
+ "key": "20160301-9265",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -9.5,
+    "period": "4Q15 vs 3Q15",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "contract prices of NAND Flash memory chips fell by 9~10% in the fourth quarter of 2015"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "market revenue",
+    "direction": "down",
+    "change_pct": -2.3,
+    "period": "4Q15 vs 3Q15",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "the fourth-quarter revenue of the global NAND Flash industry suffered a 2.3% quarterly decrease"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Toshiba",
+   "SanDisk",
+   "SK Hynix",
+   "Micron",
+   "Intel"
+  ],
+  "summary": "TrendForce reports 4Q15 NAND Flash prices fell ~9-10% and industry revenue dropped 2.3% amid oversupply."
+ }
+}

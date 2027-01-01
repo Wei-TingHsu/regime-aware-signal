@@ -1,0 +1,25 @@
+{
+ "event_type": "guidance update",
+ "material": 0.2,
+ "fcf_outlook": 0.1,
+ "uncertainty": -0.2,
+ "own_stock": 0.2,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "AT&T",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "T-Mobile reaffirms strong switching/share gains"
+  },
+  {
+   "company": "VZ",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "T-Mobile reaffirms strong switching/share gains"
+  }
+ ],
+ "evidence": "our Q4 is trending at least in line with prior expectations, maybe better",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

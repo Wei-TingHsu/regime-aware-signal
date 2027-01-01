@@ -1,0 +1,43 @@
+{
+ "key": "MU_2010-10-26",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2010-09-02",
+  "revenue_usd_millions": 8482,
+  "sells": [
+   {
+    "market": "DRAM",
+    "product_in_report": "DRAM",
+    "share_of_revenue_pct": 59.6,
+    "share_is": "stated in the report",
+    "evidence": "DRAM $5,052 ... $8,482 total net sales"
+   },
+   {
+    "market": "NAND flash",
+    "product_in_report": "NAND Flash",
+    "share_of_revenue_pct": 30.1,
+    "share_is": "stated in the report",
+    "evidence": "NAND Flash $2,555 ... of total net sales"
+   },
+   {
+    "market": "other",
+    "product_in_report": "NOR Flash and Other (microdisplay, solar, imaging)",
+    "share_of_revenue_pct": 10.3,
+    "share_is": "computed from stated figures",
+    "evidence": "NOR Flash $451; Other $424 of $8,482 total net sales"
+   }
+  ],
+  "buys": [
+   {
+    "market": "semiconductor equipment",
+    "what": "production equipment and raw materials used in manufacturing semiconductor products",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "raw materials and production equipment we use in manufacturing semiconductor products are available from multiple sources"
+   }
+  ],
+  "priced_by_market": true,
+  "note": "Revenue split by product (DRAM/NAND/NOR/Other) is stated; NOR and Other mapped to 'other' as no closer category exists. Customer/market concentration (e.g., computing market) and JV wafer-purchase arrangements (Inotera) are described but not expressed as cost shares, so excluded from buys quantification."
+ }
+}

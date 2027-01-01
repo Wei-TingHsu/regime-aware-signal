@@ -1,0 +1,49 @@
+{
+ "key": "20160215-9237",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "down",
+    "change_pct": -9.1,
+    "period": "4Q15 (vs. 3Q15)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "posted US$10.27 billion in revenue for the fourth quarter of 2015, representing a 9.1% drop from the prior quarter"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "4Q15",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "the persistent market oversupply"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "4Q15",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "the falling DRAM average selling prices"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron",
+   "Nanya",
+   "Winbond",
+   "Powerchip",
+   "Apple"
+  ],
+  "summary": "Global DRAM revenue fell 9.1% QoQ in 4Q15 to $10.27B on falling prices and oversupply; Samsung led, SK Hynix widened lead over Micron."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "event_type": "guidance update",
+ "material": 0.3,
+ "fcf_outlook": 0.0,
+ "uncertainty": 0.2,
+ "own_stock": 0.0,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "AMZN",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "hybrid cloud vs public cloud competition"
+  },
+  {
+   "company": "MSFT",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "hybrid cloud vs Azure competition"
+  },
+  {
+   "company": "GOOG",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "cloud platform competition"
+  }
+ ],
+ "evidence": "we\u2019re feeling the impact of austerity measures that businesses have put in place to preserve cash and capital",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

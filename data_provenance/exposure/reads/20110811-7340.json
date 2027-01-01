@@ -1,0 +1,50 @@
+{
+ "key": "20110811-7340",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2HAug.",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "DRAMeXchange expects contract price for 2HAug. to continue falling, following the trend of 1HAug."
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2H11",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "demand has not recovered despite the peak season...purchasing has decreased dramatically"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 20,
+    "period": "2H11",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "oversupply state of commodity DRAM bit output will reach 20%"
+   }
+  ],
+  "companies_named": [
+   "ProMOS",
+   "Powerchip",
+   "Rexchip",
+   "Elpida",
+   "Nanya",
+   "Inotera",
+   "Samsung",
+   "Hynix"
+  ],
+  "summary": "DRAM contract prices fell ~15-16% in 1HAug, expected to keep falling in 2HAug amid weak PC demand and rising oversupply near 20%."
+ }
+}

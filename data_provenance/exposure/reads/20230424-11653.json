@@ -1,0 +1,38 @@
+{
+ "key": "20230424-11653",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -15.5,
+    "period": "2Q23",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "price decline of DDR5 server DRAM in 2Q23\u2014from the previously estimated 15~20% to 13~18%"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "early 2Q23",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "driven up demand for AI server shipments, leading to talks about HBM"
+   }
+  ],
+  "companies_named": [
+   "Monolithic Power Systems (MPS)",
+   "SK hynix",
+   "Samsung",
+   "Micron",
+   "Intel",
+   "AMD"
+  ],
+  "summary": "TrendForce narrows expected 2Q23 DDR5 server DRAM price decline due to PMIC supply issues, while AI-driven demand lifts high-capacity RDIMM prices."
+ }
+}

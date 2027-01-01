@@ -1,0 +1,50 @@
+{
+ "key": "20171113-9912",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 16.2,
+    "period": "3Q17 vs 2Q17",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "total DRAM revenue for the third quarter rose by 16.2% from the second quarter"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 5,
+    "period": "3Q17 vs 2Q17",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Contract prices of various DRAM products jumped by about 5% on average in the third quarter"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 10,
+    "period": "4Q17 vs 3Q17",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "overall sequential price increase will average around 10%"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron",
+   "Nanya",
+   "Powerchip",
+   "Winbond",
+   "ESMT",
+   "AP Memory"
+  ],
+  "summary": "3Q17 DRAM revenue rose 16.2% QoQ on ~5% price gains; TrendForce forecasts ~10% average DRAM price increase in 4Q17."
+ }
+}

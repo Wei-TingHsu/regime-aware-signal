@@ -1,0 +1,43 @@
+{
+ "key": "MSFT_2022-07-28",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2022-06-30",
+  "revenue_usd_millions": 198270,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "software, services, devices, and solutions (Office 365, Azure and other cloud services, Windows, LinkedIn, Dynamics, Xbox, Search advertising)",
+    "share_of_revenue_pct": 100,
+    "share_is": "estimated from the description",
+    "evidence": "we develop and support software, services, devices, and solutions that deliver new value for customers"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Surface devices and Windows OEM licensing tied to PC shipments",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Growth in Devices is dependent on total PC shipments... Windows OEM revenue is impacted significantly by...PCs"
+   }
+  ],
+  "buys": [
+   {
+    "market": "general servers",
+    "what": "datacenter computing, networking, and storage infrastructure powering Azure",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Customers can use Azure through our global network of datacenters for computing, networking, storage"
+   },
+   {
+    "market": "other",
+    "what": "components for Surface and Xbox devices made by third-party contract manufacturers",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Our devices are primarily manufactured by third-party contract manufacturers"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Microsoft is a software/cloud/devices company; the listed product markets are mostly semiconductor/hardware-component markets that do not map cleanly to its software, subscription, and services revenue streams, so figures are largely unquantifiable from this text."
+ }
+}

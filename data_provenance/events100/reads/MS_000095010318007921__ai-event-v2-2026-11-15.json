@@ -1,0 +1,25 @@
+{
+ "event_type": "financing or capital return",
+ "material": 0.3,
+ "fcf_outlook": 0.1,
+ "uncertainty": -0.2,
+ "own_stock": 0.3,
+ "market": 0.05,
+ "affected": [
+  {
+   "company": "GS",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "peer bank capital return comparison"
+  },
+  {
+   "company": "JPM",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "sector-wide capital return signal post stress test"
+  }
+ ],
+ "evidence": "an increase in the Company\u2019s quarterly common stock dividend to $0.30 per share from the current $0.25 per share",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

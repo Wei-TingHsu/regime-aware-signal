@@ -1,0 +1,57 @@
+{
+ "key": "NVDA_2024-02-21",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2024-01-28",
+  "revenue_usd_millions": 60922,
+  "sells": [
+   {
+    "market": "AI accelerators and AI servers",
+    "product_in_report": "Data Center (GPU computing platforms, InfiniBand/Ethernet networking, DGX Cloud)",
+    "share_of_revenue_pct": 78.0,
+    "share_is": "computed from stated figures",
+    "evidence": "Data Center $47,525 ... Total revenue $60,922"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Gaming (GeForce RTX/GTX GPUs for gaming desktop and laptop PCs)",
+    "share_of_revenue_pct": 17.2,
+    "share_is": "computed from stated figures",
+    "evidence": "Gaming 10,447 ... products for the gaming market include GeForce RTX and GeForce GTX GPUs"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive (DRIVE automated-driving platform, in-vehicle cockpit computing)",
+    "share_of_revenue_pct": 1.8,
+    "share_is": "computed from stated figures",
+    "evidence": "Automotive 1,091 ... platform solutions for automated driving and in-vehicle cockpit computing"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Professional Visualization (Quadro/NVIDIA RTX workstation GPUs, Omniverse) and OEM and Other",
+    "share_of_revenue_pct": 3.0,
+    "share_is": "computed from stated figures",
+    "evidence": "Professional Visualization 1,553 ... OEM and Other 306"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "semiconductor wafers from foundries",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "We utilize foundries, such as...TSMC...and Samsung Electronics...to produce our semiconductor wafers."
+   },
+   {
+    "market": "DRAM",
+    "what": "memory purchased directly as raw material",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "We purchase memory from Micron Technology, Inc., SK Hynix Inc., and Samsung."
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Revenue mapped from 'specialized markets' table (Data Center, Gaming, Professional Visualization, Automotive, OEM and Other), not exact fit to given market taxonomy; memory purchases not specified as DRAM vs HBM."
+ }
+}

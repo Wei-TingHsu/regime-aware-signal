@@ -1,0 +1,71 @@
+{
+ "key": "20171214-9929",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 5.53,
+    "period": "2018",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "global server shipment will grow by 5.53% in 2018"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 28.6,
+    "period": "2018",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "server DRAM is expected to record a growth rate of 28.6%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 40,
+    "period": "2017",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "resulting in a substantial growth of 40% in contract prices of server DRAM"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 6.5,
+    "period": "1Q18",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the price is projected to grow further by 5-8%"
+   },
+   {
+    "market": "cloud capital spending",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 25,
+    "period": "till 2020",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the yearly growth rate is projected at 20% to 30% till 2020"
+   }
+  ],
+  "companies_named": [
+   "HPE",
+   "Dell",
+   "Lenovo",
+   "Intel",
+   "AMD",
+   "Google",
+   "Amazon Web Service",
+   "Facebook",
+   "Microsoft Azure"
+  ],
+  "summary": "TrendForce forecasts 5.53% server shipment growth and 28.6% server DRAM volume growth in 2018, with rising DRAM prices."
+ }
+}

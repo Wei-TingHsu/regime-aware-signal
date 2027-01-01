@@ -1,0 +1,49 @@
+{
+ "key": "20121206-7646",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -1.5,
+    "period": "December 2012",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "contract price trend will only show a slight decrease in December, and may even stay flat"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": -9,
+    "period": "2012 (from year's high)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "global DRAM capacity has been reduced by 100K wafers per month from its high in 2012, a 9% decrease"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 19.8,
+    "period": "2013",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "a 19.8% increase is forecast, significantly less than this year's 28.1% growth"
+   }
+  ],
+  "companies_named": [
+   "Elpida",
+   "Rexchip",
+   "Powerchip",
+   "Inotera",
+   "Samsung",
+   "SK Hynix",
+   "Micron"
+  ],
+  "summary": "TrendForce reports DRAM spot prices rose in November, contract price stabilizing; 2013 DRAM revenue growth forecast at 19.8%, supply cut 9%."
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "key": "20110208-7231",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "down",
+    "change_pct": -20,
+    "period": "4Q10 vs 3Q10",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAM industry revenue decreased by 20% from $10.78 billion to $8.64 billion"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -40,
+    "period": "4Q10",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "due to a 40% drop in DRAM contract price"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 16,
+    "period": "4Q10 QOQ",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "despite of a 16% QOQ (quarter on quarter) DRAM output increase in 4Q10"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "capital spending",
+    "direction": "down",
+    "change_pct": -43,
+    "period": "2011 vs 2010",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "2011 DRAM capital expenditure dropped by 43% year over year from previously $12 billion to $6.8 billion"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Hynix",
+   "Elpida",
+   "PSC",
+   "Micron",
+   "Nanya",
+   "Winbond",
+   "Inotera",
+   "Rexchip"
+  ],
+  "summary": "4Q10 DRAM revenue fell 20% on a 40% contract-price drop despite 16% output growth; 2011 capex forecast cut 43% YoY."
+ }
+}

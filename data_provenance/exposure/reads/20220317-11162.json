@@ -1,0 +1,59 @@
+{
+ "key": "20220317-11162",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "1Q22",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "causing further downward revision of K1 Fab\u2019s 1Q22 production"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "since February",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "pricing has moved up since February due to the contamination of Kioxia\u2019s raw materials"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "after last night\u2019s Fukushima earthquake",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "After last night\u2019s Fukushima earthquake, pricing remains stable"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "current",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "overall spot demand remains weak and prices are not prone to drastic changes"
+   }
+  ],
+  "companies_named": [
+   "Kioxia",
+   "Micron",
+   "SUMCO",
+   "Shin-Etsu",
+   "UMC",
+   "Tower",
+   "Renesas"
+  ],
+  "summary": "Fukushima-area earthquake hits Kioxia's K1 NAND fab, trimming 1Q22 output; other foundries/wafer plants largely unaffected; NAND spot prices up since Feb, now stable."
+ }
+}

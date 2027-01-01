@@ -1,0 +1,66 @@
+{
+ "key": "20131021-7855",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 6.25,
+    "period": "1H'October vs September",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "raised",
+    "evidence": "highest price for the mainstream 4GB modules has reached $US 34... represents an estimated 6.25% increase compared to... September"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 40,
+    "period": "following SK Hynix's fire accident",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "raised",
+    "evidence": "which in turn led to a 40% increase in spot prices and the monthly growth in the contract pricing market"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "monthly, following fire accident",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "caused the production of nearly 130K wafers to be halted on a monthly basis"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "by end of Q4",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "combined total of the two aforementioned companies' added production is between 100K-120K per month"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "Q4 (October-November)",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "Q4 pricing movements, for the most part, are still expected to be influenced by the supply shortages"
+   }
+  ],
+  "companies_named": [
+   "SK Hynix",
+   "Samsung",
+   "Micron",
+   "Rexchip"
+  ],
+  "summary": "DRAM spot and contract prices surged after SK Hynix's fire cut wafer supply; Samsung and SK Hynix raising output to offset shortage into 2014."
+ }
+}

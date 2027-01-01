@@ -1,0 +1,43 @@
+{
+ "key": "20150505-8838",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "Q2 and Q3 2015",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "the supply bit growths for the second and third quarter will be lower than anticipated"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "Q2 and Q3 2015",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "the demand bit growth in the second and third quarter will outstrip supply"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "Q3 2015",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "the price of NAND flash will gradually stabilize"
+   }
+  ],
+  "companies_named": [
+   "Apple"
+  ],
+  "summary": "TrendForce expects NAND flash oversupply to ease by Q3 2015 as smartphone demand rises and supply growth slows, stabilizing prices."
+ }
+}

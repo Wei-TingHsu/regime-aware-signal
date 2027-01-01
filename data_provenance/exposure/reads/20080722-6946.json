@@ -1,0 +1,43 @@
+{
+ "key": "20080722-6946",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -8.4,
+    "period": "two weeks, mid-June to June 30",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "spot price of eTT 1Gb dropped by 8.4%, down from ... US$2.15 ... to US$1.97 on June 30"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "current",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAM contract price is trending up steadily amid tight supply"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 15,
+    "period": "Q3",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "DRAMeXchange foresees that there should be 10~20% upside of 1Gb eTT in Q3"
+   }
+  ],
+  "companies_named": [
+   "Rexchip"
+  ],
+  "summary": "DRAMeXchange notes divergent DRAM spot vs contract price trends, forecasting 10-20% spot price rebound for 1Gb eTT in Q3."
+ }
+}

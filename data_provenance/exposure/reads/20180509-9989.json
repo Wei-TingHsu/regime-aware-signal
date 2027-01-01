@@ -1,0 +1,59 @@
+{
+ "key": "20180509-9989",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -2.5,
+    "period": "2Q18",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "contract prices of eMMC may fall by 0-5% in 2Q18"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -10,
+    "period": "2Q18",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the price drop of UFS may become steeper, reaching 5-15%"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "3Q18",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the NAND Flash supply may see higher bit growth than 2Q18"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "4Q18",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAMeXchange believes that the prices will remain stable"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Toshiba",
+   "Micron",
+   "Qualcomm",
+   "MediaTek",
+   "Apple"
+  ],
+  "summary": "TrendForce forecasts eMMC/UFS (NAND flash) prices to fall sharply in 2Q18, ease in 3Q18, and stabilize in 4Q18 on iPhone demand."
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "key": "AAPL_2007-11-15",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2007-09-29",
+  "revenue_usd_millions": 24006,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Total Mac net sales (Desktops and Portables)",
+    "share_of_revenue_pct": 43.0,
+    "share_is": "computed from stated figures",
+    "evidence": "Total Mac net sales $10,314 ... Total net sales $24,006"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "iPhone and related products and services",
+    "share_of_revenue_pct": 0.5,
+    "share_is": "computed from stated figures",
+    "evidence": "iPhone and related products and services $123"
+   },
+   {
+    "market": "other",
+    "product_in_report": "iPod, other music related products and services, Peripherals and other hardware, Software/service/other",
+    "share_of_revenue_pct": 56.5,
+    "share_is": "computed from stated figures",
+    "evidence": "iPod $8,305; Other music related $2,496; Peripherals $1,260; Software/service/other $1,508"
+   }
+  ],
+  "buys": [
+   {
+    "market": "NAND flash",
+    "what": "flash memory used in iPod shuffle, nano, and touch",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "iPod shuffle contains 1GB of flash memory... iPod nano... flash-memory-based"
+   },
+   {
+    "market": "hard disk drives",
+    "what": "hard drives used in iPod classic, MacBook, Mac Pro, Xserve",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "iPod classic... hard-drive based portable digital music player"
+   },
+   {
+    "market": "displays and panels",
+    "what": "certain LCDs obtained from suppliers such as AU Optronics, Chi Mei, LG Philips",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "certain key components including...certain LCDs...are currently obtained by the Company from single or limited sources"
+   },
+   {
+    "market": "other",
+    "what": "microprocessors (Intel), enclosures, optical drives, ASICs, and other components from sole or limited sourced vendors",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "key components including, but not limited to, microprocessors, enclosures, certain LCDs, certain optical drives, and application-specific integrated circuits"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Apple's 2007 10-K describes finished consumer hardware/software products, not raw commodity markets; mapping to listed semiconductor/tech markets is approximate, especially for iPod, software/services, and mixed peripheral categories classified as 'other'."
+ }
+}

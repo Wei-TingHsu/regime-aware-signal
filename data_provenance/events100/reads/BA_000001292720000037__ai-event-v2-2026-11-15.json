@@ -1,0 +1,31 @@
+{
+ "event_type": "restructuring",
+ "material": 0.6,
+ "fcf_outlook": -0.6,
+ "uncertainty": 0.7,
+ "own_stock": -0.6,
+ "market": -0.1,
+ "affected": [
+  {
+   "company": "GE",
+   "relation": "supplier",
+   "direction": -0.4,
+   "reason": "engine maker loses production volume"
+  },
+  {
+   "company": "Spirit AeroSystems",
+   "relation": "supplier",
+   "direction": -0.5,
+   "reason": "fuselage supplier hit by shutdown"
+  },
+  {
+   "company": "Airbus",
+   "relation": "competitor",
+   "direction": 0.2,
+   "reason": "rival production disruption could shift orders"
+  }
+ ],
+ "evidence": "Boeing will temporarily suspend all 787 operations at Boeing South Carolina (BSC) until further notice",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

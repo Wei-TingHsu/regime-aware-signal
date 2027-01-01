@@ -1,0 +1,37 @@
+{
+ "key": "20250522-12589",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "high-bandwidth memory (HBM)",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 30,
+    "period": "HBM4 generation (vs HBM3e)",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "HBM4\u2019s elevated manufacturing difficulty is expected to drive premiums above 30%"
+   },
+   {
+    "market": "high-bandwidth memory (HBM)",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2026",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "TrendForce forecasts total HBM shipments to surpass 30 billion gigabits in 2026"
+   }
+  ],
+  "companies_named": [
+   "NVIDIA",
+   "AMD",
+   "SK hynix",
+   "Samsung",
+   "Micron"
+  ],
+  "summary": "TrendForce forecasts HBM4 price premiums above 30%, versus HBM3e's 20%, and total HBM shipments topping 30 billion gigabits by 2026."
+ }
+}

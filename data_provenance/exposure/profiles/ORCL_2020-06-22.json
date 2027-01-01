@@ -1,0 +1,28 @@
+{
+ "key": "ORCL_2020-06-22",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2020-05-31",
+  "revenue_usd_millions": 39068,
+  "sells": [
+   {
+    "market": "general servers",
+    "product_in_report": "hardware products, including Oracle Engineered Systems, servers, storage and industry-specific products",
+    "share_of_revenue_pct": 9,
+    "share_is": "stated in the report",
+    "evidence": "our hardware business ... represented 9% of our total revenues in each of fiscal 2020 and 2019"
+   },
+   {
+    "market": "other",
+    "product_in_report": "cloud and license business (SaaS, IaaS, cloud license and on-premise license, license support) and services business",
+    "share_of_revenue_pct": 91,
+    "share_is": "computed from stated figures",
+    "evidence": "our cloud and license business ... represented 83% ... our services business ... represented 8%"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Oracle is an enterprise software/cloud/hardware company; report gives no data on semiconductor, memory, or component purchases, so 'buys' is empty. Hardware revenue not broken down by server type or component cost."
+ }
+}

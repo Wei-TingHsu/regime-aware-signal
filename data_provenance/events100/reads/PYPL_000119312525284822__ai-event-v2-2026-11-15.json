@@ -1,0 +1,19 @@
+{
+ "event_type": "financing or capital return",
+ "material": 0.35,
+ "fcf_outlook": 0.4,
+ "uncertainty": -0.1,
+ "own_stock": 0.3,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "BNY Mellon",
+   "relation": "supplier",
+   "direction": 0.1,
+   "reason": "acts as security agent on deal"
+  }
+ ],
+ "evidence": "to sell up to \u20ac65 billion of UK and European buy now, pay later (BNPL) loan receivables originated by the Seller",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

@@ -1,0 +1,25 @@
+{
+ "event_type": "guidance update",
+ "material": 0.4,
+ "fcf_outlook": 0.4,
+ "uncertainty": -0.2,
+ "own_stock": 0.4,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "FDX",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "UPS efficiency gains pressure FedEx competitively"
+  },
+  {
+   "company": "AMZN",
+   "relation": "customer",
+   "direction": 0.1,
+   "reason": "improved e-commerce logistics capacity benefits large shippers"
+  }
+ ],
+ "evidence": "UPS today quantified the financial benefits of its transformation initiatives ... incremental increase to adjusted earnings per share in the range of $1.00 to $1.20 by 2022",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

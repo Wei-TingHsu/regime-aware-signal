@@ -1,0 +1,31 @@
+{
+ "event_type": "guidance update",
+ "material": 0.5,
+ "fcf_outlook": 0.2,
+ "uncertainty": 0.2,
+ "own_stock": 0.1,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "MSFT",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "hybrid cloud competition"
+  },
+  {
+   "company": "AMZN",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "cloud market share battle"
+  },
+  {
+   "company": "GOOG",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "cloud/AI competition"
+  }
+ ],
+ "evidence": "we finished strong in free cash flow, which is important, as it\u2019s the fuel for investments",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

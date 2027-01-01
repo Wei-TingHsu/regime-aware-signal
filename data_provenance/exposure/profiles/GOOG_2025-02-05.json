@@ -1,0 +1,71 @@
+{
+ "key": "GOOG_2025-02-05",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2024-12-31",
+  "revenue_usd_millions": 350018,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Google advertising (Google Search & other, YouTube ads, Google Network)",
+    "share_of_revenue_pct": 75.59,
+    "share_is": "computed from stated figures",
+    "evidence": "Google advertising 264,590 ... Total revenues $350,018"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Google subscriptions, platforms, and devices",
+    "share_of_revenue_pct": 11.53,
+    "share_is": "computed from stated figures",
+    "evidence": "Google subscriptions, platforms, and devices 40,340"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Google Cloud (Google Cloud Platform and Google Workspace)",
+    "share_of_revenue_pct": 12.35,
+    "share_is": "computed from stated figures",
+    "evidence": "Google Cloud 43,229"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Other Bets (healthcare-related services, internet services)",
+    "share_of_revenue_pct": 0.47,
+    "share_is": "computed from stated figures",
+    "evidence": "Other Bets 1,648"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "devices, which primarily include sales of the Pixel family of devices",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from description",
+    "evidence": "devices, which primarily include sales of the Pixel family of devices"
+   }
+  ],
+  "buys": [
+   {
+    "market": "AI accelerators and AI servers",
+    "what": "technical infrastructure investment, including our own custom-built Tensor Processing Units (TPUs)",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from description",
+    "evidence": "AI-optimized infrastructure allows us to use ... a range of AI accelerator options, including our own custom-built TPUs"
+   },
+   {
+    "market": "cloud capital spending",
+    "what": "capital expenditures for data centers and technical infrastructure supporting AI products and services",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from description",
+    "evidence": "capital expenditures will increase, including ... technical infrastructure investment ... in support of artificial intelligence"
+   },
+   {
+    "market": "networking and optical parts",
+    "what": "global fiber network supporting AI-optimized infrastructure",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from description",
+    "evidence": "robust AI-optimized infrastructure, including data centers, chips, and a global fiber network"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Alphabet is primarily an advertising, subscription, and cloud-services company; its revenue lines (ads, subscriptions/platforms/devices, Cloud, Other Bets) don't map to the listed hardware/semiconductor markets except minor Pixel 'smartphones' sales (unquantified). Hardware/AI infrastructure purchases are described qualitatively, with no cost breakdown by component."
+ }
+}

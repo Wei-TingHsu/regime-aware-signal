@@ -1,0 +1,56 @@
+{
+ "key": "20120913-7600",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "iPhone 5 production (current)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "the price it received is likely to be lower than the contract prices of the DRAM market"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "iPhone 5 vs iPhone 4S",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "for the 32GB and the 64GB versions, the cost difference is more immense and noticeable"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": null,
+    "period": "Q1 2013",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "total iPhone 5 sales figure will amount to 24 million and 30 million units, respectively"
+   },
+   {
+    "market": "other",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": null,
+    "period": "end of 2012",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "total amount of iPod Touch purchases should at least be at around 5.1 million units"
+   }
+  ],
+  "companies_named": [
+   "Apple",
+   "Samsung",
+   "LG",
+   "Japan Display"
+  ],
+  "summary": "TrendForce says iPhone 5 has lower DRAM/NAND costs than 4S, forecasts 30M Q1'13 sales and 5.1M iPod Touch units."
+ }
+}

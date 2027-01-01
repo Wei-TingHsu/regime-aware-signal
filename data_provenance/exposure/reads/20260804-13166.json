@@ -1,0 +1,53 @@
+{
+ "key": "20260804-13166",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "through 2027",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAM supply will remain tight through 2027"
+   },
+   {
+    "market": "high-bandwidth memory (HBM)",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 55,
+    "period": "2027",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "HBM bit shipments are projected to grow by 50\u201360% YoY in 2027"
+   },
+   {
+    "market": "high-bandwidth memory (HBM)",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2027",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "significant increases in HBM pricing already widely anticipated across the industry"
+   },
+   {
+    "market": "high-bandwidth memory (HBM)",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2027",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "insufficient to keep pace with demand growth"
+   }
+  ],
+  "companies_named": [
+   "NVIDIA"
+  ],
+  "summary": "TrendForce expects tight DRAM and HBM supply through 2027 with rising HBM prices, prompting NVIDIA to consider lower HBM configurations for Rubin Ultra."
+ }
+}

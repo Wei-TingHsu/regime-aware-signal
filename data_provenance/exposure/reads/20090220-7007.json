@@ -1,0 +1,54 @@
+{
+ "key": "20090220-7007",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -40,
+    "period": "Q4 2008 (QoQ)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAM quarterly average spot and contract prices both dropped over 40% QoQ"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "down",
+    "change_pct": -40,
+    "period": "Q4 2008 (QoQ)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "the WW DRAM revenue of Q408 also declined 40% QoQ"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": -20,
+    "period": "Q4 2008 (QoQ)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "the Q4 WW DRAM wafer started declining to only 1.2 million wafers, decreased 20%"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Hynix",
+   "Micron",
+   "Elpida",
+   "Qimonda",
+   "Nanya",
+   "ProMOS",
+   "Powerchip",
+   "Winbond",
+   "Etron",
+   "Inotera",
+   "Rexchip"
+  ],
+  "summary": "DRAMeXchange reports Q4 2008 WW DRAM prices, revenue, and wafer output all fell roughly 20-40% QoQ amid demand collapse."
+ }
+}

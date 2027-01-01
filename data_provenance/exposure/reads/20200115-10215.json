@@ -1,0 +1,66 @@
+{
+ "key": "20200115-10215",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2H20",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "competition between next-gen video game consoles in 2H20 will incite a demand surge for Graphics DRAM and SSDs"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 4,
+    "period": "2020",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "Game console SSDs account for 3-5% share of total SSD shipment in 2020"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 5,
+    "period": "2H20",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "NAND Flash bit consumption from game console SSDs projected to reach 5% of the global total in 2H20"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "currently",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "contract prices of various NAND Flash products have been on the rise lately"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "currently",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "overall SSD demand from PC OEMs and clients in the data center market is gaining momentum"
+   }
+  ],
+  "companies_named": [
+   "Sony",
+   "Microsoft",
+   "AMD",
+   "NVIDIA"
+  ],
+  "summary": "TrendForce expects new game consoles to boost Graphics DRAM and SSD/NAND demand from 2H20, citing current NAND price rises."
+ }
+}

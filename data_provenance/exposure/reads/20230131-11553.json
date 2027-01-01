@@ -1,0 +1,49 @@
+{
+ "key": "20230131-11553",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 1.87,
+    "period": "2023 (YoY)",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "global server shipments are now estimated to grow by just 1.87% YoY for 2023"
+   },
+   {
+    "market": "cloud capital spending",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 4.4,
+    "period": "2023 (YoY)",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "lowered the YoY growth rate of their total server procurement quantity for this year...to the latest projection of 4.4%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -22.5,
+    "period": "1Q23 (QoQ)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "prices there are estimated to drop by around 20~25% QoQ for 1Q23"
+   }
+  ],
+  "companies_named": [
+   "Meta",
+   "Microsoft",
+   "Google",
+   "AWS",
+   "Intel",
+   "AMD",
+   "Ampere"
+  ],
+  "summary": "TrendForce lowers 2023 server shipment and CSP procurement growth forecasts amid demand cuts; server DRAM prices expected to fall sharply in 1Q23."
+ }
+}

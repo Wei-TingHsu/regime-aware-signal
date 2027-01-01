@@ -1,0 +1,63 @@
+{
+ "key": "AMZN_2023-02-03",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2022-12-31",
+  "revenue_usd_millions": 513983,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Online stores",
+    "share_of_revenue_pct": 42.8,
+    "share_is": "computed from stated figures",
+    "evidence": "Online stores (1) $220,004"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Physical stores",
+    "share_of_revenue_pct": 3.7,
+    "share_is": "computed from stated figures",
+    "evidence": "Physical stores (2) 18,963"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Third-party seller services",
+    "share_of_revenue_pct": 22.9,
+    "share_is": "computed from stated figures",
+    "evidence": "Third-party seller services (3) 117,716"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Subscription services",
+    "share_of_revenue_pct": 6.9,
+    "share_is": "computed from stated figures",
+    "evidence": "Subscription services (4) 35,218"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Advertising services",
+    "share_of_revenue_pct": 7.3,
+    "share_is": "computed from stated figures",
+    "evidence": "Advertising services (5) 37,739"
+   },
+   {
+    "market": "other",
+    "product_in_report": "AWS",
+    "share_of_revenue_pct": 15.6,
+    "share_is": "computed from stated figures",
+    "evidence": "AWS 80,096"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Other",
+    "share_of_revenue_pct": 0.8,
+    "share_is": "computed from stated figures",
+    "evidence": "Other (6) 4,247"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Report is Amazon's general business/segment description; none of the listed hardware/commodity product markets (NAND, DRAM, servers, chips, etc.) are discussed as products sold or purchased, so all revenue is classified as 'other' and no buy-side market data is given."
+ }
+}

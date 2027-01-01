@@ -1,0 +1,41 @@
+{
+ "key": "20191216-10206",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": 0,
+    "period": "1Q20",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "overall DRAM ASP may also hold steady at about the same level as in 4Q19"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "4Q19",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "4Q19 DRAM market is still slightly skewed toward oversupply despite five quarters of inventory adjustment"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "1Q20",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "overall 1Q20 DRAM demand will be stronger than usual despite seasonality"
+   }
+  ],
+  "companies_named": [],
+  "summary": "TrendForce says DRAM spot prices are rebounding, server and graphics DRAM contract prices to rise in 1Q20, overall ASP to hold steady."
+ }
+}

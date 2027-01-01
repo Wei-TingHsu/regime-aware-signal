@@ -1,0 +1,35 @@
+{
+ "key": "GOOG_2018-02-06",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2017-12-31",
+  "revenue_usd_millions": 110855,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Google advertising revenues (AdWords, AdSense, performance and brand advertising)",
+    "share_of_revenue_pct": 86.0,
+    "share_is": "computed from stated figures",
+    "evidence": "Google advertising revenues $95,375 million of total revenues $110,855 million"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Google other revenues: apps, in-app purchases, digital content products, hardware, and Google Cloud licensing/service fees",
+    "share_of_revenue_pct": 12.9,
+    "share_is": "computed from stated figures",
+    "evidence": "Google other revenues $14,277 million; includes sales of apps...hardware; and licensing and service fees"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Other Bets revenues: internet and TV services (Fiber), Nest hardware/services, Verily licensing and R&D",
+    "share_of_revenue_pct": 1.1,
+    "share_is": "computed from stated figures",
+    "evidence": "Other Bets revenues $1,203 million of total revenues $110,855 million"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Report describes an internet advertising, cloud services, and hardware conglomerate, not a semiconductor/hardware supply-chain company; no revenue or cost breakdown by the listed product markets (NAND, DRAM, servers, chips, etc.) is disclosed, so most markets do not apply and purchases of components/equipment are not itemized."
+ }
+}

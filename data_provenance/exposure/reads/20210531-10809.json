@@ -1,0 +1,80 @@
+{
+ "key": "20210531-10809",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 2,
+    "period": "2Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "quarterly total revenue of the top 10 foundries to once again reach a historical high...1-3% increase QoQ in 2Q21"
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "since 2020, with shortage expected for 2Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "foundry capacities, as a result, have been in shortage since 2020"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 5,
+    "period": "1Q21",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "UMC raised prices, thereby causing its revenue to jump 5% QoQ to US$1.68 billion for 1Q21"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "1Q21",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Owing to the undersupply situation, UMC raised prices"
+   },
+   {
+    "market": "automotive chips",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "governments of some countries have directly requested foundries to prioritize automotive chips in scheduling production"
+   }
+  ],
+  "companies_named": [
+   "TSMC",
+   "Samsung",
+   "GlobalFoundries",
+   "UMC",
+   "SMIC",
+   "PSMC",
+   "Tower",
+   "VIS",
+   "HHGrace",
+   "HLMC",
+   "DBHitek",
+   "Hua Hong Group",
+   "AMD",
+   "MediaTek",
+   "Qualcomm",
+   "Bitmain",
+   "Apple",
+   "MPS"
+  ],
+  "summary": "Top 10 foundries' Q1 2021 revenue hit record $22.75B (+1% QoQ) on price hikes from tight capacity; TrendForce expects 1-3% further growth in Q2."
+ }
+}

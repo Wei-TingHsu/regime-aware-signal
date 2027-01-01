@@ -1,0 +1,45 @@
+{
+ "key": "20211213-11050",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -10.5,
+    "period": "1Q22",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "TrendForce has also further reduced its forecast of DRAM price drops for 1Q22"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": null,
+    "period": "4Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "quarterly shipment of notebook computers for 4Q21 will likely surpass earlier projections"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -10,
+    "period": "1Q22",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "result in a 10% QoQ drop in smartphone production for the quarter"
+   }
+  ],
+  "companies_named": [
+   "NVIDIA",
+   "AMD",
+   "Micron"
+  ],
+  "summary": "TrendForce forecasts DRAM ASP to fall 8-13% QoQ in 1Q22, with notebook shipments flat-to-up and smartphone output down 10% QoQ."
+ }
+}

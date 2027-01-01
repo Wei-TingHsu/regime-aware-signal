@@ -1,0 +1,35 @@
+{
+ "key": "AAPL_2012-10-31",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2012-09-29",
+  "revenue_usd_millions": 156508,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "iPhone and related products and services",
+    "share_of_revenue_pct": 51.4,
+    "share_is": "computed from stated figures",
+    "evidence": "Net sales of iPhone and related products and services were $80.5 billion in 2012"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Mac desktops and portables",
+    "share_of_revenue_pct": 14.8,
+    "share_is": "computed from stated figures",
+    "evidence": "Total Mac net sales $23,221 million in 2012"
+   },
+   {
+    "market": "other",
+    "product_in_report": "iPad and related products, iPod, music/services, peripherals, software",
+    "share_of_revenue_pct": 33.8,
+    "share_is": "computed from stated figures",
+    "evidence": "iPad and related products and services $32,424 million; iPod $5,615 million; other sales categories"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Report lists generic component supply risks (single/limited-source components, commodity pricing) without naming specific component markets, quantities, or cost shares, so no buy-side mapping could be made. iPad has no matching market category and is grouped under 'other'."
+ }
+}

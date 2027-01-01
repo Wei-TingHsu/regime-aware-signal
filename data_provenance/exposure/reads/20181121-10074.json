@@ -1,0 +1,40 @@
+{
+ "key": "20181121-10074",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "smartphones",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "4Q18 and 1Q19",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "slowdown in the global smartphone market"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "3Q18",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "slowdown in the global smartphone market has resulted in lower prices"
+   }
+  ],
+  "companies_named": [
+   "Qualcomm",
+   "MediaTek",
+   "Novatek",
+   "Realtek",
+   "NVIDIA",
+   "Marvell",
+   "Cavium",
+   "Xilinx"
+  ],
+  "summary": "Top ten fabless IC design houses' 3Q18 revenue mostly rose YoY; Qualcomm fell on smartphone market slowdown and lower prices."
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "key": "20220616-11258",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "other",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": -22.5,
+    "period": "2H22",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "demand...fell in 1H22 and orders are even forecast to be revised down by 15-30%"
+   },
+   {
+    "market": "automotive chips",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "2H22",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "product pricing will maintain strength into 2H22"
+   },
+   {
+    "market": "other",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2H22",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "Non-Preferred vendors...may need to reduce prices to ensure volume and sell inventory"
+   },
+   {
+    "market": "other",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2H22",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "wafer production capacity expands moderately and lead times are gradually normalized"
+   }
+  ],
+  "companies_named": [
+   "Texas Instruments",
+   "Infineon",
+   "Analog Devices",
+   "STMicroelectronics",
+   "ON Semiconductor"
+  ],
+  "summary": "TrendForce sees stable 2H22 PMIC demand overall; consumer PMIC orders cut 15-30%, automotive/industrial pricing stays strong, supply gradually normalizes."
+ }
+}

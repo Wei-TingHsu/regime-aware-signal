@@ -1,0 +1,35 @@
+{
+ "key": "AAPL_2016-10-26",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2016-09-24",
+  "revenue_usd_millions": 215639,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "iPhone",
+    "share_of_revenue_pct": 63.4,
+    "share_is": "stated in the report",
+    "evidence": "iPhone... Percentage of total net sales 63%"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Mac",
+    "share_of_revenue_pct": 10.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Mac net sales $22,831 million of total net sales $215,639 million"
+   },
+   {
+    "market": "other",
+    "product_in_report": "iPad, Services, Other Products (Apple TV, Apple Watch, Beats, iPod, accessories)",
+    "share_of_revenue_pct": 26.0,
+    "share_is": "computed from stated figures",
+    "evidence": "iPad $20,628; Services $24,348; Other Products $11,132 million of total net sales"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Report does not break out purchases by component type (e.g., NAND, DRAM); only general statements about single/limited-source components and Asia-based outsourcing partners. iPad lacks a tablet category so grouped under other."
+ }
+}

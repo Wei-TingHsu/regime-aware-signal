@@ -1,0 +1,56 @@
+{
+ "key": "AAPL_2013-10-30",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2013-09-28",
+  "revenue_usd_millions": 170910,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "iPhone",
+    "share_of_revenue_pct": 53.4,
+    "share_is": "computed from stated figures",
+    "evidence": "iPhone net sales $91,279 million; Percentage of total net sales 53%"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Mac (desktop and portable personal computers)",
+    "share_of_revenue_pct": 12.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Mac net sales $21,483 million of total net sales $170,910 million"
+   },
+   {
+    "market": "other",
+    "product_in_report": "iPad (multi-purpose tablets)",
+    "share_of_revenue_pct": 18.7,
+    "share_is": "computed from stated figures",
+    "evidence": "iPad net sales $31,980 million of total net sales $170,910 million"
+   },
+   {
+    "market": "other",
+    "product_in_report": "iPod (portable digital music and media players)",
+    "share_of_revenue_pct": 2.6,
+    "share_is": "computed from stated figures",
+    "evidence": "iPod net sales $4,411 million of total net sales $170,910 million"
+   },
+   {
+    "market": "other",
+    "product_in_report": "iTunes, Software and Services (iTunes Store, App Store, AppleCare, licensing)",
+    "share_of_revenue_pct": 9.4,
+    "share_is": "computed from stated figures",
+    "evidence": "iTunes, software and services net sales $16,051 million of total net sales"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Accessories (hardware peripherals and third-party accessories)",
+    "share_of_revenue_pct": 3.3,
+    "share_is": "computed from stated figures",
+    "evidence": "Accessories net sales $5,706 million of total net sales $170,910 million"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Report names only its own finished products (iPhone, iPad, Mac, iPod, services, accessories); no tablet category exists in the given market list so iPad/accessories/software grouped as 'other'. No specific semiconductor or component purchase breakdown (e.g., NAND, DRAM) is disclosed, only generic mention of single/limited-source components manufactured mainly in Asia, so 'buys' cannot be populated with figures."
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "key": "20150914-8978",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "first half of 2016",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the downtrend in server DRAM prices will persist during the first half of 2016"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 30,
+    "period": "2016",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the annual demand bit growth for 2016 will be able to reach 30%"
+   },
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 20,
+    "period": "this year",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "this year\u2019s total white-box server shipments will increase by near 20% over the prior year"
+   }
+  ],
+  "companies_named": [
+   "Intel",
+   "Lenovo",
+   "Inspur",
+   "Huawei",
+   "Sugon",
+   "Alibaba",
+   "Tencent",
+   "Baidu",
+   "Facebook",
+   "Microsoft",
+   "Google",
+   "Amazon"
+  ],
+  "summary": "TrendForce reports server DRAM price declines easing into 2016 amid weak demand, while white-box server shipments are forecast to grow ~20% this year."
+ }
+}

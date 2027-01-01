@@ -1,0 +1,47 @@
+{
+ "key": "20180426-9984",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": null,
+    "period": "1Q18",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "global server shipment experienced slight decline in 1Q18"
+   },
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 10,
+    "period": "2Q18 vs 1Q18",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "global server shipment will grow by nearly 10% compared with 1Q18"
+   },
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 4.89,
+    "period": "2018 vs 2017",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "global server shipment will grow by 4.89% in 2018 compared with 2017"
+   }
+  ],
+  "companies_named": [
+   "Dell EMC",
+   "HPE",
+   "Inspur",
+   "Lenovo",
+   "Huawei"
+  ],
+  "summary": "TrendForce forecasts server shipments to grow ~10% QoQ in 2Q18 and 4.89% for 2018, with Inspur overtaking Lenovo."
+ }
+}

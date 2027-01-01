@@ -1,0 +1,57 @@
+{
+ "key": "NVDA_2008-03-21",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2008-01-27",
+  "revenue_usd_millions": null,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "GeForce GPUs for desktop and notebook PCs (GPU Business)",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "GeForce products that support desktop and notebook PCs, plus memory products"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "GoForce/APX mobile application processors for cellular phones and handheld devices (CPB)",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "GoForce and APX mobile brands and products that support ... cellular phones and other handheld devices"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "NVIDIA Tesla GPU computing products including the S870 1U Computing Server (PSB)",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Tesla family consists of the C870 GPU Computing processor ... and the S870 1U Computing Server"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Quadro professional workstation products and NVIDIA nForce core logic/motherboard GPU chipsets (PSB and MCP), plus license/royalty revenue",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "PSB is comprised of our NVIDIA Quadro professional workstation products ... MCP Business is comprised of NVIDIA nForce core logic and motherboard GPU"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "semiconductor wafers purchased from fabless foundry suppliers such as TSMC, UMC, Chartered, SMIC",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we utilize industry-leading suppliers ... TSMC ... UMC ... Chartered ... SMIC ... to produce our semiconductor wafers"
+   },
+   {
+    "market": "DRAM",
+    "what": "memory products purchased for inclusion with GPU products",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "the more favorable costs of memory purchases during fiscal year 2008, positively impacted our gross margin"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Excerpt lacks explicit total revenue and segment revenue percentages; shares are qualitative estimates only. Pre-AI era filing (FY2008); no AI accelerator, DRAM/NAND supplier, or HBM detail beyond general memory cost commentary."
+ }
+}

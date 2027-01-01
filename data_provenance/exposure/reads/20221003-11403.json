@@ -1,0 +1,75 @@
+{
+ "key": "20221003-11403",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "since 4Q21 through 2022",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "average contract price of mainstream capacity wafers has fallen to their cash cost"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": -30,
+    "period": "from October 2022",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Kioxia also announced that it will reduce NAND Flash capacity utilization by 30% from October"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": -4.5,
+    "period": "2023",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "2023 NAND Flash Sufficiency Ratio will drop significantly from the original estimate of 10.1% to 5.6%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 5,
+    "period": "2023",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "annual growth of DRAM production bits next year will only be around 5%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": -2,
+    "period": "2023",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "2023 DRAM Sufficiency Ratio will contract from the 11.6% previously forecast by TrendForce to less than 10%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "2022",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "current contract pricing remains higher than the total production cost of various mainstream suppliers"
+   }
+  ],
+  "companies_named": [
+   "Micron",
+   "Kioxia",
+   "WDC"
+  ],
+  "summary": "TrendForce reports weakening memory demand, production cuts by Micron and Kioxia, and lowers 2023 DRAM and NAND supply/demand forecasts."
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "event_type": "financing or capital return",
+ "material": 0.35,
+ "fcf_outlook": 0.3,
+ "uncertainty": -0.3,
+ "own_stock": 0.4,
+ "market": 0.15,
+ "affected": [
+  {
+   "company": "GOOG",
+   "relation": "peer",
+   "direction": 0.0,
+   "reason": "not a bank peer, minimal spillover"
+  }
+ ],
+ "evidence": "JPMorgan Chase\u2019s Board of Directors intends to increase the quarterly common stock dividend to $1.00 per share (up from the current $0.90 per share)",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

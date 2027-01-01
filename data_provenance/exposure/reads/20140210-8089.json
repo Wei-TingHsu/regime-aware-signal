@@ -1,0 +1,46 @@
+{
+ "key": "20140210-8089",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -7.5,
+    "period": "January",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Mobile DRAM contract prices dropped by 5~10% in January due to the channel clients' inventory congestion"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "following the September fire accident",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "supplies...are anticipated to become increasingly stable as SK Hynix gradually recovers its DRAM production"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2Q14",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the LPDDR3 demand momentum will likely increase rapidly as Qualcomm releases its LPDDR3 compatible chips"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron",
+   "Qualcomm"
+  ],
+  "summary": "Mobile DRAM contract prices fell 5-10% in January on oversupply; supply seen stabilizing, LPDDR3 demand to rise in 2Q14."
+ }
+}

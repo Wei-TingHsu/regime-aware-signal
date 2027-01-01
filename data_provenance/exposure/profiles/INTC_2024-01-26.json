@@ -1,0 +1,56 @@
+{
+ "key": "INTC_2024-01-26",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2023-12-30",
+  "revenue_usd_millions": 54228,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Client Computing Group: Desktop, Notebook, Other",
+    "share_of_revenue_pct": 54.0,
+    "share_is": "computed from stated figures",
+    "evidence": "Client Computing ... Desktop $10,166 Notebook 16,990 Other 2,102 ... 29,258"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "Data Center and AI segment revenue",
+    "share_of_revenue_pct": 28.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Data Center and AI $15,521"
+   },
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Network and Edge segment revenue",
+    "share_of_revenue_pct": 10.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Network and Edge 5,774"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "Mobileye segment revenue",
+    "share_of_revenue_pct": 3.8,
+    "share_is": "computed from stated figures",
+    "evidence": "Mobileye 2,079"
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "product_in_report": "Intel Foundry Services segment revenue",
+    "share_of_revenue_pct": 1.8,
+    "share_is": "computed from stated figures",
+    "evidence": "Intel Foundry Services 952"
+   },
+   {
+    "market": "other",
+    "product_in_report": "All other category (non-reportable segments, divested businesses, start-ups)",
+    "share_of_revenue_pct": 1.2,
+    "share_is": "computed from stated figures",
+    "evidence": "All other 644"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Buys/inputs not described with cost shares in excerpt; NAND memory business divested, Optane wound down in 2022. DCAI includes AI servers but not separately broken out from general servers."
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "key": "MSFT_2023-07-27",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2023-06-30",
+  "revenue_usd_millions": 211915,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Windows OEM licensing of the Windows operating system",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Windows OEM revenue decreased 25% as elevated channel inventory levels continued to drive additional weakness beyond declining PC demand."
+   },
+   {
+    "market": "other",
+    "product_in_report": "software, cloud services (Microsoft 365, Azure, LinkedIn, Dynamics), devices (Surface, Xbox) and advertising",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "We offer an array of services, including cloud-based solutions... Our products include operating systems, cross-device productivity and collaboration applications, server applications..."
+   }
+  ],
+  "buys": [
+   {
+    "market": "general servers",
+    "what": "server and network equipment used in datacenters, including purchased server components",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Based on the carrying amount of server and network equipment included in property and equipment, net as of June 30, 2022"
+   },
+   {
+    "market": "networking and optical parts",
+    "what": "network equipment included in property and equipment for datacenters",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "carrying amount of server and network equipment included in property and equipment, net as of June 30, 2022"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "what": "specialized supercomputing systems to accelerate OpenAI's research",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we have also increased our investments in the development and deployment of specialized supercomputing systems to accelerate OpenAI's research."
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Microsoft primarily sells software, cloud services, and devices, none of which directly match the listed semiconductor/hardware commodity markets. Only indirect links (Windows tied to PC demand, datacenter hardware purchases) are supported; no quantitative splits are given."
+ }
+}

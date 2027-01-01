@@ -1,0 +1,31 @@
+{
+ "event_type": "legal or regulatory",
+ "material": 0.35,
+ "fcf_outlook": -0.2,
+ "uncertainty": 0.5,
+ "own_stock": -0.3,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "AMZN",
+   "relation": "competitor",
+   "direction": 0.05,
+   "reason": "Pharmacy competitor unaffected by suit"
+  },
+  {
+   "company": "CVS",
+   "relation": "peer",
+   "direction": -0.1,
+   "reason": "Similar opioid litigation exposure industry-wide"
+  },
+  {
+   "company": "Walgreens",
+   "relation": "peer",
+   "direction": -0.1,
+   "reason": "Comparable DOJ opioid litigation risk"
+  }
+ ],
+ "evidence": "The Justice Department filed a complaint against Walmart Inc. regarding the dispensing and distribution of opioids in the United States.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

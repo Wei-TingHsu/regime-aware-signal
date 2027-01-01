@@ -1,0 +1,29 @@
+{
+ "key": "20181128-10076",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 25,
+    "period": "2019",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "average density of DRAM in a server will see an annual growth of 25% YoY"
+   }
+  ],
+  "companies_named": [
+   "Intel",
+   "AMD",
+   "Baidu",
+   "Ali Cloud",
+   "AWS",
+   "TSMC",
+   "GlobalFoundries"
+  ],
+  "summary": "TrendForce forecasts AMD gaining x86 server CPU share via 7nm in 2019; DRAM density per server to grow 25% YoY, slower than 2018's 40%."
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "key": "QCOM_2012-11-07",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2012-09-30",
+  "revenue_usd_millions": 19121,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "integrated circuits and system software (MSM, Snapdragon) sold to manufacturers of mobile phones, tablets, laptops and wireless devices",
+    "share_of_revenue_pct": 63.5,
+    "share_is": "stated in the report",
+    "evidence": "QCT revenues comprised 63%, 59% and 61% of total consolidated revenues in fiscal 2012, 2011 and 2010"
+   },
+   {
+    "market": "other",
+    "product_in_report": "QTL licensing of patent rights essential to CDMA, WCDMA, OFDMA and other wireless standards, earning license fees and royalties",
+    "share_of_revenue_pct": 33.1,
+    "share_is": "stated in the report",
+    "evidence": "QTL revenues comprised 33%, 36% and 33% of total consolidated revenues in fiscal 2012, 2011 and 2010"
+   },
+   {
+    "market": "other",
+    "product_in_report": "QWI fleet management, content enablement, government services and mobile commerce products/services",
+    "share_of_revenue_pct": 3.3,
+    "share_is": "stated in the report",
+    "evidence": "QWI revenues comprised 3%, 4% and 6% of total consolidated revenues in fiscal 2012, 2011 and 2010"
+   },
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "wireless and wired connectivity integrated circuits (WLAN, Bluetooth, Ethernet, powerline, passive optical networking) from Atheros acquisition within QCT",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "QCT is a leading provider of wireless and wired connectivity products, including networking products for consumers, carriers and enterprise equipment"
+   },
+   {
+    "market": "other",
+    "product_in_report": "nonreportable segment display technology (IMOD) initiatives",
+    "share_of_revenue_pct": 0.1,
+    "share_is": "stated in the report",
+    "evidence": "Nonreportable segments are comprised of display and other product and services initiatives, including our QMT division"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "silicon wafers and die purchased from semiconductor manufacturing foundries under fabless production model",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we purchase wafers and die from semiconductor manufacturing foundries and contract with separate third-party manufacturers"
+   },
+   {
+    "market": "semiconductor equipment",
+    "what": "assembly, probe, and final test services from third-party manufacturers",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "contract with separate third-party manufacturers for probe, assembly and final test services"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "QCT chip revenue spans multiple device types (phones, tablets, laptops, networking equipment); no granular breakdown by end-market or process node is given, so smartphone share and foundry node mix are estimated, not stated."
+ }
+}

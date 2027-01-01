@@ -1,0 +1,60 @@
+{
+ "key": "20090115-6994",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 6.5,
+    "period": "1H January 2009",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "intend to raise the 1H January contract price from US$ 7.5 to US$ 8, a range of 6-7%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": -20,
+    "period": "since September 2008 capacity cuts",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "the total WW DRAM capacity cut was about 20%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "capital spending",
+    "direction": "down",
+    "change_pct": -45,
+    "period": "2009",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "WW DRAM industry CAPEX is sure to be cut and expected to be about 40% to 50%"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2009",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "annual growth rate of NB may fall from 20% in 2008 to negative growth in 2009"
+   }
+  ],
+  "companies_named": [
+   "PSC",
+   "Elpida",
+   "Promos",
+   "Nanya",
+   "Inotera",
+   "Samsung",
+   "Micron",
+   "Rexchip"
+  ],
+  "summary": "DRAMeXchange reports rising spot/contract DRAM prices, 20% capacity cuts, 2009 DRAM capex to fall 40-50%, and weakening notebook demand."
+ }
+}

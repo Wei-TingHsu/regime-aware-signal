@@ -1,0 +1,31 @@
+{
+ "event_type": "financing or capital return",
+ "material": 0.3,
+ "fcf_outlook": 0.2,
+ "uncertainty": -0.3,
+ "own_stock": 0.4,
+ "market": 0.1,
+ "affected": [
+  {
+   "company": "JPM",
+   "relation": "peer",
+   "direction": 0.2,
+   "reason": "sector read-through on CCAR/capital return"
+  },
+  {
+   "company": "WFC",
+   "relation": "peer",
+   "direction": 0.2,
+   "reason": "sector read-through on CCAR/capital return"
+  },
+  {
+   "company": "C",
+   "relation": "peer",
+   "direction": 0.2,
+   "reason": "sector read-through on CCAR/capital return"
+  }
+ ],
+ "evidence": "Bank of America today commented on the results of the Federal Reserve\u2019s 2021 Comprehensive Capital Analysis and Review (CCAR) and announced plans to increase its quarterly common stock dividend by 17 percent.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

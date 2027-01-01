@@ -1,0 +1,99 @@
+{
+ "key": "AVGO_2021-12-17",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2021-10-31",
+  "revenue_usd_millions": 27450,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Infrastructure software (mainframe, distributed, cyber security, FC SAN)",
+    "share_of_revenue_pct": 26,
+    "share_is": "stated in the report",
+    "evidence": "Infrastructure software 7,067 ... 26% ... of net revenue"
+   },
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Ethernet switching/routing, SerDes ASICs, PHYs, fiber optic components",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from description",
+    "evidence": "semiconductor solutions for managing the movement of data in data center, telecom, enterprise and embedded networking applications"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "RF FEMs, filters, Wi-Fi/Bluetooth, GPS/GNSS SoCs, touch controllers for mobile handsets",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from description",
+    "evidence": "RF semiconductor devices, wireless connectivity solutions and custom touch controllers for the wireless market"
+   },
+   {
+    "market": "hard disk drives",
+    "product_in_report": "Read channel-based SoCs and preamplifiers for HDD OEMs",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from description",
+    "evidence": "We provide read channel-based SoCs and preamplifiers to HDD OEMs"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "product_in_report": "Custom flash controllers for SSD OEMs",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from description",
+    "evidence": "We also provide custom flash controllers to SSD OEMs"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "Optocouplers, automotive Ethernet, industrial/automotive products",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from description",
+    "evidence": "broad variety of products for the general industrial and automotive markets"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Set-top box and broadband access SoCs (STB, DSL, PON, WLAN CPE/CO)",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from description",
+    "evidence": "We offer complete SoC platform solutions for cable, satellite ... and terrestrial STBs"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Semiconductor solutions segment total (all product lines plus IP licensing)",
+    "share_of_revenue_pct": 74,
+    "share_is": "stated in the report",
+    "evidence": "Semiconductor solutions $20,383 ... 74% ... of net revenue"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "Front-end wafer manufacturing outsourced to external foundries including TSMC, focused on leading edge geometries",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from description",
+    "evidence": "majority of our front-end wafer manufacturing operations is outsourced to external foundries, including ... TSMC"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "Outsourcing of commodity CMOS processes while retaining proprietary processes internally",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from description",
+    "evidence": "outsourcing commodity processes such as standard CMOS"
+   },
+   {
+    "market": "other",
+    "what": "Assembly and test services from third-party contract manufacturers (ASE, Foxconn, Amkor, SPIL)",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from description",
+    "evidence": "use third-party contract manufacturers for a significant majority of our assembly and test operations"
+   },
+   {
+    "market": "other",
+    "what": "Raw materials and components purchased from hundreds of global suppliers",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from description",
+    "evidence": "We purchase materials from hundreds of suppliers on a global basis"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Report gives only segment-level revenue split (semiconductor 74%, software 26%); no product-level revenue percentages, so sub-market shares are unquantifiable and only qualitatively supported."
+ }
+}

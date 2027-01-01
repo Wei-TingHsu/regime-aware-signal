@@ -1,0 +1,25 @@
+{
+ "event_type": "restructuring",
+ "material": 0.6,
+ "fcf_outlook": -0.5,
+ "uncertainty": 0.7,
+ "own_stock": -0.4,
+ "market": -0.2,
+ "affected": [
+  {
+   "company": "GM",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "broader auto industry shutdown pressures from pandemic"
+  },
+  {
+   "company": "AMZN",
+   "relation": "peer",
+   "direction": -0.1,
+   "reason": "similar COVID operational disruption risk across large-cap tech/consumer names"
+  }
+ ],
+ "evidence": "we have decided to temporarily suspend production at our factory in Fremont, from end of day March 23",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

@@ -1,0 +1,43 @@
+{
+ "key": "TSM_2018-04-19",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2017-12-31",
+  "revenue_usd_millions": 32977,
+  "sells": [
+   {
+    "market": "foundry wafers, leading edge",
+    "product_in_report": "Wafer revenue from foundry manufacturing of integrated circuits",
+    "share_of_revenue_pct": 89.5,
+    "share_is": "computed from stated figures",
+    "evidence": "Wafer $874,572.6 ... $977,447.2 (production information, 2017)"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Packaging and testing services and other revenue",
+    "share_of_revenue_pct": 10.5,
+    "share_is": "computed from stated figures",
+    "evidence": "revenue from packaging and testing services is reclassified from wafer revenue to other revenue"
+   }
+  ],
+  "buys": [
+   {
+    "market": "semiconductor equipment",
+    "what": "equipment necessary for manufacturing, obtained from a limited number of suppliers",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "obtain in a timely manner and at a reasonable cost equipment that are necessary for us to remain competitive"
+   },
+   {
+    "market": "other",
+    "what": "raw materials such as silicon wafers, gases, chemicals, and photoresist",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "raw materials, such as silicon wafers, gases, chemicals, and photoresist"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "TSMC reports only one foundry segment; revenue split only between 'Wafer' and 'Others' (packaging/testing), with no breakdown by end-market, technology node, or input cost category given."
+ }
+}

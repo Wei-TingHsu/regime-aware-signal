@@ -1,0 +1,38 @@
+{
+ "key": "20090123-6999",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "Q1 2009",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DDR2 1Gb chip price may surge up to 1.2 USD to 1.5 USD"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": -10,
+    "period": "Q1 2009",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "high possibility we will see 10% production decrease of WW DRAM supply"
+   }
+  ],
+  "companies_named": [
+   "Qimonda",
+   "Nanya",
+   "Inotera",
+   "Micron",
+   "Winbond",
+   "Infineon"
+  ],
+  "summary": "Qimonda's bankruptcy may cut WW DRAM supply 10%, pushing DDR2 1Gb prices up to 1.2-1.5 USD in Q1 2009."
+ }
+}

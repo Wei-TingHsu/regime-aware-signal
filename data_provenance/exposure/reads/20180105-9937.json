@@ -1,0 +1,73 @@
+{
+ "key": "20180105-9937",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 40,
+    "period": "from the start to the end of 2017",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "average selling price of DRAM is estimated to have increased by more than 40% from the start to the end of 2017"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 40,
+    "period": "2017 (same period)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "average selling price of NAND Flash is also estimated to have gone up by nearly 40% during the same period"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 3,
+    "period": "1Q18",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "average sequential quarterly increase in mobile DRAM prices for 1Q18 is projected to reach just 3%, smaller than the initial forecast of 5%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "1H18",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the overall market supply is going to remain tight during this year's first half"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "1H18",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "will push the NAND Flash market to oversupply in 1H18"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "1H18",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "general price decline for NAND Flash will continue during this half-year period"
+   }
+  ],
+  "companies_named": [
+   "Samsung"
+  ],
+  "summary": "TrendForce says China's NDRC pressure may curb mobile DRAM price hikes; DRAM, NAND prices rose ~40% in 2017, trends diverge in 1H18."
+ }
+}

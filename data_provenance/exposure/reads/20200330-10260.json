@@ -1,0 +1,75 @@
+{
+ "key": "20200330-10260",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 32,
+    "period": "2020",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "32% YoY growth in ... NAND Flash bit supply for 2020"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2020",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "greater likelihood in 2020 for memory product ASP to ... undergo a price drop, especially for NAND Flash"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 13,
+    "period": "2020",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "13% ... YoY growth in DRAM ... bit supply for 2020"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2020",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "greater likelihood in 2020 for memory product ASP to increase to a lesser degree than previously expected or even undergo a price drop"
+   },
+   {
+    "market": "displays and panels",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -4,
+    "period": "2020",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "TV panel shipment in 2020 is expected to decline by 4% YoY"
+   },
+   {
+    "market": "displays and panels",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "April",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Actual panel supply is projected to reach above 85% of previously planned levels in March and exceed 90% in April"
+   }
+  ],
+  "companies_named": [
+   "Fiberhome",
+   "YOFC",
+   "HTGD"
+  ],
+  "summary": "TrendForce says COVID-19 may cut memory ASP growth, reduce panel shipments, and disrupt foundry, IC design, and 5G optical supply chains in 2020."
+ }
+}

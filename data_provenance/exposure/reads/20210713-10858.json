@@ -1,0 +1,35 @@
+{
+ "key": "20210713-10858",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 5.5,
+    "period": "3Q21 (QoQ)",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "DRAM contract prices are hence expected to slightly narrow from 18-23% in 2Q21 to 3-8% in 3Q21"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "4Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "TrendForce believes that DRAM supply will continue to rise, thereby leading to either a further narrowing of price hikes"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron"
+  ],
+  "summary": "TrendForce forecasts 3Q21 DRAM contract prices to rise 3-8% QoQ on peak-season demand, with supply easing price hikes further in 4Q21."
+ }
+}

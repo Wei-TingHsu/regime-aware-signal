@@ -1,0 +1,19 @@
+{
+ "event_type": "restructuring",
+ "material": 0.35,
+ "fcf_outlook": 0.1,
+ "uncertainty": 0.2,
+ "own_stock": 0.15,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "UPS",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "FedEx cost-cutting could improve relative competitiveness, slight pressure on UPS pricing"
+  }
+ ],
+ "evidence": "We expect savings from the plan to be between $275 million and $350 million on an annualized basis beginning in fiscal 2024.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

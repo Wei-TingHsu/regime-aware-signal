@@ -1,0 +1,92 @@
+{
+ "key": "AVGO_2018-12-21",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2018-11-04",
+  "revenue_usd_millions": 20848,
+  "sells": [
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Ethernet switching & routing, SerDes ASICs, PHYs, fiber optic components (Wired Infrastructure segment)",
+    "share_of_revenue_pct": 30,
+    "share_is": "estimated from the description",
+    "evidence": "Our Ethernet switching fabric technologies provide the ability to build highly scalable flat networks supporting tens of thousands of servers."
+   },
+   {
+    "market": "other",
+    "product_in_report": "Set-top box and broadband access CO/CPE SoCs (Wired Infrastructure segment)",
+    "share_of_revenue_pct": 12,
+    "share_is": "estimated from the description",
+    "evidence": "We offer complete SoC platform solutions for cable, satellite, Internet Protocol, over-the-top and terrestrial STBs."
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "RF semiconductor devices, connectivity solutions and custom touch controllers (Wireless Communications segment)",
+    "share_of_revenue_pct": 31,
+    "share_is": "stated in the report",
+    "evidence": "Devices incorporating our wireless solutions include mobile handsets and tablets."
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "SAS, RAID & PCIe products and Fibre Channel switches/HBAs (Enterprise Storage segment)",
+    "share_of_revenue_pct": 10,
+    "share_is": "estimated from the description",
+    "evidence": "We provide SAS and RAID controller and adapter solutions to server and storage system OEMs."
+   },
+   {
+    "market": "hard disk drives",
+    "product_in_report": "Read channel-based SoCs and preamplifiers for HDD OEMs",
+    "share_of_revenue_pct": 7,
+    "share_is": "estimated from the description",
+    "evidence": "We provide read channel-based SoCs and preamplifiers to HDD OEMs."
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "product_in_report": "Custom flash controllers for SSD OEMs",
+    "share_of_revenue_pct": 5,
+    "share_is": "estimated from the description",
+    "evidence": "We also provide custom flash controllers to SSD OEMs."
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "Optocouplers and automotive Ethernet products used in automotive systems (Industrial & Other segment)",
+    "share_of_revenue_pct": 2,
+    "share_is": "estimated from the description",
+    "evidence": "including industrial motors, automotive systems including those used in hybrid engines, power generation and distribution systems"
+   },
+   {
+    "market": "other",
+    "product_in_report": "General industrial products, LEDs, motion encoders, displays/lighting, and IP licensing (Industrial & Other segment)",
+    "share_of_revenue_pct": 3,
+    "share_is": "estimated from the description",
+    "evidence": "We provide a broad variety of products for the general industrial and automotive markets. This segment also includes IP licensing revenue."
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "Advanced CMOS process wafers for SerDes ASICs from external foundries, primarily TSMC",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Our ASICs are designed on advanced CMOS process technologies, focused primarily on leading edge geometries."
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "Outsourced standard CMOS wafer manufacturing from external foundries",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we outsource...commodity processes such as standard CMOS"
+   },
+   {
+    "market": "other",
+    "what": "Assembly and test services from third-party contract manufacturers (OSAT) and raw materials/electromechanical components",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "We use third-party contract manufacturers for a significant majority of our assembly and test operations"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Segments (wired infrastructure, wireless, enterprise storage, industrial & other) combine multiple end markets; sub-product revenue splits and cost-of-sales input shares are not disclosed numerically, so several shares are estimated qualitatively from product descriptions."
+ }
+}

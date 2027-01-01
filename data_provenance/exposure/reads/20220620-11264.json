@@ -1,0 +1,43 @@
+{
+ "key": "20220620-11264",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -5.5,
+    "period": "3Q22",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "a 3-8% drop in DRAM prices in 3Q22"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "3Q22",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "resulting in a slight quarterly increase in the number of supplied bits"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "3Q22",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "weak consumer electronics demand resulting from the Russian-Ukrainian war and high inflation"
+   }
+  ],
+  "companies_named": [
+   "Micron"
+  ],
+  "summary": "TrendForce forecasts DRAM prices to fall 3-8% in 3Q22 amid weak demand, rising inventories, and oversupply across PC, server, mobile, graphics, and consumer segments."
+ }
+}

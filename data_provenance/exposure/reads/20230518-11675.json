@@ -1,0 +1,42 @@
+{
+ "key": "20230518-11675",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -2.85,
+    "period": "2023 (YoY)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "current estimates project a 2.85% YoY decline in total shipments for the year"
+   },
+   {
+    "market": "other",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -34,
+    "period": "January to April 2023 vs same period 2021",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "shipments from January to April of this year totaling 1.359 trillion units... a 34% decrease compared to the same period in 2021"
+   }
+  ],
+  "companies_named": [
+   "Huawei",
+   "Honor",
+   "OPPO",
+   "Inventec",
+   "Quanta",
+   "Wistron",
+   "Intel",
+   "Compal",
+   "Murata",
+   "Apple"
+  ],
+  "summary": "MLCC shipments fell 34% YoY amid weak consumer demand; server shipments forecast to decline 2.85% in 2023; suppliers cut capacity."
+ }
+}

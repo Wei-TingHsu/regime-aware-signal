@@ -1,0 +1,21 @@
+{
+ "key": "AMZN_2014-01-31",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2013-12-31",
+  "revenue_usd_millions": 74452,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Electronics and other general merchandise; Media; Other (AWS, advertising, co-branded credit card)",
+    "share_of_revenue_pct": 100,
+    "share_is": "computed from stated figures",
+    "evidence": "Electronics and other general merchandise $48,802; Media $21,716; Other $3,934"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Amazon is a retailer/cloud-services provider; report gives no breakdown of hardware components (chips, servers, storage) it purchases or sells, so none of the listed semiconductor/hardware product markets can be mapped from the text."
+ }
+}

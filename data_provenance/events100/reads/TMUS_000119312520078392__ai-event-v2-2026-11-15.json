@@ -1,0 +1,25 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.8,
+ "fcf_outlook": 0.4,
+ "uncertainty": -0.4,
+ "own_stock": 0.6,
+ "market": 0.05,
+ "affected": [
+  {
+   "company": "AT&T",
+   "relation": "competitor",
+   "direction": -0.3,
+   "reason": "merger closing strengthens combined T-Mobile/Sprint scale"
+  },
+  {
+   "company": "VZ",
+   "relation": "competitor",
+   "direction": -0.3,
+   "reason": "stronger combined competitor post-merger"
+  }
+ ],
+ "evidence": "T-Mobile is currently financially prepared to close the Merger, based on its previously secured commitments for bridge financing and senior credit facility financing",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

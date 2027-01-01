@@ -1,0 +1,49 @@
+{
+ "key": "20200519-10323",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "4Q20",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the prices of some memory products may even take a downturn in 4Q20"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2H20",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "expected to create a wave of demand for Graphics DRAM, in turn propping up its prices"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2021",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "penetration rate of GDDR6 memory to continue substantially increasing... exceed 90% in 2021"
+   }
+  ],
+  "companies_named": [
+   "NVIDIA",
+   "AMD",
+   "Microsoft",
+   "Sony",
+   "Samsung",
+   "Micron",
+   "SK Hynix"
+  ],
+  "summary": "TrendForce expects new GPUs and consoles to boost Graphics DRAM demand, while overall DRAM price gains slow and may fall in 4Q20."
+ }
+}

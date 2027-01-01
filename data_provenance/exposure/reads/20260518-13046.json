@@ -1,0 +1,60 @@
+{
+ "key": "20260518-13046",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "other",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -0.5,
+    "period": "3Q26 price negotiations",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "average decline in overall MLCC prices narrowed to less than 0.5%, the smallest in nearly three years"
+   },
+   {
+    "market": "other",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 9.5,
+    "period": "April 2026",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Taiyo Yuden took the lead by raising prices for low-capacitance consumer and automotive MLCCs by 6% to 13%"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 84.6,
+    "period": "next-generation Rubin architecture (vs. GB200)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "push per-board usage to roughly 12,000 units"
+   },
+   {
+    "market": "other",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "late May 2026 ODM price negotiations",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "whether current market conditions can trigger an across-the-board rebound in MLCC prices"
+   }
+  ],
+  "companies_named": [
+   "NVIDIA",
+   "Microsoft",
+   "AWS",
+   "Google",
+   "Meta",
+   "Taiyo Yuden",
+   "SEMCO",
+   "Murata"
+  ],
+  "summary": "MLCC price declines nearly flat as AI chip demand (GB200, Rubin) squeezes high-end supply; Taiyo Yuden hikes consumer MLCC prices, rebound expected."
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "key": "20210414-10753",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 5,
+    "period": "2021 (YoY)",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "global server shipment to increase by more than 5% YoY"
+   },
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 15,
+    "period": "2021 (YoY)",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "ODM Direct server shipment to increase by more than 15% YoY"
+   },
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 20,
+    "period": "2Q21 (QoQ)",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "quarterly total shipments from server OEMs for 2Q21 is currently projected to increase by 20%"
+   }
+  ],
+  "companies_named": [
+   "HPE",
+   "Dell",
+   "Huawei",
+   "Inspur",
+   "Baidu",
+   "ByteDance",
+   "Alibaba",
+   "Tencent",
+   "JD.com",
+   "Kuaishou",
+   "Meituan"
+  ],
+  "summary": "TrendForce forecasts 2021 global server shipments up >5% YoY, ODM Direct servers up >15% YoY, and 2Q21 shipments up 20% QoQ."
+ }
+}

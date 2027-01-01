@@ -1,0 +1,31 @@
+{
+ "event_type": "guidance update",
+ "material": 0.85,
+ "fcf_outlook": -0.6,
+ "uncertainty": 0.9,
+ "own_stock": -0.7,
+ "market": -0.4,
+ "affected": [
+  {
+   "company": "EXPE",
+   "relation": "competitor",
+   "direction": -0.6,
+   "reason": "Shared COVID travel demand collapse"
+  },
+  {
+   "company": "AMZN",
+   "relation": "peer",
+   "direction": -0.2,
+   "reason": "Broader consumer spending uncertainty"
+  },
+  {
+   "company": "GOOG",
+   "relation": "customer",
+   "direction": -0.2,
+   "reason": "Travel ad spend likely to decline"
+  }
+ ],
+ "evidence": "we have decided to withdraw that guidance",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

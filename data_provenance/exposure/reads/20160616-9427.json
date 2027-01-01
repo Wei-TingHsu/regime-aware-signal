@@ -1,0 +1,74 @@
+{
+ "key": "20160616-9427",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "past 19 months",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "average contract selling price has suffered 19 consecutive months of decline"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "third quarter",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "end market demand will pick up in the third quarter"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 20,
+    "period": "after 2017",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "overall bit supply growth rate after 2017 may fall below 20%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": 23.1,
+    "period": "this year",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "marked down this year\u2019s annual bit supply growth rate from 25% to 23.1%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "third quarter",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAMeXchange expects contract price to stabilize during the third quarter"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "this week",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "this uptrend has also pushed up the spot quotes for DDR4 chips this week"
+   }
+  ],
+  "companies_named": [
+   "SK Hynix",
+   "Micron"
+  ],
+  "summary": "DRAM prices have fallen for 19 months but demand should rise in Q3; suppliers curb supply growth, stabilizing prices into 2017."
+ }
+}

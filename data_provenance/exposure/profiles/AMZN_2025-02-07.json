@@ -1,0 +1,63 @@
+{
+ "key": "AMZN_2025-02-07",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2024-12-31",
+  "revenue_usd_millions": 637959,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Online stores",
+    "share_of_revenue_pct": 38.72,
+    "share_is": "computed from stated figures",
+    "evidence": "Online stores $247,029"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Third-party seller services",
+    "share_of_revenue_pct": 24.47,
+    "share_is": "computed from stated figures",
+    "evidence": "Third-party seller services $156,146"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Advertising services",
+    "share_of_revenue_pct": 8.81,
+    "share_is": "computed from stated figures",
+    "evidence": "Advertising services $56,214"
+   },
+   {
+    "market": "other",
+    "product_in_report": "AWS (compute, storage, database, and other services)",
+    "share_of_revenue_pct": 16.86,
+    "share_is": "computed from stated figures",
+    "evidence": "AWS consists of amounts earned from global sales of compute, storage, database, and other services"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Subscription services",
+    "share_of_revenue_pct": 6.96,
+    "share_is": "computed from stated figures",
+    "evidence": "Subscription services $44,374"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Physical stores",
+    "share_of_revenue_pct": 3.33,
+    "share_is": "computed from stated figures",
+    "evidence": "Physical stores $21,215"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Other",
+    "share_of_revenue_pct": 0.85,
+    "share_is": "computed from stated figures",
+    "evidence": "Oth[er]... $5,425 implied residual"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Amazon's reported revenue lines (online/physical stores, seller services, ads, subscriptions, AWS) are retail and cloud-service categories, not semiconductor or hardware commodity markets; no specific component purchases (chips, servers, memory) are disclosed in the text, so no buys could be mapped."
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "key": "AVGO_2019-12-20",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2019-11-03",
+  "revenue_usd_millions": 22597,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "RF front end modules, filters, power amplifiers; Wi-Fi/Bluetooth/GPS SoCs; custom touch controllers for mobile handsets",
+    "share_of_revenue_pct": 20,
+    "share_is": "estimated from the description",
+    "evidence": "aggregate sales to Apple Inc...accounted for approximately 20% of our net revenue for fiscal year 2019"
+   },
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Ethernet switching and routing ASSP, SerDes ASICs, PHYs, fiber optic transmitter and receiver components",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we offer a broad set of Ethernet switching and routing products...for data center, service provider...and embedded network applications"
+   },
+   {
+    "market": "hard disk drives",
+    "product_in_report": "read channel-based SoCs and preamplifiers sold to HDD OEMs",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "We provide read channel-based SoCs and preamplifiers to HDD OEMs"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "product_in_report": "custom flash controllers sold to SSD OEMs",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "We also provide custom flash controllers to SSD OEMs"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "automotive Ethernet products and optocouplers for automotive systems",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "a range of automotive Ethernet products to meet growing consumer demand for in-vehicle connectivity"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Infrastructure software (mainframe, enterprise, FC SAN), IP licensing, set-top box, broadband access, industrial/factory automation, displays/LEDs, and other semiconductor product families not separately quantified",
+    "share_of_revenue_pct": 80,
+    "share_is": "computed from stated figures",
+    "evidence": "Infrastructure software 23% and IP licensing <1% of net revenue; remaining semiconductor product lines not individually quantified"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "front-end wafer manufacturing outsourced to TSMC primarily, for ASICs 'focused primarily on leading edge geometries'",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "outsourced to external foundries, including...TSMC, primarily...focused primarily on leading edge geometries"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "outsourcing of commodity CMOS processes to foundries such as UMC, GlobalFoundries, Tower Semiconductor",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "outsourcing commodity processes such as standard CMOS"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Report gives only segment-level revenue splits (semiconductor solutions 77%, infrastructure software 23%, IP licensing <1%); no dollar/percentage breakdown by product family (networking, wireless, storage, industrial) or by cost input, limiting precision of market shares."
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "key": "AAPL_2011-10-26",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2011-09-24",
+  "revenue_usd_millions": 108249,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "iPhone and related products and services",
+    "share_of_revenue_pct": 43.5,
+    "share_is": "stated in the report",
+    "evidence": "Net sales of iPhone and related products and services accounted for 43% of the Company's total net sales for 2011."
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Total Mac net sales (Desktops and Portables)",
+    "share_of_revenue_pct": 20.1,
+    "share_is": "computed from stated figures",
+    "evidence": "Total Mac net sales 21,783 ... Total net sales $108,249"
+   },
+   {
+    "market": "other",
+    "product_in_report": "iPad and related products and services",
+    "share_of_revenue_pct": 18.8,
+    "share_is": "computed from stated figures",
+    "evidence": "iPad and related products and services 20,358 ... Total net sales $108,249"
+   },
+   {
+    "market": "other",
+    "product_in_report": "iPod",
+    "share_of_revenue_pct": 6.9,
+    "share_is": "computed from stated figures",
+    "evidence": "iPod 7,453 ... Total net sales $108,249"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Other music related products and services (iTunes, App Store, iBookstore, iPod accessories)",
+    "share_of_revenue_pct": 5.8,
+    "share_is": "computed from stated figures",
+    "evidence": "Other music related products and services (c) 6,314"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Peripherals and other hardware",
+    "share_of_revenue_pct": 2.2,
+    "share_is": "computed from stated figures",
+    "evidence": "Peripherals and other hardware (f) 2,330"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Software, service and other sales",
+    "share_of_revenue_pct": 2.7,
+    "share_is": "computed from stated figures",
+    "evidence": "Software, service and other sales (g) 2,954"
+   }
+  ],
+  "buys": [
+   {
+    "market": "NAND flash",
+    "what": "flash-memory-based iPod (iPod touch, nano, shuffle) components",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "The iPod touch, based on iOS, is a flash-memory-based iPod with a widescreen display"
+   },
+   {
+    "market": "displays and panels",
+    "what": "displays used in iPhone, iPad, Mac, and standalone Apple displays",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "The Company manufactures the Apple LED Cinema Display\u2122 and Thunderbolt Display."
+   },
+   {
+    "market": "other",
+    "what": "components obtained from single or limited sources, subject to industry-wide shortages and commodity pricing fluctuations",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "a number of components are currently obtained from single or limited sources, which subjects the Company to significant supply and pricing risks"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Apple sets its own retail prices for differentiated hardware/software products; report does not disclose cost breakdown by component market, only general supply-risk language."
+ }
+}

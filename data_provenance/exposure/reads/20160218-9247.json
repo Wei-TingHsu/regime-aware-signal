@@ -1,0 +1,60 @@
+{
+ "key": "20160218-9247",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -16,
+    "period": "4Q15",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "PC DRAM suffered a 16% quarterly price decline during the same period"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "down",
+    "change_pct": -1,
+    "period": "4Q15",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "global revenue fell by a mere 1% in the final quarter"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -7,
+    "period": "1Q16",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "this will result in a quarterly drop in mobile DRAM prices by more than 7%"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -16,
+    "period": "1Q16",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "global smartphone shipments are projected to fall by 16% from the prior quarter"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron",
+   "Apple",
+   "Qualcomm",
+   "Xiaomi",
+   "OPPO",
+   "Vivo"
+  ],
+  "summary": "Mobile DRAM revenue fell 1% in 4Q15 as PC DRAM prices dropped 16%; 1Q16 forecast: smartphone shipments -16%, mobile DRAM prices -7%."
+ }
+}

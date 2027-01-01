@@ -1,0 +1,46 @@
+{
+ "key": "20260610-13090",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": -40,
+    "period": "2027 production plans",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "NVIDIA is set to receive enough LPDRAM to meet only about 60% of its estimated needs"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "long-term, especially 2028-2030",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "points to sustained long-term demand growth"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": null,
+    "period": "next-generation Vera Rubin Superchip platform",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "increasing overall module shipments to expand market penetration"
+   }
+  ],
+  "companies_named": [
+   "NVIDIA",
+   "Samsung",
+   "SK hynix",
+   "Micron"
+  ],
+  "summary": "NVIDIA cuts Vera CPU LPDRAM capacity amid tight 2027 LPDRAM supply, while long-term LPDRAM demand, especially from AI servers, keeps rising."
+ }
+}

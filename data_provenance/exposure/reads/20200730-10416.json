@@ -1,0 +1,34 @@
+{
+ "key": "20200730-10416",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -10,
+    "period": "3Q20",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the quarterly decline in NAND Flash ASP will likely reach 10%"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 7.8,
+    "period": "4Q20",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the sufficiency ratio for the quarter is forecasted to reach 7.8%"
+   }
+  ],
+  "companies_named": [
+   "YMTC",
+   "Apple"
+  ],
+  "summary": "TrendForce: NAND Flash contract prices falling in 3Q20, ASP down ~10%; oversupply worsens into 4Q20 as sufficiency ratio rises to 7.8%."
+ }
+}

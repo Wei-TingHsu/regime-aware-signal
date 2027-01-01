@@ -1,0 +1,49 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.95,
+ "fcf_outlook": 0.4,
+ "uncertainty": 0.7,
+ "own_stock": 0.1,
+ "market": 0.05,
+ "affected": [
+  {
+   "company": "Discover Financial Services",
+   "relation": "peer",
+   "direction": 0.5,
+   "reason": "acquisition target, premium expected"
+  },
+  {
+   "company": "AXP",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "combined COF-Discover network scale threatens card competitors"
+  },
+  {
+   "company": "MA",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "Discover network integration could bypass Mastercard rails"
+  },
+  {
+   "company": "V",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "loss of potential volume as Discover network used in-house"
+  },
+  {
+   "company": "JPM",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "larger combined credit card competitor"
+  },
+  {
+   "company": "SYF",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "consumer credit competitor facing scaled rival"
+  }
+ ],
+ "evidence": "the Company has agreed to acquire Discover",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

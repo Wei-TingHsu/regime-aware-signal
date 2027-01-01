@@ -1,0 +1,44 @@
+{
+ "key": "20170502-9743",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 33.4,
+    "period": "2017 (vs 2016)",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "lowered the estimated average memory content of smartphones for 2017, from 3.7GB to 3.2GB"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2017",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "the continuing rise in prices of mobile DRAM products is increasing the cost pressure"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "this entire year (2017)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the tight supply situation in the mobile DRAM market will last through this entire year"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Apple"
+  ],
+  "summary": "TrendForce lowers 2017 smartphone memory forecast to 3.2GB amid rising mobile DRAM prices and tight supply through the year."
+ }
+}

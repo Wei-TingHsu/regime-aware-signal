@@ -1,0 +1,40 @@
+{
+ "key": "20120910-7595",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "PCs and notebooks",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -2.5,
+    "period": "this year",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "overall PC shipment rate, compared to last year, has been adjusted to -2.5%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -10,
+    "period": "2HAug.",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "the overall price drop amounts to 10%, the highest this year for a single month"
+   }
+  ],
+  "companies_named": [
+   "Nanya",
+   "Inotera",
+   "Micron",
+   "ProMOS",
+   "Powerchip",
+   "Rexchip",
+   "Samsung",
+   "SK Hynix"
+  ],
+  "summary": "DRAM contract prices fell sharply (~10%) in 2HAug on weak PC demand; PC shipments forecast down 2.5% this year."
+ }
+}

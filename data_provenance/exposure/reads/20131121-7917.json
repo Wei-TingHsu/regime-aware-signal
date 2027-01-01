@@ -1,0 +1,66 @@
+{
+ "key": "20131121-7917",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": 0,
+    "period": "1H'Nov 2013",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "the contract prices have remained mostly flat"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -9.2,
+    "period": "early November to 1H Nov 2013 (spot)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "2Gb prices have dropped from a high of US$ 2.18 in early November down to approximately US$ 1.98, a 9.2% decrease"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -3.4,
+    "period": "1H Nov 2013 (spot, 4Gb)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "The 4Gb prices, on the other hand, officially decreased by 3.4% to below US$ 4"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "Q4 2013",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the Q4 contract prices are likely to either remain steady or experience a slight decline"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 28,
+    "period": "2014",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "the 2014 growth rate is likely to be only 28%, which is far lower than the 50% and above growth observed in the past"
+   }
+  ],
+  "companies_named": [
+   "SK Hynix",
+   "Samsung",
+   "Micron",
+   "Elpida"
+  ],
+  "summary": "DRAM contract prices flat in 1H Nov; spot prices fell as SK Hynix supply recovers; 2014 DRAM growth forecast only 28%, below past norms."
+ }
+}

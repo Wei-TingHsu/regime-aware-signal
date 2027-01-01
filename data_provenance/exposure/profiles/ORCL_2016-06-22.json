@@ -1,0 +1,36 @@
+{
+ "key": "ORCL_2016-06-22",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2016-05-31",
+  "revenue_usd_millions": 37047,
+  "sells": [
+   {
+    "market": "general servers",
+    "product_in_report": "hardware products including Oracle Engineered Systems, servers, storage and networking hardware",
+    "share_of_revenue_pct": 7,
+    "share_is": "stated in the report",
+    "evidence": "Our hardware products revenues represented 7% of our total revenues in fiscal 2016"
+   },
+   {
+    "market": "other",
+    "product_in_report": "cloud SaaS/PaaS, on-premise software licenses, software license updates and product support, hardware support, and consulting/education/support services",
+    "share_of_revenue_pct": 93,
+    "share_is": "computed from stated figures",
+    "evidence": "Cloud and on-premise software 78%... Services 9%... Hardware support 6%"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "microprocessors purchased from Intel Corporation for use in servers",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "We also offer servers using microprocessors from Intel Corporation (Intel)"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Oracle is primarily an enterprise software/cloud/services company; only its small hardware products segment (7% of revenue, bundling servers, storage, networking) loosely maps to listed hardware markets. Most revenue (software, support, services) has no matching product market category."
+ }
+}

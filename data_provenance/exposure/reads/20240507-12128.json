@@ -1,0 +1,63 @@
+{
+ "key": "20240507-12128",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 15.5,
+    "period": "Q2 2024",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "DRAM contract prices for the second quarter are expected to increase by 13\u201318%"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 17.5,
+    "period": "Q2 2024",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "NAND Flash contract prices have been adjusted to a 15\u201320%"
+   },
+   {
+    "market": "high-bandwidth memory (HBM)",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "Q3 2024",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "HBM3e production significantly increases in Q3"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "not specified",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "This shift is boosting demand for QLC enterprise SSDs"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "capital spending",
+    "direction": "down",
+    "change_pct": null,
+    "period": "not specified",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "suppliers are generally conservative about capital investments in non-HBM wafer capacities"
+   }
+  ],
+  "companies_named": [
+   "Samsung"
+  ],
+  "summary": "TrendForce raises Q2 DRAM (13\u201318%) and NAND Flash (15\u201320%) contract price forecasts amid earthquake effects and AI-driven HBM demand."
+ }
+}

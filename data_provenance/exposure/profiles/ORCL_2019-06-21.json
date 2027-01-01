@@ -1,0 +1,36 @@
+{
+ "key": "ORCL_2019-06-21",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2019-05-31",
+  "revenue_usd_millions": 39506,
+  "sells": [
+   {
+    "market": "general servers",
+    "product_in_report": "hardware products (including Oracle Engineered Systems, servers, storage) and hardware support",
+    "share_of_revenue_pct": 9,
+    "share_is": "estimated from the description",
+    "evidence": "our hardware business ... represented 9% ... of our total revenues in fiscal 2019"
+   },
+   {
+    "market": "other",
+    "product_in_report": "cloud and license business (SaaS, IaaS, cloud/on-premise license, license support) and services business (consulting, support, education)",
+    "share_of_revenue_pct": 91,
+    "share_is": "computed from stated figures",
+    "evidence": "our cloud and license business ... represented 83% ... services business ... represented 8% of our total revenues"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "materials, supplies, product subassemblies and full assemblies, including microprocessors from Intel Corporation, purchased from third-party manufacturing partners",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we rely on third-party manufacturing partners to produce our hardware-related components and hardware products"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Oracle is an enterprise software/cloud/hardware company; none of the semiconductor-centric product markets apply directly except an approximate mapping of its Hardware segment to 'general servers'. Most revenue (cloud/license, services) and purchasing details have no clear market match."
+ }
+}

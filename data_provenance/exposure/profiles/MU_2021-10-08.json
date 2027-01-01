@@ -1,0 +1,50 @@
+{
+ "key": "MU_2021-10-08",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2021-09-02",
+  "revenue_usd_millions": 27705,
+  "sells": [
+   {
+    "market": "DRAM",
+    "product_in_report": "DRAM products",
+    "share_of_revenue_pct": 72.3,
+    "share_is": "computed from stated figures",
+    "evidence": "DRAM $20,039 ... $27,705 total revenue for 2021"
+   },
+   {
+    "market": "NAND flash",
+    "product_in_report": "NAND products",
+    "share_of_revenue_pct": 25.3,
+    "share_is": "computed from stated figures",
+    "evidence": "NAND $7,007 ... $27,705 total revenue for 2021"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Other (primarily 3D XPoint memory and NOR)",
+    "share_of_revenue_pct": 2.4,
+    "share_is": "computed from stated figures",
+    "evidence": "Other (primarily 3D XPoint memory and NOR) $659"
+   }
+  ],
+  "buys": [
+   {
+    "market": "semiconductor equipment",
+    "what": "advanced equipment dedicated to new product and process development, such as investments in EUV lithography equipment",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "the cost of advanced equipment dedicated to new product and process development, such as...EUV lithography equipment"
+   },
+   {
+    "market": "other",
+    "what": "chemicals, silicon wafers, gases, photoresist, controllers, substrates, lead frames, printed circuit boards, targets, and reticle glass blanks",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "availability of materials or components such as chemicals, silicon wafers, gases, photoresist, controllers, substrates"
+   }
+  ],
+  "priced_by_market": true,
+  "note": "Revenue split uses technology table (DRAM/NAND/Other) which sums to 100%; business-unit market percentages (Mobile 25%, Client/graphics 20%, etc.) are an alternative breakdown not separately itemized here. No cost-of-materials percentages disclosed."
+ }
+}

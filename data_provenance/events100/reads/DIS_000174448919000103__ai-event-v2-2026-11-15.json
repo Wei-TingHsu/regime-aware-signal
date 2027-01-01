@@ -1,0 +1,37 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.5,
+ "fcf_outlook": -0.2,
+ "uncertainty": 0.4,
+ "own_stock": 0.1,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "Comcast",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "guaranteed $5.8B+ minimum value, retains option"
+  },
+  {
+   "company": "AMZN",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "stronger consolidated Disney streaming rival to Prime Video"
+  },
+  {
+   "company": "GOOG",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "YouTube TV faces stronger unified Hulu/Disney DTC competitor"
+  },
+  {
+   "company": "NFLX",
+   "relation": "competitor",
+   "direction": -0.15,
+   "reason": "Disney gains full control to consolidate streaming strategy against Netflix"
+  }
+ ],
+ "evidence": "Disney has guaranteed a sale price for Comcast that represents a minimum total equity value of Hulu at that time of $27.5 billion",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

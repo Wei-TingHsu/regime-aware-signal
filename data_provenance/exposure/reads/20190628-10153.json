@@ -1,0 +1,43 @@
+{
+ "key": "20190628-10153",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -17.1,
+    "period": "1Q19",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "first statement",
+    "evidence": "Qualcomm's smartphone chip shipments have declined by 17.1% YoY in 1Q"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "1Q19",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "first statement",
+    "evidence": "datacenter market...showed the first decline in three years as hyperscale datacenters and businesses gradually reduced procurements for GPUs"
+   }
+  ],
+  "companies_named": [
+   "MediaTek",
+   "Broadcom",
+   "Qualcomm",
+   "Nvidia",
+   "AMD",
+   "Novatek",
+   "Realtek",
+   "CA Technologies",
+   "OPPO",
+   "Xiaomi",
+   "Huawei"
+  ],
+  "summary": "TrendForce reports 1Q19 IC designer revenue declines, citing falling smartphone demand and weaker datacenter GPU procurement amid US-China trade tensions."
+ }
+}

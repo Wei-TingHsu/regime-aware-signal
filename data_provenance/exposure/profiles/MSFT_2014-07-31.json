@@ -1,0 +1,43 @@
+{
+ "key": "MSFT_2014-07-31",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2014-06-30",
+  "revenue_usd_millions": 87692,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "Phone Hardware segment ... Lumia Smartphones and other non-Lumia phones",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "principal products and services provided by the new Phone Hardware segment are Lumia Smartphones and other non-Lumia phones"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Windows OEM licensing tied to computing device shipments; Surface devices",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Windows revenue growth is impacted significantly by the number of Windows operating system licenses purchased by OEMs"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Windows, Office, server products, Azure/cloud services, Xbox consoles, advertising, Dynamics, Skype",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "We generate revenue by developing, licensing, and supporting a wide range of software products and services"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "key components available from only one or limited sources used in devices; manufacturing by third-party contract manufacturers",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "All our devices may include key components that are available from only one or limited sources"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Microsoft FY2014 is overwhelmingly a software/services/cloud company; the listed hardware/semiconductor product markets barely apply. Segment revenue figures (Note 21) not included in provided excerpt, so most shares are unquantifiable; revenue figure is back-computed from R&D%."
+ }
+}

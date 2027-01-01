@@ -1,0 +1,31 @@
+{
+ "event_type": "guidance update",
+ "material": 0.35,
+ "fcf_outlook": 0.3,
+ "uncertainty": -0.2,
+ "own_stock": 0.4,
+ "market": 0.05,
+ "affected": [
+  {
+   "company": "VZ",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "share gains imply competitive pressure"
+  },
+  {
+   "company": "S",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "pending Sprint merger, strong standalone metrics support deal case"
+  },
+  {
+   "company": "AMZN",
+   "relation": "supplier",
+   "direction": 0.1,
+   "reason": "Netflix/partner bundling tied to subscriber growth"
+  }
+ ],
+ "evidence": "exceeded the top end of the increased guidance range for branded postpaid net customer additions of 3.8 to 4.1 million",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

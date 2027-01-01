@@ -1,0 +1,46 @@
+{
+ "key": "20260108-12869",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "high-bandwidth memory (HBM)",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "late 1Q26 to early 2Q26",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "mass production now expected to begin no earlier than the end of 1Q26"
+   },
+   {
+    "market": "high-bandwidth memory (HBM)",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "1H26",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "increased orders for HBM3e"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "1H26",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "Nvidia has raised its shipment targets for B300/GB300"
+   }
+  ],
+  "companies_named": [
+   "Nvidia",
+   "SK hynix",
+   "Samsung",
+   "Micron"
+  ],
+  "summary": "TrendForce reports Nvidia spec changes delay HBM4 output to late 1Q26-early 2Q26, while Blackwell-driven demand raises HBM3e and AI server orders."
+ }
+}

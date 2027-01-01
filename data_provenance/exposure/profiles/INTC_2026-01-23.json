@@ -1,0 +1,64 @@
+{
+ "key": "INTC_2026-01-23",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2025-12-27",
+  "revenue_usd_millions": 52853,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "CCG platforms and processors that power PCs and edge devices",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "CCG delivers platforms and processors that power PCs and edge devices...for consumer and commercial markets"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "DCAI workload-optimized solutions for data center and AI",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "DCAI delivers workload-optimized solutions based u[pon...]"
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "product_in_report": "Intel Foundry semiconductor design and manufacturing services to external customers",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Intel Foundry operating segment also offers semiconductor design and manufacturing services to external customers"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "Mobileye driving assistance and self-driving solutions (EyeQ products)",
+    "share_of_revenue_pct": 3.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Mobileye revenue, which totaled $1.9 billion, up $240 million from 2024"
+   },
+   {
+    "market": "other",
+    "product_in_report": "All Other category (IMS mask-writing tools, start-ups, divested Altera FPGA business)",
+    "share_of_revenue_pct": 3.1,
+    "share_is": "computed from stated figures",
+    "evidence": "All other revenue was $3.6 billion...primarily driven by lower revenue from our other non-reportable segments"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "Products manufactured by Intel Foundry operating segment and third-party suppliers",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "manufactured by our Intel Foundry operating segment and third-party suppliers"
+   },
+   {
+    "market": "semiconductor equipment",
+    "what": "IMS multi-beam mask writing tools used in manufacturing",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "IMS, which specializes in developing and manufacturing multi-beam mask writing tools"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Excerpt lacks CCG/DCAI segment revenue figures and detailed cost-of-sales breakdown, so most shares could not be computed; only All Other/Mobileye figures were stated numerically."
+ }
+}

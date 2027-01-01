@@ -1,0 +1,64 @@
+{
+ "key": "NVDA_2026-02-25",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2026-01-25",
+  "revenue_usd_millions": 215938,
+  "sells": [
+   {
+    "market": "AI accelerators and AI servers",
+    "product_in_report": "Data Center Compute (GPUs, CPUs, AI systems, Blackwell platform)",
+    "share_of_revenue_pct": 75.2,
+    "share_is": "computed from stated figures",
+    "evidence": "Data Center $193,737; Compute 162,361 ... Revenue from Data Center computing grew 59% driven by demand for our Blackwell computing platform"
+   },
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Data Center Networking (NVLink, InfiniBand, Ethernet, DPUs, switches)",
+    "share_of_revenue_pct": 14.5,
+    "share_is": "computed from stated figures",
+    "evidence": "Revenue from Data Center networking grew 142% driven by...NVLink compute fabric for GB200 and GB300 systems"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Gaming (GeForce RTX GPUs for gaming desktop and laptop PCs)",
+    "share_of_revenue_pct": 7.43,
+    "share_is": "computed from stated figures",
+    "evidence": "GeForce RTX GPUs for gaming desktop and laptop PCs, GeForce NOW cloud gaming service"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive (DRIVE AGX computing hardware, autonomous vehicle platforms)",
+    "share_of_revenue_pct": 1.09,
+    "share_is": "computed from stated figures",
+    "evidence": "Automotive $2,349 ... DRIVE Hyperion platform...high-performance, energy efficient DRIVE AGX computing hardware"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Professional Visualization (RTX PRO workstation GPUs) and OEM and Other",
+    "share_of_revenue_pct": 1.77,
+    "share_is": "computed from stated figures",
+    "evidence": "Professional Visualization $3,191; OEM and Other $619"
+   }
+  ],
+  "buys": [
+   {
+    "market": "HBM",
+    "what": "memory purchased from SK Hynix, Micron, and Samsung for GPU production",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "We purchase memory from SK Hynix Inc., Micron Technology, Inc., and Samsung"
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "semiconductor wafers fabricated by TSMC and Samsung foundries",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "We utilize foundries, such as...TSMC...and Samsung...to produce our semiconductor wafers"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Revenue by end market table gives clean splits; Compute/Networking mapped to AI accelerators/networking per text. Memory purchase type (DRAM vs HBM) not broken out; cost shares for inputs not disclosed."
+ }
+}

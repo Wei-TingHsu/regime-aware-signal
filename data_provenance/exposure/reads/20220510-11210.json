@@ -1,0 +1,75 @@
+{
+ "key": "20220510-11210",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -7.5,
+    "period": "3Q22",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "The price decline of NAND Flash wafers in 3Q22 may reach 5~10%."
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2H22",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the supply of NAND Flash will gradually overtake demand in 2H22"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": 0,
+    "period": "3Q22",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "prices of client SSD, eMMC, and UFS in 3Q22 will be flat compared to 2Q22, breaking from the original expectation that prices may rise"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 2.5,
+    "period": "3Q22",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "prices will only grow slightly by approximately 0~5% in 3Q22"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2022",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "overall demand for notebooks in 2022 will be lower compared to demand in 2021"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2022",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "resulting in continuous downward revisions of global smart phone production for 2022"
+   }
+  ],
+  "companies_named": [
+   "Kioxia",
+   "Samsung",
+   "Yangtze Memory Technologies (YMTC)"
+  ],
+  "summary": "TrendForce reports weak consumer demand pushing NAND Flash prices down in 3Q22, oversupply risk, flat SSD/eMMC/UFS prices, enterprise SSD slight growth, notebook and smartphone demand cuts."
+ }
+}

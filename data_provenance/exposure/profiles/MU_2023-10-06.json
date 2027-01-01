@@ -1,0 +1,106 @@
+{
+ "key": "MU_2023-10-06",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2023-08-31",
+  "revenue_usd_millions": 15540,
+  "sells": [
+   {
+    "market": "DRAM",
+    "product_in_report": "DRAM products (DDR4, DDR5, LPDDR4/5, GDDR6, etc.)",
+    "share_of_revenue_pct": 70.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Revenue by Technology: DRAM $10,978 million of $15,540 million total revenue"
+   },
+   {
+    "market": "NAND flash",
+    "product_in_report": "NAND products incl. managed NAND, SSD NAND",
+    "share_of_revenue_pct": 27.1,
+    "share_is": "computed from stated figures",
+    "evidence": "Revenue by Technology: NAND $4,206 million of $15,540 million total revenue"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "Mobile market (LPDDR4/5 DRAM and managed NAND for smartphones)",
+    "share_of_revenue_pct": 25,
+    "share_is": "stated in the report",
+    "evidence": "Revenue by market segment: Mobile 25% of total revenue"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive, industrial, and consumer market (DRAM, NAND, NOR)",
+    "share_of_revenue_pct": 25,
+    "share_is": "stated in the report",
+    "evidence": "Automotive, industrial, and consumer 25% of total revenue"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Client and graphics market DRAM products",
+    "share_of_revenue_pct": 15,
+    "share_is": "stated in the report",
+    "evidence": "Client and graphics 15% of total revenue"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "Enterprise and cloud server market DRAM products",
+    "share_of_revenue_pct": 15,
+    "share_is": "stated in the report",
+    "evidence": "Enterprise and cloud server 15% of total revenue"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "product_in_report": "SSDs and other storage (enterprise, client, consumer SSDs)",
+    "share_of_revenue_pct": 15,
+    "share_is": "stated in the report",
+    "evidence": "SSDs and other storage 15% of total revenue"
+   },
+   {
+    "market": "high-bandwidth memory (HBM)",
+    "product_in_report": "HBM3E for high performance computing/AI servers",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "HBM, used in high performance computing, had very strong demand this year, driven by generative AI"
+   },
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Networking market DRAM (DDR4/DDR5) for 5G and data center networking",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "CNBU sales to the networking market...driven by 5G infrastructure deployments, data center networking growth"
+   },
+   {
+    "market": "other",
+    "product_in_report": "NOR products and other/rounding residual",
+    "share_of_revenue_pct": 5,
+    "share_is": "computed from stated figures",
+    "evidence": "Other (primarily NOR) $356 million; market-segment percentages sum to about 95% of total revenue"
+   }
+  ],
+  "buys": [
+   {
+    "market": "semiconductor equipment",
+    "what": "sophisticated manufacturing facilities and equipment, including EUV lithography equipment",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Semiconductor manufacturing is capital intensive, requiring large investments in sophisticated facilities and equipment"
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "controllers, analog integrated circuits from outsourced semiconductor foundries",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "dependent on...relationships with third-party manufacturers of controllers, analog integrated circuits...and outsourced semiconductor foundries"
+   },
+   {
+    "market": "other",
+    "what": "chemicals, silicon wafers, gases, photoresist, substrates, lead frames, printed circuit boards, reticle glass blanks",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "availability of materials or components such as chemicals, silicon wafers, gases, photoresist, controllers, substrates"
+   }
+  ],
+  "priced_by_market": true,
+  "note": "Revenue split by business unit/technology and by end-market segment overlap in the same total revenue; some end-market categories (e.g., automotive, client/graphics) are reported as combined figures, limiting precise mapping to single product-market categories. HBM and networking revenue not separately quantified."
+ }
+}

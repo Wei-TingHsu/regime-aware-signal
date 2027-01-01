@@ -1,0 +1,38 @@
+{
+ "key": "20130515-7729",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "down",
+    "change_pct": -5.2,
+    "period": "1Q13 vs 4Q12",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "revenue fell to US$2.6 billion, a quarterly decrease of 5.2%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 30,
+    "period": "1Q13",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "PC DRAM prices increased by more than 30% in the first quarter"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Elpida",
+   "Micron",
+   "Winbond",
+   "Nanya"
+  ],
+  "summary": "1Q13 mobile DRAM revenue fell 5.2% QoQ to $2.6B; Korean makers dominate; PC DRAM prices rose over 30%."
+ }
+}

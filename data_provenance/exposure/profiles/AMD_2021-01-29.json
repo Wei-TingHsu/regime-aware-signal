@@ -1,0 +1,42 @@
+{
+ "key": "AMD_2021-01-29",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2020-12-26",
+  "revenue_usd_millions": 9763,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "desktop and notebook processors and chipsets",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "primarily includes desktop and notebook processors and chipsets, discrete and integrated graphics processing units"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "product_in_report": "data center and professional GPUs",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "data center and professional GPUs and development services"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "server processors",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "primarily includes server and embedded processors, semi-custom System-on-Chip (SoC) products"
+   },
+   {
+    "market": "other",
+    "product_in_report": "discrete/integrated GPUs, embedded processors, semi-custom SoCs for game consoles, IP licensing",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "semi-custom System-on-Chip (SoC) products, development services and technology for game consoles"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Report gives only two broad segment totals (Computing & Graphics 66%, Enterprise/Embedded/Semi-Custom 34%); no per-product revenue split or supplier/cost breakdown is disclosed in the provided text."
+ }
+}

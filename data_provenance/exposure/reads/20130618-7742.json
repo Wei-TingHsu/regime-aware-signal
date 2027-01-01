@@ -1,0 +1,43 @@
+{
+ "key": "20130618-7742",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 3,
+    "period": "1H'June",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "NAND Flash contract prices have risen by 2-4% following the recent increase in replenishment demand"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 10,
+    "period": "3Q13",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the 3Q supply growth rate will be expected to end up at somewhere below 10%"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 10,
+    "period": "3Q13 QoQ",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "demand will likely show a growth of 10% QoQ"
+   }
+  ],
+  "companies_named": [
+   "Toshiba"
+  ],
+  "summary": "NAND Flash contract prices rose 2-4% in 1H June on OEM restocking; supply growth under 10% and demand up 10% QoQ expected in 3Q13."
+ }
+}

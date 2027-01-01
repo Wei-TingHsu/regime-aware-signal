@@ -1,0 +1,47 @@
+{
+ "key": "20221122-11464",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 2.8,
+    "period": "2023 (YoY)",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "corrected down the projected YoY growth rate of whole server shipments for 2023 to 2.8%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -25.5,
+    "period": "4Q22 (QoQ)",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "QoQ declines in contract prices of server DRAM modules for 4Q22 have enlarged to 23~28%"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -25.5,
+    "period": "4Q22 (QoQ)",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "QoQ declines in contract prices of enterprise SSDs have exceeded the earlier estimation and now come to 23~28%"
+   }
+  ],
+  "companies_named": [
+   "Meta",
+   "Google",
+   "ByteDance (TikTok)",
+   "Intel",
+   "AMD"
+  ],
+  "summary": "TrendForce cut 2023 server shipment growth forecast to 2.8%; server DRAM and enterprise SSD 4Q22 contract prices now expected to fall 23-28% QoQ."
+ }
+}

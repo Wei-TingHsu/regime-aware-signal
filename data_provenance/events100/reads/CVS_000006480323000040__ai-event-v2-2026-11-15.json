@@ -1,0 +1,31 @@
+{
+ "event_type": "guidance update",
+ "material": 0.55,
+ "fcf_outlook": 0.5,
+ "uncertainty": -0.4,
+ "own_stock": 0.5,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "UNH",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "MA star ratings competition"
+  },
+  {
+   "company": "HUM",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "MA star ratings competition"
+  },
+  {
+   "company": "ELV",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "MA star ratings competition"
+  }
+ ],
+ "evidence": "we now expect to be eligible for bonus payments that will recover the majority of that revenue decrease in 2025",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

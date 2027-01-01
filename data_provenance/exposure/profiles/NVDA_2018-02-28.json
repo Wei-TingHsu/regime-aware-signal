@@ -1,0 +1,64 @@
+{
+ "key": "NVDA_2018-02-28",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2018-01-28",
+  "revenue_usd_millions": 9714,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Gaming \u2014 GeForce GPU products for PC gaming",
+    "share_of_revenue_pct": 56.8,
+    "share_is": "computed from stated figures",
+    "evidence": "Gaming $5,513 ... Total revenue $9,714"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "product_in_report": "Datacenter, including Tesla, NVIDIA GRID and NVIDIA DGX, for deep learning training and accelerated GPU computing",
+    "share_of_revenue_pct": 19.9,
+    "share_is": "computed from stated figures",
+    "evidence": "Datacenter $1,932 ... Total revenue $9,714"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive revenue... infotainment modules, production DRIVE PX platforms, and development agreements for self-driving cars",
+    "share_of_revenue_pct": 5.7,
+    "share_is": "computed from stated figures",
+    "evidence": "Automotive $558 ... Total revenue $9,714"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Professional Visualization \u2014 Quadro GPUs for workstations and design professionals",
+    "share_of_revenue_pct": 9.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Professional Visualization $934 ... Total revenue $9,714"
+   },
+   {
+    "market": "other",
+    "product_in_report": "OEM & IP \u2014 Tegra SOC modules for Nintendo Switch, development services, and patent license revenue",
+    "share_of_revenue_pct": 8.0,
+    "share_is": "computed from stated figures",
+    "evidence": "OEM & IP $777 ... Total revenue $9,714"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "semiconductor wafers from Taiwan Semiconductor Manufacturing Company Limited and Samsung Electronics Co. Ltd",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we utilize industry-leading suppliers, such as TSMC... and Samsung... to produce our semiconductor wafers"
+   },
+   {
+    "market": "DRAM",
+    "what": "memory purchased from Micron Technology, Samsung Semiconductor, Inc., and SK Hynix",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "we purchase substrates... and memory from Micron Technology, Samsung Semiconductor, Inc., and SK Hynix"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Revenue split uses the report's own 'specialized markets' table; Professional Visualization and OEM & IP don't map cleanly to listed categories, classified as 'other'. No cost-of-revenue percentages by input are disclosed."
+ }
+}

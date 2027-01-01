@@ -1,0 +1,25 @@
+{
+ "event_type": "financing or capital return",
+ "material": 0.6,
+ "fcf_outlook": -0.3,
+ "uncertainty": 0.5,
+ "own_stock": -0.3,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "Twenty-First Century Fox",
+   "relation": "competitor",
+   "direction": 0.3,
+   "reason": "lost auction for Sky, avoids overpaying"
+  },
+  {
+   "company": "CMCSA lenders (JPM, BofA, Citi, Wells Fargo)",
+   "relation": "supplier",
+   "direction": 0.1,
+   "reason": "increased loan commitments/fees"
+  }
+ ],
+ "evidence": "Sky shareholders will be entitled to receive \u00a317.28 in cash for each Sky share... implies a value of approximately \u00a330.6 billion",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

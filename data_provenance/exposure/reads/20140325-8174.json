@@ -1,0 +1,47 @@
+{
+ "key": "20140325-8174",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -13,
+    "period": "after Chinese Lunar New Year (Q1 2014)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "DDR3 4Gb 512Mx8 eTT prices slid by 13% following the Chinese Lunar New Year period"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2Q",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "quarterly bit output growth for major DRAM companies such as Samsung, SK Hynix, and Micron are all expected to be positive"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "after 2Q",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "TrendForce believes the oversupply situation in the market will eventually ease"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron",
+   "Intel",
+   "Microsoft"
+  ],
+  "summary": "TrendForce reports 13% drop in eTT DRAM spot prices post-Lunar New Year, expects rising DRAM output in Q2, oversupply easing later."
+ }
+}

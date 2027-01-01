@@ -1,0 +1,25 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.3,
+ "fcf_outlook": -0.1,
+ "uncertainty": 0.3,
+ "own_stock": -0.1,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "MSFT",
+   "relation": "competitor",
+   "direction": 0.0,
+   "reason": "field service software overlap"
+  },
+  {
+   "company": "ORCL",
+   "relation": "competitor",
+   "direction": 0.0,
+   "reason": "enterprise software competitor"
+  }
+ ],
+ "evidence": "could be up to a significant portion of the consideration paid in the transaction",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

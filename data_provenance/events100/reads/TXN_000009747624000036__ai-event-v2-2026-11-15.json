@@ -1,0 +1,31 @@
+{
+ "event_type": "financing or capital return",
+ "material": 0.15,
+ "fcf_outlook": 0.05,
+ "uncertainty": -0.05,
+ "own_stock": 0.15,
+ "market": 0.02,
+ "affected": [
+  {
+   "company": "AVGO",
+   "relation": "peer",
+   "direction": 0.05,
+   "reason": "analog/semis peer dividend signal"
+  },
+  {
+   "company": "MU",
+   "relation": "peer",
+   "direction": 0.03,
+   "reason": "semis capital return sentiment"
+  },
+  {
+   "company": "INTC",
+   "relation": "peer",
+   "direction": 0.02,
+   "reason": "chip sector capital allocation comparison"
+  }
+ ],
+ "evidence": "reflects the company\u2019s continued commitment to return all free cash flow to its owners over time",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

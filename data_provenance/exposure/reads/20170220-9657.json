@@ -1,0 +1,50 @@
+{
+ "key": "20170220-9657",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 10,
+    "period": "Q2 2017 (sequential)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "another sequential price hike of 10% in the second quarter"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2017",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "All types of DRAM will remain in short supply as major DRAM suppliers proceed with more conservative capacity expansion plans"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2017",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "the global DRAM market continues to witness demand outpacing supply"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron",
+   "Huawei",
+   "Inspur",
+   "Intel",
+   "AMD",
+   "QCT"
+  ],
+  "summary": "TrendForce reports soaring server DRAM contract prices, tight supply, and rising demand, with high-density modules driving 2017 growth."
+ }
+}

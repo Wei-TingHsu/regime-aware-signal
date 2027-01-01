@@ -1,0 +1,50 @@
+{
+ "key": "QCOM_2022-11-02",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2022-09-25",
+  "revenue_usd_millions": 44200,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "Handsets and RFFE integrated circuits (Snapdragon platforms, modems, RF front-end) plus QTL licensing royalties on mobile handsets",
+    "share_of_revenue_pct": 80.8,
+    "share_is": "computed from stated figures",
+    "evidence": "Handsets $25,027M; RFFE $4,330M; QTL licensing revenues $6,358M, principally from royalties on licensees' sales of mobile handsets."
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive connectivity, digital cockpit and ADAS/AD products",
+    "share_of_revenue_pct": 3.1,
+    "share_is": "computed from stated figures",
+    "evidence": "Includes revenues from products sold for use in automobiles, including connectivity, digital cockpit and advanced driver assistance and automated driving."
+   },
+   {
+    "market": "other",
+    "product_in_report": "IoT revenues across consumer, edge networking and industrial products; QGOV and cloud AI inference initiatives",
+    "share_of_revenue_pct": 16.0,
+    "share_is": "computed from stated figures",
+    "evidence": "Primarily includes products sold for use in consumer (including computing, voice and music and XR), edge networking and industrial applications."
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "Silicon wafers/die purchased from foundries such as TSMC and Samsung for advanced-node SoCs",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "The primary foundry suppliers...are Global Foundries, Samsung Electronics, Semiconductor Manufacturing International Corporation (SMIC) and Taiwan Semiconductor Manufacturing Company (TSMC)."
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "Silicon wafers/die purchased from foundries such as GlobalFoundries and SMIC for analog/mixed-signal, RF and PM chips",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Primary foundry suppliers for our various digital, analog/mixed-signal, RF and PM integrated circuits are Global Foundries, Samsung Electronics, SMIC and TSMC."
+   }
+  ],
+  "priced_by_market": false,
+  "note": "QCT revenue is split by application (handsets, RFFE, automotive, IoT) but IoT mixes consumer, networking and industrial uses that cannot be separated; QTL licensing revenue is based on device sales value, not a direct product market; foundry cost split between leading-edge and mature nodes not quantified."
+ }
+}

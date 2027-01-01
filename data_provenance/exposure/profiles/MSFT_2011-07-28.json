@@ -1,0 +1,57 @@
+{
+ "key": "MSFT_2011-07-28",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2011-06-30",
+  "revenue_usd_millions": 69231,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Windows operating system software pre-installed by OEMs on new PCs",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "approximately 75% of total Windows Division revenue comes from Windows operating system software purchased by...OEMs"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "server software (Windows Server operating systems, SQL Server, System Center) for server infrastructure",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Server and Tools develops and markets server software...designed to support software applications built on the Windows Server operating system"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "Windows Phone platform, including royalty revenue from the Nokia strategic alliance",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Microsoft will receive a running royalty at a competitive rate from Nokia for the Windows Phone platform"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Office/business productivity software, online advertising (Bing/MSN), cloud services, Xbox gaming/entertainment and consulting services",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "We generate revenue by developing, licensing, and supporting a wide range of software products and services...and online advertising"
+   }
+  ],
+  "buys": [
+   {
+    "market": "DRAM",
+    "what": "embedded dynamic random access memory chips for Xbox 360/Kinect, single-sourced from TSMC",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "the supporting embedded dynamic random access memory chips are purchased from Taiwan Semiconductor Manufacturing Company"
+   },
+   {
+    "market": "other",
+    "what": "integrated CPU/GPU for Xbox 360 console, single-sourced from IBM",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "The integrated central processing unit/graphics processing unit is purchased from IBM"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Microsoft FY2011 is almost entirely a software/services/advertising business; no segment or total revenue breakdown by hardware-linked product market is given in this excerpt, so shares are not quantifiable. Only Xbox component sourcing ties to chip markets; smartphone/PC/server links are qualitative descriptions of demand drivers, not market pricing."
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "key": "20180125-9949",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 3,
+    "period": "1Q18",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "average growth of 1Q18 contract prices will be shrunk to 3%, down from 5% as originally expected"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "2Q18",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "2Q18 contract prices will remain stable or have slight increase"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "1H18",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "constrained supply will continue as Samsung's Pyeongtaek plant output will not be launched until the second half"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "1Q18",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Influenced by the low demand in smartphone market and price drop of NAND Flash"
+   }
+  ],
+  "companies_named": [
+   "Samsung"
+  ],
+  "summary": "TrendForce forecasts mobile DRAM contract prices to rise only 3% in 1Q18, down from prior 5% estimate, on weak smartphone demand."
+ }
+}

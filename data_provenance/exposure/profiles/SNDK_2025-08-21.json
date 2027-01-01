@@ -1,0 +1,36 @@
+{
+ "key": "SNDK_2025-08-21",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2025-06-27",
+  "revenue_usd_millions": 7355,
+  "sells": [
+   {
+    "market": "NAND flash",
+    "product_in_report": "Client and Consumer end-market flash solutions (SSDs, embedded storage, removable cards, USB drives)",
+    "share_of_revenue_pct": 86.9,
+    "share_is": "computed from stated figures",
+    "evidence": "Client $4,127 million and Consumer $2,268 million of total revenue $7,355 million"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "product_in_report": "Cloud end-market enterprise solid state drives for data center customers",
+    "share_of_revenue_pct": 13.1,
+    "share_is": "computed from stated figures",
+    "evidence": "Cloud revenue increased 195%...due to increased enterprise SSD shipments to data center customers"
+   }
+  ],
+  "buys": [
+   {
+    "market": "NAND flash",
+    "what": "flash-based memory wafers purchased from Flash Ventures (joint venture with Kioxia)",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "Substantially all of our flash memory wafers are currently obtained from Flash Ventures"
+   }
+  ],
+  "priced_by_market": true,
+  "note": "Revenue is disclosed by end market (Cloud/Client/Consumer), not by specific product-market categories like NAND vs enterprise SSD precisely; mapping to markets is approximate. Controller/foundry sourcing node type not specified."
+ }
+}

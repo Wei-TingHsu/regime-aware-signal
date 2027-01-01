@@ -1,0 +1,50 @@
+{
+ "key": "TSM_2016-04-11",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2015-12-31",
+  "revenue_usd_millions": 26606,
+  "sells": [
+   {
+    "market": "foundry wafers, leading edge",
+    "product_in_report": "advanced semiconductors with a resolution of 28-nanometer and below (16/20nm volume production in 2015)",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "technology leader ... in terms of our net revenue of advanced semiconductors with a resolution of 28-nanometer and below"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "product_in_report": "CMOS logic and mixed-signal wafers made with mature process technologies (e.g., 0.18-, 0.25-, 0.35-, 0.5-micron and 40/55/65nm)",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "ranging from the latest 10-, 16-, 28-, 40-, 45-, 55- and 65-nanometer processes to 0.18-, 0.25-, 0.35- and 0.5-micron"
+   },
+   {
+    "market": "other",
+    "product_in_report": "solid state lighting devices and renewable energy/efficiency products (non-foundry segments)",
+    "share_of_revenue_pct": 0.1,
+    "share_is": "computed from stated figures",
+    "evidence": "Net revenue from external customers ... Others $807.2 ... Total $843,497.4"
+   }
+  ],
+  "buys": [
+   {
+    "market": "semiconductor equipment",
+    "what": "scanners, etchers, CVD/CMP tools and other wafer fabrication equipment, including EUV lithography tools from ASML",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we expect to make significant purchases of equipment required for semiconductor manufacturing"
+   },
+   {
+    "market": "other",
+    "what": "silicon wafers, chemicals, gases and various types of precious metals (raw materials)",
+    "share_of_cost_pct": 10.5,
+    "share_is": "stated in the report",
+    "evidence": "Raw materials costs constituted 12.5%, 13.2% and 10.5% of our net revenue in 2013, 2014 and 2015"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "TSMC is a dedicated foundry; the report gives revenue splits by customer type and semiconductor type (CMOS logic/mixed-signal) but not by leading-edge vs mature process node, so those shares are not quantifiable from this text."
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "key": "AMZN_2018-02-02",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2017-12-31",
+  "revenue_usd_millions": 177866,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Online stores, Physical stores, Third-party seller services, Subscription services, AWS, Other",
+    "share_of_revenue_pct": 100,
+    "share_is": "stated in the report",
+    "evidence": "Online stores $108,354; AWS $17,459; Consolidated $177,866 (in millions)"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Amazon is a retail/cloud-services company; none of its reported product/service lines map to the semiconductor, hardware-component, or device product markets listed, so no specific sell or buy market matches apply beyond 'other'."
+ }
+}

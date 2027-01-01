@@ -1,0 +1,37 @@
+{
+ "event_type": "financing or capital return",
+ "material": 0.35,
+ "fcf_outlook": 0.15,
+ "uncertainty": -0.2,
+ "own_stock": 0.4,
+ "market": 0.1,
+ "affected": [
+  {
+   "company": "BAC",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "read-through on peer SCB/CCAR outcomes and capital return capacity"
+  },
+  {
+   "company": "C",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "read-through on peer SCB/CCAR outcomes and capital return capacity"
+  },
+  {
+   "company": "WFC",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "read-through on peer SCB/CCAR outcomes and capital return capacity"
+  },
+  {
+   "company": "GS",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "read-through on peer SCB/CCAR outcomes and capital return capacity"
+  }
+ ],
+ "evidence": "Board of Directors has authorized a new common share repurchase program of $30 billion",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

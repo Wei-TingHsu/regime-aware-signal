@@ -1,0 +1,85 @@
+{
+ "key": "TXN_2007-02-28",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2006-12-31",
+  "revenue_usd_millions": null,
+  "sells": [
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive (5% of Semiconductor revenue) \u2014 Body systems, Chassis systems, Driver information/telemetrics, Powertrain, Safety, Security",
+    "share_of_revenue_pct": 5,
+    "share_is": "stated in the report",
+    "evidence": "Automotive (5% of Semiconductor revenue)"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "Cell phones (wireless) within Communications end market; DSP custom chips for cell-phone manufacturers",
+    "share_of_revenue_pct": 35,
+    "share_is": "estimated from the description",
+    "evidence": "About 80 percent of our DSP revenue comes from the cell-phone market"
+   },
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Infrastructure equipment, broadband, high-speed wireless home networking, cable modem, DSL within Communications",
+    "share_of_revenue_pct": 15,
+    "share_is": "estimated from the description",
+    "evidence": "Broadband (including high-speed wireless home networking, cable modem, digital subscriber line (DSL))"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "Servers within Computing end market; RISC microprocessors for Sun servers",
+    "share_of_revenue_pct": 5,
+    "share_is": "estimated from the description",
+    "evidence": "Our RISC products are primarily 64-bit microprocessors designed... for use in Sun servers"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Notebook and desktop personal computers within Computing end market",
+    "share_of_revenue_pct": 10,
+    "share_is": "estimated from the description",
+    "evidence": "Notebook and desktop personal computers and servers"
+   },
+   {
+    "market": "hard disk drives",
+    "product_in_report": "Hard disk drives within Computing end market",
+    "share_of_revenue_pct": 5,
+    "share_is": "estimated from the description",
+    "evidence": "Hard disk drives"
+   },
+   {
+    "market": "displays and panels",
+    "product_in_report": "DLP products for projectors and high-definition televisions; monitors and projectors",
+    "share_of_revenue_pct": 5,
+    "share_is": "estimated from the description",
+    "evidence": "Our DLP technology is a digital display technology used in projectors and high-definition televisions"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Industrial, Consumer Electronics (non-display), Education Technology calculators, royalties, standard logic",
+    "share_of_revenue_pct": 20,
+    "share_is": "computed from stated figures",
+    "evidence": "Industrial (<10% of Semiconductor revenue)...Education Technology...4 percent of our revenue"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "Wafers produced by outside semiconductor foundries, including advanced digital process collaboration",
+    "share_of_cost_pct": 25,
+    "share_is": "stated in the report",
+    "evidence": "Currently, outside foundries provide about 25 percent of our total wafers produced."
+   },
+   {
+    "market": "other",
+    "what": "Materials, parts and supplies from various and sole-source suppliers",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "We purchase materials, parts and supplies from a number of suppliers."
+   }
+  ],
+  "priced_by_market": false,
+  "note": "No total company revenue figure given in excerpt; end-market percentages (Communications, Computing, etc.) could not be precisely subdivided into specific product markets, so several shares are estimates."
+ }
+}

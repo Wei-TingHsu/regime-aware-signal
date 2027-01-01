@@ -1,0 +1,59 @@
+{
+ "key": "20120528-7523",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -12.5,
+    "period": "1Q12",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Mobile DRAM ASP fell by 10-15% in 1Q"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -10,
+    "period": "1Q12",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "contract price dropped 10%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 20,
+    "period": "1Q12",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "shipment bit growth was around 20%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 8.7,
+    "period": "1Q12",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "total mobile DRAM revenue increased by approximately 8.7% QoQ"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Samsung Semiconductor",
+   "SK Hynix",
+   "Elpida",
+   "Micron",
+   "Nanya",
+   "Winbond"
+  ],
+  "summary": "Mobile DRAM prices fell 10-15% in 1Q12, but 20% bit shipment growth drove 8.7% QoQ revenue increase; Samsung dominated with 60% share."
+ }
+}

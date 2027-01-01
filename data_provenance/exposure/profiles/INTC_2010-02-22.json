@@ -1,0 +1,57 @@
+{
+ "key": "INTC_2010-02-22",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2009-12-26",
+  "revenue_usd_millions": 35127,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "PC Client Group net revenue (microprocessors, chipsets, motherboards, wireless connectivity for notebooks, netbooks, desktops)",
+    "share_of_revenue_pct": 74.5,
+    "share_is": "computed from stated figures",
+    "evidence": "PC Client Group ... 26,175 [of] Total net revenue $35,127"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "Data Center Group net revenue (microprocessors, chipsets, motherboards for servers, storage, workstations)",
+    "share_of_revenue_pct": 18.4,
+    "share_is": "computed from stated figures",
+    "evidence": "Data Center Group ... 6,450 [of] Total net revenue $35,127"
+   },
+   {
+    "market": "NAND flash",
+    "product_in_report": "NAND flash memory products, including solid-state drives, from the NAND Solutions Group",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "NAND Solutions Group offers NAND flash memory products primarily used in portable memory storage devices"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Other Intel architecture operating segments (embedded, communications, digital home, ultra-mobility), other operating segments (NAND, Wind River, software, health), and corporate/divested businesses",
+    "share_of_revenue_pct": 7.1,
+    "share_is": "computed from stated figures",
+    "evidence": "Other Intel architecture operating segments 1,402 ... Other operating segments 970 ... Corporate 130"
+   }
+  ],
+  "buys": [
+   {
+    "market": "NAND flash",
+    "what": "manufactured output of IM Flash Technologies (IMFT), a joint NAND venture with Micron",
+    "share_of_cost_pct": 49,
+    "share_is": "stated in the report",
+    "evidence": "We purchase 49% of the manufactured output of IMFT as of December 26, 2009"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "wafers for certain components, including networking and communications products, made by third-party foundries",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "We use third-party manufacturing companies (foundries) to manufacture wafers for certain components"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Segment revenue table splits PCCG/DCG by microprocessor vs chipset/other but not by end market like PCs vs servers explicitly beyond group names; NAND and other small segments are not separately quantified, so some shares are computed approximations."
+ }
+}

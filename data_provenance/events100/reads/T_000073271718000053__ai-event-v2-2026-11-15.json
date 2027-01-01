@@ -1,0 +1,37 @@
+{
+ "event_type": "other",
+ "material": 0.55,
+ "fcf_outlook": 0.3,
+ "uncertainty": 0.2,
+ "own_stock": 0.3,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "VZ",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "AT&T wireless subscriber growth pressures rival"
+  },
+  {
+   "company": "CMCSA",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "WarnerMedia content scale competes with Comcast/NBCU"
+  },
+  {
+   "company": "DIS",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "New WarnerMedia segment competes in media/entertainment"
+  },
+  {
+   "company": "NFLX",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "DIRECTV NOW and WarnerMedia content compete with streaming"
+  }
+ ],
+ "evidence": "Second-quarter 2018 cash from operating activities was $10.2 billion, up $1.5 billion when compared to the second quarter of 2017, due to higher tax receipts and contribution from WarnerMedia.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

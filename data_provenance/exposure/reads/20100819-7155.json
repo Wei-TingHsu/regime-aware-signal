@@ -1,0 +1,61 @@
+{
+ "key": "20100819-7155",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -4.5,
+    "period": "1H Aug 2010 vs 2H Jul 2010",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "DDR3 2GB contract price has declined 4.5% to US$42 from US$44 in 2H'Jul"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -8.75,
+    "period": "1H Aug 2010",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "DDR2 contract price is also down 8.75% to US$36.5 given the dropping portion"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 4.3,
+    "period": "4Q10 vs 3Q10",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "3Q10 notebook content is averaged at 3GB and will likely grow 4.3% to 3.13GB in 4Q10"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "capital spending",
+    "direction": "down",
+    "change_pct": null,
+    "period": "near term",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAM vendors are more cautious toward capital expenditure"
+   }
+  ],
+  "companies_named": [
+   "DRAMeXchange",
+   "Trendforce",
+   "Samsung",
+   "Hynix",
+   "Elpida",
+   "PSC",
+   "Rexchip",
+   "Nanya",
+   "Inotera"
+  ],
+  "summary": "DRAM contract prices fell in Aug 2010, PC DRAM content rising; vendors stay profitable, focus on tech migration over capacity expansion."
+ }
+}

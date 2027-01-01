@@ -1,0 +1,43 @@
+{
+ "event_type": "restructuring",
+ "material": 0.75,
+ "fcf_outlook": 0.25,
+ "uncertainty": 0.35,
+ "own_stock": 0.45,
+ "market": 0.1,
+ "affected": [
+  {
+   "company": "MSFT",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "peer SaaS cost discipline narrative"
+  },
+  {
+   "company": "ORCL",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "enterprise software peer margin focus"
+  },
+  {
+   "company": "GOOG",
+   "relation": "peer",
+   "direction": 0.05,
+   "reason": "big tech layoffs trend"
+  },
+  {
+   "company": "AMZN",
+   "relation": "peer",
+   "direction": 0.05,
+   "reason": "big tech layoffs trend"
+  },
+  {
+   "company": "META",
+   "relation": "peer",
+   "direction": 0.05,
+   "reason": "big tech layoffs trend"
+  }
+ ],
+ "evidence": "a reduction of the Company\u2019s current workforce by approximately 10 percent and select real estate exits... intended to reduce operating costs, improve operating margins, and continue advancing the Company\u2019s ongoing commitment to profitable growth",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

@@ -1,0 +1,48 @@
+{
+ "key": "20211108-10996",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "automotive chips",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 20,
+    "period": "2021",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "annual MLCC demand from the automotive market for 2021 is expected to reach 449 billion pcs, a 20% YoY increase"
+   },
+   {
+    "market": "automotive chips",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 25,
+    "period": "2022",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "TrendForce expects annual automotive MLCC demand to reach 562 billion pcs, a 25% YoY increase"
+   },
+   {
+    "market": "other",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "4Q21",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "book-to-bill ratios as well as quarterly shipments for 4Q21 now show signs of decline"
+   }
+  ],
+  "companies_named": [
+   "Murata",
+   "TDK",
+   "Taiyo Yuden",
+   "Samsung",
+   "Yageo",
+   "Walsin"
+  ],
+  "summary": "TrendForce reports strong automotive MLCC demand growth in 2021-2022, while consumer-driven MLCC shipments show signs of decline in 4Q21."
+ }
+}

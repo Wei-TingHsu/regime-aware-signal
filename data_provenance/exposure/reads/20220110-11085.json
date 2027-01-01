@@ -1,0 +1,71 @@
+{
+ "key": "20220110-11085",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -8,
+    "period": "1Q22 QoQ",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "whole server shipments will show a seasonal decline with a decrease of approximately 8% QoQ"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -13,
+    "period": "1Q22 QoQ",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "1Q22 production performance is estimated to fall by approximately 13% QoQ"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -5.1,
+    "period": "1Q22 QoQ",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "notebook shipments from ODM brands in 1Q22 will only decrease by 5.1% QoQ"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": null,
+    "period": "4Q21",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "raised",
+    "evidence": "the shipment volume of PC ODMs in 4Q21 has been revised upwards"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "nearly two years, continuing into 1Q22",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "shortage of global foundry production capacity for nearly two years... especially severe for mature 1Xnm~180nm nodes"
+   },
+   {
+    "market": "networking and optical parts",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "current",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "raised",
+    "evidence": "delivery cycle of Lan chips has improved significantly, from the original 50+ weeks to approximately 40 weeks"
+   }
+  ],
+  "companies_named": [],
+  "summary": "TrendForce reports ongoing component shortages in 1Q22, cutting server, phone, and PC shipments, with PCs least affected."
+ }
+}

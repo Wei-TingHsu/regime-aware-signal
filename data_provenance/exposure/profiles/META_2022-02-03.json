@@ -1,0 +1,35 @@
+{
+ "key": "META_2022-02-03",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2021-12-31",
+  "revenue_usd_millions": 117929,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Advertising",
+    "share_of_revenue_pct": 97.4,
+    "share_is": "computed from stated figures",
+    "evidence": "Advertising $114,934 ... Family of Apps 115,655 ... Total revenue $117,929"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Reality Labs consumer hardware, software and content",
+    "share_of_revenue_pct": 1.9,
+    "share_is": "computed from stated figures",
+    "evidence": "RL generates revenue from sales of consumer hardware products, software and content."
+   },
+   {
+    "market": "other",
+    "product_in_report": "Other revenue (FoA)",
+    "share_of_revenue_pct": 0.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Other revenue 721 ... Family of Apps 115,655"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Meta is an advertising/technology company; it does not sell semiconductor, memory, or hardware component products matching the listed markets. Revenue is almost entirely advertising, with a small hardware segment (Reality Labs) not clearly tied to any listed market. No specific component purchase breakdown (e.g., chips, servers, memory) is disclosed, so no 'buys' entries could be supported from the text."
+ }
+}

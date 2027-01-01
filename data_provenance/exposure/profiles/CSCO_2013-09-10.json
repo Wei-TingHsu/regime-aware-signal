@@ -1,0 +1,35 @@
+{
+ "key": "CSCO_2013-09-10",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2013-07-27",
+  "revenue_usd_millions": 48607,
+  "sells": [
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Switching, NGN Routing, and Wireless products",
+    "share_of_revenue_pct": 51.7,
+    "share_is": "computed from stated figures",
+    "evidence": "Switching $14,741M; NGN Routing $8,230M; Wireless $2,166M of total product revenue"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "Data Center (Cisco Unified Computing System products)",
+    "share_of_revenue_pct": 4.3,
+    "share_is": "computed from stated figures",
+    "evidence": "strong sales growth of our Cisco Unified Computing System products across all geographic segments"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Service Provider Video, Collaboration, Security, Other Products, and Service revenue",
+    "share_of_revenue_pct": 44.0,
+    "share_is": "computed from stated figures",
+    "evidence": "Service Provider Video $4,852M; Collaboration $3,956M; Security $1,347M; Other $664M; Service revenue $10,578M"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Cisco is a networking/IT hardware and services company; none of the semiconductor/memory product markets apply directly. Revenue mapped to 'networking and optical parts', 'general servers', and 'other' based on product-category breakdowns; no specific input-market purchase data (e.g., semiconductors) disclosed."
+ }
+}

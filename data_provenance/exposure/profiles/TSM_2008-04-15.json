@@ -1,0 +1,50 @@
+{
+ "key": "TSM_2008-04-15",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2007-12-31",
+  "revenue_usd_millions": 9943,
+  "sells": [
+   {
+    "market": "foundry wafers, leading edge",
+    "product_in_report": "Wafer revenue by technology node: 65 nanometer, 90 nanometer, 0.13 micron",
+    "share_of_revenue_pct": 55,
+    "share_is": "computed from stated figures",
+    "evidence": "65 nanometer 6%; 90 nanometer 26%; 0.13 micron 23% of wafer revenue"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "product_in_report": "Wafer revenue by technology node: 0.15, 0.18, 0.25, 0.35, and \u22650.5 micron",
+    "share_of_revenue_pct": 45,
+    "share_is": "computed from stated figures",
+    "evidence": "0.15 micron 9%; 0.18 micron 20%; 0.25 micron 7%; 0.35 micron 5%; \u22650.5 micron 4%"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Mask making and other services (testing, etc.)",
+    "share_of_revenue_pct": 9.1,
+    "share_is": "computed from stated figures",
+    "evidence": "Mask making $16,984.5M; Others $12,214.8M of total net sales $322,630.6M"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "Raw materials: silicon wafers, chemicals, gases, and metals",
+    "share_of_cost_pct": 13.9,
+    "share_is": "stated in the report",
+    "evidence": "Raw materials costs constituted 12.6% of our net sales in 2006 and 13.9% in 2007"
+   },
+   {
+    "market": "semiconductor equipment",
+    "what": "Purchases of equipment required for semiconductor manufacturing (scanners, steppers, etchers, etc.)",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we expect to make significant purchases of equipment required for semiconductor manufacturing"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "TSMC reports revenue by semiconductor type and technology node, not by end-market (e.g., smartphones, servers). Leading-edge/mature classification is an estimate based on node data; raw material and equipment buys lack exact cost shares."
+ }
+}

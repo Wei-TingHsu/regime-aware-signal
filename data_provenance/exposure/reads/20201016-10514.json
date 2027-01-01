@@ -1,0 +1,55 @@
+{
+ "key": "20201016-10514",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "other",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 5.4,
+    "period": "2021",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "global IC design revenue to US$96.737 billion in 2021, a 5.4% increase YoY"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2021",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "smartphone production next year is expected to exceed this year's total of 1.24 billion units"
+   },
+   {
+    "market": "displays and panels",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 30,
+    "period": "3Q20",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "a 30% QoQ spike in TV panel demand in 3Q20"
+   },
+   {
+    "market": "displays and panels",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 2.0,
+    "period": "2021",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "glut ratio of large-sized panels is projected to rise from 0.8% this year to 2.8% in 2021"
+   }
+  ],
+  "companies_named": [
+   "Nvidia",
+   "SDC",
+   "Huawei"
+  ],
+  "summary": "TrendForce forecasts 2021 growth in IC design revenue and smartphone output, plus rising panel demand and oversupply amid OLED and 5G trends."
+ }
+}

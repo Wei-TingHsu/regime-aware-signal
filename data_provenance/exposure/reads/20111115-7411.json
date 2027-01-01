@@ -1,0 +1,63 @@
+{
+ "key": "20111115-7411",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2H12",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAM price be able to gradually recover in 2H12"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 28,
+    "period": "2012",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "Forecasted bit growth for 2012 is a mere 28% YoY"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 30,
+    "period": "2012",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAM bit demand growth will be less than 30% in 2012"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 6.2,
+    "period": "2012",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "PC shipment growth for 2012 will only be 6.2% YoY at best"
+   },
+   {
+    "market": "hard disk drives",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "1Q12",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "If the HDD supply chain has not recovered from the Thailand flood disaster by 1Q12"
+   }
+  ],
+  "companies_named": [
+   "Samsung"
+  ],
+  "summary": "DRAM prices fell sharply in Nov 2011 amid oversupply; 2012 bit growth and PC demand forecast weak, with possible price recovery only in 2H12."
+ }
+}

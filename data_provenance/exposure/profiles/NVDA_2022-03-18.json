@@ -1,0 +1,78 @@
+{
+ "key": "NVDA_2022-03-18",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2022-01-30",
+  "revenue_usd_millions": 26914,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Gaming (GeForce RTX/GTX GPUs for gaming desktop and laptop PCs)",
+    "share_of_revenue_pct": 46.3,
+    "share_is": "computed from stated figures",
+    "evidence": "Gaming $12,462 ... Total revenue $26,914"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "product_in_report": "Data Center (platforms and systems for AI, HPC, and accelerated computing)",
+    "share_of_revenue_pct": 39.4,
+    "share_is": "computed from stated figures",
+    "evidence": "Data Center 10,613 ... Total revenue $26,914"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Professional Visualization (Quadro/NVIDIA RTX GPUs for workstation graphics)",
+    "share_of_revenue_pct": 7.8,
+    "share_is": "computed from stated figures",
+    "evidence": "Professional Visualization 2,111 ... Total revenue $26,914"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive (cockpit AV platforms, AI cockpit, infotainment solutions)",
+    "share_of_revenue_pct": 2.1,
+    "share_is": "computed from stated figures",
+    "evidence": "Automotive 566 ... Total revenue $26,914"
+   },
+   {
+    "market": "other",
+    "product_in_report": "OEM & Other",
+    "share_of_revenue_pct": 4.3,
+    "share_is": "computed from stated figures",
+    "evidence": "OEM & Other 1,162 ... Total revenue $26,914"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "semiconductor wafers from TSMC and Samsung",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we utilize industry-leading suppliers, such as Taiwan Semiconductor Manufacturing Company Limited and Samsung Electronics Co. Ltd, to produce our semiconductor wafers"
+   },
+   {
+    "market": "DRAM",
+    "what": "memory purchased from Micron, Samsung, and SK Hynix",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we purchase ... memory from Micron Technology, Samsung Semiconductor, Inc., or Samsung, and SK Hynix"
+   },
+   {
+    "market": "semiconductor equipment",
+    "what": "test equipment purchased from suppliers such as Advantest",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "perform incoming quality assurance and configuration using test equipment purchased from industry-leading suppliers such as Advantest America Inc."
+   },
+   {
+    "market": "other",
+    "what": "assembly, testing, packaging, substrates, and contract manufacturing (Amkor, Siliconware, Wistron, Ibiden, Kinsus, Unimicron)",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we purchase substrates from Ibiden Co. Ltd., Kinsus Interconnect Technology Corporation, and Unimicron Technology Corporation"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Revenue split uses the report's 'specialized markets' table (Gaming, Data Center, Professional Visualization, Automotive, OEM & Other), mapped approximately to requested categories; no cost-of-revenue breakdown by supplier/input is given."
+ }
+}

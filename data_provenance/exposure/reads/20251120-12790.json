@@ -1,0 +1,56 @@
+{
+ "key": "20251120-12790",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "AI accelerators and AI servers",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 100,
+    "period": "Rubin generation vs previous generation",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "drives the PCB value per server to more than double that of the previous generation"
+   },
+   {
+    "market": "other",
+    "quantity": "capital spending",
+    "direction": "up",
+    "change_pct": null,
+    "period": "by end of 2026",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Nittobo has invested \u00a515 billion to expand production of its T-glass"
+   },
+   {
+    "market": "other",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 200,
+    "period": "by end of 2026",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Mass production is expected by the end of 2026 with output tripling current levels"
+   },
+   {
+    "market": "other",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": -50,
+    "period": "current",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "upgrading to higher performance levels notably decreases yield\u2014by approximately 50%"
+   }
+  ],
+  "companies_named": [
+   "NVIDIA",
+   "Google",
+   "AWS",
+   "Nittobo"
+  ],
+  "summary": "AI server redesign (Rubin, TPU v7, Trainium3) doubles PCB value; glass/copper materials face investment, tripled output, and 50% yield\u2011driven shortages."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "event_type": "guidance update",
+ "material": 0.6,
+ "fcf_outlook": 0.4,
+ "uncertainty": -0.3,
+ "own_stock": 0.4,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "UNH",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "Aetna margin recovery signals competitive pressure in managed care"
+  },
+  {
+   "company": "CI",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "PBM/insurer peer facing stronger CVS guidance"
+  },
+  {
+   "company": "WBA",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "CVS Pharmacy reach and scale reaffirmed"
+  }
+ ],
+ "evidence": "Raised total revenues guidance to at least $400.0 billion",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

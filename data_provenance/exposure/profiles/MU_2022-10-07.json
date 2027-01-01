@@ -1,0 +1,85 @@
+{
+ "key": "MU_2022-10-07",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2022-09-01",
+  "revenue_usd_millions": 30758,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "Mobile",
+    "share_of_revenue_pct": 25,
+    "share_is": "stated in the report",
+    "evidence": "Mobile 25% ... as an approximate percent of total revenue"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Client and graphics",
+    "share_of_revenue_pct": 20,
+    "share_is": "stated in the report",
+    "evidence": "Client and graphics 20% ... as an approximate percent of total revenue"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "Enterprise and cloud server",
+    "share_of_revenue_pct": 20,
+    "share_is": "stated in the report",
+    "evidence": "Enterprise and cloud server 20% ... as an approximate percent of total revenue"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "product_in_report": "SSDs and other storage",
+    "share_of_revenue_pct": 15,
+    "share_is": "stated in the report",
+    "evidence": "SSDs and other storage 15% ... as an approximate percent of total revenue"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive, industrial, and consumer",
+    "share_of_revenue_pct": 15,
+    "share_is": "stated in the report",
+    "evidence": "Automotive, industrial, and consumer 15% ... as an approximate percent of total revenue"
+   },
+   {
+    "market": "high-bandwidth memory (HBM)",
+    "product_in_report": "HBM2E",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we began high volume manufacturing and sales of our HBM2E product"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Other (primarily 3D XPoint memory and NOR) / rounding residual",
+    "share_of_revenue_pct": 5,
+    "share_is": "computed from stated figures",
+    "evidence": "Other (primarily 3D XPoint memory and NOR) $561 ... segment percentages total 95%"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "chemicals, silicon wafers, gases, photoresist, controllers, substrates, lead frames, printed circuit boards, targets, and reticle glass blanks",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "availability of materials or components such as chemicals, silicon wafers, gases, photoresist, controllers"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "third-party manufacturers of controllers, analog integrated circuits, and other components... outsourced semiconductor foundries",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "relationships with third-party manufacturers of controllers, analog integrated circuits, and other components"
+   },
+   {
+    "market": "semiconductor equipment",
+    "what": "advanced equipment dedicated to new product and process development, such as EUV lithography equipment",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "cost of advanced equipment dedicated to new product and process development, such as investments in EUV lithography equipment"
+   }
+  ],
+  "priced_by_market": true,
+  "note": "Report gives two overlapping revenue splits (by technology: DRAM/NAND, and by market segment); used market-segment table for sells, which maps imperfectly to specified categories (e.g., 'Client and graphics' includes graphics, 'SSDs and other storage' includes consumer/client SSDs, 'Automotive, industrial, and consumer' is combined). HBM revenue is embedded within the cloud-server segment, not separately quantified. Buy-side cost shares are not disclosed numerically."
+ }
+}

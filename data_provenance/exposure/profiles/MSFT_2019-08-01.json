@@ -1,0 +1,43 @@
+{
+ "key": "MSFT_2019-08-01",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2019-06-30",
+  "revenue_usd_millions": 125843,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Surface devices and Windows OEM licensing pre-installed on PCs sold by OEMs",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Windows OEM revenue is impacted significantly by the number of Windows operating system licenses purchased by OEMs"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Office 365/Commercial, Azure and server products, LinkedIn, Dynamics, Windows Commercial, Gaming (Xbox), Search, Enterprise Services",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Revenue increased, driven by growth across each of our segments... Office, Azure, LinkedIn, Dynamics, Surface, Gaming, and Windows"
+   }
+  ],
+  "buys": [
+   {
+    "market": "general servers",
+    "what": "datacenter infrastructure and hardware supporting Azure and online services",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "costs incurred to support and maintain online products and services, including datacenter costs and royalties"
+   },
+   {
+    "market": "other",
+    "what": "third-party contract manufacturing of devices (Surface, Xbox) and components",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Our devices are primarily manufactured by third-party contract manufacturers."
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Microsoft is primarily a software/cloud/services company; the given hardware/commodity taxonomy barely applies. Only Surface/PC-linked Windows OEM revenue loosely maps to 'PCs and notebooks'; no dollar or percentage breakdowns for devices, semiconductors, or components are disclosed in this excerpt, so most figures are null/estimated qualitatively."
+ }
+}

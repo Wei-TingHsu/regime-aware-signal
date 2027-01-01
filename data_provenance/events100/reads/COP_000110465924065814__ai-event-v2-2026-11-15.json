@@ -1,0 +1,31 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.7,
+ "fcf_outlook": 0.3,
+ "uncertainty": 0.4,
+ "own_stock": 0.1,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "MRO",
+   "relation": "peer",
+   "direction": 0.5,
+   "reason": "Being acquired at fixed stock-for-stock exchange ratio"
+  },
+  {
+   "company": "XOM",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "Further consolidation among large-cap E&P peers"
+  },
+  {
+   "company": "CVX",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "Continued shale consolidation trend raises competitive pressure"
+  }
+ ],
+ "evidence": "each outstanding share of common stock of Marathon...will be converted into the right to receive 0.255 shares of common stock of ConocoPhillips",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

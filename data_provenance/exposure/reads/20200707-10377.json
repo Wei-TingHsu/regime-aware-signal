@@ -1,0 +1,36 @@
+{
+ "key": "20200707-10377",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "current",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "production cost of a Mac processor made with TSMC\u2019s 5nm node is currently estimated under US$100"
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "1H21",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "TrendForce expects wafer input for Mac SoC to begin in 1H21"
+   }
+  ],
+  "companies_named": [
+   "Apple",
+   "TSMC",
+   "Intel",
+   "TrendForce"
+  ],
+  "summary": "TrendForce reports Apple's 5nm Mac SoC, costing under $100, will start TSMC wafer production in 1H21, undercutting Intel CPUs."
+ }
+}

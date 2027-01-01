@@ -1,0 +1,50 @@
+{
+ "key": "GOOG_2026-02-05",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2025-12-31",
+  "revenue_usd_millions": 406337.5,
+  "sells": [
+   {
+    "market": "AI accelerators and AI servers",
+    "product_in_report": "Google Cloud AI-optimized Infrastructure, including custom TPUs and specialized GPUs offered to cloud customers",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "We offer a range of AI accelerators, including our custom TPUs and specialized GPUs"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "devices, which primarily include sales of the Pixel family of devices",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "devices, which primarily include sales of the Pixel family of devices"
+   },
+   {
+    "market": "other",
+    "product_in_report": "advertising (Search, YouTube, Network), subscriptions, platforms, Google Cloud consumption/subscription services, Other Bets",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Google Services generates revenues primarily by delivering both performance and brand advertising"
+   }
+  ],
+  "buys": [
+   {
+    "market": "AI accelerators and AI servers",
+    "what": "GPUs and custom-built TPUs used to build AI-optimized technical infrastructure for data centers",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "our technical infrastructure allows us to use and offer our customers a range of AI accelerator options"
+   },
+   {
+    "market": "cloud capital spending",
+    "what": "capital expenditures on technical infrastructure (servers, data centers) reflected in depreciation and infrastructure operations costs",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "increases in...depreciation expense, and other technical infrastructure operations costs"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Alphabet is primarily an advertising and cloud-services company; the filing gives no revenue/cost breakdown by hardware component, so most product-market links (NAND, DRAM, foundry, etc.) are not supported and are omitted."
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "event_type": "financing or capital return",
+ "material": 0.45,
+ "fcf_outlook": 0.2,
+ "uncertainty": -0.3,
+ "own_stock": 0.5,
+ "market": 0.1,
+ "affected": [
+  {
+   "company": "GS",
+   "relation": "peer",
+   "direction": 0.2,
+   "reason": "sector read-through for capital return capacity"
+  },
+  {
+   "company": "JPM",
+   "relation": "peer",
+   "direction": 0.15,
+   "reason": "stress test confirms sector capital strength"
+  }
+ ],
+ "evidence": "increase its quarterly common stock dividend to $1.15 per share from the current $1.00 per share... reauthorized a multi-year common equity share repurchase program of up to $20 billion",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

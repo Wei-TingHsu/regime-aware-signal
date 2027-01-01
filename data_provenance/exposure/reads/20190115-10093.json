@@ -1,0 +1,73 @@
+{
+ "key": "20190115-10093",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": 0,
+    "period": "December 2018",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "overall price trend in the DRAM market has been stable in December, showing no noticeable change from November"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -10,
+    "period": "January 2019",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "average contract price of 8GB modules will drop by at least 10% MoM in January"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -20,
+    "period": "1Q19",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "DRAMeXchange expects a quarterly decline of nearly 20%, steeper than the previous forecast of 15%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "more than four quarters from 4Q18",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "This price downtrend may even last for more than four quarters from 4Q18"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "short term",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "supply bit growth will remain constantly higher than sales bit growth, so the inventory level will keep rising"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "capital spending",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2019",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "lowered",
+    "evidence": "DRAM suppliers have scaled back their CAPEXs for 2019 so as to stabilize the prices"
+   }
+  ],
+  "companies_named": [
+   "Micron"
+  ],
+  "summary": "TrendForce reports DRAM prices stable in December but forecasts steep ~20% 1Q19 decline, rising inventory, supply growth exceeding demand, and reduced 2019 capex."
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "key": "MU_2009-10-28",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2009-09-03",
+  "revenue_usd_millions": 4803,
+  "sells": [
+   {
+    "market": "DRAM",
+    "product_in_report": "DRAM products (DDR2, DDR3, specialty DRAM)",
+    "share_of_revenue_pct": 50,
+    "share_is": "stated in the report",
+    "evidence": "DRAM products were 50% ... of the Company\u2019s total net sales in 2009"
+   },
+   {
+    "market": "NAND flash",
+    "product_in_report": "NAND Flash memory products, including solid-state drives and flash cards",
+    "share_of_revenue_pct": 39,
+    "share_is": "stated in the report",
+    "evidence": "NAND sales were 39%, 35% and 23% of the Company\u2019s total net sales in 2009, 2008 and 2007"
+   },
+   {
+    "market": "other",
+    "product_in_report": "CMOS image sensor products (Imaging segment)",
+    "share_of_revenue_pct": 11,
+    "share_is": "stated in the report",
+    "evidence": "Sales of DRAM, NAND Flash and CMOS image sensor products constituted 50%, 39% and 11%... of the Company\u2019s net sales for 2009"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "raw materials including silicon wafers, photomasks, chemicals, gases, lead frames, molding compound",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "production processes require raw materials ... such as silicon wafers, photomasks, chemicals, gases, lead frames, molding compound"
+   },
+   {
+    "market": "DRAM",
+    "what": "DRAM wafers purchased from Inotera and TECH joint ventures",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Company has rights and obligations to purchase up to 50% of Inotera\u2019s wafer production capacity"
+   }
+  ],
+  "priced_by_market": true,
+  "note": "Only DRAM, NAND, and Imaging (CMOS sensor) revenue shares are explicitly given; no cost breakdown by market provided, so buy-side shares are estimates based on narrative description of raw material and wafer sourcing."
+ }
+}

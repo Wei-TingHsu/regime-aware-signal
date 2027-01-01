@@ -1,0 +1,49 @@
+{
+ "key": "GE_2023-02-10",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2022-12-31",
+  "revenue_usd_millions": 76555,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Aerospace: commercial and military jet engines, components, and aftermarket MRO services",
+    "share_of_revenue_pct": 34.0,
+    "share_is": "computed from stated figures",
+    "evidence": "Aerospace $26,050 ... Total revenues $76,555"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Renewable Energy: wind turbines, grid and hydro power equipment",
+    "share_of_revenue_pct": 17.0,
+    "share_is": "computed from stated figures",
+    "evidence": "Renewable Energy $12,977 ... Total revenues $76,555"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Power: gas power and steam power generation equipment and services",
+    "share_of_revenue_pct": 21.2,
+    "share_is": "computed from stated figures",
+    "evidence": "Power $16,262 ... Total revenues $76,555"
+   },
+   {
+    "market": "other",
+    "product_in_report": "HealthCare: medical imaging, ultrasound, and healthcare technology products",
+    "share_of_revenue_pct": 24.1,
+    "share_is": "computed from stated figures",
+    "evidence": "HealthCare $18,461 ... Total revenues $76,555"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Corporate revenues, including insurance",
+    "share_of_revenue_pct": 3.7,
+    "share_is": "computed from stated figures",
+    "evidence": "Corporate 2,806 ... Total revenues $76,555"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "GE is an industrial conglomerate (aerospace engines, power/renewable energy equipment, healthcare devices); none of its products fit the listed semiconductor/tech commodity markets, so all are classified as 'other'."
+ }
+}

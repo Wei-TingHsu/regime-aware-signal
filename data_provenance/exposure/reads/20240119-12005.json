@@ -1,0 +1,41 @@
+{
+ "key": "20240119-12005",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 10.5,
+    "period": "4Q24 QoQ",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAM contract prices are forecasted to increase by about 8-13% QoQ"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 2.5,
+    "period": "4Q24 QoQ",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "NAND Flash products, their contract prices are forecasted to increase by 0-5% QoQ for 4Q24"
+   },
+   {
+    "market": "high-bandwidth memory (HBM)",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2024",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "rising DDR5 and HBM penetration rates will further push up the overall ASP"
+   }
+  ],
+  "companies_named": [],
+  "summary": "TrendForce forecasts DRAM and NAND Flash contract prices to keep rising through 2024, driven by controlled output and HBM/DDR5 mix."
+ }
+}

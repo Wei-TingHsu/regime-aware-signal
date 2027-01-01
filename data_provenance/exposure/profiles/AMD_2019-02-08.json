@@ -1,0 +1,36 @@
+{
+ "key": "AMD_2019-02-08",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2018-12-29",
+  "revenue_usd_millions": 6475,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "desktop and notebook processors and chipsets, discrete and integrated graphics processing units (GPUs), professional GPUs",
+    "share_of_revenue_pct": 63.7,
+    "share_is": "computed from stated figures",
+    "evidence": "Computing and Graphics net revenue of $4.1 billion in 2018"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "server and embedded processors, semi-custom SoC products, development services, technology for game consoles",
+    "share_of_revenue_pct": 36.3,
+    "share_is": "computed from stated figures",
+    "evidence": "Enterprise, Embedded and Semi-Custom net revenue of $2.4 billion in 2018"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "wafer supply agreement with GF with obligations to purchase all of its microprocessor and APU product requirements ... manufactured at process nodes larger than 7 nanometer (nm)",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "purchase all of its microprocessor and APU product requirements...manufactured at process nodes larger than 7 nanometer (nm) from GF"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Segment revenue split between Computing & Graphics and Enterprise/Embedded/Semi-Custom maps imperfectly to product-market taxonomy (e.g., GPUs, consoles, embedded mixed in); no cost-of-sales breakdown by supplier given."
+ }
+}

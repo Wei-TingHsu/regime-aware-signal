@@ -1,0 +1,31 @@
+{
+ "event_type": "financing or capital return",
+ "material": 0.45,
+ "fcf_outlook": 0.2,
+ "uncertainty": -0.3,
+ "own_stock": 0.4,
+ "market": 0.1,
+ "affected": [
+  {
+   "company": "JPM",
+   "relation": "peer",
+   "direction": 0.2,
+   "reason": "sector-wide CCAR clearance implies peer buyback approvals"
+  },
+  {
+   "company": "WFC",
+   "relation": "peer",
+   "direction": 0.2,
+   "reason": "Fed CCAR approval signals capital strength across large banks"
+  },
+  {
+   "company": "C",
+   "relation": "peer",
+   "direction": 0.2,
+   "reason": "similar capital return expectations post-CCAR"
+  }
+ ],
+ "evidence": "the Board approved plans for the company to return as much as $37 billion to common stockholders over the next four quarters through an increased quarterly common stock dividend and common stock repurchases",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

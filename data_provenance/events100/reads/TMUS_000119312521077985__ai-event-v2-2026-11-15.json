@@ -1,0 +1,31 @@
+{
+ "event_type": "guidance update",
+ "material": 0.8,
+ "fcf_outlook": 0.7,
+ "uncertainty": -0.3,
+ "own_stock": 0.7,
+ "market": 0.1,
+ "affected": [
+  {
+   "company": "VZ",
+   "relation": "competitor",
+   "direction": -0.4,
+   "reason": "T-Mobile claims network/cost leadership, pressuring rivals"
+  },
+  {
+   "company": "T",
+   "relation": "competitor",
+   "direction": -0.4,
+   "reason": "Competitive share pressure from TMUS growth ambitions"
+  },
+  {
+   "company": "AMZN",
+   "relation": "peer",
+   "direction": 0.0,
+   "reason": "Not directly affected"
+  }
+ ],
+ "evidence": "Raises mid- and long-term guidance across the board, setting up potential for up to $60 billion in shareholder returns from 2023 through 2025",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

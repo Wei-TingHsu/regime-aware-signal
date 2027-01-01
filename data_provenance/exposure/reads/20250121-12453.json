@@ -1,0 +1,35 @@
+{
+ "key": "20250121-12453",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "displays and panels",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "1Q25",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "already tight TV panel supply situation in 1Q25"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "supply",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "current",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "overall utilization rate for mature processes is currently at 70\u201380%"
+   }
+  ],
+  "companies_named": [
+   "TSMC",
+   "UMC",
+   "Innolux"
+  ],
+  "summary": "Earthquake caused minor fab disruptions; TSMC/UMC mature-node utilization at 70-80%; TV panel supply tightness may worsen in 1Q25."
+ }
+}

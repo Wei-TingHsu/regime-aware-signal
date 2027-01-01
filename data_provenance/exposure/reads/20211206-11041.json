@@ -1,0 +1,55 @@
+{
+ "key": "20211206-11041",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "other",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 10,
+    "period": "1H22",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Average selling price (ASP) for 1H22 is forecast to increase by nearly 10%"
+   },
+   {
+    "market": "automotive chips",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "current/near-term",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "recovery in the automotive market and rapid growth in electric vehicles...have increased demand"
+   },
+   {
+    "market": "automotive chips",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "through end of 2022",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "IDM companies\u2019 automotive IC order backlog stretches until the end of 2022"
+   }
+  ],
+  "companies_named": [
+   "TI",
+   "Infineon",
+   "ADI",
+   "STMicroelectronics",
+   "NXP",
+   "ON Semiconductor",
+   "Renesas",
+   "Microchip",
+   "ROHM",
+   "Maxim",
+   "Dialog",
+   "Qualcomm",
+   "MediaTek"
+  ],
+  "summary": "TrendForce forecasts 1H22 PMIC ASP up ~10%, driven by tight supply, automotive demand growth, and lengthening lead times."
+ }
+}

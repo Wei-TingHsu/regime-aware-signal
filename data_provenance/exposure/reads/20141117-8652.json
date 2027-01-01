@@ -1,0 +1,38 @@
+{
+ "key": "20141117-8652",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -3.1,
+    "period": "first half of November 2014",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "lowered",
+    "evidence": "average contract prices for DDR3 4GB modules dropped an estimated 3.1% in in the first half of November"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "first quarter of 2015",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "It is possible the prices in the first quarter of 2015 will drop below US$30"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron",
+   "Inotera",
+   "DRAMeXchange",
+   "TrendForce"
+  ],
+  "summary": "DRAM contract prices fell about 3% in early November, ending a six-month uptrend, with further declines expected into Q1 2015."
+ }
+}

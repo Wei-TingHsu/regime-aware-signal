@@ -1,0 +1,25 @@
+{
+ "event_type": "guidance update",
+ "material": 0.8,
+ "fcf_outlook": -0.6,
+ "uncertainty": 0.6,
+ "own_stock": -0.7,
+ "market": -0.3,
+ "affected": [
+  {
+   "company": "AMZN",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "shared consumer spending pressure on discretionary goods"
+  },
+  {
+   "company": "TGT",
+   "relation": "peer",
+   "direction": -0.4,
+   "reason": "similar inventory/markdown and margin pressure in retail"
+  }
+ ],
+ "evidence": "operating income performance... impacts of foreign currency exchange rates... economic, capital markets and business conditions",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

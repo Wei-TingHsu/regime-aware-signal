@@ -1,0 +1,37 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.7,
+ "fcf_outlook": -0.3,
+ "uncertainty": 0.6,
+ "own_stock": -0.2,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "DoorDash",
+   "relation": "competitor",
+   "direction": -0.3,
+   "reason": "Uber gains scale in global food delivery"
+  },
+  {
+   "company": "Delivery Hero",
+   "relation": "target",
+   "direction": 0.5,
+   "reason": "Acquired at premium \u20ac41.50/share"
+  },
+  {
+   "company": "Just Eat Takeaway",
+   "relation": "peer",
+   "direction": -0.1,
+   "reason": "Consolidation pressure in delivery sector"
+  },
+  {
+   "company": "Grab",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "Uber expands footprint in overlapping Asian markets"
+  }
+ ],
+ "evidence": "The Company currently anticipates that the transaction will be funded primarily with existing cash balances and debt.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

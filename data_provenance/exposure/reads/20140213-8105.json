@@ -1,0 +1,67 @@
+{
+ "key": "20140213-8105",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "market revenue",
+    "direction": "down",
+    "change_pct": -4.5,
+    "period": "4Q13 (QoQ)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "brand suppliers\u2019 revenue fell to US$6.168 billion in the fourth quarter of 2013, a 4.5% drop from the previous quarter"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 16,
+    "period": "4Q13 vs 4Q12 (YoY)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "a 16% increase over the same period in 2012"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "4Q13",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "resulting in supply that exceeded demand for the quarter"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": null,
+    "period": "going forward",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the NAND flash industry will continue to experience steady growth"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "4Q13",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "enterprise SSD demand remains strong"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Toshiba",
+   "Micron",
+   "SK Hynix",
+   "Intel"
+  ],
+  "summary": "NAND flash brand-supplier revenue fell 4.5% QoQ (up 16% YoY) in 4Q13 amid oversupply; industry expected to keep growing steadily, with strong enterprise SSD demand."
+ }
+}

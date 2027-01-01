@@ -1,0 +1,62 @@
+{
+ "key": "20210527-10806",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 17.7,
+    "period": "2Q21 QoQ",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "revising its forecasted QoQ growth of global server shipment for 2Q21 from 19.6% down to 17.7%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 5.5,
+    "period": "3Q21 QoQ",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "expects server DRAM prices to increase by an estimated 3-8% QoQ in 3Q21"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "3Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "overall NAND Flash supply will get tighter in 3Q21 due to the arrival of the peak production season"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 10,
+    "period": "3Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "contract prices of enterprise SSDs will rise by nearly 10% for 3Q21"
+   }
+  ],
+  "companies_named": [
+   "Intel",
+   "AMD",
+   "GCP",
+   "AWS",
+   "Azure",
+   "Facebook",
+   "Baidu",
+   "ByteDance",
+   "Alibaba",
+   "Tencent"
+  ],
+  "summary": "TrendForce cuts 2Q21 server shipment growth forecast, sees tighter NAND supply, and expects 3Q21 price hikes for server DRAM and enterprise SSDs."
+ }
+}

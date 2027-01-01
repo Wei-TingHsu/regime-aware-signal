@@ -1,0 +1,65 @@
+{
+ "key": "20210128-10660",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "automotive chips",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 9.09,
+    "period": "2021 vs 2020",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "yearly vehicle sales to increase from 77 million units in 2020 to 84 million units in 2021"
+   },
+   {
+    "market": "automotive chips",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2021",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "rising popularity of autonomous, connected, and electric vehicles is likely to lead to a massive consumption of various semiconductor components"
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "currently",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "automotive semiconductor products manufactured at the 28nm, 45nm, and 65nm nodes in 12-inch fabs are suffering the most severe shortage"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "currently",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "production capacities at 0.18\u00b5m and above nodes in 8-inch fabs have also been in long queue by other products"
+   }
+  ],
+  "companies_named": [
+   "NXP",
+   "Infineon",
+   "STMicroelectronics",
+   "Renesas",
+   "ON Semiconductor",
+   "Broadcom",
+   "TI",
+   "TSMC",
+   "GlobalFoundries",
+   "UMC",
+   "Samsung",
+   "VIS",
+   "Win Semiconductor"
+  ],
+  "summary": "TrendForce expects 2021 auto sales to rise to 84M units amid severe 12-inch and 8-inch foundry capacity shortages for automotive chips."
+ }
+}

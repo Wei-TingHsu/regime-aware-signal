@@ -1,0 +1,43 @@
+{
+ "key": "ORCL_2018-06-22",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2018-05-31",
+  "revenue_usd_millions": 39831,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Cloud and license (SaaS, PaaS, IaaS, cloud license and on-premise license, license support)",
+    "share_of_revenue_pct": 82,
+    "share_is": "stated in the report",
+    "evidence": "our cloud and license business...represented 82%, 80% and 78% of our total revenues in fiscal 2018"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "Hardware (Oracle Engineered Systems, servers, storage, industry-specific hardware, support)",
+    "share_of_revenue_pct": 10,
+    "share_is": "stated in the report",
+    "evidence": "our hardware business...represented 10%, 11% and 13% of our total revenues in fiscal 2018"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Services (consulting, advanced customer support, education)",
+    "share_of_revenue_pct": 8,
+    "share_is": "stated in the report",
+    "evidence": "our services business...represented 8% of our total revenues in fiscal 2018"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "materials, supplies, product subassemblies and full assemblies from a number of vendors for hardware products",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "Production of our hardware products requires that we purchase materials, supplies, product subassemblies and full assemblies from a number of vendors"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Oracle is a software/cloud/hardware company; hardware revenue (servers, storage) is bundled and not broken into chip-level components like DRAM, NAND, or foundry nodes, so most listed semiconductor/hardware product markets do not clearly apply. Revenue is mostly software/cloud-related, classified as 'other'."
+ }
+}

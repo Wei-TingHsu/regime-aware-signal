@@ -1,0 +1,48 @@
+{
+ "key": "20160520-9395",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -10,
+    "period": "Q1 2016 vs Q4 2015",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "average contract price of NAND Flash chip fell by about 10% compared with the previous quarter"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "market revenue",
+    "direction": "down",
+    "change_pct": -2.9,
+    "period": "Q1 2016 vs Q4 2015",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "branded NAND Flash manufacturers suffered an average quarterly revenue drop 2.9%"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": null,
+    "period": "this year",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "manufacturers will face slow revenue growth this year"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Toshiba",
+   "SanDisk",
+   "SK Hynix",
+   "Micron",
+   "Intel"
+  ],
+  "summary": "NAND Flash prices and branded revenue fell in Q1 2016 amid oversupply; slow revenue growth expected for the year."
+ }
+}

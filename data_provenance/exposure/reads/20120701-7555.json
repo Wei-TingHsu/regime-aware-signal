@@ -1,0 +1,49 @@
+{
+ "key": "20120701-7555",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 35,
+    "period": "after the merger formally takes effect",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "total monthly capacity will increase to approximately 400K, representing 35% of global DRAM capacity"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 24,
+    "period": "after Micron and Elpida have integrated",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "combined market share will bring the Micron team\u2019s market share to nearly 24%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "going forward",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "DRAM chip price gradually stabilize, bidding farewell to the price-slashing market competition of the past"
+   }
+  ],
+  "companies_named": [
+   "Micron",
+   "Elpida",
+   "SK Hynix",
+   "Samsung",
+   "Rexchip",
+   "Winbond",
+   "Powerchip"
+  ],
+  "summary": "Micron\u2019s Elpida acquisition will raise combined DRAM revenue share near 24% and capacity to 35%, stabilizing prices."
+ }
+}

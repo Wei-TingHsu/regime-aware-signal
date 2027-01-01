@@ -1,0 +1,64 @@
+{
+ "key": "QCOM_2025-11-05",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2025-09-28",
+  "revenue_usd_millions": 44284,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "Handsets \u2013 revenues from products sold for use in mobile handsets",
+    "share_of_revenue_pct": 62.76,
+    "share_is": "computed from stated figures",
+    "evidence": "Handsets $27,793 ... Total QCT revenues $38,367"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive \u2013 products for connectivity, digital cockpit and ADAS/AD",
+    "share_of_revenue_pct": 8.93,
+    "share_is": "computed from stated figures",
+    "evidence": "Automotive (2) 3,957 ... includes revenues from products sold for use in automobiles"
+   },
+   {
+    "market": "other",
+    "product_in_report": "IoT \u2013 consumer (PCs, XR), edge networking, industrial products",
+    "share_of_revenue_pct": 14.94,
+    "share_is": "computed from stated figures",
+    "evidence": "Primarily includes products sold for use in... consumer (including PCs, XR)... edge networking... industrial"
+   },
+   {
+    "market": "other",
+    "product_in_report": "QTL licensing revenues from patents essential to wireless standards",
+    "share_of_revenue_pct": 12.6,
+    "share_is": "computed from stated figures",
+    "evidence": "QTL licensing revenues $5,582 ... grants licenses ... patent rights essential to wireless products"
+   },
+   {
+    "market": "other",
+    "product_in_report": "QGOV, Data Center and unallocated licensing revenues",
+    "share_of_revenue_pct": 0.75,
+    "share_is": "computed from stated figures",
+    "evidence": "Nonreportable segments 192 ... Unallocated revenues 143"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "Digital/application processor integrated circuits manufactured by third-party foundries (TSMC, Samsung)",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "primary foundry suppliers ... include Taiwan Semiconductor Manufacturing Company (TSMC), Samsung Electronics and Global Foundries"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "Analog/mixed-signal, RF and power management ICs from foundries",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "primary foundry suppliers for our various digital, analog/mixed-signal, RF and PM integrated circuits"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "QCT revenue streams (handsets, automotive, IoT) are explicit; IoT bundles PCs, networking and industrial with no further split, so classified as 'other'. QTL licensing fees aren't tied to a specific product market and are also grouped under 'other'. No cost-of-goods breakdown by supplier share was given."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.7,
+ "fcf_outlook": 0.2,
+ "uncertainty": 0.4,
+ "own_stock": -0.2,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "T-Mobile",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "Verizon broadband/mobility scale increases"
+  },
+  {
+   "company": "Comcast",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "fiber footprint expansion competes with cable"
+  },
+  {
+   "company": "Charter",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "loses broadband share to Verizon fiber"
+  }
+ ],
+ "evidence": "All-cash consideration to Frontier Communications\u2019 shareholders of $38.50 per share ... Expected closing in ~18 months",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

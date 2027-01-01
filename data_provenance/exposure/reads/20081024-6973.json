@@ -1,0 +1,57 @@
+{
+ "key": "20081024-6973",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -50.7,
+    "period": "May 6 to Oct 17, 2008",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "DDR2 1Gb 667MHz spot price fell nearly 50% from US$2.29 on May 6 to US$1.13 on Oct. 17"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 10,
+    "period": "at present",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "At present, there is a 10% or more over-supply in the DRAM market"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": -19.4,
+    "period": "next few months",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "current average monthly wafer production of 1.24M... needs to be reduced to at most 1M"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": 30,
+    "period": "going forward",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "DRAM supply growth will also need to slow to 30% or below in order to speed up the recovery"
+   }
+  ],
+  "companies_named": [
+   "Micron",
+   "Qimonda",
+   "Inotera",
+   "Winbond",
+   "ProMOS"
+  ],
+  "summary": "DRAM spot prices fell below cash cost amid 10%+ oversupply; DRAMeXchange forecasts deep production cuts needed to restore balance."
+ }
+}

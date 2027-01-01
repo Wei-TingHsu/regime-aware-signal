@@ -1,0 +1,50 @@
+{
+ "key": "NVDA_2013-03-12",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2013-01-27",
+  "revenue_usd_millions": 4280.159,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "GPU business: GeForce for desktop/notebook PCs, Quadro for workstations, Tesla for servers, GRID for server graphics",
+    "share_of_revenue_pct": 75.97,
+    "share_is": "stated in report",
+    "evidence": "GPU business ... Revenue $3,251,712 [thousand] ... Consolidated $4,280,159"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "Tegra Processor business: Tegra for smartphones and tablets, automotive computers, gaming devices",
+    "share_of_revenue_pct": 17.86,
+    "share_is": "stated in report",
+    "evidence": "Tegra Processor business comprises product lines... Tegra for smartphones and tablets... automotive computers... Revenue $764,447"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Licensing revenue from patent cross licensing agreement with Intel ('All Other' category)",
+    "share_of_revenue_pct": 6.17,
+    "share_is": "stated in report",
+    "evidence": "the 'All Other' category represents unallocated revenue... primarily includes licensing revenue from our patent cross licensing agreement with Intel"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "Semiconductor wafers fabricated by third-party foundries such as TSMC",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we utilize industry-leading suppliers, such as Taiwan Semiconductor Manufacturing Company Limited, to produce our semiconductor wafers"
+   },
+   {
+    "market": "other",
+    "what": "Assembly, testing, packaging by subcontractors and substrates from suppliers",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "independent subcontractors... perform assembly, testing and packaging... We purchase substrates from Nanya, Ibiden, Unimicron"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Report predates AI accelerator/HBM era; GPU segment revenue (76%) mixes GeForce PC, Quadro workstation, Tesla server products without further split, so PC/notebook classification is approximate. Wafer supplier cited but node (leading vs mature) not specified."
+ }
+}

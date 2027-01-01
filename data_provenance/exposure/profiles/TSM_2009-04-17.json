@@ -1,0 +1,50 @@
+{
+ "key": "TSM_2009-04-17",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2008-12-31",
+  "revenue_usd_millions": 10608,
+  "sells": [
+   {
+    "market": "foundry wafers, leading edge",
+    "product_in_report": "wafer fabrication using 65 nanometer, 90 nanometer and 0.13 micron process technologies (advanced semiconductors of 0.13 micron and below)",
+    "share_of_revenue_pct": 56.8,
+    "share_is": "computed from stated figures",
+    "evidence": "90 nanometer 26%... 0.13 micron 17%... \u00a365 nanometer 21%; wafer fabrication $295,535.9 of $333,157.7 net sales"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "product_in_report": "wafer fabrication using 0.15 micron, 0.18 micron, 0.25 micron, 0.35 micron and \u22650.5 micron mainstream process technologies",
+    "share_of_revenue_pct": 31.9,
+    "share_is": "computed from stated figures",
+    "evidence": "0.18 micron 17%, 0.15 micron 6%, 0.25 micron 5%, 0.35 micron 5%, \u22650.5 micron 3% of wafer revenue"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Mask making and other services (design, probing, testing, assembly)",
+    "share_of_revenue_pct": 11.3,
+    "share_is": "computed from stated figures",
+    "evidence": "Mask making $19,081.8; Others $18,540.0; Net sales $333,157.7"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "raw materials, primarily silicon wafers, chemicals, gases and various types of precious metals",
+    "share_of_cost_pct": 11.1,
+    "share_is": "stated in the report",
+    "evidence": "Raw materials costs constituted 13.9% of our net sales in 2007 and 11.1% of our net sales in 2008."
+   },
+   {
+    "market": "semiconductor equipment",
+    "what": "scanners, steppers, cleaners, etchers, furnaces, implanters, CVD equipment, testers and probers",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we expect to make significant purchases of equipment required for semiconductor manufacturing"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "TSM is a pure foundry; revenue is categorized by process node and service type (wafer fab, mask making, others), not by end-product market. USD total estimated via stated capex exchange rate (NT$31.406/US$1), not a reported figure."
+ }
+}

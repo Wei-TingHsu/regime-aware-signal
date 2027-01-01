@@ -1,0 +1,25 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.8,
+ "fcf_outlook": 0.3,
+ "uncertainty": 0.4,
+ "own_stock": 0.2,
+ "market": 0.05,
+ "affected": [
+  {
+   "company": "XOM",
+   "relation": "peer",
+   "direction": -0.1,
+   "reason": "competing for upstream assets/scale in Permian and DJ basins"
+  },
+  {
+   "company": "COP",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "consolidation reduces relative independent scale advantage"
+  }
+ ],
+ "evidence": "definitive merger agreement with Noble Energy, Inc.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

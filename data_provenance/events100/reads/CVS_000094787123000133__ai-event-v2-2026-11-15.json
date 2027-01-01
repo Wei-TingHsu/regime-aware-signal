@@ -1,0 +1,25 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.6,
+ "fcf_outlook": -0.1,
+ "uncertainty": 0.4,
+ "own_stock": -0.2,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "AMZN",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "competing in value-based primary care expansion"
+  },
+  {
+   "company": "UNH",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "rival in primary care/value-based care M&A race"
+  }
+ ],
+ "evidence": "risks related to the ability of CVS Health and Oak Street Health to successfully integrate the businesses and achieve the expected synergies and operating efficiencies within the expected timeframes or at all",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

@@ -1,0 +1,37 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.85,
+ "fcf_outlook": 0.4,
+ "uncertainty": -0.2,
+ "own_stock": 0.3,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "Visa",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "COF gains owned payments network via Discover"
+  },
+  {
+   "company": "Mastercard",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "COF can route volume through Discover network"
+  },
+  {
+   "company": "American Express",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "larger combined card issuer/network rival"
+  },
+  {
+   "company": "Synchrony Financial",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "larger scale consumer credit competitor emerges"
+  }
+ ],
+ "evidence": "completed its previously announced acquisition of Discover Financial Services ... pursuant to the Agreement and Plan of Merger",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

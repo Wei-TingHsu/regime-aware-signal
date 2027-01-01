@@ -1,0 +1,50 @@
+{
+ "key": "TSM_2024-04-18",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2023-12-31",
+  "revenue_usd_millions": 70598.8,
+  "sells": [
+   {
+    "market": "foundry wafers, leading edge",
+    "product_in_report": "Wafer revenue by resolution: 3-nanometer, 5-nanometer, 7-nanometer",
+    "share_of_revenue_pct": 50.6,
+    "share_is": "computed from stated figures",
+    "evidence": "3-nanometer $108,045.3; 5-nanometer $629,300.4; 7-nanometer $357,247.4 (NT$ millions)"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "product_in_report": "Wafer revenue by resolution: 10nm down to 0.25 micron and above",
+    "share_of_revenue_pct": 36.5,
+    "share_is": "computed from stated figures",
+    "evidence": "16-nanometer $191,306.1; 28-nanometer $186,924.9; 40/45-nanometer $114,667.4 (NT$ millions)"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Others (non-wafer revenue, e.g., mask, design services)",
+    "share_of_revenue_pct": 12.9,
+    "share_is": "computed from stated figures",
+    "evidence": "Wafer $1,882,518.1; Others $279,217.7 (NT$ in millions)"
+   }
+  ],
+  "buys": [
+   {
+    "market": "semiconductor equipment",
+    "what": "Equipment necessary for manufacturing, obtained from a limited number of suppliers",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "ability to obtain necessary equipment and related services available from a limited number of suppliers"
+   },
+   {
+    "market": "other",
+    "what": "Raw materials such as silicon wafers, gases, chemicals, and photoresist",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "obtain adequate supplies of raw materials, such as silicon wafers, gases, chemicals, and photoresist"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "TSMC also reports revenue by end-market platform (HPC 43%, Smartphone 38%, IoT 8%, Automotive 6%, DCE 2%, Other 3%) not mapped here to avoid double-counting; buy-side cost shares are not quantified in the report."
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "key": "AAPL_2023-11-03",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2023-09-30",
+  "revenue_usd_millions": 383285,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "iPhone",
+    "share_of_revenue_pct": 52.3,
+    "share_is": "computed from stated figures",
+    "evidence": "iPhone net sales $200,583 million of total net sales $383,285 million"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Mac",
+    "share_of_revenue_pct": 7.7,
+    "share_is": "computed from stated figures",
+    "evidence": "Mac net sales $29,357 million of total net sales $383,285 million"
+   },
+   {
+    "market": "other",
+    "product_in_report": "iPad",
+    "share_of_revenue_pct": 7.4,
+    "share_is": "computed from stated figures",
+    "evidence": "iPad net sales $28,300 million of total net sales $383,285 million"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Wearables, Home and Accessories",
+    "share_of_revenue_pct": 10.4,
+    "share_is": "computed from stated figures",
+    "evidence": "Wearables, Home and Accessories net sales $39,845 million of total net sales $383,285 million"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Services (Advertising, AppleCare, Cloud, Digital Content, Payment Services)",
+    "share_of_revenue_pct": 22.2,
+    "share_is": "computed from stated figures",
+    "evidence": "Services net sales $85,200 million of total net sales $383,285 million"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "components, including custom components, obtained from single or limited sources and subject to industry-wide shortages and commodity pricing fluctuations",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "many components used by the Company...are at times subject to industry-wide shortage and significant commodity pricing fluctuations"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Report does not break out specific component markets (e.g., NAND, DRAM, foundry) or their cost shares; only generic references to 'components' and 'custom components' from outsourcing partners. iPad and Wearables/Home/Accessories/Services don't map cleanly to listed markets, classified as 'other'."
+ }
+}

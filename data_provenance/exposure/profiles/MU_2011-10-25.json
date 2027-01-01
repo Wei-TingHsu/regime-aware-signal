@@ -1,0 +1,57 @@
+{
+ "key": "MU_2011-10-25",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2011-09-01",
+  "revenue_usd_millions": 8788,
+  "sells": [
+   {
+    "market": "DRAM",
+    "product_in_report": "DRAM products (DDR3, DDR2, LPDRAM, specialty DRAM)",
+    "share_of_revenue_pct": 41,
+    "share_is": "stated in the report",
+    "evidence": "DRAM products were 41%, 60% and 50% of our total net sales in 2011, 2010 and 2009"
+   },
+   {
+    "market": "NAND flash",
+    "product_in_report": "NAND Flash memory products, including SSDs and MCPs",
+    "share_of_revenue_pct": 36,
+    "share_is": "stated in the report",
+    "evidence": "NAND sales were 36%, 28% and 39% of our total net sales in 2011, 2010 and 2009"
+   },
+   {
+    "market": "other",
+    "product_in_report": "NOR Flash, phase change memory, CMOS image sensors, LED, microdisplay, solar",
+    "share_of_revenue_pct": 23,
+    "share_is": "computed from stated figures",
+    "evidence": "NOR Flash sales were 18%... Other 428 5%"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "DRAM wafers purchased from Inotera joint venture under supply agreement",
+    "share_of_cost_pct": 33,
+    "share_is": "stated in the report",
+    "evidence": "Inotera accounted for 33% of our DRAM gigabit production in 2011"
+   },
+   {
+    "market": "semiconductor equipment",
+    "what": "Advanced manufacturing and test equipment replaced every three to five years",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "A significant portion of our semiconductor equipment is replaced every three to five years"
+   },
+   {
+    "market": "other",
+    "what": "Raw materials such as silicon wafers, photomasks, chemicals, gases, photoresist, lead frames, molding compound",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "raw materials such as silicon wafers, photomasks, chemicals, gases, photoresist, lead frames, molding compound"
+   }
+  ],
+  "priced_by_market": true,
+  "note": "Segment data mixes product and customer categories (DSG/NSG/WSG/ESG); NOR Flash and CMOS/solar lumped under 'other' per given market list. Cost-of-sales breakdown by input type not disclosed beyond Inotera and R&D cost-sharing."
+ }
+}

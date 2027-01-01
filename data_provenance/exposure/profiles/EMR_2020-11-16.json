@@ -1,0 +1,43 @@
+{
+ "key": "EMR_2020-11-16",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2020-09-30",
+  "revenue_usd_millions": null,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Automation Solutions (measurement, valves, industrial solutions, process control systems)",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "enables process, hybrid and discrete manufacturers to maximize production... measurement and analytical instrumentation, industrial valves"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Climate Technologies (compressors, HVAC, refrigeration)",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "heating and air conditioning products... reciprocating and scroll compressors"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Tools & Home Products (professional tools, appliance solutions)",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "offers tools for professionals and homeowners and appliance solutions"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "steel, copper, cast iron, electronics, rare earth metals, aluminum, brass, plastics, petroleum-based chemicals",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "major requirements for basic raw materials include steel, copper, cast iron, electronics, rare earth metals, aluminum and brass"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Emerson is a diversified industrial manufacturer (automation, climate/HVAC, tools) with no exposure to the listed semiconductor/tech product markets; none of those specific markets are mentioned in the text."
+ }
+}

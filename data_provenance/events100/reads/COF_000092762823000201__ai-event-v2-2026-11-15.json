@@ -1,0 +1,25 @@
+{
+ "event_type": "monthly revenue",
+ "material": 0.15,
+ "fcf_outlook": -0.1,
+ "uncertainty": 0.1,
+ "own_stock": -0.1,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "SYF",
+   "relation": "peer",
+   "direction": -0.1,
+   "reason": "consumer credit deterioration read-through"
+  },
+  {
+   "company": "DFS",
+   "relation": "peer",
+   "direction": -0.1,
+   "reason": "credit card charge-off trend comparable"
+  }
+ ],
+ "evidence": "Credit Card: Domestic ... 4.26% net charge-off rate",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

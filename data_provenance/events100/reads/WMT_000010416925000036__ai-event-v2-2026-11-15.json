@@ -1,0 +1,25 @@
+{
+ "event_type": "guidance update",
+ "material": 0.3,
+ "fcf_outlook": -0.1,
+ "uncertainty": 0.3,
+ "own_stock": -0.15,
+ "market": -0.05,
+ "affected": [
+  {
+   "company": "AMZN",
+   "relation": "competitor",
+   "direction": 0.05,
+   "reason": "retail peer facing same tariff/margin pressure"
+  },
+  {
+   "company": "TGT",
+   "relation": "peer",
+   "direction": 0.05,
+   "reason": "retail peer facing same tariff/margin pressure"
+  }
+ ],
+ "evidence": "The range of outcomes for Q1 operating income growth has widened due to less favorable category mix, higher casualty claims expense, and the desire to maintain flexibility to invest in price as tariffs are implemented.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

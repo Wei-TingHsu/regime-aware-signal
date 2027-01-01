@@ -1,0 +1,36 @@
+{
+ "key": "MSFT_2021-07-29",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2021-06-30",
+  "revenue_usd_millions": 168088,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Office, Azure, Windows Commercial, LinkedIn, Dynamics, Enterprise Services, Gaming content/services, Search advertising",
+    "share_of_revenue_pct": 88,
+    "share_is": "estimated from the description",
+    "evidence": "Productivity and Business Processes...Intelligent Cloud...More Personal Computing...primarily comprises Office, Azure, Windows, Gaming, Search advertising"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Windows OEM licensing and Devices (Surface and PC accessories)",
+    "share_of_revenue_pct": 12,
+    "share_is": "estimated from the description",
+    "evidence": "Growth in Devices is dependent on total PC shipments...Windows OEM revenue is impacted significantly by...licenses purchased by OEMs"
+   }
+  ],
+  "buys": [
+   {
+    "market": "cloud capital spending",
+    "what": "server and network equipment for datacenters and hybrid/edge infrastructure",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "continued investment in datacenters and other hybrid and edge infrastructure to support our services"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Microsoft is primarily a software/cloud services company; most revenue (Office, Azure, LinkedIn, Dynamics) does not map to listed hardware commodity markets, so classified as 'other'. Only Windows OEM/Devices tie loosely to PC market, with no exact dollar breakdown given."
+ }
+}

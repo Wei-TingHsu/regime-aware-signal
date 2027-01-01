@@ -1,0 +1,44 @@
+{
+ "key": "20230815-11791",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -6.5,
+    "period": "2023 (this year)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "shipments of server motherboards are expected to decline by a market of 6~7%"
+   },
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -5.5,
+    "period": "2023 (this year)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "shipments of whole servers aren\u2019t faring much better, with a projected decrease of 5~6%"
+   },
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 2.5,
+    "period": "2024",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "whole server shipments in 2024 will grow by only 2~3% YoY. This scenario is the most probable"
+   }
+  ],
+  "companies_named": [
+   "Intel",
+   "AMD"
+  ],
+  "summary": "TrendForce forecasts 2023 server and motherboard shipment declines, with 2024 server shipments rebounding modestly amid AI-driven demand shifts."
+ }
+}

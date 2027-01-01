@@ -1,0 +1,57 @@
+{
+ "key": "20110907-7358",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "PCs and notebooks",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 8,
+    "period": "2012",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "ultrabook market share will jump from under 2% in 2011 to over 10% in 2012"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2012",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "ultrabooks will effectively stimulate NAND flash demand growth... in 2012"
+   },
+   {
+    "market": "displays and panels",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 30,
+    "period": "by 2015",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "LEDs used in ultrabooks will account for 30% of total notebook LED use"
+   },
+   {
+    "market": "displays and panels",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 25,
+    "period": "currently",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "first statement",
+    "evidence": "ultra slim panel module cost is approximately 20-30% higher than traditional modules"
+   }
+  ],
+  "companies_named": [
+   "Intel",
+   "Apple",
+   "ATL",
+   "Nichia",
+   "TG"
+  ],
+  "summary": "Ultrabooks seen boosting NAND flash demand, DRAM tech shift, raising panel/LED costs, reaching over 10% PC market share by 2012."
+ }
+}

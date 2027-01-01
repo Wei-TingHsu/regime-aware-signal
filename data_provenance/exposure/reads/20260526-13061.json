@@ -1,0 +1,43 @@
+{
+ "key": "20260526-13061",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 300,
+    "period": "by 2027",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "combined LPDDR4 and DDR4 supply from Fab 6 is projected to quadruple by 2027"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2026",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DDR4 products will continue to be in short supply in 2026 and that prices will remain on an upward trend"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2026",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "demand from applications such as networking remains strong"
+   }
+  ],
+  "companies_named": [
+   "Micron"
+  ],
+  "summary": "Micron shifts Fab 6 to LPDDR4/DDR4 production; DDR4 supply to quadruple by 2027, but 2026 shortage and rising prices persist."
+ }
+}

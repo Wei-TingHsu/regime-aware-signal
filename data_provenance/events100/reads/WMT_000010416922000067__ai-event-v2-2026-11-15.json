@@ -1,0 +1,25 @@
+{
+ "event_type": "legal or regulatory",
+ "material": 0.15,
+ "fcf_outlook": -0.1,
+ "uncertainty": 0.3,
+ "own_stock": -0.1,
+ "market": 0,
+ "affected": [
+  {
+   "company": "CVS",
+   "relation": "peer",
+   "direction": -0.2,
+   "reason": "co-defendant pharmacy in opioid MDL, joint/several liability exposure"
+  },
+  {
+   "company": "WBA",
+   "relation": "peer",
+   "direction": -0.2,
+   "reason": "co-defendant pharmacy in opioid MDL, similar abatement exposure"
+  }
+ ],
+ "evidence": "abatement relief from the ruling on a joint and several liability basis being approximately $651 million in the aggregate to be paid over 15 years from all of the pharmacy defendants",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

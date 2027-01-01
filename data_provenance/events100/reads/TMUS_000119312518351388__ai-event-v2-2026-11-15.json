@@ -1,0 +1,31 @@
+{
+ "event_type": "regulatory",
+ "material": 0.45,
+ "fcf_outlook": 0.2,
+ "uncertainty": -0.5,
+ "own_stock": 0.4,
+ "market": 0.05,
+ "affected": [
+  {
+   "company": "DISH",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "Merger clears key hurdle, strengthens combined T-Mobile/Sprint as competitor"
+  },
+  {
+   "company": "AT&T",
+   "relation": "competitor",
+   "direction": -0.15,
+   "reason": "Larger scaled rival moving closer to approval"
+  },
+  {
+   "company": "Sprint",
+   "relation": "peer",
+   "direction": 0.4,
+   "reason": "Joint merger party, CFIUS approval reduces deal risk"
+  }
+ ],
+ "evidence": "received approval from the Committee on Foreign Investment in the United States (\u201cCFIUS\u201d)... to proceed with their proposed merger",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

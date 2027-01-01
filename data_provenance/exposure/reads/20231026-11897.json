@@ -1,0 +1,35 @@
+{
+ "key": "20231026-11897",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 15.5,
+    "period": "Q4 2023",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "Q4 contract prices for mobile DRAM are poised to see an increased quarterly rise of 13\u201318%"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 12.5,
+    "period": "Q4 2023",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "NAND Flash is also joining the party, with contract prices of eMMC and UFS expected to climb by approximately 10\u201315%"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Micron",
+   "Huawei"
+  ],
+  "summary": "TrendForce forecasts Q4 2023 mobile DRAM prices up 13\u201318% and NAND flash (eMMC/UFS) up 10\u201315%, trend continuing into 1Q24."
+ }
+}

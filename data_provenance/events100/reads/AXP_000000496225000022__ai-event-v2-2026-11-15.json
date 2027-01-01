@@ -1,0 +1,25 @@
+{
+ "event_type": "financing or capital return",
+ "material": 0.15,
+ "fcf_outlook": 0.05,
+ "uncertainty": -0.1,
+ "own_stock": 0.15,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "V",
+   "relation": "peer",
+   "direction": 0.05,
+   "reason": "payments sector confidence signal"
+  },
+  {
+   "company": "MA",
+   "relation": "peer",
+   "direction": 0.05,
+   "reason": "payments sector confidence signal"
+  }
+ ],
+ "evidence": "consistent with the planned increase discussed in the company\u2019s fourth-quarter 2024 earnings release",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

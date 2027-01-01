@@ -1,0 +1,47 @@
+{
+ "key": "20111201-7421",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -5,
+    "period": "2H'Nov vs 1H'Nov",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "contract price of NAND Flash in 2H\u2019Nov dropped by 4-6% compared to that in 1H\u2019Nov"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": null,
+    "period": "4Q11",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "caused the SSD\u2019s shipment in 4Q11 to fall short of expectations"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "short term",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "TrendForce remains conservative about the NAND Flash prices, and expects the downtrend to persist in the short term"
+   }
+  ],
+  "companies_named": [
+   "HP",
+   "Acer",
+   "Asus",
+   "Toshiba",
+   "Lenovo"
+  ],
+  "summary": "NAND flash contract prices fell 4-6% in late November 2011 amid weak demand; TrendForce expects further price declines short term."
+ }
+}

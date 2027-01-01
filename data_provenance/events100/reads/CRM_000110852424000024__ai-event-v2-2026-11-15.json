@@ -1,0 +1,25 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.3,
+ "fcf_outlook": -0.1,
+ "uncertainty": 0.2,
+ "own_stock": 0.0,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "MSFT",
+   "relation": "competitor",
+   "direction": -0.05,
+   "reason": "Competes in data protection/compliance tools for enterprise SaaS"
+  },
+  {
+   "company": "ORCL",
+   "relation": "competitor",
+   "direction": -0.05,
+   "reason": "Overlapping enterprise data security/compliance offerings"
+  }
+ ],
+ "evidence": "Salesforce will acquire Own for approximately $1.9 billion in cash",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

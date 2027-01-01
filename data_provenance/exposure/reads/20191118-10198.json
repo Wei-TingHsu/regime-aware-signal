@@ -1,0 +1,48 @@
+{
+ "key": "20191118-10198",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 4,
+    "period": "3Q19",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "driving total DRAM revenue up by 4% and ending the QoQ decline"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -20,
+    "period": "3Q19",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "a 20% industry-wide decline in ASP"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": null,
+    "period": "4Q19",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "three major DRAM manufacturers are projected to increase their shipments even further in 4Q19"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron",
+   "Nanya",
+   "Winbond",
+   "Powerchip"
+  ],
+  "summary": "3Q19 DRAM revenue rose 4% QoQ on shipment pull-ins despite 20% ASP decline; 4Q19 shipments forecast to rise further."
+ }
+}

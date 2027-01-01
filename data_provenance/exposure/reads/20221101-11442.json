@@ -1,0 +1,36 @@
+{
+ "key": "20221101-11442",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 7,
+    "period": "4Q23 (annual increase in 2023)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "market share of AMD x86 server CPU shipments is estimated to reach 25% in 4Q23, with an annual increase of 7%"
+   },
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -6,
+    "period": "past two quarters vs same period last year",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "market share of Intel x86 server CPU shipments has dropped by nearly 6% in the past two quarters"
+   }
+  ],
+  "companies_named": [
+   "Intel",
+   "AMD",
+   "Microsoft",
+   "Meta"
+  ],
+  "summary": "TrendForce reports Intel's Sapphire Rapids delay boosts AMD's x86 server CPU share, forecasting AMD reaching 22-25% share in 2023."
+ }
+}

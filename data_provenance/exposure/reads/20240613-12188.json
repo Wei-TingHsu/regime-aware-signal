@@ -1,0 +1,68 @@
+{
+ "key": "20240613-12188",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 5.1,
+    "period": "1Q24 (vs previous quarter)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAM industry experienced a 5.1% revenue increase in 1Q24 compared to the previous quarter"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "1Q24",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "rising contract prices for mainstream products, with the price increase being more significant than in 4Q23"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": null,
+    "period": "1Q24",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "top three suppliers experienced a decline in shipments in the first quarter"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": null,
+    "period": "second quarter (2Q24)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "shipment volumes of major suppliers are expected to increase seasonally in the second quarter"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 15.5,
+    "period": "second quarter (2Q24)",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "It\u2019s estimated that final DRAM contract prices will rise by 13\u201318%"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK hynix",
+   "Micron",
+   "Nanya",
+   "Winbond",
+   "PSMC"
+  ],
+  "summary": "TrendForce reports 1Q24 DRAM revenue rose 5.1% on contract price gains despite shipment declines; forecasts further price hikes of 13\u201318% in Q2."
+ }
+}

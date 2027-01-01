@@ -1,0 +1,82 @@
+{
+ "key": "20201207-10587",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 21,
+    "period": "4Q20",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "help TSMC set a record high in quarterly revenue in 4Q20 with a 21% increase YoY"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 13,
+    "period": "4Q20",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "its total foundry revenue for 4Q20 is projected to increase by 13% YoY"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "4Q20",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "first statement",
+    "evidence": "UMC therefore raised the quotes for its 8-inch wafer starts"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "4Q20",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "first statement",
+    "evidence": "VIS\u2019 8-inch capacities have been in significant shortage"
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "4Q20",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "first statement",
+    "evidence": "high demand for 5G smartphone processors and HPC chips"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "4Q20",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "first statement",
+    "evidence": "steady stream of client orders for driver IC, PMIC, RF front-end, and IoT components"
+   }
+  ],
+  "companies_named": [
+   "TSMC",
+   "Samsung",
+   "UMC",
+   "GlobalFoundries",
+   "SMIC",
+   "TowerJazz",
+   "PSMC",
+   "VIS",
+   "Hua Hong",
+   "DB HiTek"
+  ],
+  "summary": "TrendForce: top10 foundries' 4Q20 revenue up 18% YoY; leading-edge and mature-node foundries face tight capacity, rising prices, strong demand; UMC overtakes GlobalFoundries."
+ }
+}

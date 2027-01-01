@@ -1,0 +1,41 @@
+{
+ "key": "20190730-10167",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -12.5,
+    "period": "3Q19",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "declines for both discrete and eMCP/uMCP product prices mostly falling between 10%-15%"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "flat",
+    "change_pct": 0,
+    "period": "4Q19 vs 3Q19",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Total smartphone production is predicted to trend flat in 4Q compared to 3Q, standing at 360 million units"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -5,
+    "period": "2019 (full year)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "The decline for total smartphone production this year is forecast to remain near 5%"
+   }
+  ],
+  "companies_named": [],
+  "summary": "TrendForce forecasts mobile DRAM contract prices falling 10-15% in 3Q19, smartphone output down ~5% in 2019, flat in 4Q."
+ }
+}

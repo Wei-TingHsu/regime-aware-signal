@@ -1,0 +1,59 @@
+{
+ "key": "20090702-7045",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 7.5,
+    "period": "July 2009",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DDR3 contract price in July will increase 5%~10%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": 0,
+    "period": "June 2009",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "The June contract price did not fluctuate"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -25.4,
+    "period": "from May to July 2009",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "DDR2 1Gb chip price has dropped to US$1.00 from US$1.34 in May"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 100,
+    "period": "Q4'09 vs Q1'09",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DDR3 wafer-in portion is expected to be up to 30% in Q4\u201909 from 15% in Q1\u201909"
+   }
+  ],
+  "companies_named": [
+   "Qimonda",
+   "ProMOS",
+   "Nanya",
+   "Inotera",
+   "Powerchip",
+   "Rexchip",
+   "Micron"
+  ],
+  "summary": "DRAMeXchange expects DDR3 contract prices to rise 5-10% in July, DDR3 wafer-in share to double by Q4'09, amid capacity recovery."
+ }
+}

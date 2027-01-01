@@ -1,0 +1,48 @@
+{
+ "key": "20250108-12436",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "automotive chips",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": null,
+    "period": "by 2026",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "The impact of these collaborations is projected to expand further by 2026, solidifying the role of these partnerships"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2025",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "driven automotive suppliers to prioritize cost-efficient solutions... collaborate with these foundries"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "current",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Price competition with domestic Chinese foundries remains intense"
+   }
+  ],
+  "companies_named": [
+   "STMicroelectronics",
+   "Infineon",
+   "NXP",
+   "Renesas",
+   "SMIC",
+   "HHGrace"
+  ],
+  "summary": "European/Japanese automotive-chip IDMs deepen ties with Chinese foundries (SMIC, HHGrace) for local production, boosting revenue from H2 2025 into 2026."
+ }
+}

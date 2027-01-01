@@ -1,0 +1,50 @@
+{
+ "key": "GOOG_2020-02-04",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2019-12-31",
+  "revenue_usd_millions": 161857,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Google advertising (Search & other, YouTube ads, Network Members' properties)",
+    "share_of_revenue_pct": 83.3,
+    "share_is": "computed from stated figures",
+    "evidence": "Google advertising $134,811 million of total revenues $161,857 million"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Google Cloud (Google Cloud Platform and G Suite services)",
+    "share_of_revenue_pct": 5.5,
+    "share_is": "computed from stated figures",
+    "evidence": "Google Cloud $8,918 million"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Google other (hardware, Google Play, YouTube non-advertising, subscriptions)",
+    "share_of_revenue_pct": 10.5,
+    "share_is": "computed from stated figures",
+    "evidence": "Google other revenues $17,014 million, includes hardware and digital content sales"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Other Bets (internet and TV services, licensing and R&D services)",
+    "share_of_revenue_pct": 0.4,
+    "share_is": "stated in the report",
+    "evidence": "Other Bets revenues as a percentage of total revenues 0.4%"
+   }
+  ],
+  "buys": [
+   {
+    "market": "general servers",
+    "what": "capital expenditures for technical infrastructure, data centers, and servers",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Capital expenditures were $23.5 billion... investments in data centers and offices, and infrastructure"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Alphabet is an internet/advertising and cloud services company; its reported products (ads, Cloud, hardware, Other Bets) do not correspond to the semiconductor/hardware product markets listed, so most revenue is classified as 'other' with no granular pricing or cost breakdown given."
+ }
+}

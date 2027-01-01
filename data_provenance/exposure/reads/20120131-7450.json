@@ -1,0 +1,61 @@
+{
+ "key": "20120131-7450",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": 0,
+    "period": "2H Jan. 2012",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "2H Jan. 2GB DRAM contract price remained flat, with average price at US$9.25"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 1.47,
+    "period": "2H Jan. 2012 vs 1H Jan. 2012",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "raised",
+    "evidence": "4GB deals have already been concluded at a high of US$17.25, greater than 1H Jan.\u2019s US$17"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": -6,
+    "period": "2012",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "DRAM oversupply ratio to improve significantly, decreasing from the original 16% to 10%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "capital spending",
+    "direction": "down",
+    "change_pct": null,
+    "period": "this year",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "lowered",
+    "evidence": "lowering this year\u2019s capex figures as well"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -9.7,
+    "period": "current quarter, QoQ",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "total notebook shipment volume is expected to decrease by a considerable 9.7% QoQ"
+   }
+  ],
+  "companies_named": [],
+  "summary": "DRAM 4GB contract prices edge up, oversupply easing from 16% to 10%, but weak notebook demand (-9.7% QoQ) and capex cuts persist."
+ }
+}

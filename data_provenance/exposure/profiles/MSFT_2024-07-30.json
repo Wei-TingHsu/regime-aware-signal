@@ -1,0 +1,43 @@
+{
+ "key": "MSFT_2024-07-30",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2024-06-30",
+  "revenue_usd_millions": 245122,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "software, services, devices, and solutions; cloud-based solutions, productivity/collaboration apps, server applications, business solution applications, and devices including PCs, tablets, gaming consoles",
+    "share_of_revenue_pct": 100,
+    "share_is": "estimated from the description",
+    "evidence": "develop and support software, services, devices, and solutions ... design and sell devices, including PCs, tablets, gaming and entertainment consoles"
+   }
+  ],
+  "buys": [
+   {
+    "market": "AI accelerators and AI servers",
+    "what": "custom-built silicon and strong partnerships with chip manufacturers; custom AI accelerator Azure Maia",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "purpose-built cloud infrastructure for AI workloads including a custom AI accelerator, Azure Maia"
+   },
+   {
+    "market": "general servers",
+    "what": "purchase of server components",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "other receivables related to activities to facilitate the purchase of server components were $10.5 billion"
+   },
+   {
+    "market": "cloud capital spending",
+    "what": "investment in datacenters and cloud/AI infrastructure",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "investments in high performance and sustainable computing ... network of cloud computing and AI infrastructure and datacenters"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "MSFT is primarily a software/cloud/services company; revenue is not decomposed by the listed hardware/semiconductor markets. Hardware exposure (Surface, server/AI components) is described qualitatively without dollar breakdowns, limiting quantification."
+ }
+}

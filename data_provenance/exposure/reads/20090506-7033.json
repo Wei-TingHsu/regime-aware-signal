@@ -1,0 +1,44 @@
+{
+ "key": "20090506-7033",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 45,
+    "period": "3Q09",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "the DRAM upward trend can continue through 3Q09 and the low price of the 1GB chip can reach US$12"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "current (May 2009)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "stopped shipping chips to the spot market, resulting in tighter supply"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 5.3,
+    "period": "April",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "the PC shipment growth in February, March and April reached 3.1%, 16.8% and 5.3%, respectively"
+   }
+  ],
+  "companies_named": [
+   "Powerchip",
+   "Elpida"
+  ],
+  "summary": "DRAMeXchange reports tightening DRAM supply, rising spot/contract prices, and improving PC shipments lifting prices into 3Q09."
+ }
+}

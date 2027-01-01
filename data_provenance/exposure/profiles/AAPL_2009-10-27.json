@@ -1,0 +1,64 @@
+{
+ "key": "AAPL_2009-10-27",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2009-09-26",
+  "revenue_usd_millions": 36537,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Total Mac net sales (desktops and portables)",
+    "share_of_revenue_pct": 37.72,
+    "share_is": "computed from stated figures",
+    "evidence": "Total Mac net sales $13,780"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "iPhone and related products and services",
+    "share_of_revenue_pct": 18.49,
+    "share_is": "computed from stated figures",
+    "evidence": "iPhone and related products and services $6,754"
+   },
+   {
+    "market": "other",
+    "product_in_report": "iPod, other music related products and services, peripherals and other hardware, software/service and other",
+    "share_of_revenue_pct": 43.79,
+    "share_is": "computed from stated figures",
+    "evidence": "iPod $8,091; music services $4,036; peripherals $1,470; software/service $2,406"
+   }
+  ],
+  "buys": [
+   {
+    "market": "NAND flash",
+    "what": "NAND flash memory, a key component obtained from multiple sources, subject to industry-wide shortages and commodity pricing",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "NAND flash memory... subject at times to industry-wide shortages and significant commodity pricing fluctuations"
+   },
+   {
+    "market": "DRAM",
+    "what": "dynamic random access memory (DRAM), a key component with commodity pricing",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "dynamic random access memory (\u201cDRAM\u201d)... subject to industry-wide shortages and significant commodity pricing fluctuations"
+   },
+   {
+    "market": "displays and panels",
+    "what": "certain liquid crystal displays (LCDs) obtained from single or limited sources",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "certain liquid crystal displays (\u201cLCDs\u201d)... currently obtained by the Company from single or limited sources"
+   },
+   {
+    "market": "other",
+    "what": "microprocessors, enclosures, optical drives, and application-specific integrated circuits (ASICs) from single or limited source suppliers",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "certain key components including but not limited to microprocessors... application-specific integrated circuits (\u201cASICs\u201d)"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Apple's 10-K gives detailed revenue by product line (Mac, iPhone, iPod, music, peripherals, software) but no cost breakdown by component market; buy-side shares are qualitative only, not quantified."
+ }
+}

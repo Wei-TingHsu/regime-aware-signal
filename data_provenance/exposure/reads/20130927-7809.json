@@ -1,0 +1,69 @@
+{
+ "key": "20130927-7809",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 36,
+    "period": "since the fire (as of 9/24)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "spot market prices for mainstream PC DRAM 2Gb chips have soared by a whopping 36% since the day of the fire"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 10,
+    "period": "September contract prices",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "A growth of at least 10%... is also expected for the soon-to-be-announced September contract prices"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "current, following the fire",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "a major shortage in graphics DRAM (for instance, DDR3x16, GDDR3, and GDDR5) has inevitably occurred"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 20,
+    "period": "since the 9/4 fire accident",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "price for the most popular memory product...has already managed to rise by 20% since the 9/4 fire accident"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "4Q13 to 1Q14",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "from 4Q13 to 1Q14, the market supplies are expected to remain tight"
+   }
+  ],
+  "companies_named": [
+   "SK Hynix",
+   "Samsung",
+   "Micron",
+   "Nanya",
+   "Winbond",
+   "nVIDIA",
+   "AMD"
+  ],
+  "summary": "SK Hynix's Wuxi fire sharply raised PC DRAM and graphics memory prices, caused graphics DRAM shortages, and tight DRAM supply expected through 1Q14."
+ }
+}

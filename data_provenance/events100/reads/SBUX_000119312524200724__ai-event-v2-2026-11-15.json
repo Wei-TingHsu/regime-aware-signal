@@ -1,0 +1,31 @@
+{
+ "event_type": "leadership change",
+ "material": 0.85,
+ "fcf_outlook": 0.3,
+ "uncertainty": 0.2,
+ "own_stock": 0.6,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "Chipotle",
+   "relation": "peer",
+   "direction": -0.5,
+   "reason": "loses high-performing CEO to Starbucks"
+  },
+  {
+   "company": "Yum Brands",
+   "relation": "peer",
+   "direction": -0.1,
+   "reason": "fast-food talent competition"
+  },
+  {
+   "company": "McDonald's",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "rival turnaround may be slower to emerge"
+  }
+ ],
+ "evidence": "Starbucks Corporation announced that the board of directors...approved the appointment of Brian Niccol as chief executive officer",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

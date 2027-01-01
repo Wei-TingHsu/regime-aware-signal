@@ -1,0 +1,64 @@
+{
+ "key": "MU_2012-10-29",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2012-08-30",
+  "revenue_usd_millions": 8234,
+  "sells": [
+   {
+    "market": "NAND flash",
+    "product_in_report": "NAND Flash",
+    "share_of_revenue_pct": 44,
+    "share_is": "stated in the report",
+    "evidence": "NAND Flash $3,627 44% $3,193 36% $2,555 30%"
+   },
+   {
+    "market": "DRAM",
+    "product_in_report": "DRAM",
+    "share_of_revenue_pct": 39,
+    "share_is": "stated in the report",
+    "evidence": "DRAM $3,178 39% $3,620 41% $5,052 60%"
+   },
+   {
+    "market": "other",
+    "product_in_report": "NOR Flash",
+    "share_of_revenue_pct": 12,
+    "share_is": "stated in the report",
+    "evidence": "NOR Flash $977 12% $1,547 18% $451 5%"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Other (All Other operations)",
+    "share_of_revenue_pct": 5,
+    "share_is": "stated in the report",
+    "evidence": "Other $452 5% $428 5% $424 5%"
+   }
+  ],
+  "buys": [
+   {
+    "market": "NAND flash",
+    "what": "NAND Flash obtained from Hynix at market prices for WSG/ESG products",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "a portion of the NAND Flash sold by WSG was obtained from Hynix at market prices"
+   },
+   {
+    "market": "DRAM",
+    "what": "DRAM products purchased from Inotera joint venture foundry",
+    "share_of_cost_pct": 8.9,
+    "share_is": "computed from stated figures",
+    "evidence": "We purchased $646 million of DRAM products from Inotera in 2012 under the Inotera Supply Agreement."
+   },
+   {
+    "market": "semiconductor equipment",
+    "what": "Capital expenditures for property, plant and equipment (manufacturing tools)",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "cash expenditures of $1,699 million for property, plant and equipment"
+   }
+  ],
+  "priced_by_market": true,
+  "note": "Revenue split uses product table (NAND/DRAM/NOR/Other); separate 'Certain Concentrations' end-market data (computing 25%, consumer electronics 20%, mobile 15%, networking/storage 10%) not used to avoid double counting. No HBM, SSD, HDD, foundry, AI-server, or automotive-specific revenue figures given."
+ }
+}

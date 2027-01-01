@@ -1,0 +1,36 @@
+{
+ "key": "CSCO_2022-09-08",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2022-07-30",
+  "revenue_usd_millions": 51557,
+  "sells": [
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Secure, Agile Networks (switching, enterprise routing, wireless, compute) and Internet for the Future (routed optical networking, 5G, silicon, optics)",
+    "share_of_revenue_pct": 56.4,
+    "share_is": "computed from stated figures",
+    "evidence": "Secure, Agile Networks $23,829; Internet for the Future $5,278 ... Total Product $38,018"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Collaboration, End-to-End Security, Optimized Application Experiences, Other Products, and Services",
+    "share_of_revenue_pct": 43.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Collaboration $4,472 ... End-to-End Security $3,699 ... Services $13,539"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "components and commodity costs, including semiconductor and electronic parts subject to supply constraints",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "increased costs related to supply constraints from freight, expedites, and higher component and commodity costs"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Cisco's reported categories (networking hardware/software, collaboration, security, services) do not map precisely onto the listed semiconductor/memory/server markets; revenue allocation is approximate and 'other' absorbs non-matching lines. No specific component market (e.g., DRAM, NAND) is identified for purchases."
+ }
+}

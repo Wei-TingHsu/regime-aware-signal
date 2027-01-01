@@ -1,0 +1,37 @@
+{
+ "event_type": "guidance update",
+ "material": 0.3,
+ "fcf_outlook": 0.3,
+ "uncertainty": 0.1,
+ "own_stock": 0.2,
+ "market": 0.1,
+ "affected": [
+  {
+   "company": "ORCL",
+   "relation": "competitor",
+   "direction": 0.0,
+   "reason": "hybrid cloud/AI rivalry"
+  },
+  {
+   "company": "MSFT",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "competing cloud/AI offerings"
+  },
+  {
+   "company": "GOOG",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "competing cloud/AI offerings"
+  },
+  {
+   "company": "AMZN",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "competing hybrid cloud"
+  }
+ ],
+ "evidence": "We had a good start to the year, with mid-single digit revenue growth at constant currency, in line with our mid-term model, and growth in free cash flow.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

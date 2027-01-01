@@ -1,0 +1,31 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.6,
+ "fcf_outlook": -0.4,
+ "uncertainty": 0.5,
+ "own_stock": -0.3,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "SKHY",
+   "relation": "peer",
+   "direction": 0.5,
+   "reason": "Comcast bid raises takeover premium value"
+  },
+  {
+   "company": "Disney",
+   "relation": "competitor",
+   "direction": -0.3,
+   "reason": "Rival bidder in Sky auction, competitive pressure"
+  },
+  {
+   "company": "Fox",
+   "relation": "customer",
+   "direction": 0.3,
+   "reason": "Seller of Sky stake, receives cash proceeds"
+  }
+ ],
+ "evidence": "Comcast Bidco agreed to purchase 672,783,139 common shares of Sky plc ... for \u00a311,625,692,641.92 in the aggregate",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

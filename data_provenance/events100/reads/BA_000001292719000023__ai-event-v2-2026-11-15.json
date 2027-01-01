@@ -1,0 +1,37 @@
+{
+ "event_type": "restructuring",
+ "material": 0.85,
+ "fcf_outlook": -0.7,
+ "uncertainty": 0.8,
+ "own_stock": -0.7,
+ "market": -0.1,
+ "affected": [
+  {
+   "company": "Spirit AeroSystems",
+   "relation": "supplier",
+   "direction": -0.7,
+   "reason": "fuselage supplier hit by 737 rate cut"
+  },
+  {
+   "company": "GE (CFM engines)",
+   "relation": "supplier",
+   "direction": -0.4,
+   "reason": "engine maker affected by lower production rate"
+  },
+  {
+   "company": "Southwest Airlines",
+   "relation": "customer",
+   "direction": -0.3,
+   "reason": "delivery delays disrupt fleet plans"
+  },
+  {
+   "company": "Airbus",
+   "relation": "competitor",
+   "direction": 0.5,
+   "reason": "narrowbody market share opportunity"
+  }
+ ],
+ "evidence": "We have decided to temporarily move from a production rate of 52 airplanes per month to 42 airplanes per month starting in mid-April.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

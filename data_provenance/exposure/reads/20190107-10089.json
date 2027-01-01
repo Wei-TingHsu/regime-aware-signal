@@ -1,0 +1,41 @@
+{
+ "key": "20190107-10089",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "other",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 8.4,
+    "period": "2018 (YoY)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "The total consumption grew by 8.4% YoY in 2018"
+   },
+   {
+    "market": "other",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 3,
+    "period": "2019",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "the growth would slow down to 3% this year"
+   },
+   {
+    "market": "other",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2019, especially 1H19",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "films in COF packaging for large-size panels may see undersupply in 1H19"
+   }
+  ],
+  "companies_named": [],
+  "summary": "TrendForce/WitsView: driver IC consumption grew 8.4% in 2018, slowing to 3% in 2019; COF packaging film supply tightens."
+ }
+}

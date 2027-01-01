@@ -1,0 +1,34 @@
+{
+ "key": "20210802-10878",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 12.5,
+    "period": "3Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "contract prices of graphics DRAM are expected to increase by 10-15% QoQ in 3Q21"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": 0,
+    "period": "4Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "TrendForce expects prices in 4Q21 to largely hold flat compared to the third quarter"
+   }
+  ],
+  "companies_named": [
+   "Nvidia",
+   "AMD"
+  ],
+  "summary": "TrendForce says crypto price crash weakens graphics DRAM spot demand; contract prices still rise 10-15% in 3Q21, then flatten in 4Q21."
+ }
+}

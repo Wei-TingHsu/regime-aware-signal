@@ -1,0 +1,83 @@
+{
+ "key": "20201027-10528",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "other",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 60,
+    "period": "2019 vs 2018",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "worldwide shipments of branded SSDs bound for the channel market in 2019 reached 131 million units, showing an increase of almost 60%"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2019",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Kingston exploited the continuing slide in the overall ASP of NAND Flash"
+   },
+   {
+    "market": "other",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -10,
+    "period": "2020",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "TrendForce forecasts a 10% YoY shipment decline in the channel market for 2020"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2021",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "sluggish NAND Flash prices are likely to persist in 2021 due to the oversupply situation"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2021",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "due to the oversupply situation in the market"
+   }
+  ],
+  "companies_named": [
+   "Kingston",
+   "ADATA",
+   "Tigo",
+   "Transcend",
+   "Samsung",
+   "Kioxia",
+   "WDC",
+   "Micron",
+   "SK Hynix",
+   "Intel",
+   "MaxSun",
+   "Colorful",
+   "Galaxy",
+   "Teclast",
+   "Lenovo",
+   "Lexar",
+   "Longsys",
+   "Lite-On",
+   "BIWIN",
+   "HP",
+   "GOKE"
+  ],
+  "summary": "2019 branded SSD shipments rose ~60%; NAND prices kept sliding; TrendForce forecasts 2020 channel shipment decline and 2021 oversupply-driven weak prices."
+ }
+}

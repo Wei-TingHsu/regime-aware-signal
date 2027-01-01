@@ -1,0 +1,25 @@
+{
+ "event_type": "guidance update",
+ "material": 0.5,
+ "fcf_outlook": 0.4,
+ "uncertainty": -0.2,
+ "own_stock": 0.4,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "CVS",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "positive managed care sector read-through"
+  },
+  {
+   "company": "ANTM",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "positive managed care sector read-through"
+  }
+ ],
+ "evidence": "2020 outlook, including revenues of $260 billion to $262 billion, net earnings of $15.45 to $15.75 per share",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

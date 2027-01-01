@@ -1,0 +1,25 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.85,
+ "fcf_outlook": 0.6,
+ "uncertainty": -0.5,
+ "own_stock": 0.6,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "ExxonMobil",
+   "relation": "peer",
+   "direction": 0.2,
+   "reason": "co-venturer in Guyana Stabroek Block, deal removes ownership uncertainty"
+  },
+  {
+   "company": "Hess Corporation",
+   "relation": "peer",
+   "direction": 1.0,
+   "reason": "target fully absorbed into Chevron"
+  }
+ ],
+ "evidence": "This accretive transaction is expected to drive significant free cash flow and production growth into the 2030s",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

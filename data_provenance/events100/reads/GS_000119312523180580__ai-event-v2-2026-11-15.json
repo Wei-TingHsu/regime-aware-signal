@@ -1,0 +1,31 @@
+{
+ "event_type": "financing or capital return",
+ "material": 0.35,
+ "fcf_outlook": 0.2,
+ "uncertainty": -0.3,
+ "own_stock": 0.5,
+ "market": 0.1,
+ "affected": [
+  {
+   "company": "MS",
+   "relation": "peer",
+   "direction": 0.2,
+   "reason": "sector-wide Fed stress test/capital return read-through"
+  },
+  {
+   "company": "JPM",
+   "relation": "peer",
+   "direction": 0.2,
+   "reason": "favorable stress test results lift large bank peers"
+  },
+  {
+   "company": "BAC",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "peer bank capital return expectations"
+  }
+ ],
+ "evidence": "an increase in the common stock dividend from $2.50 to $2.75 per share beginning July 1, 2023",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

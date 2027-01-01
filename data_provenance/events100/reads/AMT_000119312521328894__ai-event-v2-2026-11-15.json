@@ -1,0 +1,43 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.7,
+ "fcf_outlook": 0.3,
+ "uncertainty": 0.3,
+ "own_stock": 0.2,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "EQIX",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "AMT enters data center/interconnection market via CoreSite"
+  },
+  {
+   "company": "DLR",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "increased competition in data center REIT space"
+  },
+  {
+   "company": "AMZN",
+   "relation": "customer",
+   "direction": 0.0,
+   "reason": "cloud on-ramp customer of CoreSite data centers"
+  },
+  {
+   "company": "MSFT",
+   "relation": "customer",
+   "direction": 0.0,
+   "reason": "cloud on-ramp customer of CoreSite data centers"
+  },
+  {
+   "company": "GOOG",
+   "relation": "customer",
+   "direction": 0.0,
+   "reason": "cloud on-ramp customer of CoreSite data centers"
+  }
+ ],
+ "evidence": "The total consideration for the Transaction, including the Company\u2019s assumption and/or repayment of CoreSite\u2019s existing debt at closing, is approximately $10.1 billion.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

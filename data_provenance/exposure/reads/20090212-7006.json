@@ -1,0 +1,37 @@
+{
+ "key": "20090212-7006",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": -32,
+    "period": "Q109",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "The total WW capacity cut reached 32%, and the Taiwanese vendors cut 50%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -50,
+    "period": "Q408",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "only in Q408 alone the price dropped 50%"
+   }
+  ],
+  "companies_named": [
+   "Rexchip",
+   "Inotera",
+   "Nanya",
+   "Promos",
+   "Qimonda"
+  ],
+  "summary": "DRAM capacity cuts of 32% worldwide (50% in Taiwan) followed a sharp 2008 price collapse below production cost, straining vendors."
+ }
+}

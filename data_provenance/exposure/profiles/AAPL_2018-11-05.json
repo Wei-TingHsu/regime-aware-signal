@@ -1,0 +1,43 @@
+{
+ "key": "AAPL_2018-11-05",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2018-09-29",
+  "revenue_usd_millions": 265595,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "iPhone",
+    "share_of_revenue_pct": 62.75,
+    "share_is": "computed from stated figures",
+    "evidence": "iPhone (1) $166,699 ... Total net sales $265,595"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Mac",
+    "share_of_revenue_pct": 9.59,
+    "share_is": "computed from stated figures",
+    "evidence": "Mac (1) $25,484 ... Total net sales $265,595"
+   },
+   {
+    "market": "other",
+    "product_in_report": "iPad, Services, and Other Products (AirPods, Apple TV, Apple Watch, Beats, HomePod, iPod touch, accessories)",
+    "share_of_revenue_pct": 27.65,
+    "share_is": "computed from stated figures",
+    "evidence": "iPad $18,805; Services $37,190; Other Products $17,417; Total net sales $265,595"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "components for hardware products, including custom and single-sourced components manufactured by outsourcing partners",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "many components used by the Company ... are at times subject to industry-wide shortage and significant commodity pricing fluctuations"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Apple's 10-K does not break down costs by specific input commodity markets (e.g., NAND, DRAM, displays); it only generally discusses 'components' and 'outsourcing partners'. Revenue shares are computed from the company's own product-line net sales table; iPad, Services, and Other Products are grouped under 'other' since no closer category fits."
+ }
+}

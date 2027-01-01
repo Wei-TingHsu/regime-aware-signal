@@ -1,0 +1,46 @@
+{
+ "key": "20191111-10197",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -5,
+    "period": "Q4 2019 QoQ",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "Q4 DRAM ASP is as of yet undergoing a slight QoQ decline, but this decline has shrunk down to 5%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": null,
+    "period": "October 2019 QoQ",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "total trading volume in October has seen considerable QoQ growth"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2020 vs 2019",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "relative slowdown of bit supply growth in 2020 compared to 2019"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron Technology",
+   "CXMT"
+  ],
+  "summary": "Q4 2019 DRAM contract price decline shrinks to 5% as demand recovers; supply growth expected to slow in 2020."
+ }
+}

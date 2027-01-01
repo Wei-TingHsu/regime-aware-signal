@@ -1,0 +1,34 @@
+{
+ "key": "20231013-11880",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 5.5,
+    "period": "Q4 2023",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAM prices...projected to see a quarterly surge of about 3-8%"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "Q4 2023",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "a universal price increase for both DRAM and NAND Flash starting in the fourth quarter"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "NVIDIA"
+  ],
+  "summary": "TrendForce forecasts Q4 2023 DRAM contract prices to rise about 3-8% across PC, server, mobile, graphics and consumer segments; NAND Flash prices also rising."
+ }
+}

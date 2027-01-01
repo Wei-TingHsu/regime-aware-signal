@@ -1,0 +1,46 @@
+{
+ "key": "20140729-8452",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "Q4 2014",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Discrete/PoP mobile DRAM prices are projected to show slight decline, but eMCP products should see flat or slightly increasing trends"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "Q4 2014",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "TrendForce expects the market will remain in slight undersupply"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -2.5,
+    "period": "Q3 2014",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "All mobile memory product categories are showing a price decline of only less than 5%"
+   }
+  ],
+  "companies_named": [
+   "Apple",
+   "Qualcomm",
+   "Samsung",
+   "MediaTek"
+  ],
+  "summary": "TrendForce reports Q3 mobile DRAM price stabilization (<5% decline) and forecasts slight Q4 undersupply with mixed discrete/eMCP pricing trends."
+ }
+}

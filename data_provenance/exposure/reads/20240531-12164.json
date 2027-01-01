@@ -1,0 +1,33 @@
+{
+ "key": "20240531-12164",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "prior to and continuing after the strike announcement",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "spot prices for DRAM and NAND Flash had been declining prior to the strike announcement"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "prior to and continuing after the strike announcement",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "there has been no change in this downtrend since the announcement"
+   }
+  ],
+  "companies_named": [
+   "Samsung Electronics"
+  ],
+  "summary": "TrendForce says Samsung strike won't affect DRAM/NAND output; spot prices continue their pre-existing downtrend unchanged."
+ }
+}

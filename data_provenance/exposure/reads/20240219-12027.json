@@ -1,0 +1,84 @@
+{
+ "key": "20240219-12027",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "other",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -7,
+    "period": "1Q24",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "a 7% quarterly reduction in MLCC shipments to 1.1103 trillion units"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "1Q24",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "first statement",
+    "evidence": "resurgence in order demand for AI chips...increase in procurement activities for AI servers"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -20,
+    "period": "first quarter",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Apple\u2019s smartphone orders have seen a nearly 20% decline in the first quarter"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "demand",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "1Q24",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "Chinese smartphone market has maintained its procurement momentum from 4Q23"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "demand",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "second quarter",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "outlook for notebooks and general-purpose servers for the upcoming second quarter appears tepid, with expectations of only marginal or flat growth"
+   },
+   {
+    "market": "general servers",
+    "quantity": "demand",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "second quarter",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "outlook for notebooks and general-purpose servers for the upcoming second quarter appears tepid, with expectations of only marginal or flat growth"
+   }
+  ],
+  "companies_named": [
+   "Intel",
+   "Texas Instruments",
+   "Nvidia",
+   "AMD",
+   "Quanta",
+   "Compal",
+   "Inventec",
+   "Murata",
+   "Taiyo Yuden",
+   "Samsung",
+   "Yageo",
+   "Apple"
+  ],
+  "summary": "MLCC shipments fall 7% in 1Q24; AI server demand rebounds while smartphone, PC and server demand stay weak, flat into 2Q24."
+ }
+}

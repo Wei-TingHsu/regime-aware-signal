@@ -1,0 +1,57 @@
+{
+ "key": "NVDA_2009-03-13",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2009-01-25",
+  "revenue_usd_millions": null,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "GeForce GPU products for desktop and notebook PCs, plus memory products; Quadro professional workstation products",
+    "share_of_revenue_pct": 60,
+    "share_is": "estimated from the description",
+    "evidence": "we derive...the majority of our revenue from...desktop PC and notebook PC markets, including professional workstations"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "Tesla computing processors and computing systems (e.g., Tesla S1070 1U Computing Server) for high-performance computing",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Tesla S1070 computing system...has a 1U system demonstrating up to four teraflops of performance"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "Tegra and GoForce computer-on-a-chip products for multimedia cellular phones and handheld devices",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "NVIDIA Tegra and GoForce products can be found primarily in multimedia cellular phones and other handheld devices"
+   },
+   {
+    "market": "other",
+    "product_in_report": "MCP core logic/motherboard GPU products (nForce), license/royalty revenue from video game consoles (e.g., Sony PlayStation3)",
+    "share_of_revenue_pct": 40,
+    "share_is": "estimated from the description",
+    "evidence": "collaboration with SCE includes license fees and royalties for the PlayStation3 and all derivatives"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "semiconductor wafers fabricated by foundries such as TSMC, UMC, Chartered, SMIC, and AMS",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we utilize industry-leading suppliers, such as Taiwan Semiconductor Manufacturing Corporation...to produce our semiconductor wafers"
+   },
+   {
+    "market": "other",
+    "what": "assembly, testing and packaging services from subcontractors (ASE, Amkor, JSI, KYEC, SPIL, ChipPAC)",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we utilize independent subcontractors...to perform assembly, testing and packaging of most of our products"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "No segment revenue percentages or total revenue figure were given in the excerpted text; shares are rough estimates based on qualitative statements about PC-market dependence and product mix, not precise figures."
+ }
+}

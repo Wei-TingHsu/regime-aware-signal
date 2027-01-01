@@ -1,0 +1,31 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.6,
+ "fcf_outlook": -0.2,
+ "uncertainty": 0.3,
+ "own_stock": -0.1,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "ORCL",
+   "relation": "competitor",
+   "direction": -0.05,
+   "reason": "Mailchimp competes in SMB marketing/commerce software"
+  },
+  {
+   "company": "MSFT",
+   "relation": "competitor",
+   "direction": -0.03,
+   "reason": "overlapping SMB cloud tools"
+  },
+  {
+   "company": "AMZN",
+   "relation": "peer",
+   "direction": 0.0,
+   "reason": "no direct link"
+  }
+ ],
+ "evidence": "Intuit will use amounts borrowed under the Term Loan to finance, in part, cash consideration for the Equity Purchase",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

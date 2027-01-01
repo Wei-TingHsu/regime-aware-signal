@@ -1,0 +1,43 @@
+{
+ "key": "SNDK_2026-08-17",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2026-07-03",
+  "revenue_usd_millions": 20248,
+  "sells": [
+   {
+    "market": "enterprise solid-state drives",
+    "product_in_report": "high-performance enterprise SSDs for the Datacenter end market",
+    "share_of_revenue_pct": 25.5,
+    "share_is": "computed from stated figures",
+    "evidence": "We provide the Datacenter end market with an array of high-performance enterprise SSDs."
+   },
+   {
+    "market": "NAND flash",
+    "product_in_report": "flash solutions for PCs, mobile, gaming, automotive, industrial and consumer retail/removable products (Edge and Consumer end markets)",
+    "share_of_revenue_pct": 74.5,
+    "share_is": "computed from stated figures",
+    "evidence": "Edge end market...flash solutions across personal computer, mobile, gaming, automotive...Consumer...retail and other end-user products."
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "controllers manufactured by third-party foundries",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Controllers are primarily designed in-house and manufactured by third-party foundries or acquired from third-party suppliers."
+   },
+   {
+    "market": "semiconductor equipment",
+    "what": "manufacturing equipment for Flash Ventures' flash-based memory wafer production",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we have jointly invested...in the manufacturing equipment needed to support Flash Ventures\u2019 flash manufacturing operations."
+   }
+  ],
+  "priced_by_market": true,
+  "note": "Report discloses revenue only by broad end-market (Datacenter, Edge, Consumer), not by specific product type (PCs, smartphones, automotive, etc.); NAND flash share is an aggregate of Edge+Consumer, not independently itemized. Cost shares for inputs are not quantified."
+ }
+}

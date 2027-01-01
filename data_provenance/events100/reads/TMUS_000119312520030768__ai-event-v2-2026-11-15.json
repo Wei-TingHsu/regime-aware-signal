@@ -1,0 +1,31 @@
+{
+ "event_type": "legal or regulatory",
+ "material": 0.85,
+ "fcf_outlook": 0.6,
+ "uncertainty": -0.7,
+ "own_stock": 0.8,
+ "market": 0.1,
+ "affected": [
+  {
+   "company": "DISH",
+   "relation": "competitor",
+   "direction": 0.3,
+   "reason": "Divestiture beneficiary entering market as new carrier"
+  },
+  {
+   "company": "VZ",
+   "relation": "competitor",
+   "direction": -0.3,
+   "reason": "Larger combined T-Mobile/Sprint competitive threat"
+  },
+  {
+   "company": "AMZN",
+   "relation": "supplier",
+   "direction": 0.1,
+   "reason": "Cloud/infrastructure partner benefits from merger proceeding"
+  }
+ ],
+ "evidence": "the U.S. District Court for the Southern District of New York issued a ruling in favor of the Company, Sprint, and the other defendants... declining to enjoin the transaction",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

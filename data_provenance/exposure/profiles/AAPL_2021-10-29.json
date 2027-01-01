@@ -1,0 +1,57 @@
+{
+ "key": "AAPL_2021-10-29",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2021-09-25",
+  "revenue_usd_millions": 365817,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "iPhone",
+    "share_of_revenue_pct": 52.5,
+    "share_is": "computed from stated figures",
+    "evidence": "iPhone net sales $191,973 million of total net sales $365,817 million"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Mac",
+    "share_of_revenue_pct": 9.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Mac net sales $35,190 million of total net sales $365,817 million"
+   },
+   {
+    "market": "other",
+    "product_in_report": "iPad",
+    "share_of_revenue_pct": 8.7,
+    "share_is": "computed from stated figures",
+    "evidence": "iPad net sales $31,862 million of total net sales $365,817 million"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Wearables, Home and Accessories",
+    "share_of_revenue_pct": 10.5,
+    "share_is": "computed from stated figures",
+    "evidence": "Wearables, Home and Accessories net sales $38,367 million"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Services",
+    "share_of_revenue_pct": 18.7,
+    "share_is": "computed from stated figures",
+    "evidence": "Services net sales $68,425 million of total net sales $365,817 million"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "components used in hardware products, some single-sourced or custom, subject to commodity pricing fluctuations",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "many components used by the Company...are at times subject to industry-wide shortage and significant commodity pricing fluctuations"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Apple discloses revenue by product category (iPhone, Mac, iPad, Wearables, Services) and by geography, not by underlying component markets (e.g., memory, displays, foundry). No cost breakdown by component type is given, so buy-side shares are unestimable beyond a generic note on components."
+ }
+}

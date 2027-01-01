@@ -1,0 +1,35 @@
+{
+ "key": "AMD_2009-02-24",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2008-12-27",
+  "revenue_usd_millions": 5808,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Computing Solutions segment (microprocessors, chipsets and embedded processors)",
+    "share_of_revenue_pct": 78.5,
+    "share_is": "computed from stated figures",
+    "evidence": "Computing Solutions Net revenue $4,559 million"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Graphics segment (graphics, video, multimedia products and game console royalties)",
+    "share_of_revenue_pct": 20.1,
+    "share_is": "computed from stated figures",
+    "evidence": "Graphics Net revenue $1,165 million"
+   },
+   {
+    "market": "other",
+    "product_in_report": "All Other category and process technology license revenue",
+    "share_of_revenue_pct": 1.4,
+    "share_is": "computed from stated figures",
+    "evidence": "All Other Net revenue $84 million"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": true,
+  "note": "Report discusses microprocessors, chipsets, embedded processors and graphics (desktop/notebook/server) as products; no explicit NAND/DRAM/foundry node breakdown or supplier cost shares given, limiting buy-side detail."
+ }
+}

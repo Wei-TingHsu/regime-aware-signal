@@ -1,0 +1,71 @@
+{
+ "key": "NVDA_2016-03-17",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2016-01-31",
+  "revenue_usd_millions": 5010,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Gaming (GeForce GPUs for PC gaming)",
+    "share_of_revenue_pct": 56.2,
+    "share_is": "computed from stated figures",
+    "evidence": "Revenue from sales of high-end GeForce GPU products for gaming increased over 30%"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Professional Visualization (Quadro GPUs for design workstations)",
+    "share_of_revenue_pct": 15.0,
+    "share_is": "computed from stated figures",
+    "evidence": "Our brand for this market is Quadro for workstations."
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "product_in_report": "Datacenter (Tesla GPUs for accelerated computing and deep learning)",
+    "share_of_revenue_pct": 6.8,
+    "share_is": "computed from stated figures",
+    "evidence": "Tesla-based servers and supercomputers increase the speed of applications... deep learning"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive (Tegra DRIVE automotive computers)",
+    "share_of_revenue_pct": 6.4,
+    "share_is": "computed from stated figures",
+    "evidence": "DRIVE automotive computers that provide supercomputing capabilities to make driving safer"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "Tegra products for OEM smartphones and tablets",
+    "share_of_revenue_pct": 10.4,
+    "share_is": "computed from stated figures",
+    "evidence": "decline in sales of Tegra products for OEM smartphones and tablets of almost 90%"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Patent license revenue from Intel cross-licensing arrangement",
+    "share_of_revenue_pct": 5.3,
+    "share_is": "computed from stated figures",
+    "evidence": "License revenue from our patent license agreement with Intel remained flat at $264 million"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "Semiconductor wafers from TSMC and Samsung",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we utilize industry-leading suppliers, such as... TSMC... and Samsung... to produce our semiconductor wafers"
+   },
+   {
+    "market": "other",
+    "what": "Substrates from Ibiden, Nanya Technology and Unimicron",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "We purchase substrates from Ibiden Co., Ltd., Nanya Technology Corporation, and Unimicron Technology Corporation."
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Revenue split by market (Gaming, Professional Visualization, Datacenter, Automotive, OEM&IP) is stated; OEM vs IP license split computed by subtracting flat $264M license revenue. Cost/supplier shares are not quantified in the report."
+ }
+}

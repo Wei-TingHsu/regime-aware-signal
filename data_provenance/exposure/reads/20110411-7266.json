@@ -1,0 +1,42 @@
+{
+ "key": "20110411-7266",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 6.1,
+    "period": "1H'Apr.",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "raised",
+    "evidence": "DDR3 4GB \u201cAverage\u201d increases 6.1% to US$35($2.03/2Gb)"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": -22.5,
+    "period": "current",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Worldwide silicon wafer supply is short of 20%-25%"
+   }
+  ],
+  "companies_named": [
+   "Shin-Etsu",
+   "SUMCO",
+   "Samsung",
+   "Elpida",
+   "Rexchip",
+   "Powerchip",
+   "Nanya",
+   "Inotera",
+   "ProMOS",
+   "Winbond"
+  ],
+  "summary": "DDR3 contract prices rose ~6% in 1H'Apr.; Japan earthquake caused 20-25% silicon wafer shortage, disrupting DRAM supply chain."
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "key": "20260319-12979",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 24.8,
+    "period": "2026",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "Global foundry revenue is projected to grow 24.8% YoY to approximately US$218.8 billion"
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2026",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "raised",
+    "evidence": "TSMC has therefore raised foundry prices across all nodes at 5/4 nm and below for 2026"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2026",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "foundries have already begun signaling potential price increases for 2026"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2026",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "capacity expansion for 28 nm and larger nodes will continue in 2026"
+   }
+  ],
+  "companies_named": [
+   "TSMC",
+   "Samsung Foundry",
+   "NVIDIA",
+   "AMD",
+   "Google",
+   "AWS",
+   "Meta",
+   "OpenAI",
+   "Groq"
+  ],
+  "summary": "TrendForce forecasts 24.8% foundry revenue growth in 2026 on AI demand, with advanced-node price hikes and possible mature-node increases amid mixed utilization."
+ }
+}

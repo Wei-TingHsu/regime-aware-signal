@@ -1,0 +1,38 @@
+{
+ "key": "20170817-9832",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "remainder of 2017",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAM prices in general will stay on an upward trend for the remainder of 2017."
+   },
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 16.9,
+    "period": "second quarter of 2017",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "registering a 16.9% sequential increase for this second quarter"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron",
+   "Nanya",
+   "Powerchip",
+   "Winbond"
+  ],
+  "summary": "Q2 2017 DRAM ASPs and revenue rose sharply; DRAM prices expected to keep climbing through the rest of 2017."
+ }
+}

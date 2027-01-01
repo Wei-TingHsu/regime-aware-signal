@@ -1,0 +1,40 @@
+{
+ "key": "20111128-7416",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -7.6,
+    "period": "2H'Nov 2011",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "lowered",
+    "evidence": "the ASP of DDR3 4GB dropped by 7.9% to US$ 17.5, while DDR3 2GB ASP plunged below US$ 10 to US$ 9.5, a 7.3% decline"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": -16,
+    "period": "November 2011",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "first statement",
+    "evidence": "the global DRAM industry's wafer start volume fell from 1300K per month to approximately 1100K, representing a 16% downturn"
+   }
+  ],
+  "companies_named": [
+   "Elpida",
+   "Nanya",
+   "ProMOS",
+   "PSC",
+   "Rexchip",
+   "Samsung",
+   "Hynix",
+   "Inotera"
+  ],
+  "summary": "DRAM contract prices fell sharply in 2H'Nov 2011 amid PC weakness; makers cut wafer starts 16%, but oversupply seen persisting through 2011."
+ }
+}

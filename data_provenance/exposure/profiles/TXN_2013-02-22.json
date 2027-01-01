@@ -1,0 +1,43 @@
+{
+ "key": "TXN_2013-02-22",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2012-12-31",
+  "revenue_usd_millions": 12900,
+  "sells": [
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive end market (safety systems, driver information/entertainment, power train, body systems)",
+    "share_of_revenue_pct": 11,
+    "share_is": "stated in the report",
+    "evidence": "Automotive (11% of product revenue)"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Communications, Computing, Industrial, Consumer Electronics and Education end markets (phones, infrastructure, PCs, HDDs, servers, industrial controls, consumer electronics, calculators)",
+    "share_of_revenue_pct": 89,
+    "share_is": "computed from stated figures",
+    "evidence": "Communications (31%), Computing (25%), Industrial (17%), Consumer Electronics (13%), Education (3%) of product revenue"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "advanced CMOS logic wafers sourced from external foundries",
+    "share_of_cost_pct": 75,
+    "share_is": "stated in the report",
+    "evidence": "about 75 percent of our advanced CMOS logic needs from external foundries"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "total wafers sourced from external foundries",
+    "share_of_cost_pct": 20,
+    "share_is": "stated in the report",
+    "evidence": "we sourced about 20 percent of our total wafers... from external foundries"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "TI's revenue is reported by product segment (Analog, Embedded Processing, Wireless, Other) and by end-market (Communications, Computing, Industrial, Consumer, Automotive, Education); none map cleanly to the given commodity product-market list except automotive chips, so most revenue is bucketed as 'other'."
+ }
+}

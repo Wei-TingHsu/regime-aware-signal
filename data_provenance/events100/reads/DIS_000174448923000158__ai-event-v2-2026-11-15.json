@@ -1,0 +1,25 @@
+{
+ "event_type": "leadership change",
+ "material": 0.5,
+ "fcf_outlook": 0.15,
+ "uncertainty": -0.35,
+ "own_stock": 0.3,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "Comcast/NBCUniversal",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "Disney leadership continuity reduces competitive opening"
+  },
+  {
+   "company": "Warner Bros Discovery",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "less succession chaos at Disney limits rival opportunity"
+  }
+ ],
+ "evidence": "Robert A. Iger has agreed to continue to serve as Chief Executive Officer through December 31, 2026",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

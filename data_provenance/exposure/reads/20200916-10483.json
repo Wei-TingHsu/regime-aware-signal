@@ -1,0 +1,33 @@
+{
+ "key": "20200916-10483",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -15.5,
+    "period": "4Q20",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "widened the forecast of QoQ decline in server DRAM prices to 13-18% compared with the earlier projection of 10-15%"
+   },
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -4.9,
+    "period": "3Q20",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "server set (whole server) shipments for 3Q20 are expected to decline by... 4.9% QoQ... falling short of previous forecasts"
+   }
+  ],
+  "companies_named": [
+   "Huawei"
+  ],
+  "summary": "TrendForce widens 4Q20 server DRAM price decline forecast to 13-18% amid oversupply; 3Q20 server shipments underperform prior expectations."
+ }
+}

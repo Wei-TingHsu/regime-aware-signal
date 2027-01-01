@@ -1,0 +1,73 @@
+{
+ "key": "20150420-8823",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -9.2,
+    "period": "Q1 2015",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "decline in Q1 shipments was up to 9.2% QoQ"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 6.8,
+    "period": "Q2 2015",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "TrendForce projects global smartphone growth at 6.8% QoQ in the second quarter"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -5,
+    "period": "Q2 2015",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the QoQ decline in the overall average selling price for mobile memory will stay within 5%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 32.5,
+    "period": "first quarter on the market (Q2 2015)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "LPDDR4...will have a 30-35% premium over LPPDDR3 in its first quarter on the market"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "Q3 2015",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "prices...will stay constant and may even rise slightly in the third quarter"
+   }
+  ],
+  "companies_named": [
+   "Apple",
+   "Samsung",
+   "LG",
+   "Xiaomi",
+   "Lenovo",
+   "Qualcomm",
+   "SK Hynix",
+   "Micron",
+   "Nanya",
+   "Spreadtrum",
+   "MediaTek"
+  ],
+  "summary": "TrendForce forecasts slight Q2 mobile DRAM price decline (<5%), LPDDR4 premium of 30-35%, stable LPDDR2 prices, and modest smartphone shipment growth."
+ }
+}

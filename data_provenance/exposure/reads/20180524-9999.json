@@ -1,0 +1,54 @@
+{
+ "key": "20180524-9999",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "smartphones",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "1H18",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "the premium smartphone market experienced weak demand in 1H18"
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 7.7,
+    "period": "1H18 vs 1H17",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "total revenue reaching about US$29.06 billion, a year-on-year growth of 7.7%"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "1H18",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "the market in 1H18 shows the same trend of undersupply as in last year"
+   }
+  ],
+  "companies_named": [
+   "TSMC",
+   "GLOBALFOUNDRIES",
+   "UMC",
+   "Samsung",
+   "SMIC",
+   "TowerJazz",
+   "Powerchip",
+   "VIS",
+   "Hua Hong Semiconductor",
+   "X-Fab",
+   "Episil Technologies",
+   "Dongbu HiTek"
+  ],
+  "summary": "TrendForce forecasts 1H18 foundry revenue up 7.7% YoY to $29.06B despite weak smartphone demand; 200mm wafers stay undersupplied."
+ }
+}

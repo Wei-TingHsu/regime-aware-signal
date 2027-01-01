@@ -1,0 +1,25 @@
+{
+ "event_type": "leadership change",
+ "material": 0.6,
+ "fcf_outlook": -0.1,
+ "uncertainty": 0.5,
+ "own_stock": -0.4,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "MSFT",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "CRM leadership uncertainty could benefit rival enterprise software/CRM offerings"
+  },
+  {
+   "company": "ORCL",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "Oracle competes in CRM/enterprise apps, may gain from CRM instability"
+  }
+ ],
+ "evidence": "Bret Taylor has given notice that he will resign from his position as the Company\u2019s Co-CEO and Vice Chair",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

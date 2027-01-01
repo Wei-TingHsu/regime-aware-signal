@@ -1,0 +1,64 @@
+{
+ "key": "QCOM_2023-11-01",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2023-09-24",
+  "revenue_usd_millions": 35820,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "QCT Handsets revenues from Snapdragon platforms and RFFE products sold for use in mobile handsets",
+    "share_of_revenue_pct": 63.0,
+    "share_is": "computed from stated figures",
+    "evidence": "Handsets (1) $22,570 ... Includes revenues from products sold for use in mobile handsets"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "QTL licensing revenues, vast majority generated through licensees\u2019 sales of 3G/4G/5G multimode devices such as smartphones",
+    "share_of_revenue_pct": 14.8,
+    "share_is": "computed from stated figures",
+    "evidence": "vast majority of QTL revenues have been generated through our licensees\u2019 sales of OFDMA-based products ... such as smartphones"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "QCT Automotive revenues from connectivity, digital cockpit and ADAS/AD products",
+    "share_of_revenue_pct": 5.2,
+    "share_is": "computed from stated figures",
+    "evidence": "Includes revenues from products sold for use in automobiles, including connectivity, digital cockpit and ADAS/AD"
+   },
+   {
+    "market": "other",
+    "product_in_report": "QCT IoT revenues (consumer, edge networking, industrial products)",
+    "share_of_revenue_pct": 16.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Primarily includes products sold for use in ... consumer ... edge networking ... and industrial"
+   },
+   {
+    "market": "other",
+    "product_in_report": "QSI strategic investment and development contract revenues; nonreportable QGOV and cloud computing initiative revenues",
+    "share_of_revenue_pct": 0.4,
+    "share_is": "computed from stated figures",
+    "evidence": "QSI $28 ... Reconciling items $104"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "Integrated circuits manufactured by third-party foundries (GlobalFoundries, Samsung, SMIC, TSMC) under fabless model",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "primary foundry suppliers ... are Global Foundries, Samsung Electronics, ... SMIC and ... TSMC"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "Die cut from silicon wafers purchased from foundries, a significant portion of total integrated circuit cost",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Die cut from silicon wafers ... are the essential components ... and a significant portion of the total integrated circuit cost"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Revenue split derived from QCT revenue streams and QTL licensing totals; IoT and QSI revenues are broad categories not matching listed markets precisely, classified as 'other'. No cost-of-goods breakdown by supplier provided."
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "key": "20080804-6953",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 149,
+    "period": "2008 (YoY)",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "NAND Flash supply bit growth to reach 149% YoY this year"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -20,
+    "period": "June 2008 (MoM)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "NAND Flash price has dropped over 20% MoM in June"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 22,
+    "period": "late 2007 to May 28",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "an appreciation of 22% has been seen"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -1.5,
+    "period": "July 15-21",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "spot price has dropped by about 1-2% during July 15-21"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "2H08",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "lusterless demand trend to persist in 2H08 with a meaningful rebound unlikely"
+   }
+  ],
+  "companies_named": [
+   "Hynix"
+  ],
+  "summary": "NAND Flash oversupply deepens with 149% bit growth forecast; prices fell sharply. DRAM spot prices rose then slipped; weak demand expected through 2H08."
+ }
+}

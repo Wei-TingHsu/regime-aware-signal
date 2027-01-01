@@ -1,0 +1,50 @@
+{
+ "key": "QCOM_2017-11-01",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2017-09-24",
+  "revenue_usd_millions": 22291,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "QCT integrated circuits (MSM, Snapdragon, RF, PM) for mobile devices",
+    "share_of_revenue_pct": 74,
+    "share_is": "stated in the report",
+    "evidence": "QCT $16,479 ... As a percent of total 74%"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "QTL licensing of patents essential to wireless products (royalties on handsets)",
+    "share_of_revenue_pct": 29,
+    "share_is": "stated in the report",
+    "evidence": "QTL $6,445 ... As a percent of total 29%"
+   },
+   {
+    "market": "other",
+    "product_in_report": "QSI strategic investment revenues and nonreportable segment products (mobile health, data center, small cell)",
+    "share_of_revenue_pct": 2,
+    "share_is": "stated in the report",
+    "evidence": "QSI $113 ... As a percent of total 1%"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "silicon wafers/die purchased from foundries (TSMC, Samsung, GlobalFoundries, SMIC, UMC) for QCT integrated circuits",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "primary foundry suppliers ... Global Foundries, Samsung, SMIC, TSMC and UMC"
+   },
+   {
+    "market": "other",
+    "what": "semiconductor assembly and test services from third-party suppliers",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "primary semiconductor assembly and test suppliers are Advanced Semiconductor Engineering, Amkor... STATSChipPAC"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "QCT chip revenue and QTL royalty revenue both derive mainly from smartphones; report gives no separate split for automotive/IoT/networking or wafer cost share, limiting precision."
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "key": "20171123-9920",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 5,
+    "period": "Q3 2017",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Average price hike for mobile DRAM was less than 5% in Q3"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 4.3,
+    "period": "Q3 2017",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "sequential revenue growth of 4.3%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 12.5,
+    "period": "Q4 2017",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "given 10-15% average price hike of mobile DRAMs, Q4 revenue growth will outperform Q3"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": null,
+    "period": "Q4 2017",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Q4 revenue growth will outperform Q3"
+   }
+  ],
+  "companies_named": [
+   "SK Hynix",
+   "Samsung",
+   "Micron",
+   "Nanya",
+   "Winbond"
+  ],
+  "summary": "Mobile DRAM prices and revenue rose in Q3 2017; TrendForce forecasts stronger price hikes and revenue growth for Q4."
+ }
+}

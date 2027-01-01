@@ -1,0 +1,57 @@
+{
+ "key": "EMR_2010-11-23",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2010-09-30",
+  "revenue_usd_millions": null,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Process Management - measurement, control and automation for industrial plants",
+    "share_of_revenue_pct": 28,
+    "share_is": "stated in the report",
+    "evidence": "Sales by segment in 2010 were Process Management 28 percent"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Industrial Automation - motors, power transmission, fluid controls, materials joining",
+    "share_of_revenue_pct": 20,
+    "share_is": "stated in the report",
+    "evidence": "Industrial Automation 20 percent, Network Power 27 percent"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Network Power - power conditioning, UPS, precision cooling, data center infrastructure",
+    "share_of_revenue_pct": 27,
+    "share_is": "stated in the report",
+    "evidence": "Network Power 27 percent, Climate Technologies 17 percent"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Climate Technologies - air conditioning and refrigeration compressors and controls",
+    "share_of_revenue_pct": 17,
+    "share_is": "stated in the report",
+    "evidence": "Climate Technologies 17 percent, and Tools and Storage 8 percent"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Tools and Storage - professional tools, storage solutions, appliance components",
+    "share_of_revenue_pct": 8,
+    "share_is": "stated in the report",
+    "evidence": "Tools and Storage 8 percent"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "steel, copper, cast iron, electronics, aluminum and brass, plastics and petroleum-based chemicals",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "major requirements for basic raw materials include steel, copper, cast iron, electronics, aluminum and brass"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Emerson is a diversified industrial conglomerate (process automation, industrial automation, power/cooling equipment, HVAC/refrigeration, tools); none of its five segments correspond to the specific semiconductor/tech product markets listed, so all revenue is classified as 'other'. Total revenue figure not given in excerpt."
+ }
+}

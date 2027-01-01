@@ -1,0 +1,65 @@
+{
+ "key": "20260415-13013",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 13,
+    "period": "full-year 2026",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "full-year server shipment growth...is now projected to remain around 13%"
+   },
+   {
+    "market": "general servers",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2026",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Lead times are therefore expected to extend from 21\u201326 weeks to 35\u201340 weeks"
+   },
+   {
+    "market": "general servers",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2026",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "This has pushed lead times from 11\u201316 weeks to 21\u201326 weeks"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 28,
+    "period": "2026",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "strong demand from CSPs...is expected to drive shipment growth of approximately 28% YoY in 2026"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -1,
+    "period": "2026",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "revised down the share of ASIC-based AI servers from nearly 28% to around 27%"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Meta",
+   "Amazon Web Services"
+  ],
+  "summary": "TrendForce lowers 2026 general server growth to 13% YoY due to component shortages, while AI server growth remains ~28% YoY."
+ }
+}

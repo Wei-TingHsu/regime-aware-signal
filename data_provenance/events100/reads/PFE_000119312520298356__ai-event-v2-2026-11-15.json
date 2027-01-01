@@ -1,0 +1,19 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.6,
+ "fcf_outlook": -0.1,
+ "uncertainty": 0.2,
+ "own_stock": 0.05,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "Viatris (VTRS)",
+   "relation": "peer",
+   "direction": -0.2,
+   "reason": "newly spun off, carries off-patent/generics business with separate debt and integration risk"
+  }
+ ],
+ "evidence": "Pfizer contributed its global, primarily off-patent branded and generic established medicines business (the \u201cUpjohn Business\u201d) to Viatris, so that the Upjohn Business was separated from the remainder of Pfizer\u2019s businesses",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

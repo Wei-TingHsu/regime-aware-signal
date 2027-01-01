@@ -1,0 +1,53 @@
+{
+ "key": "20120628-7553",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "2HJun (June 2012)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "DRAM contract price trend stayed flat in June, bringing an end to the five-month uptrend"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -2,
+    "period": "beginning of June to June 28",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "2Gb chip price has fallen by approximately 2%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 10,
+    "period": "2Q (this quarter)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAM bit supply growth is approximately 10% for the quarter"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "July",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "July contract price will very likely stay flat or decrease"
+   }
+  ],
+  "companies_named": [
+   "Samsung"
+  ],
+  "summary": "DRAM contract prices flat in June after five-month rise; spot prices fell ~2%; supply growth ~10%; July prices likely flat or down."
+ }
+}

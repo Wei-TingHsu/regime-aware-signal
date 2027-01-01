@@ -1,0 +1,49 @@
+{
+ "key": "GE_2021-02-12",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2020-12-31",
+  "revenue_usd_millions": 79619,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Power segment: gas and steam turbines, power plant equipment and services",
+    "share_of_revenue_pct": 22.1,
+    "share_is": "computed from stated figures",
+    "evidence": "Power $17,589 ... Total segment revenues 80,551"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Renewable Energy segment products",
+    "share_of_revenue_pct": 19.7,
+    "share_is": "computed from stated figures",
+    "evidence": "Renewable Energy 15,666"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Aviation segment: jet engines and services",
+    "share_of_revenue_pct": 27.7,
+    "share_is": "computed from stated figures",
+    "evidence": "Aviation 22,042"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Healthcare segment: medical imaging and healthcare equipment/services",
+    "share_of_revenue_pct": 22.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Healthcare 18,009"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Capital segment: financial services",
+    "share_of_revenue_pct": 9.1,
+    "share_is": "computed from stated figures",
+    "evidence": "Capital 7,245"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "GE is a diversified industrial/financial conglomerate (power, renewable energy, aviation, healthcare, capital); none of its products fit the listed semiconductor/tech product markets, so no 'sells' or 'buys' entries map to the given market list; all classified as 'other'."
+ }
+}

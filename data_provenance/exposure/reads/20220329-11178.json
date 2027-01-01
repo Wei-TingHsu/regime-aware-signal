@@ -1,0 +1,24 @@
+{
+ "key": "20220329-11178",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 22,
+    "period": "by 2025",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "The penetration rate of ARM architecture in data center servers is expected to reach 22% by 2025."
+   }
+  ],
+  "companies_named": [
+   "AWS",
+   "ARM"
+  ],
+  "summary": "TrendForce forecasts ARM-based server penetration in data centers reaching 22% by 2025, led by AWS's Graviton deployment."
+ }
+}

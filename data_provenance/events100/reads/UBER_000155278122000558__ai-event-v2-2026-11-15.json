@@ -1,0 +1,25 @@
+{
+ "event_type": "cyber incident",
+ "material": 0.25,
+ "fcf_outlook": -0.05,
+ "uncertainty": 0.45,
+ "own_stock": -0.3,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "MSFT",
+   "relation": "peer",
+   "direction": -0.1,
+   "reason": "also breached by Lapsus$, shared reputational risk"
+  },
+  {
+   "company": "AMZN",
+   "relation": "supplier",
+   "direction": -0.05,
+   "reason": "AWS cloud provider referenced, security concern halo"
+  }
+ ],
+ "evidence": "It does appear that the attacker downloaded some internal Slack messages, as well as accessed or downloaded information from an internal tool our finance team uses to manage some invoices.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

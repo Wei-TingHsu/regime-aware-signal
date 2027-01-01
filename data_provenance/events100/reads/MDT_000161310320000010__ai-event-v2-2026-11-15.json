@@ -1,0 +1,31 @@
+{
+ "event_type": "guidance update",
+ "material": 0.55,
+ "fcf_outlook": -0.4,
+ "uncertainty": 0.5,
+ "own_stock": -0.3,
+ "market": -0.1,
+ "affected": [
+  {
+   "company": "Boston Scientific",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "shared procedure-volume decline from COVID-19"
+  },
+  {
+   "company": "Abbott",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "elective procedure deferrals across medtech sector"
+  },
+  {
+   "company": "Stryker",
+   "relation": "peer",
+   "direction": -0.2,
+   "reason": "similar exposure to deferred elective surgeries"
+  }
+ ],
+ "evidence": "Delayed Procedures Negatively Affecting Company\u2019s Financial Results",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

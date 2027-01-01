@@ -1,0 +1,71 @@
+{
+ "key": "NVDA_2019-02-21",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2019-01-27",
+  "revenue_usd_millions": 11716,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Gaming (GeForce GPUs for PC gaming, desktop and notebook)",
+    "share_of_revenue_pct": 53.3,
+    "share_is": "computed from stated figures",
+    "evidence": "Gaming revenue was $6.25 billion, up 13% from a year ago driven by growth in gaming GPUs"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "product_in_report": "Datacenter (Tesla, GRID and DGX for AI, HPC and cloud computing)",
+    "share_of_revenue_pct": 25.0,
+    "share_is": "computed from stated figures",
+    "evidence": "Datacenter revenue, including Tesla, GRID and DGX, increased 52%...deep learning training and accelerated GPU computing"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive (DRIVE AGX, infotainment modules, development agreements)",
+    "share_of_revenue_pct": 5.5,
+    "share_is": "computed from stated figures",
+    "evidence": "Automotive revenue, primarily from infotainment modules, production DRIVE PX platforms"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Professional Visualization (Quadro GPUs for workstations)",
+    "share_of_revenue_pct": 9.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Quadro GPUs enhance the productivity of designers... for workstations"
+   },
+   {
+    "market": "other",
+    "product_in_report": "OEM & IP (PC OEM GeForce sales and patent licensing)",
+    "share_of_revenue_pct": 6.5,
+    "share_is": "computed from stated figures",
+    "evidence": "Our PC OEM revenue decreased by 1% driven by the absence of Intel licensing revenue"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "semiconductor wafers from TSMC and Samsung Electronics",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "We utilize industry-leading suppliers, such as Taiwan Semiconductor Manufacturing Company...and Samsung...to produce our semiconductor wafers"
+   },
+   {
+    "market": "DRAM",
+    "what": "memory purchased from Micron, Samsung Semiconductor, and SK Hynix",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we purchase...memory from Micron Technology, Samsung Semiconductor, Inc., and SK Hynix"
+   },
+   {
+    "market": "other",
+    "what": "assembly, testing, packaging, and substrates from subcontractors",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "independent subcontractors...to perform assembly, testing, and packaging...We purchase substrates from Ibiden...Kinsus...Unimicron"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Revenue split by market platform (Gaming, Professional Visualization, Datacenter, Automotive, OEM&IP) is stated; cost-side memory/foundry suppliers named but no cost percentages given, so buy shares are unquantified."
+ }
+}

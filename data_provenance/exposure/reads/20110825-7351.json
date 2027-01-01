@@ -1,0 +1,61 @@
+{
+ "key": "20110825-7351",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -12.24,
+    "period": "2HAug.",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "2GB...contract price for 2HAug. fell by 12.24%...arriving at US$10.75"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "September",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "highly likely that DRAM contract price will continue to fall in September"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 20,
+    "period": "current",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "commodity DRAM bit output is in a state of close to 20% oversupply"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": 2.5,
+    "period": "this year",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "PC annual growth has been adjusted downward to 2.5%, from 7.5% at the beginning of the year"
+   }
+  ],
+  "companies_named": [
+   "Powerchip",
+   "ProMOS",
+   "Nanya",
+   "Rexchip",
+   "Inotera",
+   "Elpida",
+   "Hynix",
+   "Samsung",
+   "Micron"
+  ],
+  "summary": "DRAM contract prices fell sharply in August amid oversupply and weak PC demand; further declines forecast for September amid delayed production cuts."
+ }
+}

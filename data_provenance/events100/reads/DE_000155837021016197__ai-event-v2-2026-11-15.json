@@ -1,0 +1,25 @@
+{
+ "event_type": "labor agreement",
+ "material": 0.5,
+ "fcf_outlook": 0.4,
+ "uncertainty": -0.6,
+ "own_stock": 0.5,
+ "market": 0.05,
+ "affected": [
+  {
+   "company": "AGCO",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "Deere strike end removes competitive opening from supply disruption"
+  },
+  {
+   "company": "CNH",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "Deere resumes normal production, less market share gain for rivals"
+  }
+ ],
+ "evidence": "As a result, the labor strike initiated by the UAW has terminated.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

@@ -1,0 +1,49 @@
+{
+ "key": "AMD_2007-03-01",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2006-12-31",
+  "revenue_usd_millions": 5649,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "microprocessor products for desktop and mobile PCs, servers and workstations and AMD chipset products (Computation Products segment)",
+    "share_of_revenue_pct": 90.4,
+    "share_is": "computed from stated figures",
+    "evidence": "Computation Products net revenue of $5.1 billion in 2006 increased 35 percent"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "server and workstation processors included within Computation Products",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "sales of our mobile and server processor products grew faster than sales of our desktop products"
+   },
+   {
+    "market": "other",
+    "product_in_report": "embedded processors for global commercial and consumer markets (Embedded Products segment)",
+    "share_of_revenue_pct": 2.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Embedded Products ... $149 ... $136 ... $130"
+   },
+   {
+    "market": "other",
+    "product_in_report": "3D graphics, video and multimedia products and chipsets (Graphics and Chipsets segment)",
+    "share_of_revenue_pct": 4.9,
+    "share_is": "computed from stated figures",
+    "evidence": "Graphics and Chipsets $278 \u2014 \u2014"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "products used in handheld devices, such as mobile phones and PDAs, digital televisions and other consumer electronics products (Consumer Electronics segment)",
+    "share_of_revenue_pct": 2.1,
+    "share_is": "computed from stated figures",
+    "evidence": "Consumer Electronics $120 \u2014 \u2014"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": true,
+  "note": "Segment data mixes desktop/mobile/server/workstation revenue without further breakdown; GPU and consumer electronics products have no exact market match so classified as other; no supplier/cost breakdown text provided in excerpt."
+ }
+}

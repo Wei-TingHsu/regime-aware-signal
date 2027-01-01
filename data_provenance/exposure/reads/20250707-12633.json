@@ -1,0 +1,44 @@
+{
+ "key": "20250707-12633",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 17.5,
+    "period": "3Q25",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "overall DRAM prices are expected to increase by 15% to 20%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "short term",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DDR4 supply is expected to remain tight in the short term"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "3Q25",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "server DRAM demand will continue to be supported by data center expansion, new platforms, and AI server deployments"
+   }
+  ],
+  "companies_named": [
+   "NVIDIA",
+   "AMD"
+  ],
+  "summary": "TrendForce forecasts diverging 3Q25 DRAM pricing: overall DRAM up 15-20%, consumer DDR4 up 40-45%, amid tight DDR4 supply and strong demand."
+ }
+}

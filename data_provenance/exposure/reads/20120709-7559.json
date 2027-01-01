@@ -1,0 +1,47 @@
+{
+ "key": "20120709-7559",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 20,
+    "period": "second half of 2013",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "LPDDR3 shipments are forecast to account for 20% of total mobile DRAM shipments in the second half of 2013"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 50,
+    "period": "second half of 2014",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "the new product will take over 50% market share in the second half of 2014"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "next three to five quarters",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "LPDDR3 price will not hit the market sweet spot for another three to five quarters at the earliest"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Elpida",
+   "Intel",
+   "Apple"
+  ],
+  "summary": "TrendForce forecasts LPDDR3 mobile DRAM to gain share, reaching 50% by H2 2014, with prices declining as production scales up."
+ }
+}

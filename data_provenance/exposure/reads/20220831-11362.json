@@ -1,0 +1,49 @@
+{
+ "key": "20220831-11362",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -15.5,
+    "period": "3Q22",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "NAND Flash contract pricing is expected to fall by 13-18%"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -1.3,
+    "period": "2Q22",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "supplier bit shipments decreased by 1.3% QoQ"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "market revenue",
+    "direction": "down",
+    "change_pct": -10,
+    "period": "3Q22",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "overall revenue is expected to drop by 10% QoQ"
+   }
+  ],
+  "companies_named": [
+   "Kioxia",
+   "SK hynix",
+   "Solidigm",
+   "SK Group",
+   "Samsung",
+   "Western Digital",
+   "Micron"
+  ],
+  "summary": "NAND Flash revenue rose 1.1% QoQ in 2Q22 on higher ASP despite weak demand; TrendForce forecasts sharp 3Q22 price and revenue declines."
+ }
+}

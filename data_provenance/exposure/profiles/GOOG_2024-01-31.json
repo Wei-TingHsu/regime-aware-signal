@@ -1,0 +1,50 @@
+{
+ "key": "GOOG_2024-01-31",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2023-12-31",
+  "revenue_usd_millions": 307394,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Google advertising (Search & other, YouTube ads, Google Network), Google subscriptions/platforms/devices, Google Cloud consumption fees and subscriptions, and Other Bets healthcare/internet services",
+    "share_of_revenue_pct": 100,
+    "share_is": "computed from stated figures",
+    "evidence": "Google advertising $237,855; subscriptions, platforms, and devices $34,688; Google Cloud $33,088; Other Bets $1,527 (millions)"
+   }
+  ],
+  "buys": [
+   {
+    "market": "cloud capital spending",
+    "what": "technical infrastructure investment to support the growth of our business and our long-term initiatives, in particular in support of AI products and services",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "our expectation that our capital expenditures will increase, including the expected increase in our technical infrastructure investment"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "what": "AI-optimized Infrastructure providing compute, networking, and storage to train and serve AI models",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "AI-optimized Infrastructure: provides open, reliable, and scalable compute, networking, and storage"
+   },
+   {
+    "market": "general servers",
+    "what": "infrastructure to run workloads anywhere \u2014 on our Cloud, at the edge, or in their data centers",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "provides open, reliable, and scalable compute, networking, and storage to enable customers to run workloads"
+   },
+   {
+    "market": "networking and optical parts",
+    "what": "networking components of AI-optimized infrastructure",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "provides open, reliable, and scalable compute, networking, and storage"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Alphabet is an internet/advertising and cloud services company; none of its revenue lines map to the listed hardware/semiconductor product markets, so sells are classified as other. Buys are inferred capex for AI/cloud infrastructure with no disclosed cost shares."
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "key": "INTC_2019-02-01",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2018-12-29",
+  "revenue_usd_millions": 70848,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Client Computing Group \u2013 platform and adjacent products for PCs, 2-in-1, notebooks",
+    "share_of_revenue_pct": 52.2,
+    "share_is": "computed from stated figures",
+    "evidence": "Client Computing Group... 37,004 ... Total net revenue $70,848"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "Data Center Group \u2013 workload-optimized platforms for cloud, enterprise, and communication infrastructure",
+    "share_of_revenue_pct": 32.5,
+    "share_is": "computed from stated figures",
+    "evidence": "Data Center Group ... 22,991 ... Total net revenue $70,848"
+   },
+   {
+    "market": "NAND flash",
+    "product_in_report": "Non-Volatile Memory Solutions Group \u2013 Intel Optane technology and 3D NAND flash memory, primarily used in SSDs",
+    "share_of_revenue_pct": 6.1,
+    "share_is": "computed from stated figures",
+    "evidence": "Includes Intel Optane technology and 3D NAND flash memory, primarily used in solid-state drives (SSDs)"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Internet of Things Group \u2013 high-performance compute for retail, manufacturing, health care, energy, automotive, government",
+    "share_of_revenue_pct": 4.9,
+    "share_is": "computed from stated figures",
+    "evidence": "Includes high-performance compute solutions for targeted verticals ... retail, manufacturing, health care, energy, automotive, and government"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Programmable Solutions Group \u2013 FPGAs for communications, data center, industrial, military",
+    "share_of_revenue_pct": 3.0,
+    "share_is": "computed from stated figures",
+    "evidence": "Includes programmable semiconductors, primarily field-programmable gate arrays (FPGAs)"
+   },
+   {
+    "market": "other",
+    "product_in_report": "All other \u2013 Mobileye, divested businesses, start-up foundry business",
+    "share_of_revenue_pct": 1.4,
+    "share_is": "computed from stated figures",
+    "evidence": "All other ... 968 ... includes Mobileye results"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "third-party foundries used to manufacture wafers for certain components, mainly chipsets and adjacent products",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "We use third-party foundries to manufacture wafers for certain components...primarily for chipsets and adjacent products"
+   },
+   {
+    "market": "NAND flash",
+    "what": "supplemental NAND supply from Micron and joint venture IMFT",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "we have a supplemental supply agreement with Micron Technology...as well as capacity from our joint venture, IMFT"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Revenue split by internal operating segments (CCG, DCG, NSG, IOTG, PSG, All other), not by external product-market categories like NAND, DRAM, or AI accelerators; mapping is approximate."
+ }
+}

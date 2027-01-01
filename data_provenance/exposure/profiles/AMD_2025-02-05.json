@@ -1,0 +1,50 @@
+{
+ "key": "AMD_2025-02-05",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2024-12-28",
+  "revenue_usd_millions": 25785,
+  "sells": [
+   {
+    "market": "AI accelerators and AI servers",
+    "product_in_report": "Data Center segment: AI accelerators, server CPUs, GPUs, DPUs, FPGAs, SmartNICs and Adaptive SoC products for data centers",
+    "share_of_revenue_pct": 48.78,
+    "share_is": "computed from stated figures",
+    "evidence": "Data Center $12,579 ... increased ... primarily driven by higher sales of AMD Instinct GPUs and AMD EPYC CPUs"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Client segment: CPUs, APUs, and chipsets for desktops and notebooks",
+    "share_of_revenue_pct": 27.36,
+    "share_is": "computed from stated figures",
+    "evidence": "Client net revenue of $7.1 billion ... increase in unit shipments and ... average selling price driven by strong demand for AMD mobile and desktop Ryzen processors"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Gaming segment: discrete GPUs, semi-custom SoC products and development services",
+    "share_of_revenue_pct": 10.06,
+    "share_is": "computed from stated figures",
+    "evidence": "Gaming net revenue of $2.6 billion ... primarily due to lower semi-custom product revenue"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Embedded segment: embedded CPUs, GPUs, APUs, FPGAs, SOMs, and Adaptive SoC products",
+    "share_of_revenue_pct": 13.79,
+    "share_is": "computed from stated figures",
+    "evidence": "Embedded net revenue of $3.6 billion ... decreased ... due to lower demand as customers continued to normalize their inventory levels"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "external manufacturing costs included in segment cost of sales (materials, external manufacturing, labor)",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Segment cost of sales and operating expenses primarily include material, external manufacturing, labor and marketing and advertising costs"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Report gives segment revenue splits but not product-level (e.g., CPU vs GPU, server vs AI) breakdowns within Data Center; gaming/embedded mapped to 'other' as no close market match; no explicit foundry purchase data provided."
+ }
+}

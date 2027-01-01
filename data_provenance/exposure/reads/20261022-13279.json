@@ -1,0 +1,42 @@
+{
+ "key": "20261022-13279",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 31,
+    "period": "2026",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Server CPU shipments are projected to increase 31% YoY in 2026."
+   },
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 40,
+    "period": "2027",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "server CPU shipments up by more than 40% YoY"
+   }
+  ],
+  "companies_named": [
+   "Intel",
+   "AMD",
+   "AWS",
+   "NVIDIA",
+   "Google",
+   "Microsoft",
+   "Arm",
+   "Huawei",
+   "Alibaba",
+   "OpenAI"
+  ],
+  "summary": "TrendForce forecasts server CPU shipments to rise 31% in 2026 and over 40% in 2027, with Arm-based CPUs gaining share."
+ }
+}

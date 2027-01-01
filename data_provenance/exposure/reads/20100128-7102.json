@@ -1,0 +1,33 @@
+{
+ "key": "20100128-7102",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 2,
+    "period": "2010",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "the iPad will consume approximately 2% of the total NAND flash demand in 2010"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": -9.8,
+    "period": "2H10",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "magnify NAND flash sufficiency ratio ... from -5.4% to -9.8% for 2H10"
+   }
+  ],
+  "companies_named": [
+   "Apple"
+  ],
+  "summary": "DRAMeXchange forecasts iPad will boost NAND flash demand, worsening 2010 supply shortage, especially in 2H10."
+ }
+}

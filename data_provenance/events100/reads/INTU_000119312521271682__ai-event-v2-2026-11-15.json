@@ -1,0 +1,25 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.8,
+ "fcf_outlook": 0.2,
+ "uncertainty": 0.5,
+ "own_stock": -0.2,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "Meta",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "Mailchimp competes in SMB marketing/ads ecosystem"
+  },
+  {
+   "company": "Amazon",
+   "relation": "peer",
+   "direction": 0.0,
+   "reason": "adjacent SMB software market"
+  }
+ ],
+ "evidence": "Purchaser will pay total consideration of $12.0 billion, ... paid approximately 50% in cash and approximately 50% in shares of Purchaser common stock",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

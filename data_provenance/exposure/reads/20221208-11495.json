@@ -1,0 +1,66 @@
+{
+ "key": "20221208-11495",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "market revenue",
+    "direction": "down",
+    "change_pct": null,
+    "period": "4Q22",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the total revenue of the global top 10 foundries will register a QoQ decline, thereby terminating the boom of the past two years"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "4Q22",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "foundry orders for chips used in consumer electronics will undergo larger downward corrections"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": 10,
+    "period": "4Q22",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "its capacity utilization rate will still drop by 10 percentage points"
+   },
+   {
+    "market": "semiconductor equipment",
+    "quantity": "capital spending",
+    "direction": "up",
+    "change_pct": 32,
+    "period": "2022",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "raised",
+    "evidence": "SMIC has raised its capital expenditure for 2022 by 32% to US$6.6 billion"
+   }
+  ],
+  "companies_named": [
+   "TSMC",
+   "Samsung",
+   "UMC",
+   "GlobalFoundries",
+   "SMIC",
+   "HuaHong Group",
+   "Tower",
+   "PSMC",
+   "VIS",
+   "Nexchip",
+   "Apple",
+   "Novatek",
+   "Chipone",
+   "Ilitek"
+  ],
+  "summary": "Top 10 foundries' 3Q22 revenue rose 6% QoQ, but TrendForce forecasts a 4Q22 decline amid weak consumer demand; SMIC raised 2022 capex 32%."
+ }
+}

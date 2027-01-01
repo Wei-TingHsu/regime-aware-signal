@@ -1,0 +1,50 @@
+{
+ "key": "20150511-8841",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "down",
+    "change_pct": -7.5,
+    "period": "Q1 2015 (QoQ)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "global DRAM revenue fell by 7.5% QoQ in 1Q15, with revenue totaling $12 billion"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -11,
+    "period": "Q1 2015 (QoQ)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "11% quarterly decrease of the average DRAM contract price"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 12,
+    "period": "2015 (YoY)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAMeXchange forecasts the DRAM industry will be worth US$51.2 billion in 2015, an increase of nearly 12% YoY"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron",
+   "Nanya",
+   "Powerchip",
+   "Winbond",
+   "DRAMeXchange",
+   "TrendForce"
+  ],
+  "summary": "TrendForce reports Q1 2015 DRAM revenue fell 7.5% QoQ on an 11% contract price drop, forecasts 12% YoY growth in 2015."
+ }
+}

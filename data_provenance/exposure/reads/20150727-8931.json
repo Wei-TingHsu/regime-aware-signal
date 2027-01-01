@@ -1,0 +1,36 @@
+{
+ "key": "20150727-8931",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "PCs and notebooks",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -5,
+    "period": "2015 vs 2014",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "2015 notebook shipments will reach 168M units, a decline of 5% compared with 2014"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": -4,
+    "period": "2015",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "downward revision on the notebooks\u2019 average unit memory capacity for this year from 4.6GB to 4.4GB, which is a 3~5% drop"
+   }
+  ],
+  "companies_named": [
+   "Microsoft",
+   "Samsung",
+   "SK Hynix",
+   "Micron"
+  ],
+  "summary": "TrendForce cuts 2015 notebook shipment and DRAM unit memory capacity forecasts due to Windows 10 license fee changes."
+ }
+}

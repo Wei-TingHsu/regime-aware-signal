@@ -1,0 +1,25 @@
+{
+ "event_type": "leadership change",
+ "material": 0.5,
+ "fcf_outlook": 0.1,
+ "uncertainty": 0.2,
+ "own_stock": 0.2,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "SAP",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "loses CEO McDermott to ServiceNow"
+  },
+  {
+   "company": "CRM",
+   "relation": "competitor",
+   "direction": 0.0,
+   "reason": "enterprise software peer, minor competitive shift"
+  }
+ ],
+ "evidence": "the Board appointed Mr. McDermott as the President and Chief Executive Officer, effective as of the close of business on November 15, 2019",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

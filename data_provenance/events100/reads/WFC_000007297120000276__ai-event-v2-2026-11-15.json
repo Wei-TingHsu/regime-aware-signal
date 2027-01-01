@@ -1,0 +1,31 @@
+{
+ "event_type": "guidance update",
+ "material": 0.7,
+ "fcf_outlook": -0.6,
+ "uncertainty": 0.6,
+ "own_stock": -0.6,
+ "market": -0.1,
+ "affected": [
+  {
+   "company": "JPM",
+   "relation": "peer",
+   "direction": -0.2,
+   "reason": "shared credit loss pressure from macro deterioration"
+  },
+  {
+   "company": "BAC",
+   "relation": "peer",
+   "direction": -0.2,
+   "reason": "similar consumer credit exposure"
+  },
+  {
+   "company": "C",
+   "relation": "peer",
+   "direction": -0.2,
+   "reason": "sector-wide provisioning concerns"
+  }
+ ],
+ "evidence": "we expect our second quarter results will include an increase in the allowance for credit losses substantially higher than the increase in the first quarter",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

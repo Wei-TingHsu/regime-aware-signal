@@ -1,0 +1,47 @@
+{
+ "key": "20220105-11082",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "semiconductor equipment",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "near term, pending fire recovery",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "If the fire delays component delivery, it cannot be ruled out that ASML will prioritize the allocation of output"
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "timeframe of advanced manufacturing process transition",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "semiconductor equipment lead times are also stretching further into the future"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "unspecified, related to EUV adoption in 1Znm/1alpha/1gamma nodes",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "ASML Berlin factory fire will have a greater impact on the manufacturing of EUV lithography equipment when it comes to foundries and memory"
+   }
+  ],
+  "companies_named": [
+   "ASML",
+   "TSMC",
+   "Samsung",
+   "SK Hynix",
+   "Micron"
+  ],
+  "summary": "Fire at ASML\u2019s Berlin EUV optical component plant may disrupt equipment supply, potentially affecting foundry and DRAM production timelines; impact uncertain."
+ }
+}

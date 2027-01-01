@@ -1,0 +1,25 @@
+{
+ "event_type": "financing or capital return",
+ "material": 0.4,
+ "fcf_outlook": -0.15,
+ "uncertainty": 0.1,
+ "own_stock": -0.05,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "AMZN",
+   "relation": "competitor",
+   "direction": 0.05,
+   "reason": "Netflix raising debt-funded content spend, slight relief for rival streaming economics"
+  },
+  {
+   "company": "GOOG",
+   "relation": "competitor",
+   "direction": 0.05,
+   "reason": "streaming/content competitor unaffected by NFLX debt load"
+  }
+ ],
+ "evidence": "relating to the sale by the Company of $1.0 billion aggregate principal amount of its 4.875% Senior Notes due 2030",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

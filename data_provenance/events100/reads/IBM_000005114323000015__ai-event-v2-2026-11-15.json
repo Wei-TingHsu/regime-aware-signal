@@ -1,0 +1,43 @@
+{
+ "event_type": "guidance update",
+ "material": 0.3,
+ "fcf_outlook": 0.2,
+ "uncertainty": -0.1,
+ "own_stock": 0.2,
+ "market": 0.1,
+ "affected": [
+  {
+   "company": "MSFT",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "competing AI/hybrid cloud platform watsonx"
+  },
+  {
+   "company": "GOOG",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "competing enterprise AI offerings"
+  },
+  {
+   "company": "AMZN",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "cloud/AI competition"
+  },
+  {
+   "company": "ORCL",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "enterprise software/AI competition"
+  },
+  {
+   "company": "SAP",
+   "relation": "customer",
+   "direction": 0.1,
+   "reason": "integrating IBM Watson AI into solutions"
+  }
+ ],
+ "evidence": "gives us confidence in our ability to achieve our full-year expectations for revenue and free cash flow",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

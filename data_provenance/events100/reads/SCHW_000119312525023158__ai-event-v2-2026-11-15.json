@@ -1,0 +1,19 @@
+{
+ "event_type": "financing or capital return",
+ "material": 0.35,
+ "fcf_outlook": 0.05,
+ "uncertainty": 0.1,
+ "own_stock": 0.15,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "TD Bank",
+   "relation": "peer",
+   "direction": -0.1,
+   "reason": "exits full stake in SCHW via secondary offering"
+  }
+ ],
+ "evidence": "the Company agreed to repurchase $1.5 billion of the Company's nonvoting common stock directly from the selling stockholder",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

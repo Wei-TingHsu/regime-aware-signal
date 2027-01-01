@@ -1,0 +1,46 @@
+{
+ "key": "20201007-10505",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "1Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the decline in DRAM ASP is expected to significantly narrow"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -15,
+    "period": "1Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "resulting in a 15% QoQ decrease in 1Q21"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -12.5,
+    "period": "4Q20",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "enterprise SSD ASP is expected to drop by 10-15% QoQ"
+   }
+  ],
+  "companies_named": [
+   "Huawei",
+   "Xiaomi",
+   "OPPO",
+   "Vivo"
+  ],
+  "summary": "TrendForce forecasts continued memory oversupply: DRAM and NAND ASPs fall sharply in 4Q20, with NAND declines worsening into 1Q21."
+ }
+}

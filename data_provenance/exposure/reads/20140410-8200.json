@@ -1,0 +1,55 @@
+{
+ "key": "20140410-8200",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 5.2,
+    "period": "2Q14 vs previous quarter",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "smartphone shipments are projected to grow 5.2% compared to the previous quarter"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -7.5,
+    "period": "2014, quarterly basis",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "PC DRAM growth will be revised downwards by approximately 5-10% on a quarterly basis"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": 0,
+    "period": "2014",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "expects average selling price (ASP) for Mobile DRAM to remain flat"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2Q14",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Mobile DRAM supplies are expected to face shortages"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron"
+  ],
+  "summary": "TrendForce forecasts 2Q14 smartphone growth boosting mobile DRAM demand, tightening supply, flat ASP, while PC DRAM growth is revised down."
+ }
+}

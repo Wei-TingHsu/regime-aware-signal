@@ -1,0 +1,63 @@
+{
+ "key": "GE_2012-02-24",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2011-12-31",
+  "revenue_usd_millions": null,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Energy Infrastructure (wind turbines, gas/steam turbines, oil & gas equipment, water treatment, electrical distribution)",
+    "share_of_revenue_pct": 29.7,
+    "share_is": "stated in the report",
+    "evidence": "Energy Infrastructure (29.7%, 25.1% and 26.3% of consolidated revenues in 2011, 2010 and 2009"
+   },
+   {
+    "market": "other",
+    "product_in_report": "GE Capital financial services (loans, leases, credit cards)",
+    "share_of_revenue_pct": 31.0,
+    "share_is": "stated in the report",
+    "evidence": "GE Capital (31.0%, 31.0% and 31.7% of consolidated revenues in 2011, 2010 and 2009"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Aviation (jet engines, turboprop/turboshaft engines, MRO)",
+    "share_of_revenue_pct": 12.8,
+    "share_is": "stated in the report",
+    "evidence": "Aviation (12.8%, 11.8% and 12.1% of consolidated revenues in 2011, 2010 and 2009"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Healthcare (medical imaging, diagnostics, patient monitoring)",
+    "share_of_revenue_pct": 12.3,
+    "share_is": "stated in the report",
+    "evidence": "Healthcare (12.3%, 11.3% and 10.4% of consolidated revenues in 2011, 2010 and 2009"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Home & Business Solutions (major appliances and lighting)",
+    "share_of_revenue_pct": 5.7,
+    "share_is": "stated in the report",
+    "evidence": "Home & Business Solutions (5.7%, 5.8% and 5.5% of consolidated revenues in 2011, 2010 and 2009"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Transportation (locomotives, drive technology)",
+    "share_of_revenue_pct": 3.3,
+    "share_is": "stated in the report",
+    "evidence": "Transportation (3.3%, 2.3% and 2.5% of consolidated revenues in 2011, 2010 and 2009"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Corporate Items and Eliminations / residual",
+    "share_of_revenue_pct": 5.2,
+    "share_is": "computed from stated figures",
+    "evidence": "Residual after summing stated segment percentages to approximate 100% of consolidated revenues."
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "GE is a diversified industrial/financial conglomerate with no products matching the specified semiconductor/tech-supply-chain markets; all listed markets are irrelevant, so 'other' is used for all revenue lines and no buy-side inputs are disclosed."
+ }
+}

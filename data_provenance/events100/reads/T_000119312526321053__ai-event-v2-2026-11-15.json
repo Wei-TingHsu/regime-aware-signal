@@ -1,0 +1,31 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.45,
+ "fcf_outlook": -0.2,
+ "uncertainty": -0.3,
+ "own_stock": 0.1,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "EchoStar",
+   "relation": "peer",
+   "direction": 0.3,
+   "reason": "received $23B cash for spectrum sale"
+  },
+  {
+   "company": "Verizon",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "AT&T gains spectrum capacity edge"
+  },
+  {
+   "company": "T-Mobile",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "AT&T strengthens 5G/mid-band position"
+  }
+ ],
+ "evidence": "AT&T reiterates the financial outlook and capital allocation plan provided with its second-quarter 2026 earnings release.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

@@ -1,0 +1,50 @@
+{
+ "key": "MU_2007-10-26",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2007-08-30",
+  "revenue_usd_millions": 5688,
+  "sells": [
+   {
+    "market": "DRAM",
+    "product_in_report": "DRAM products",
+    "share_of_revenue_pct": 65,
+    "share_is": "stated in the report",
+    "evidence": "DRAM products were 65%... of the Company's total net sales in 2007"
+   },
+   {
+    "market": "NAND flash",
+    "product_in_report": "NAND Flash memory (\"NAND\")",
+    "share_of_revenue_pct": 23,
+    "share_is": "stated in the report",
+    "evidence": "NAND sales were 23% and 6% of the Company's total net sales in 2007 and 2006"
+   },
+   {
+    "market": "other",
+    "product_in_report": "CMOS image sensors",
+    "share_of_revenue_pct": 12,
+    "share_is": "stated in the report",
+    "evidence": "Sales of Imaging products were 12%... of the Company's total net sales in 2007"
+   }
+  ],
+  "buys": [
+   {
+    "market": "semiconductor equipment",
+    "what": "sophisticated facilities and equipment; most semiconductor equipment must be replaced every three to five years",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Most semiconductor equipment must be replaced every three to five years with increasingly advanced equipment"
+   },
+   {
+    "market": "other",
+    "what": "raw materials such as silicon wafers, photomasks, chemicals, gases, lead frames, molding compound",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "raw materials such as silicon wafers, photomasks, chemicals, gases, lead frames, molding compound and other materials"
+   }
+  ],
+  "priced_by_market": true,
+  "note": "Report gives segment/product revenue shares but no cost breakdown by input category; buy-side shares are not quantified, only qualitatively described (equipment, raw materials)."
+ }
+}

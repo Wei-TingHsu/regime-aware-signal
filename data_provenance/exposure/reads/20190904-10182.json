@@ -1,0 +1,75 @@
+{
+ "key": "20190904-10182",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 13,
+    "period": "3Q19 (QoQ)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "global foundry revenue in 3Q19 will increase by 13% QoQ"
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "currently (3Q19)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "capacity utilization rate of the 7nm process is now approaching 100%"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": null,
+    "period": "3Q19",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "SMIC's revenue is expected to continue on an upward trajectory in 3Q19"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2019 (annual)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "depressing the total annual demand for smartphones, notebook PCs, tablet computers, TVs"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2019 (annual)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "depressing the total annual demand for smartphones, notebook PCs, tablet computers, TVs"
+   }
+  ],
+  "companies_named": [
+   "TSMC",
+   "Samsung",
+   "GlobalFoundries",
+   "AMD",
+   "Qualcomm",
+   "HiSilicon",
+   "Huawei",
+   "UMC",
+   "SMIC",
+   "UNISOC",
+   "Hua Hong Semiconductor",
+   "VIS",
+   "Apple"
+  ],
+  "summary": "TrendForce forecasts 13% QoQ foundry revenue growth in 3Q19, led by TSMC's 7nm demand, but trade-war-driven weaker consumer electronics demand tempers peak-season growth."
+ }
+}

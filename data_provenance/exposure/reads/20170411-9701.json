@@ -1,0 +1,50 @@
+{
+ "key": "20170411-9701",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -23,
+    "period": "Q1 2017 vs Q4 2016",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Global smartphone production volume for the first quarter of 2017 totaled 307 million units, a drop of 23%"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 5,
+    "period": "Q2 2017 vs Q1 2017",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "global smartphone production volume for this second quarter will register a modest single-digit growth"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "Q2 2017",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "demand going into the second quarter is expected to remain relatively weak"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "LG",
+   "Huawei",
+   "Apple",
+   "OPPO",
+   "Vivo",
+   "Xiaomi",
+   "Lenovo"
+  ],
+  "summary": "TrendForce reports Q1 2017 global smartphone production fell 23% QoQ; expects modest single-digit growth and weak demand in Q2 2017."
+ }
+}

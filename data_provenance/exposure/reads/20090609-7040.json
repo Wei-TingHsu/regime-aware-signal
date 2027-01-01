@@ -1,0 +1,50 @@
+{
+ "key": "20090609-7040",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2H09",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "the shipment will be above 9 millions for 2H09"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": null,
+    "period": "first quarter after launch",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "unlikely to surpass the around 7-million-sales scale of iPhone 3G"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 4.7,
+    "period": "2H09",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "consumption merely accounts for 4.7% of total out in 2H09"
+   }
+  ],
+  "companies_named": [
+   "Apple",
+   "Nokia",
+   "Samsung",
+   "Sony Ericsson",
+   "LG",
+   "RIM",
+   "Palm",
+   "HTC"
+  ],
+  "summary": "DRAMeXchange forecasts iPhone 3GS shipments above 9 million units in 2H09, modestly lifting NAND flash demand, about 4.7% of total."
+ }
+}

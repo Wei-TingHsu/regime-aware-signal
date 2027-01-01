@@ -1,0 +1,43 @@
+{
+ "key": "TXN_2012-02-24",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2011-12-31",
+  "revenue_usd_millions": null,
+  "sells": [
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive end market (body systems, chassis systems, driver information, powertrain, safety, security)",
+    "share_of_revenue_pct": 8,
+    "share_is": "stated in the report",
+    "evidence": "Automotive (8% of product revenue)"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "Wireless segment products (OMAP applications processors, connectivity, baseband) sold largely for smartphones/tablets",
+    "share_of_revenue_pct": 18,
+    "share_is": "stated in the report",
+    "evidence": "Sales of Wireless products generated about $2.5 billion, or about 18 percent of our revenue"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Analog, Embedded Processing, Other segment products (power management, DSPs, microcontrollers, DLP, ASICs, calculators) sold across communications, computing, industrial, consumer and education end markets",
+    "share_of_revenue_pct": 74,
+    "share_is": "computed from stated figures",
+    "evidence": "Analog...about 47 percent...Embedded Processing...about 15 percent...Other segment...about 20 percent of our revenue"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "External foundries providing fabricated advanced logic wafers",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "external foundries provided about 75 percent of the fabricated wafers for our advanced logic manufacturing needs"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Report organizes revenue by business segment (Analog, Embedded Processing, Wireless, Other) and by end-market application, not by the specific commodity product markets listed; most figures (e.g., Computing 23%, Communications 40%) cannot be cleanly mapped to single markets like PCs, servers, or HDDs, so they are grouped as 'other'. Foundry figure is a volume share of wafers, not a cost share."
+ }
+}

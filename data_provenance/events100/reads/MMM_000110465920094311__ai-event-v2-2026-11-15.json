@@ -1,0 +1,25 @@
+{
+ "event_type": "monthly revenue",
+ "material": 0.25,
+ "fcf_outlook": 0.2,
+ "uncertainty": -0.1,
+ "own_stock": 0.25,
+ "market": 0.1,
+ "affected": [
+  {
+   "company": "HON",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "Industrial conglomerate peer, similar demand trends"
+  },
+  {
+   "company": "GE",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "Diversified industrial peer benefiting from recovery signal"
+  }
+ ],
+ "evidence": "Sales of $2.8 billion, up 6 percent year-on-year",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

@@ -1,0 +1,44 @@
+{
+ "key": "20220623-11274",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 30,
+    "period": "2022 to 2024",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "28nm capacity in 2024 will reach 1.3 times that of 2022"
+   },
+   {
+    "market": "other",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 11,
+    "period": "2021-2024",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "compound annual growth rate of global foundry capacity will reach 11% from the period of 2021-2024"
+   }
+  ],
+  "companies_named": [
+   "TSMC",
+   "UMC",
+   "SMIC",
+   "HuaHong Group",
+   "HHGrace",
+   "Nexchip",
+   "PSMC",
+   "Vanguard",
+   "Infineon",
+   "On Semi",
+   "STM",
+   "Samsung"
+  ],
+  "summary": "TrendForce forecasts 20% annual growth in mature-node foundry capacity in 2022, with 28nm capacity up 30% by 2024 and 11% overall CAGR 2021-2024."
+ }
+}

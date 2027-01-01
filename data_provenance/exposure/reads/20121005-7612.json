@@ -1,0 +1,46 @@
+{
+ "key": "20121005-7612",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 10,
+    "period": "2013",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "it is expected that LPDDR2 will account for over 70% of total mobile DRAM shipments"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2013",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "market oversupply has been affecting mobile DRAM prices from quarter to quarter"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2013",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "market oversupply has been affecting mobile DRAM prices from quarter to quarter"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Elpida",
+   "Micron"
+  ],
+  "summary": "TrendForce forecasts LPDDR2 to dominate 2013 mobile DRAM shipments (70%+) amid persistent oversupply pressuring prices."
+ }
+}

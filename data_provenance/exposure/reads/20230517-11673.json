@@ -1,0 +1,56 @@
+{
+ "key": "20230517-11673",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -2.85,
+    "period": "2023 (YoY)",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "a downward revision in global server shipment volumes for this year\u2014a 2.85% YoY decrease"
+   },
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -15.9,
+    "period": "1Q23 QoQ",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "1Q23 shipments experiencing a 15.9% QoQ decrease due to off-season factors"
+   },
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 9.23,
+    "period": "2Q23 QoQ",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "a modest QoQ growth estimate of only 9.23%"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 10,
+    "period": "2023",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "a remarkable 2023 growth rate surpassing 10% for AI server shipments"
+   }
+  ],
+  "companies_named": [
+   "Dell",
+   "HPE",
+   "Microsoft",
+   "Google"
+  ],
+  "summary": "TrendForce cuts 2023 server shipment forecast by 2.85% YoY amid weak demand, while AI server shipments are projected to grow over 10%."
+ }
+}

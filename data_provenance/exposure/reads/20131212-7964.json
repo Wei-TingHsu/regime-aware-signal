@@ -1,0 +1,33 @@
+{
+ "key": "20131212-7964",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 30,
+    "period": "January 2014",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "expected to return to fully loaded 130K wafers per month in January 2014"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -30,
+    "period": "end of 1Q14 / next year",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAM market prices are expected to fall in the end of 1Q14...TrendForce projects DDR3 4GB price will drop to a low of US$22~24 next year"
+   }
+  ],
+  "companies_named": [
+   "SK Hynix"
+  ],
+  "summary": "TrendForce reports SK Hynix\u2019s Wuxi DRAM fab recovering, capacity rising to 130K wafers/month by Jan 2014, with DRAM prices expected to fall by end-1Q14."
+ }
+}

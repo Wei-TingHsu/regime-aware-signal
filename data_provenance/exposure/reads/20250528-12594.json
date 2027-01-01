@@ -1,0 +1,36 @@
+{
+ "key": "20250528-12594",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "through the first half of 2026",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "its main demand through the first half of 2026 is expected to come from NVIDIA-led segments"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "2025",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "future GDDR7 price fluctuations to remain relatively stable, with prices either holding steady or seeing slight increases"
+   }
+  ],
+  "companies_named": [
+   "NVIDIA",
+   "Samsung",
+   "Huawei",
+   "Cambricon"
+  ],
+  "summary": "TrendForce expects GDDR7 demand growth from NVIDIA's China-specific GPU, with prices staying stable or slightly rising through 2026."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.7,
+ "fcf_outlook": -0.2,
+ "uncertainty": 0.4,
+ "own_stock": -0.3,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "T-Mobile",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "Rival fiber/broadband competitor unaffected or relatively advantaged by VZ capital deployment"
+  },
+  {
+   "company": "Charter Communications",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "Cable broadband competitor to Frontier fiber assets"
+  },
+  {
+   "company": "AT&T",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "Telecom peer watching consolidation dynamics"
+  }
+ ],
+ "evidence": "each share of common stock ... will be cancelled and converted into the right to receive an amount in cash equal to $38.50 per share",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

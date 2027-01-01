@@ -1,0 +1,54 @@
+{
+ "key": "20111026-7398",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": 0,
+    "period": "2H October 2011",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "Contract price stayed flat for 2HOct., with DDR3 2GB and 4GB average contract price at US$10.5 and US$19.5"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 5,
+    "period": "Q4 2011, QoQ",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "TrendForce expects a relatively stable situation in Q4, with bit output increasing by a mere 5% QoQ"
+   },
+   {
+    "market": "hard disk drives",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": -60,
+    "period": "after Thailand floods, 2011",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Western Digital...has closed two local plants, which will result in a 60% capacity decrease"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 11.2,
+    "period": "September 2011, MoM",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "PC ODM shipment volume reached 42M, an 11.2% increase MoM"
+   }
+  ],
+  "companies_named": [
+   "Western Digital",
+   "Nidec"
+  ],
+  "summary": "DRAM prices stabilized in October after 47% drop since May; Thailand floods disrupted HDD supply, with limited expected impact on PC shipments and DRAM pricing."
+ }
+}

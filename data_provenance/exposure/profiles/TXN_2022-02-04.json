@@ -1,0 +1,36 @@
+{
+ "key": "TXN_2022-02-04",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2021-12-31",
+  "revenue_usd_millions": 18344,
+  "sells": [
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive (Infotainment & cluster, ADAS, passive safety, hybrid/electric/powertrain, body electronics & lighting)",
+    "share_of_revenue_pct": 21,
+    "share_is": "stated in the report",
+    "evidence": "Automotive ... (21% of TI revenue)"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Analog and Embedded Processing semiconductors sold into Industrial, Personal electronics, Communications equipment, Enterprise systems and Other markets",
+    "share_of_revenue_pct": 79,
+    "share_is": "computed from stated figures",
+    "evidence": "Industrial (41%), Personal electronics (24%), Communications equipment (6%), Enterprise systems (6%), Other (2%)"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "wafers sourced from external foundries",
+    "share_of_cost_pct": 20,
+    "share_is": "estimated from the description",
+    "evidence": "we sourced about 20% of our total wafers from external foundries"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "TI sells broad analog/embedded semiconductor products into many end markets (industrial, automotive, personal electronics, communications, enterprise); only 'automotive chips' maps cleanly to the given market list, rest classed as other. No specific commodity product markets (NAND, DRAM, etc.) apply; foundry node type not specified in text."
+ }
+}

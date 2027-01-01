@@ -1,0 +1,57 @@
+{
+ "key": "NVDA_2015-03-12",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2015-01-25",
+  "revenue_usd_millions": 4681.507,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "GPU business (GeForce GPUs for PC gaming, plus Quadro/Tesla/GRID bundled in same reporting segment)",
+    "share_of_revenue_pct": 82.0,
+    "share_is": "computed from stated figures",
+    "evidence": "GPU ... Revenue $3,838,906 [thousand] of $4,681,507 total; 'a majority of our revenue is consumer focused'"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "product_in_report": "Tesla accelerated computing platform for deep learning, HPC and supercomputers",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from description",
+    "evidence": "The fastest supercomputers ... are powered by Tesla GPU accelerators ... deep learning"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "Tegra Processor business, including DRIVE automotive computers",
+    "share_of_revenue_pct": 12.4,
+    "share_is": "computed from stated figures",
+    "evidence": "Tegra Processor Revenue $578,601 [thousand]; 'DRIVE automotive computers that provide supercomputing capabilities'"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Patent cross-license revenue (Intel) and Quadro/GRID enterprise & virtualization products",
+    "share_of_revenue_pct": 5.6,
+    "share_is": "computed from stated figures",
+    "evidence": "License revenue from the patent cross licensing arrangement ... was flat at $264.0 million"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "Semiconductor wafers purchased from fabless foundry partners",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from description",
+    "evidence": "we utilize industry-leading suppliers, such as Taiwan Semiconductor ... and Samsung Electronics ... to produce our semiconductor wafers"
+   },
+   {
+    "market": "other",
+    "what": "Assembly, testing, packaging and substrates from subcontractors (ASE, Hon Hai, Ibiden, Nanya, Unimicron, etc.)",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from description",
+    "evidence": "We purchase substrates from Ibiden Co., Ltd., Nanya Technology Corporation, and Unimicron Technology Corporation"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Only segment-level revenue (GPU, Tegra, License/Other) is quantified; sub-brand splits (GeForce, Quadro, Tesla, GRID, SHIELD, DRIVE) are described qualitatively only, so finer market shares are not precisely determinable from the text."
+ }
+}

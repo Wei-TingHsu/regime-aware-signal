@@ -1,0 +1,44 @@
+{
+ "key": "20220719-11310",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -10.5,
+    "period": "3Q22",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the drop in NAND Flash pricing will expand to 8~13% in 3Q22"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -7.5,
+    "period": "3Q22",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "enterprise SSD price declines are estimated to broaden to 5~10% in 3Q22"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2Q22",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "market oversupply intensified in 2Q22 due to lagging demand and continued NAND Flash output"
+   }
+  ],
+  "companies_named": [
+   "YMTC",
+   "Samsung"
+  ],
+  "summary": "TrendForce says NAND Flash and enterprise SSD prices will fall further in 3Q22 amid worsening oversupply and weak demand."
+ }
+}

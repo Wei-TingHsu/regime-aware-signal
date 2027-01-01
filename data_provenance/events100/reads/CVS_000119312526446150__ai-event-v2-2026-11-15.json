@@ -1,0 +1,25 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.75,
+ "fcf_outlook": 0.1,
+ "uncertainty": 0.6,
+ "own_stock": 0.2,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "UNH",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "CVS restructuring could reduce integrated PBM/insurer competitive pressure"
+  },
+  {
+   "company": "CI",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "potential weaker integrated rival during separation"
+  }
+ ],
+ "evidence": "There can be no assurance that the separation will occur, or that it will occur on the terms or timeline described.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

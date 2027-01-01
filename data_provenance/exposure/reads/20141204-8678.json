@@ -1,0 +1,57 @@
+{
+ "key": "20141204-8678",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 12,
+    "period": "2015",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "NAND Flash industry value is expected to rise consistently in 2015, reaching as high as US$ 27.6 billion on annual growth of 12%."
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 8,
+    "period": "2015",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "2015 wafer volumes are expected to only rise 8% on year."
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 42.8,
+    "period": "2015",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "bit demand volume for 2015 is estimated to grow 42.8% on year to 38,379.9 million (2GB equiv)."
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 12.4,
+    "period": "by the end of 2015",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "shipments of smartphones are forecasted to rise by 12.4% on year by the end of 2015"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Toshiba",
+   "Intel",
+   "Micron",
+   "Apple"
+  ],
+  "summary": "TrendForce forecasts NAND Flash industry value up 12% in 2015, supply up 8%, bit demand up 42.8%, smartphone shipments up 12.4%."
+ }
+}

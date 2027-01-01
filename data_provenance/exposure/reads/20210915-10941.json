@@ -1,0 +1,65 @@
+{
+ "key": "20210915-10941",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "other",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 60.8,
+    "period": "2Q21",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "revenue of the top 10 IC design companies for 2Q21 reached US$29.8 billion, a 60.8% YoY increase"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "3Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "demand will likely undergo a slowdown in 3Q21 and lead to decreased orders for certain components"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2H21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the ongoing chip shortage is expected to persist for now"
+   },
+   {
+    "market": "other",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2H21",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "these companies\u2019 revenues will likely experience further growths in 2H21, albeit to a relatively limited extent"
+   }
+  ],
+  "companies_named": [
+   "Qualcomm",
+   "Nvidia",
+   "Broadcom",
+   "AMD",
+   "MediaTek",
+   "Novatek",
+   "Marvell",
+   "Xilinx",
+   "Realtek",
+   "Inphi",
+   "TSMC",
+   "UMC",
+   "VIS"
+  ],
+  "summary": "Top 10 fabless firms' 2Q21 revenue jumped 60.8% YoY amid chip shortages; TrendForce expects slower 2H21 growth as end-device demand cools."
+ }
+}

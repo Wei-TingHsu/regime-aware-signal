@@ -1,0 +1,53 @@
+{
+ "key": "20120112-7444",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": 0,
+    "period": "1HJan. 2012",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "1HJan. contract price stayed flat... DDR3 4GB and DDR3 2GB prices held at US$16.5 and US$9.25"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "February 2012",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "it is highly likely that DRAM price will increase in February"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 35,
+    "period": "1HDec'11 to current (1HJan'12)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "DDR3 2Gb spot price has increased from US$0.72... to the current US$0.97... representing a 35% increase"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 22,
+    "period": "2012",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "TrendForce forecasts the supply bit growth for the year at a mere 22%, down significantly from the 50% growth"
+   }
+  ],
+  "companies_named": [
+   "Samsung"
+  ],
+  "summary": "DRAM contract prices flat in 1HJan but set to rise by February; spot prices up 35%; 2012 supply bit growth forecast cut to 22%."
+ }
+}

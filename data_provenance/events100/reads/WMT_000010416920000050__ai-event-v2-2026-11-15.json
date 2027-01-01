@@ -1,0 +1,37 @@
+{
+ "event_type": "contract or partnership",
+ "material": 0.2,
+ "fcf_outlook": 0.05,
+ "uncertainty": 0.5,
+ "own_stock": 0.15,
+ "market": 0.05,
+ "affected": [
+  {
+   "company": "ORCL",
+   "relation": "partner",
+   "direction": 0.3,
+   "reason": "joint investor, cloud provider for TikTok Global"
+  },
+  {
+   "company": "META",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "TikTok Global ad/ecommerce growth threatens social ad share"
+  },
+  {
+   "company": "GOOG",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "new ad/ecommerce platform competition"
+  },
+  {
+   "company": "AMZN",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "Walmart gains marketplace/fulfillment reach via TikTok tie-up"
+  }
+ ],
+ "evidence": "we have tentatively agreed to purchase 7.5% of TikTok Global as well as enter into commercial agreements to provide our ecommerce, fulfillment, payments and other omnichannel services to TikTok Global",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

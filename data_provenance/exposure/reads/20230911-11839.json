@@ -1,0 +1,53 @@
+{
+ "key": "20230911-11839",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 2.5,
+    "period": "Q4",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "Q4 NAND Flash average prices are projected to either hold firm or witness a mild surge, possibly in the ballpark of 0~5%"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "Q3",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "a continuing dip in Q3 average prices and suppliers grappling with widening deficits"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "August",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "NAND Flash Wafer contract prices kickstarted their revival in August"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": null,
+    "period": "Q4",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "propel the overall bit shipment volume of NAND Flash in Q4, gradually narrowing the deficit gap"
+   }
+  ],
+  "companies_named": [
+   "Samsung"
+  ],
+  "summary": "TrendForce: NAND Flash prices to stabilize or rise 0-5% in Q4 as Samsung and others cut output; Q4 shipments to rise."
+ }
+}

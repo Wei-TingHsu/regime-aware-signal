@@ -1,0 +1,47 @@
+{
+ "key": "20121102-7630",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -3,
+    "period": "3Q12 vs 2Q12",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "NAND flash brand suppliers\u2019 average selling price (ASP) declined by 3% QoQ"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 10,
+    "period": "3Q12 vs 2Q12",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "bit shipment volume rose by 10% QoQ"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 6.6,
+    "period": "3Q12 vs 2Q12",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Total NAND flash brand manufacturer revenue reached 4.626 billion USD, a 6.6% QoQ increase"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Toshiba",
+   "Micron",
+   "SK Hynix",
+   "Intel"
+  ],
+  "summary": "3Q12 NAND flash ASP fell 3% QoQ, bit shipments rose 10%, total brand revenue grew 6.6% QoQ to $4.626B."
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "key": "QCOM_2015-11-04",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2015-09-27",
+  "revenue_usd_millions": 25281,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "QCT integrated circuits (MSM, Snapdragon, RF/PM) sold to manufacturers of mobile phones and tablets",
+    "share_of_revenue_pct": 68,
+    "share_is": "stated in the report",
+    "evidence": "QCT revenues comprised 68% ... of our total consolidated revenues in fiscal 2015"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "QTL patent licensing royalties based on licensees' sales of CDMA2000/WCDMA/LTE handsets and smartphones",
+    "share_of_revenue_pct": 31,
+    "share_is": "stated in the report",
+    "evidence": "the vast majority of QTL revenues have been generated through our licensees' sales of ... feature phones and smartphones"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Nonreportable segments: small cells, data center products, mobile health, push-to-talk enablement services",
+    "share_of_revenue_pct": 0.7,
+    "share_is": "computed from stated figures",
+    "evidence": "Reconciling Items Revenues Nonreportable segments $181 ... $176"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "Silicon wafers and die purchased from third-party foundries (TSMC, Samsung, GlobalFoundries, SMIC, UMC) under fabless model",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Die cut from silicon wafers are the essential components ... and a significant portion of the total integrated circuit cost"
+   },
+   {
+    "market": "semiconductor equipment",
+    "what": "Third-party assembly and test services (wafer bump, probe, assembly, final test)",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we contract with separate third-party suppliers for manufacturing services such as wafer bump, probe, assembly and final test"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "QCT chip revenue mainly tied to smartphone/mobile device shipments; QTL royalties are percentage-of-handset-price licensing, not a distinct commodity market. No leading-edge vs mature node split given for foundry purchases."
+ }
+}

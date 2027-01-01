@@ -1,0 +1,59 @@
+{
+ "key": "20250730-12656",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "smartphones",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 2.5,
+    "period": "Q3 2025",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "remain flat or grow just around 5% in Q3"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 2.5,
+    "period": "Q3 2025",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "remain flat or grow just around 5% in Q3"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "Q3 2025",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "AI server demand remains red-hot"
+   },
+   {
+    "market": "other",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 25,
+    "period": "QoQ",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "MLCC stocking demand has jumped nearly 25% QoQ"
+   }
+  ],
+  "companies_named": [
+   "Foxconn",
+   "Quanta",
+   "Wistron",
+   "NVIDIA",
+   "Murata",
+   "Samsung",
+   "Taiyo Yuden"
+  ],
+  "summary": "AI server demand stays strong; consumer electronics (smartphones, notebooks) growth muted amid tariff uncertainty; MLCC stocking surges 25% QoQ."
+ }
+}

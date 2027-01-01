@@ -1,0 +1,25 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.5,
+ "fcf_outlook": 0.3,
+ "uncertainty": 0.1,
+ "own_stock": 0.2,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "XOM",
+   "relation": "peer",
+   "direction": -0.1,
+   "reason": "Chevron scale gain via Noble deal strengthens competitive position"
+  },
+  {
+   "company": "COP",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "Added Permian/DJ Basin scale from Noble acquisition"
+  }
+ ],
+ "evidence": "its acquisition of Noble Energy, Inc. (NASDAQ: NBL) has been completed following approval by Noble Energy shareholders",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

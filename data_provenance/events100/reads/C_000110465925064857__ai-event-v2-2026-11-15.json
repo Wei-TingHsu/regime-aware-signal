@@ -1,0 +1,43 @@
+{
+ "event_type": "financing or capital return",
+ "material": 0.5,
+ "fcf_outlook": 0.3,
+ "uncertainty": -0.3,
+ "own_stock": 0.5,
+ "market": 0.1,
+ "affected": [
+  {
+   "company": "JPM",
+   "relation": "peer",
+   "direction": 0.2,
+   "reason": "similar stress test/capital return read-through"
+  },
+  {
+   "company": "BAC",
+   "relation": "peer",
+   "direction": 0.2,
+   "reason": "similar stress test/capital return read-through"
+  },
+  {
+   "company": "GS",
+   "relation": "peer",
+   "direction": 0.2,
+   "reason": "similar stress test/capital return read-through"
+  },
+  {
+   "company": "MS",
+   "relation": "peer",
+   "direction": 0.2,
+   "reason": "similar stress test/capital return read-through"
+  },
+  {
+   "company": "WFC",
+   "relation": "peer",
+   "direction": 0.2,
+   "reason": "similar stress test/capital return read-through"
+  }
+ ],
+ "evidence": "Citi\u2019s planned capital actions include an increase of Citi's quarterly common stock dividend from $0.56 to $0.60 per share... Citi commenced a $20 billion multi-year share repurchase program",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

@@ -1,0 +1,31 @@
+{
+ "event_type": "guidance update",
+ "material": 0.15,
+ "fcf_outlook": 0.05,
+ "uncertainty": 0.05,
+ "own_stock": 0.1,
+ "market": 0.05,
+ "affected": [
+  {
+   "company": "AMZN",
+   "relation": "partner",
+   "direction": 0.2,
+   "reason": "AWS strategic software collaboration"
+  },
+  {
+   "company": "MSFT",
+   "relation": "competitor",
+   "direction": -0.05,
+   "reason": "hybrid cloud/AI competitive positioning"
+  },
+  {
+   "company": "ORCL",
+   "relation": "peer",
+   "direction": 0.0,
+   "reason": "named ecosystem partner"
+  }
+ ],
+ "evidence": "we continue to deliver on our model of mid-single digit revenue growth",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

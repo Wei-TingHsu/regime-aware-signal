@@ -1,0 +1,52 @@
+{
+ "key": "20160322-9295",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 5.7,
+    "period": "2016 (annual)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "global smartphone shipments will grow by just 5.7% annually in 2016"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "current (vs earlier projections)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "raised",
+    "evidence": "mobile DRAM demand from the Chinese brands is slightly stronger"
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "currently vs fourth quarter of last year",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "capacity utilization rates of its 20nm and 16nm wafer processes for smartphone chips are currently higher"
+   }
+  ],
+  "companies_named": [
+   "Huawei",
+   "Lenovo",
+   "Motorola",
+   "Xiaomi",
+   "OPPO",
+   "Vivo",
+   "MediaTek",
+   "TSMC",
+   "Apple",
+   "HiSilicon"
+  ],
+  "summary": "Chinese smartphone demand rebounds after inventory digestion; 2016 global shipment growth forecast 5.7%; mobile DRAM demand and foundry utilization improve."
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "key": "20240227-12045",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "AI accelerators and AI servers",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 60,
+    "period": "2024",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "predicted to collectively command over 60% of global demand"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 70,
+    "period": "current",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "GPU servers capturing up to 70% of the AI market"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 50,
+    "period": "by the second quarter",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "cut the current average delivery time of 40 weeks in half by the second quarter"
+   },
+   {
+    "market": "high-bandwidth memory (HBM)",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 37.5,
+    "period": "late 2024",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "35\u201340% higher HBM memory capacity than the H200"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -35,
+    "period": "2024",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "offering products at just 60\u201370% of the prices of comparable NVIDIA models"
+   }
+  ],
+  "companies_named": [
+   "NVIDIA",
+   "AMD",
+   "Microsoft",
+   "Google",
+   "AWS",
+   "Meta",
+   "Huawei",
+   "OpenAI"
+  ],
+  "summary": "TrendForce forecasts top four CSPs driving over 60% of 2024 AI server demand, details NVIDIA\u2019s dominance, AMD\u2019s pricing edge, and rising HBM/supply capacity."
+ }
+}

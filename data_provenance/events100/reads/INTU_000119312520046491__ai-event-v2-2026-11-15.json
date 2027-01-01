@@ -1,0 +1,25 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.7,
+ "fcf_outlook": 0.2,
+ "uncertainty": 0.4,
+ "own_stock": 0.1,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "Credit Karma",
+   "relation": "customer",
+   "direction": 0.3,
+   "reason": "acquisition target, financial platform combination"
+  },
+  {
+   "company": "MSFT",
+   "relation": "peer",
+   "direction": 0.0,
+   "reason": "fintech ecosystem peer"
+  }
+ ],
+ "evidence": "failure to obtain required regulatory approvals in a timely manner or otherwise; failure to satisfy any closing conditions to the proposed acquisition of Credit Karma, Inc.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

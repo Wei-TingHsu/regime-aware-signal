@@ -1,0 +1,28 @@
+{
+ "key": "CSCO_2011-09-14",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2011-07-30",
+  "revenue_usd_millions": 43218.0,
+  "sells": [
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "routing, switching and services, including security and mobility solutions; collaboration; data center virtualization and cloud; video; optical networking products",
+    "share_of_revenue_pct": 79.9,
+    "share_is": "computed from stated figures",
+    "evidence": "Net product sales ... $34,526 ... Total [service] $8,692"
+   },
+   {
+    "market": "other",
+    "product_in_report": "net service revenue (technical support and advanced services)",
+    "share_of_revenue_pct": 20.1,
+    "share_is": "computed from stated figures",
+    "evidence": "Service revenue: ... Total $8,692"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Cisco is a networking-equipment/services company; report gives no component-level purchase breakdown (NAND, DRAM, foundry, etc.) and no product-line revenue split beyond product vs. service and geography, so market mapping is approximate."
+ }
+}

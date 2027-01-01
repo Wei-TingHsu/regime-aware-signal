@@ -1,0 +1,37 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.9,
+ "fcf_outlook": 0.1,
+ "uncertainty": 0.5,
+ "own_stock": -0.1,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "Celgene",
+   "relation": "peer",
+   "direction": 1,
+   "reason": "target fully absorbed into BMY, shareholders get cash+stock+CVR"
+  },
+  {
+   "company": "Pfizer",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "BMY becomes larger oncology/immunology rival"
+  },
+  {
+   "company": "Merck",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "combined BMY-Celgene pipeline competes directly"
+  },
+  {
+   "company": "Equiniti Trust",
+   "relation": "supplier",
+   "direction": 0,
+   "reason": "acts as CVR trustee"
+  }
+ ],
+ "evidence": "BMS completed the previously announced acquisition of Celgene ... each share of Celgene common stock ... converted into the right to receive (1) $50.00 in cash ... (2) one share of BMS common stock ... and (3) one CVR",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

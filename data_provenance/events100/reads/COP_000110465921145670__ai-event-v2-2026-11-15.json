@@ -1,0 +1,25 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.5,
+ "fcf_outlook": 0.3,
+ "uncertainty": 0.1,
+ "own_stock": 0.3,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "XOM",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "rival Permian consolidation increases competitive scale"
+  },
+  {
+   "company": "Shell",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "seller monetizes Permian assets, streamlines portfolio"
+  }
+ ],
+ "evidence": "the transaction makes our 10-year plan better ... expands our cash from operations, enhances our ability to deliver higher returns on and of capital",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

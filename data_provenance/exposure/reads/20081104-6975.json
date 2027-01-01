@@ -1,0 +1,48 @@
+{
+ "key": "20081104-6975",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -30,
+    "period": "3Q08 vs previous quarter",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "the ASP dropped around 30% if compared with the previous quarter"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 25,
+    "period": "3Q08 vs previous quarter",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "The industry bit shipment increased 25%"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "market revenue",
+    "direction": "down",
+    "change_pct": -11.1,
+    "period": "3Q08 vs 2Q08",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "total revenue US$2,766 billion for 3Q08, down from the previous quarter's US$3,111 billion"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Toshiba",
+   "Hynix",
+   "Micron",
+   "Intel",
+   "Numonyx"
+  ],
+  "summary": "3Q08 branded NAND Flash revenue fell 11% QoQ as ASP dropped ~30% despite a 25% rise in bit shipments."
+ }
+}

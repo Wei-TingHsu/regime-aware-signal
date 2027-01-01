@@ -1,0 +1,43 @@
+{
+ "key": "MSFT_2026-07-29",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2026-06-30",
+  "revenue_usd_millions": 331839,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Devices, comprising Surface and PC accessories",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Devices, comprising Surface and PC accessories"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Microsoft 365, Azure and other cloud services, LinkedIn, Dynamics, Xbox content/services, Search advertising",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "consists of products and services in our portfolio of productivity, communication, and information services"
+   }
+  ],
+  "buys": [
+   {
+    "market": "AI accelerators and AI servers",
+    "what": "servers, including graphics processing units and other components",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Our datacenters depend on the availability of... servers, including graphics processing units and other components."
+   },
+   {
+    "market": "networking and optical parts",
+    "what": "networking supplies needed for datacenter operation",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "predictable energy, networking supplies, and servers"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Microsoft is primarily a software/cloud/services company; the report gives no numeric breakdown of hardware product revenue or component purchase costs, so most shares are unquantifiable estimates."
+ }
+}

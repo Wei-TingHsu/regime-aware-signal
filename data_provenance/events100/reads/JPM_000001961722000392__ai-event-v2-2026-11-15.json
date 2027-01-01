@@ -1,0 +1,19 @@
+{
+ "event_type": "regulatory",
+ "material": 0.3,
+ "fcf_outlook": -0.2,
+ "uncertainty": 0.3,
+ "own_stock": -0.2,
+ "market": -0.1,
+ "affected": [
+  {
+   "company": "GOOG",
+   "relation": "peer",
+   "direction": 0,
+   "reason": "not applicable, non-bank"
+  }
+ ],
+ "evidence": "its indicative Stress Capital Buffer (\u201cSCB\u201d) requirement is 4.0% (up from the current 3.2%)",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

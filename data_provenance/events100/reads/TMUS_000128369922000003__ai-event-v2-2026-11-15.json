@@ -1,0 +1,25 @@
+{
+ "event_type": "guidance update",
+ "material": 0.5,
+ "fcf_outlook": 0.3,
+ "uncertainty": -0.2,
+ "own_stock": 0.5,
+ "market": 0.1,
+ "affected": [
+  {
+   "company": "VZ",
+   "relation": "competitor",
+   "direction": -0.4,
+   "reason": "losing postpaid share to TMUS"
+  },
+  {
+   "company": "AT&T",
+   "relation": "competitor",
+   "direction": -0.4,
+   "reason": "losing postpaid share to TMUS"
+  }
+ ],
+ "evidence": "5.5 million postpaid net customer additions... exceeded the high end of the company's annual guidance range",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

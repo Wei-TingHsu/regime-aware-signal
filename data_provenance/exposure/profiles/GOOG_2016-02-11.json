@@ -1,0 +1,42 @@
+{
+ "key": "GOOG_2016-02-11",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2015-12-31",
+  "revenue_usd_millions": 74989,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "advertising revenues from Google websites and Google Network Members' websites",
+    "share_of_revenue_pct": 89.9,
+    "share_is": "computed from stated figures",
+    "evidence": "Google advertising revenues $67,390 ... total revenues $74,989"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Chromebooks (hardware products we sell)",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "hardware products we sell, such as Chromecast, Chromebooks and Nexus"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "Nexus devices",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "hardware products we sell, such as Chromecast, Chromebooks and Nexus"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Google other revenues (digital content, apps, cloud services, hardware) and Other Bets revenues (Nest, Fiber, Verily)",
+    "share_of_revenue_pct": 10.1,
+    "share_is": "computed from stated figures",
+    "evidence": "Google other revenues $7,151 ... Other Bets revenues $448 ... Total revenues $74,989"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Report is an internet-advertising company; given product-market taxonomy (semiconductors, servers, memory, etc.) largely does not apply. Hardware sales (Chromebooks, Nexus, Chromecast) and cost-of-revenue composition are not quantified, so most figures are estimated or omitted."
+ }
+}

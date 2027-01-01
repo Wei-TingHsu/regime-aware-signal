@@ -1,0 +1,50 @@
+{
+ "key": "20081118-6976",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "as early as 2Q09 or as late as 2H09",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAM average price will go back to 1.5 to 2.0 USD/ 1 Gb early as 2Q09 or late as 2H09"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": -20,
+    "period": "Q109",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Comparing Q408 number to the peak of Q208, ... Q109 will decrease about 20%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "end of Q209 or in Q309",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAM price may have a chance to rebound at the end of Q209 or in Q309 with the rising demand of PC OEMs"
+   }
+  ],
+  "companies_named": [
+   "Powerchip",
+   "Elpida",
+   "Hynix",
+   "Inotera",
+   "Micron",
+   "Qimonda",
+   "Nanya",
+   "ProMOS"
+  ],
+  "summary": "DRAMeXchange sees deep DRAM capacity cuts and price below cash cost, forecasting supply down ~20% in Q109 and price rebound by 2H09."
+ }
+}

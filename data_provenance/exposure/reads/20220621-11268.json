@@ -1,0 +1,54 @@
+{
+ "key": "20220621-11268",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -2.5,
+    "period": "3Q22",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "affecting a price drop of 0~5% in 3Q22"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "3Q22",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the supply side has continued to expand wafer supply"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 10,
+    "period": "3Q22",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "enterprise SSD purchase capacity can be expected to grow by 10% QoQ in 3Q22"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": 0,
+    "period": "3Q22",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "enterprise SSD prices are not likely to rise in 3Q22 and remain roughly in line with 2Q22"
+   }
+  ],
+  "companies_named": [
+   "Kioxia",
+   "WDC"
+  ],
+  "summary": "TrendForce forecasts 3Q22 NAND Flash oversupply with prices down 0-5%; enterprise SSD demand stays strong, volumes up 10%, prices flat."
+ }
+}

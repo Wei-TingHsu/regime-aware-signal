@@ -1,0 +1,35 @@
+{
+ "key": "20100930-7171",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "PCs and notebooks",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 140,
+    "period": "2011 vs 2010",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "2010 tablet shipment will be forecasted on 15M units while above 36M units in 2011"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2011",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "surging tablet PC will help to stimulate the demand for NAND Flash"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Research In Motion",
+   "Google"
+  ],
+  "summary": "DRAMeXchange forecasts tablet shipments to surge from 15M (2010) to over 36M (2011), boosting embedded NAND Flash demand."
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "key": "20241106-12349",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 25,
+    "period": "2025",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "a 25% YoY increase in total DRAM bit output in 2025"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "fourth quarter",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "pricing momentum is expected to weaken in the fourth quarter"
+   },
+   {
+    "market": "high-bandwidth memory (HBM)",
+    "quantity": "supply",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "throughout next year",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "HBM supply\u2014particularly HBM3e\u2014is anticipated to remain tight throughout next year"
+   }
+  ],
+  "companies_named": [
+   "SK hynix"
+  ],
+  "summary": "TrendForce forecasts 25% YoY DRAM bit growth in 2025, softer Q4 2024 pricing, tight HBM supply next year, led by SK hynix capacity expansion."
+ }
+}

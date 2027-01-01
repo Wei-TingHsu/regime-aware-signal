@@ -1,0 +1,33 @@
+{
+ "key": "20151202-9113",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2016",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "The market is expected to remain weak in 2016, so server DRAM prices will keep sliding"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 35,
+    "period": "next year",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "server DRAM's bit demand growth will remain steady around 35%"
+   }
+  ],
+  "companies_named": [
+   "Intel"
+  ],
+  "summary": "TrendForce reports server DRAM price declines slowing in Q4 2015, expects continued price drops but steadier ~35% bit demand growth in 2016, driven by Intel's new CPU."
+ }
+}

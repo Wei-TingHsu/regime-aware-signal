@@ -1,0 +1,42 @@
+{
+ "key": "AMD_2022-02-03",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2021-12-25",
+  "revenue_usd_millions": 16434,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "desktop and notebook microprocessors, accelerated processing units that integrate microprocessors and graphics, chipsets",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Computing and Graphics segment...primarily includes desktop and notebook microprocessors, accelerated processing units"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "product_in_report": "data center and professional GPUs; AMD Instinct products",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "richer mix of Ryzen, Radeon and AMD Instinct products"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "server and embedded processors; EPYC server processors",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "higher sales of our semi-custom products and EPYC server processors"
+   },
+   {
+    "market": "other",
+    "product_in_report": "semi-custom SoC products and technology for game consoles; IP licensing",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "semi-custom SoC products, development services and technology for game consoles"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Report gives only two reportable segment totals (Computing and Graphics; Enterprise, Embedded and Semi-Custom) without further product-line revenue splits, and no supplier/input cost breakdown (e.g., foundry wafers) is disclosed in the provided text."
+ }
+}

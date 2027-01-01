@@ -1,0 +1,42 @@
+{
+ "key": "20240701-12213",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 4.5,
+    "period": "Q3 2024 (quarter-over-quarter)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "estimated quarterly growth of 4-5%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": null,
+    "period": "Q3 2024",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "TrendForce expects bit shipments to exceed initial forecasts, with DDR5's share rising to the 60% mark in Q3"
+   }
+  ],
+  "companies_named": [
+   "Intel",
+   "AMD",
+   "Dell",
+   "HPE",
+   "Lenovo",
+   "IEIT",
+   "xFusion",
+   "ByteDance",
+   "Alibaba",
+   "Tencent"
+  ],
+  "summary": "TrendForce forecasts global server shipments to grow 4-5% in Q3 2024, driven by AI demand, component procurement, and rising DDR5 adoption."
+ }
+}

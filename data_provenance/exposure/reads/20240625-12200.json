@@ -1,0 +1,42 @@
+{
+ "key": "20240625-12200",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 7,
+    "period": "2025",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "the overall average capacity is expected to grow by 0.8 GB, for an increase of at least 7%"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 20.4,
+    "period": "2025",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "driving the penetration rate of AI notebooks to 20.4%"
+   }
+  ],
+  "companies_named": [
+   "Microsoft",
+   "Google",
+   "Meta",
+   "AWS",
+   "Intel",
+   "AMD",
+   "ASUS",
+   "Acer",
+   "Qualcomm",
+   "MSI"
+  ],
+  "summary": "TrendForce forecasts AI-driven notebook DRAM capacity to rise 7%+ in 2025 as AI notebook penetration reaches 20.4%."
+ }
+}

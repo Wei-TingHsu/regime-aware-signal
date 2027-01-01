@@ -1,0 +1,48 @@
+{
+ "key": "20220815-11337",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 6.5,
+    "period": "2Q22",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "2Q22 DRAM industry revenue reached US$25.59 billion, growing 6.5% QoQ"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 7.5,
+    "period": "2Q22",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "driving quarterly shipment growth at the three top manufacturers to 5~10%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "down",
+    "change_pct": null,
+    "period": "3Q22",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Revenue posted by Samsung, SK Hynix, and Micron is likely to decline"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron",
+   "Nanya",
+   "PSMC",
+   "Winbond"
+  ],
+  "summary": "DRAM revenue rose 6.5% QoQ in 2Q22 on strong server shipments, but 3Q22 revenue expected to decline amid inventory correction."
+ }
+}

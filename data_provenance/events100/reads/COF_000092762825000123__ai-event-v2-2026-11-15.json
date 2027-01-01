@@ -1,0 +1,31 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.8,
+ "fcf_outlook": 0.4,
+ "uncertainty": -0.7,
+ "own_stock": 0.5,
+ "market": 0.05,
+ "affected": [
+  {
+   "company": "DFS",
+   "relation": "peer",
+   "direction": 0.5,
+   "reason": "Merger target, deal now cleared to close"
+  },
+  {
+   "company": "AXP",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "Larger combined card network competitor"
+  },
+  {
+   "company": "SYF",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "Increased scale of combined competitor in cards"
+  }
+ ],
+ "evidence": "All required regulatory approvals to complete the transaction have now been received.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

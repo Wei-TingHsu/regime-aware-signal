@@ -1,0 +1,64 @@
+{
+ "key": "NVDA_2014-03-13",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2014-01-26",
+  "revenue_usd_millions": 4130.162,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "GeForce for consumer desktop and notebook PCs; Quadro for professional workstations",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "GeForce for consumer desktop and notebook PCs ... Quadro for professional workstations"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "Tesla for high-performance computing; GRID to provide NVIDIA graphics through the cloud",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Tesla-based servers and supercomputers increase the speed of applications used in bio-science research"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "Tegra processors for smartphones, tablets and gaming devices; Icera baseband processors",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Tegra for tablets, smartphones and gaming devices; Icera baseband processors and RF transceivers"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "Tegra VCM, automotive infotainment and navigation systems",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "automotive computers, including infotainment and navigation systems"
+   },
+   {
+    "market": "other",
+    "product_in_report": "SHIELD gaming device, licensing revenue, memory products",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "It also includes other related products, licenses and revenue supporting the GPU business, such as memory products"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "semiconductor wafers purchased from Taiwan Semiconductor Manufacturing Company Limited",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we utilize industry-leading suppliers, such as Taiwan Semiconductor Manufacturing Company Limited, to produce our semiconductor wafers"
+   },
+   {
+    "market": "other",
+    "what": "assembly, testing and packaging subcontractors and substrate suppliers (ASE, JSI, King Yuan, SPIL, Ibiden, Nanya, Unimicron)",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "independent subcontractors ... to perform assembly, testing and packaging ... We purchase substrates from Ibiden, Nanya, and Unimicron"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Segment revenue table (GPU vs Tegra) was cut off in provided text; exact product-line and cost-of-revenue splits unavailable, so shares are qualitative estimates only."
+ }
+}

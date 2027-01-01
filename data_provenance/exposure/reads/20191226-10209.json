@@ -1,0 +1,59 @@
+{
+ "key": "20191226-10209",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "1Q20",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "server DRAM prices are expected to lead the uptrend in 1Q20 DRAM prices"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 5,
+    "period": "1Q20 QoQ",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Graphics DRAM contract prices are projected to increase by over 5% QoQ"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2020",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "demand is expected to exceed supply for graphics DRAM in 2020"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 15,
+    "period": "2020",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "YoY growth of the industry's bit output for Graphics DRAM in 2020 will exceed 15%"
+   }
+  ],
+  "companies_named": [
+   "NVIDIA",
+   "AMD",
+   "Sony",
+   "Microsoft",
+   "Samsung",
+   "SK Hynix",
+   "Micron"
+  ],
+  "summary": "TrendForce forecasts sharp 1Q20 rebound in graphics and server DRAM prices, with graphics DRAM demand outpacing 15% supply growth in 2020."
+ }
+}

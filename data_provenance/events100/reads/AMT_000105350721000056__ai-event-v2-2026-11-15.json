@@ -1,0 +1,31 @@
+{
+ "event_type": "contract or partnership",
+ "material": 0.4,
+ "fcf_outlook": 0.3,
+ "uncertainty": -0.1,
+ "own_stock": 0.3,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "DISH",
+   "relation": "customer",
+   "direction": 0.3,
+   "reason": "secures nationwide tower access for 5G buildout"
+  },
+  {
+   "company": "CCI",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "validates tower leasing demand from new wireless entrant"
+  },
+  {
+   "company": "SBAC",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "similar tower REIT benefits from DISH network buildout trend"
+  }
+ ],
+ "evidence": "cash lease payments from DISH to American Tower will commence in 2022 and grow over time as DISH's network deployment progresses",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

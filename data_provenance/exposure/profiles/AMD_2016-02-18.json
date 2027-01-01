@@ -1,0 +1,36 @@
+{
+ "key": "AMD_2016-02-18",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2015-12-26",
+  "revenue_usd_millions": 3991,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "desktop and notebook processors and chipsets, discrete GPUs and professional graphics (Computing and Graphics segment)",
+    "share_of_revenue_pct": 45.2,
+    "share_is": "computed from stated figures",
+    "evidence": "Computing and Graphics $1,805 ... Total net revenue $3,991"
+   },
+   {
+    "market": "other",
+    "product_in_report": "server and embedded processors, semi-custom SoC products, engineering services and royalties (Enterprise, Embedded and Semi-Custom segment)",
+    "share_of_revenue_pct": 54.8,
+    "share_is": "computed from stated figures",
+    "evidence": "Enterprise, Embedded and Semi-Custom $2,186 ... Total net revenue $3,991"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "GLOBALFOUNDRIES manufactures microprocessor and APU products and a portion of GPU products",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "AMD relies on GF to manufacture all of its microprocessor and APU products and a certain portion of its GPU products"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Segment data (Computing and Graphics vs Enterprise, Embedded and Semi-Custom) does not separately break out servers, semi-custom consoles, or GPU/CPU shares, limiting market-level mapping."
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "key": "AAPL_2010-10-27",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2010-09-25",
+  "revenue_usd_millions": 65225,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Total Mac net sales (desktops and portables)",
+    "share_of_revenue_pct": 26.8,
+    "share_is": "computed from stated figures",
+    "evidence": "Total Mac net sales $17,479 ... Total net sales $65,225"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "iPhone and related products and services",
+    "share_of_revenue_pct": 38.6,
+    "share_is": "stated in the report",
+    "evidence": "Net sales of iPhone and related products and services accounted for 39% of the Company\u2019s total net sales"
+   },
+   {
+    "market": "other",
+    "product_in_report": "iPad and related products and services",
+    "share_of_revenue_pct": 7.6,
+    "share_is": "computed from stated figures",
+    "evidence": "iPad and related products and services $4,958"
+   },
+   {
+    "market": "other",
+    "product_in_report": "iPod",
+    "share_of_revenue_pct": 12.7,
+    "share_is": "computed from stated figures",
+    "evidence": "iPod $8,274"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Other music related products and services (iTunes Store, iPod services, accessories)",
+    "share_of_revenue_pct": 7.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Other music related products and services $4,948"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Peripherals and other hardware",
+    "share_of_revenue_pct": 2.8,
+    "share_is": "computed from stated figures",
+    "evidence": "Peripherals and other hardware $1,814"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Software, service and other sales",
+    "share_of_revenue_pct": 3.9,
+    "share_is": "computed from stated figures",
+    "evidence": "Software, service and other sales $2,573"
+   }
+  ],
+  "buys": [
+   {
+    "market": "NAND flash",
+    "what": "NAND flash memory used in iPods, iPhones, iPads",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "available from multiple sources including but not limited to NAND flash memory ... subject at times to industry-wide shortages"
+   },
+   {
+    "market": "DRAM",
+    "what": "dynamic random access memory (DRAM)",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "dynamic random access memory (\u201cDRAM\u201d)... subject to industry-wide shortages and significant commodity pricing fluctuations"
+   },
+   {
+    "market": "displays and panels",
+    "what": "certain liquid crystal displays (LCDs)",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "certain liquid crystal displays (\u201cLCDs\u201d) ... currently obtained ... from single or limited sources"
+   },
+   {
+    "market": "other",
+    "what": "microprocessors, enclosures, optical drives, application-specific integrated circuits (ASICs)",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "key components including but not limited to microprocessors, enclosures, certain optical drives, and ASICs"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Apple\u2019s own products are branded, not commodity-priced; only component purchases (NAND, DRAM, LCDs) are described as subject to market pricing. No cost percentages are disclosed."
+ }
+}

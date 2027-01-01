@@ -1,0 +1,64 @@
+{
+ "key": "TSM_2022-04-14",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2021-12-31",
+  "revenue_usd_millions": 57225,
+  "sells": [
+   {
+    "market": "foundry wafers, leading edge",
+    "product_in_report": "5-nanometer and 7-nanometer wafer revenue",
+    "share_of_revenue_pct": 44.3,
+    "share_is": "computed from stated figures",
+    "evidence": "5-nanometer $262,327.4; 7-nanometer $440,383.1 (NT$ millions) of total net revenue $1,587,415.0"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "product_in_report": "10nm through 0.25 micron and above wafer revenue",
+    "share_of_revenue_pct": 44.3,
+    "share_is": "computed from stated figures",
+    "evidence": "16-nanometer $191,058.9; 28-nanometer $153,066.6; 40/45nm, 65nm, 90nm, 0.11-0.25 micron wafer revenue lines"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Others (non-wafer revenue, e.g. mask making, packaging/testing services) plus Digital Consumer Electronics and IoT platform demand",
+    "share_of_revenue_pct": 11.5,
+    "share_is": "computed from stated figures",
+    "evidence": "Wafer $1,405,300.3; Others $182,114.7; total $1,587,415.0 (NT$ millions)"
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "Smartphone platform",
+    "share_of_revenue_pct": 44,
+    "share_is": "stated in the report",
+    "evidence": "Smartphone $695,091 million, 44% of net revenue in 2021"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive platform",
+    "share_of_revenue_pct": 4,
+    "share_is": "stated in the report",
+    "evidence": "Automotive Platform $67,076.4 million, 4% of net revenue"
+   }
+  ],
+  "buys": [
+   {
+    "market": "semiconductor equipment",
+    "what": "equipment necessary to remain competitive, purchased from a limited number of suppliers with long delivery cycles",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "depend on our ability to obtain an appropriate amount of equipment and related services from a limited number of suppliers"
+   },
+   {
+    "market": "other",
+    "what": "raw materials such as silicon wafers, gases, chemicals, and photoresist",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "production operations require that we obtain adequate supplies of raw materials, such as silicon wafers, gases, chemicals, and photoresist"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "TSMC discloses two overlapping revenue cuts (by technology node and by end-market platform) that both sum to total net revenue; sells list mixes these, so percentages exceed 100% if combined; HPC platform (37%) could not be cleanly mapped to a single allowed market and was omitted."
+ }
+}

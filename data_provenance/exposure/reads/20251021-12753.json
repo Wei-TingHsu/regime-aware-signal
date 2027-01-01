@@ -1,0 +1,74 @@
+{
+ "key": "20251021-12753",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "smartphones",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": -13.5,
+    "period": "4Q25 (QoQ)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "smartphone orders from Huawei, Xiaomi, and OPPO are expected to fall 12\u201315% QoQ in 4Q25"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": -9,
+    "period": "4Q25",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "notebook demand will drop 8\u201310%"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "4Q25",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Although AI server orders continue to grow, they remain concentrated among a few ODMs"
+   },
+   {
+    "market": "other",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 5,
+    "period": "October 2025",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "driving Murata and Taiyo Yuden to increase MLCC orders by roughly 5% in October"
+   },
+   {
+    "market": "other",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": null,
+    "period": "September 2025",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Murata\u2019s MLCC shipments exceeded 140 billion units in September\u2014an all-time high"
+   }
+  ],
+  "companies_named": [
+   "Murata",
+   "Taiyo Yuden",
+   "Samsung",
+   "Foxconn",
+   "Quanta",
+   "Wistron",
+   "Huaqin",
+   "Wingtech",
+   "Huawei",
+   "Xiaomi",
+   "OPPO",
+   "Apple"
+  ],
+  "summary": "TrendForce reports weak 4Q25 smartphone/notebook demand amid macro headwinds, while AI server demand and premium MLCC orders (Murata, Taiyo Yuden) stay strong."
+ }
+}

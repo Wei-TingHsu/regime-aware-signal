@@ -1,0 +1,31 @@
+{
+ "event_type": "contract or partnership",
+ "material": 0.4,
+ "fcf_outlook": 0.3,
+ "uncertainty": 0.2,
+ "own_stock": 0.4,
+ "market": 0.05,
+ "affected": [
+  {
+   "company": "NKLA",
+   "relation": "partner",
+   "direction": 0.6,
+   "reason": "GM engineering, manufacturing, fuel cell supply deal validates Nikola"
+  },
+  {
+   "company": "TSLA",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "GM expands EV/fuel cell footprint into trucks"
+  },
+  {
+   "company": "F",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "GM gains EV/hydrogen truck positioning"
+  }
+ ],
+ "evidence": "General Motors expects to receive in excess of $4 billion of benefits between the equity value of the shares, contract manufacturing of the Badger, supply contracts for batteries and fuel cells, and EV credits retained over the life of the contract",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

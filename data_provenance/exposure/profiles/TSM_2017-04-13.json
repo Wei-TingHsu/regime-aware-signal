@@ -1,0 +1,50 @@
+{
+ "key": "TSM_2017-04-13",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2016-12-31",
+  "revenue_usd_millions": 29257,
+  "sells": [
+   {
+    "market": "foundry wafers, leading edge",
+    "product_in_report": "manufacturing, selling, packaging, testing and computer-aided design of integrated circuits and other semiconductor devices",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "commercial production using 7-nanometer and more advanced technologies"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "product_in_report": "manufacturing, selling, packaging, testing and computer-aided design of integrated circuits and other semiconductor devices",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "adding capacity in our 300mm wafer fabs to fulfill market needs for our products and services"
+   },
+   {
+    "market": "other",
+    "product_in_report": "solid state lighting devices, renewable energy and efficiency related technologies and products",
+    "share_of_revenue_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "researching, developing, designing, manufacturing and selling of solid state lighting devices, renewable energy...products"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "raw materials such as silicon wafers, gases, chemicals, and photoresist",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "obtain adequate supplies of raw materials, such as silicon wafers, gases, chemicals, and photoresist"
+   },
+   {
+    "market": "semiconductor equipment",
+    "what": "equipment necessary for us to remain competitive, from a limited number of suppliers",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "obtain in a timely manner and at a reasonable cost equipment that are necessary for us to remain competitive"
+   }
+  ],
+  "priced_by_market": true,
+  "note": "Report gives no revenue breakdown by end market, technology node, or product (e.g., smartphones vs PC vs AI). Only geographic and single foundry-segment totals are disclosed; node-level and customer-application shares are not quantified."
+ }
+}

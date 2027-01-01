@@ -1,0 +1,68 @@
+{
+ "key": "20210729-10875",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 15,
+    "period": "3Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "contract prices of enterprise SSDs to undergo a staggering 15% QoQ increase for 3Q21"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": 0,
+    "period": "4Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "enterprise SSD contract prices for 4Q21 will likely remain relatively unchanged from 3Q21 levels"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 7,
+    "period": "3Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "global enterprise SSD procurement capacity is expected to increase by 7% QoQ in 3Q21"
+   },
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2Q21 to 3Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "propel growths in server shipment for two consecutive quarters from 2Q21 to 3Q21"
+   },
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": null,
+    "period": "4Q21",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "TrendForce expects a decline in server shipment to bring about a corresponding downward correction"
+   }
+  ],
+  "companies_named": [
+   "Intel",
+   "AMD",
+   "Alibaba",
+   "ByteDance",
+   "Kixoia",
+   "Micron"
+  ],
+  "summary": "TrendForce forecasts 15% QoQ enterprise SSD price rise in 3Q21, flat in 4Q21, driven by server demand and component shortages."
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "key": "QCOM_2007-11-08",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2007-09-30",
+  "revenue_usd_millions": 8832,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "CDMA-based integrated circuits (chips) and system software used in wireless devices, particularly mobile phones",
+    "share_of_revenue_pct": 59,
+    "share_is": "stated in the report",
+    "evidence": "QCT revenues comprised 59%, 58% and 58% of total consolidated revenues in fiscal 2007, 2006 and 2005"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Patent licensing fees and royalties (QTL), BREW/Internet services (QIS), enterprise/government wireless services (QES/QGOV), and strategic investments (QSI)",
+    "share_of_revenue_pct": 41,
+    "share_is": "computed from stated figures",
+    "evidence": "QTL revenues comprised 31%... QWI revenues comprised 9%... of total consolidated revenues in fiscal 2007"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "Silicon wafers and die purchased from third-party foundries (IBM, Samsung, TSMC, UMC) under fabless and IFM manufacturing models",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Die, cut from silicon wafers, are the essential components of all of our integrated circuits and a significant portion of the total integrated circuit cost"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Qualcomm's chip (QCT) and licensing (QTL) revenues don't map cleanly to the listed hardware markets; mapped QCT to 'smartphones' as nearest proxy and all licensing/service revenue to 'other'. No cost breakdown for foundry wafer types given."
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "key": "EMR_2007-11-19",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2007-09-30",
+  "revenue_usd_millions": null,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Diversified industrial/commercial/consumer products across Process Management, Industrial Automation, Network Power, Climate Technologies, and Appliance and Tools segments",
+    "share_of_revenue_pct": 100,
+    "share_is": "estimated from the description",
+    "evidence": "Sales by segment in 2007 were Process Management 25 percent, Industrial Automation 18 percent, Network Power 22 percent..."
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "steel, copper, cast iron, electronics, aluminum and brass and, to a lesser extent, plastics and other petroleum-based chemicals",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "major requirements for basic raw materials include steel, copper, cast iron, electronics, aluminum and brass"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Emerson is a diversified industrial conglomerate (motors, process automation, power equipment, HVAC, tools) with no revenue tied to the listed semiconductor/tech product markets; report gives no basis to map sales or purchases to any specific listed market category."
+ }
+}

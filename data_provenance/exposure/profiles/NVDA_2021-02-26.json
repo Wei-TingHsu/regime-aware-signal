@@ -1,0 +1,64 @@
+{
+ "key": "NVDA_2021-02-26",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2021-01-31",
+  "revenue_usd_millions": 16675,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "GeForce GPUs for gaming and PCs",
+    "share_of_revenue_pct": 59,
+    "share_is": "computed from stated figures",
+    "evidence": "Graphics segment revenue $9,834... includes GeForce GPUs for gaming and PCs"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "product_in_report": "Data Center platforms and systems for AI, HPC, and accelerated computing",
+    "share_of_revenue_pct": 41,
+    "share_is": "computed from stated figures",
+    "evidence": "Compute & Networking segment includes Data Center platforms and systems for AI, HPC, and accelerated computing"
+   },
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Mellanox networking and interconnect solutions",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from description",
+    "evidence": "Mellanox networking and interconnect solutions"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "automotive AI Cockpit, autonomous driving development agreements, and autonomous vehicle solutions; automotive platforms for infotainment systems",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from description",
+    "evidence": "automotive AI Cockpit, autonomous driving development agreements, and autonomous vehicle solutions"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Quadro/NVIDIA RTX GPUs for enterprise workstation graphics; Jetson for robotics and other embedded platforms",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from description",
+    "evidence": "Quadro/NVIDIA RTX GPUs for enterprise workstation graphics...Jetson for robotics"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "semiconductor wafers from Taiwan Semiconductor Manufacturing Company Limited and Samsung Electronics Co. Ltd",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "we utilize industry-leading suppliers, such as Taiwan Semiconductor Manufacturing Company Limited and Samsung Electronics Co. Ltd, to produce our semiconductor wafers"
+   },
+   {
+    "market": "DRAM",
+    "what": "memory from Micron Technology, Samsung Semiconductor, Inc., and SK Hynix",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "memory from Micron Technology, Samsung Semiconductor, Inc., and SK Hynix"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Segment revenue (Graphics/Compute & Networking) is stated, but sub-product mixes (gaming vs workstation vs automotive; AI vs networking) are not separately quantified, so finer market shares are estimated, not stated."
+ }
+}

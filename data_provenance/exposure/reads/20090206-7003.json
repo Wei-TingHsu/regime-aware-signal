@@ -1,0 +1,52 @@
+{
+ "key": "20090206-7003",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 60,
+    "period": "end of 2008",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "8Gb and 16 Gb MLC contract price rose 70% and 50%, respectively"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -10,
+    "period": "2009 (YoY)",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "mobile phone shipment will decline 10% YoY in 2009 with the scale of 1.094 billion units"
+   },
+   {
+    "market": "other",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -1.6,
+    "period": "2009 vs 2008",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "2009 annual DSC shipment will decrease 1.6% comparing to 2008"
+   }
+  ],
+  "companies_named": [
+   "Hynix",
+   "Toshiba",
+   "Nokia",
+   "Sony Ericsson",
+   "Samsung",
+   "LG",
+   "Motorola",
+   "Apple",
+   "Canon",
+   "Sony"
+  ],
+  "summary": "NAND prices rebounded on supplier cuts; 2009 smartphone and DSC shipments forecast to decline amid weak Q4 2008 results."
+ }
+}

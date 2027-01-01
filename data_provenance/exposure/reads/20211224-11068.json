@@ -1,0 +1,34 @@
+{
+ "key": "20211224-11068",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -12.5,
+    "period": "1Q22",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "forecasting that average pricing in 1Q22 will fall by 10-15%"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "current",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "the spot price of NAND Flash has not fluctuated significantly due to the lockdown event"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Micron"
+  ],
+  "summary": "TrendForce says Samsung\u2019s Xi\u2019an NAND fabs unaffected by lockdown; NAND spot prices stable, 1Q22 contract prices still forecast to fall 10-15%."
+ }
+}

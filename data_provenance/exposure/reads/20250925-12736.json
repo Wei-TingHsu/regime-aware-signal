@@ -1,0 +1,56 @@
+{
+ "key": "20250925-12736",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 7.5,
+    "period": "4Q25",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "NAND Flash contract prices across all categories are expected to generally rise, with an average increase of 5\u201310% in 4Q25"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "4Q25",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "This situation is likely to drive prices upward in 4Q25"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2026",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "supply shortages in 2026 are becoming increasingly apparent"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "second half of 2025",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "demand for enterprise SSDs is growing rapidly"
+   }
+  ],
+  "companies_named": [
+   "SanDisk",
+   "Micron",
+   "NVIDIA",
+   "YMTC"
+  ],
+  "summary": "TrendForce expects NAND Flash contract prices to rise 5\u201310% in 4Q25 on strong enterprise SSD demand and tightening supply amid HDD shortages."
+ }
+}

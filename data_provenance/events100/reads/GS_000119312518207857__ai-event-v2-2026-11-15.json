@@ -1,0 +1,25 @@
+{
+ "event_type": "financing or capital return",
+ "material": 0.4,
+ "fcf_outlook": 0.2,
+ "uncertainty": -0.3,
+ "own_stock": 0.4,
+ "market": 0.05,
+ "affected": [
+  {
+   "company": "MS",
+   "relation": "peer",
+   "direction": 0.2,
+   "reason": "Fed CCAR approval signals sector-wide capital return clearance"
+  },
+  {
+   "company": "JPM",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "positive read-through on bank capital plans"
+  }
+ ],
+ "evidence": "its 2018 capital plan, conditioned upon the firm returning not more than $6.3 billion of capital beginning in the third quarter of 2018",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

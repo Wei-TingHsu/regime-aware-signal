@@ -1,0 +1,92 @@
+{
+ "key": "TXN_2010-02-23",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2009-12-31",
+  "revenue_usd_millions": 10750,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "Wireless products (basebands, applications processors, connectivity) sold mainly into cell phones",
+    "share_of_revenue_pct": 25,
+    "share_is": "stated in the report",
+    "evidence": "Sales of Wireless products generated about 25 percent of our revenue in 2009"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "Analog, Embedded Processing and Other products used in body, chassis, powertrain and safety systems",
+    "share_of_revenue_pct": 6,
+    "share_is": "stated in the report",
+    "evidence": "Automotive (6% of product revenue)"
+   },
+   {
+    "market": "hard disk drives",
+    "product_in_report": "Computing end-market products including hard disk drives",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Computing (23% of product revenue) ... Hard disk drives"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "Computing end-market products including notebooks, netbooks, desktop computers and servers",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Notebooks, netbooks, desktop computers and servers"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Computing end-market products including notebooks and desktop computers",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Notebooks, netbooks, desktop computers and servers"
+   },
+   {
+    "market": "displays and panels",
+    "product_in_report": "DLP products primarily used in projectors to create high-definition images",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "DLP\u00ae products (primarily used in projectors to create high-definition images)"
+   },
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Communications infrastructure equipment using mobile connectivity and Embedded Processing products",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Phones and infrastructure equipment ... Mobile connectivity solutions"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Analog, Embedded Processing, and Other segment semiconductors (DSPs, microcontrollers, power management, DLP, RISC, ASICs) and calculators sold across many end markets",
+    "share_of_revenue_pct": 69,
+    "share_is": "computed from stated figures",
+    "evidence": "Sales to our Analog segment\u2019s nearly 80,000 customers generated about 40 percent of our revenue"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "External foundries supplying fabricated wafers for advanced logic manufacturing",
+    "share_of_cost_pct": 55,
+    "share_is": "stated in the report",
+    "evidence": "external foundries provided about 55 percent of the fabricated wafers for our advanced logic manufacturing needs"
+   },
+   {
+    "market": "semiconductor equipment",
+    "what": "Equipment installed for new 300-millimeter analog wafer fabrication facility",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we began installing equipment in the industry\u2019s first 300-millimeter analog wafer factory"
+   },
+   {
+    "market": "other",
+    "what": "Materials, parts and supplies purchased from numerous suppliers, including sole-source suppliers",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "We purchase materials, parts and supplies from a number of suppliers"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "TI's product lines (Analog, Embedded Processing, Wireless, Other) do not map cleanly to the specified product-market list; most revenue shares for computing-related end uses (servers, PCs, HDDs, displays) are not individually quantified, so many entries use null or estimated shares."
+ }
+}

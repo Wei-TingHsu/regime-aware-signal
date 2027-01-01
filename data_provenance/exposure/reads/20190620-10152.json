@@ -1,0 +1,51 @@
+{
+ "key": "20190620-10152",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -20,
+    "period": "1H19 (two quarters)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "average NAND flash contract price has already fallen by nearly 20% QoQ for two quarters straight"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "3Q19",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "demand will still see improvements in 3Q looking forward"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -10,
+    "period": "3Q19",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "narrow the decline of contract prices from that of the previous two quarters to about 10% QoQ"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -2.5,
+    "period": "coming months",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "declines for the months to come are expected to remain within 5% QoQ"
+   }
+  ],
+  "companies_named": [],
+  "summary": "TrendForce reports NAND flash contract prices fell ~20% QoQ in 1H19; forecasts smaller declines (~10% QoQ) for eMMC/UFS and SSDs in 3Q, wafer prices within 5%."
+ }
+}

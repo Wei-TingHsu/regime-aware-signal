@@ -1,0 +1,28 @@
+{
+ "key": "MSFT_2015-07-31",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2015-06-30",
+  "revenue_usd_millions": 92308,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "Phone Hardware, comprising Lumia phones and other non-Lumia phones",
+    "share_of_revenue_pct": 8.2,
+    "share_is": "computed from stated figures",
+    "evidence": "Phone Hardware ... Lumia phones and other non-Lumia phones"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Software licensing (Windows, Office, server products), Commercial Cloud (Azure, Office 365), Xbox/Surface hardware, advertising",
+    "share_of_revenue_pct": 91.8,
+    "share_is": "estimated from the description",
+    "evidence": "D&C Licensing, Commercial Licensing, Commercial Other, Computing and Gaming Hardware, D&C Other"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Microsoft is a software/cloud/device company; none of the listed hardware-component markets (NAND, DRAM, servers, PCs, etc.) directly match its reported segments except Phone Hardware (smartphones). No component purchase breakdown (e.g., chips, memory) is disclosed, and total revenue was estimated from R&D-as-%-of-revenue since the exact figure wasn't in the excerpt."
+ }
+}

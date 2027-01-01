@@ -1,0 +1,25 @@
+{
+ "event_type": "routine or administrative",
+ "material": 0.1,
+ "fcf_outlook": -0.05,
+ "uncertainty": 0.05,
+ "own_stock": -0.05,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "SYF",
+   "relation": "peer",
+   "direction": -0.05,
+   "reason": "rising credit card charge-offs sector-wide"
+  },
+  {
+   "company": "DFS",
+   "relation": "peer",
+   "direction": -0.05,
+   "reason": "comparable consumer credit exposure"
+  }
+ ],
+ "evidence": "Domestic credit card net charge-off rate 4.16%, 30+ day delinquency 3.66%",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

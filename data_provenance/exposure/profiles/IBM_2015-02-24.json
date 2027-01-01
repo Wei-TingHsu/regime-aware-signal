@@ -1,0 +1,35 @@
+{
+ "key": "IBM_2015-02-24",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2014-12-31",
+  "revenue_usd_millions": null,
+  "sells": [
+   {
+    "market": "general servers",
+    "product_in_report": "Servers: a range of high-performance systems ... System z ... and Power Systems",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Servers: ... System z ... and Power Systems, a system designed ... for big data"
+   },
+   {
+    "market": "hard disk drives",
+    "product_in_report": "Storage: ... disk and tape storage systems and Flash storage and solutions",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "a broad range of software defined storage solutions, disk and tape storage systems and Flash storage"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Global Technology Services, Global Business Services, Software (middleware/operating systems), and Global Financing",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "major operations consists of five business segments ... Global Services ... Software, Systems and Technology and Global Financing"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "IBM's 10-K text provided is mostly narrative business description; it lacks segment revenue figures, product-level cost data, or commodity-market pricing language, so most product markets in the list (memory, foundry, AI servers, PCs, smartphones, etc.) are unsupported. Only server and storage hardware lines loosely map; remaining revenue (services, software, financing) is classified as 'other' with no stated shares."
+ }
+}

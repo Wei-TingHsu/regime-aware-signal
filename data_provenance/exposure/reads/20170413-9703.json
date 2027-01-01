@@ -1,0 +1,55 @@
+{
+ "key": "20170413-9703",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 12.5,
+    "period": "2Q17 vs 1Q17",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "average contract price of 4GB DDR4 modules will go up by about 12.5% compared with the first quarter"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 12.5,
+    "period": "2Q17 sequential, server DRAM",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "prices of server DRAM products for the second quarter are projected to rise by 10~15% sequentially on average"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 5,
+    "period": "2Q17 vs 1Q17, mobile memory",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "mobile memory products will have the smallest price increase... estimated at under 5% from the preceding quarter"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 5,
+    "period": "2Q17 vs 1Q17, eMCP products",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "prices of eMCP products are expected to go up by around 5% versus the first quarter due to... NAND Flash shortage"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Micron",
+   "SK Hynix"
+  ],
+  "summary": "TrendForce forecasts DRAM prices rising across PC, server, and mobile segments in Q2 2017 due to tight supply from delayed sub-20nm production ramp-ups."
+ }
+}

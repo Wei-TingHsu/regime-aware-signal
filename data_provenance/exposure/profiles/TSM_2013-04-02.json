@@ -1,0 +1,43 @@
+{
+ "key": "TSM_2013-04-02",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2012-12-31",
+  "revenue_usd_millions": 17117,
+  "sells": [
+   {
+    "market": "foundry wafers, leading edge",
+    "product_in_report": "28-nanometer wafer revenue",
+    "share_of_revenue_pct": 12,
+    "share_is": "stated in the report",
+    "evidence": "28-nanometer ... 12% [of] total wafer revenue"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "product_in_report": "40/45-nanometer through >=0.5 micron wafer revenue",
+    "share_of_revenue_pct": 88,
+    "share_is": "computed from stated figures",
+    "evidence": "40/45-nanometer 27%, 65-nanometer 23%, 90-nanometer 9%, ... 0.5 micron 2%"
+   }
+  ],
+  "buys": [
+   {
+    "market": "semiconductor equipment",
+    "what": "scanners, cleaners, etchers, implanters and other fabrication equipment purchases for capacity expansion",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "capital expenditures in 2012 were NT$246,137 million (US$8,322 million)"
+   },
+   {
+    "market": "other",
+    "what": "raw materials: silicon wafers, chemicals, gases and precious metals",
+    "share_of_cost_pct": 13.6,
+    "share_is": "stated in the report",
+    "evidence": "Raw materials costs constituted 13.0%, 12.6% and 13.6% of our net sales in 2010, 2011 and 2012"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "TSMC is a pure-play foundry selling manufacturing services, not commodity products; node-based revenue split used to approximate leading-edge vs mature-node shares, a judgment not explicitly labeled as such in the report."
+ }
+}

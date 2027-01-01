@@ -1,0 +1,64 @@
+{
+ "key": "NVDA_2020-02-20",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2020-01-26",
+  "revenue_usd_millions": 10918,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Gaming revenue (GeForce desktop/notebook GPUs and SoCs for gaming platforms)",
+    "share_of_revenue_pct": 50.5,
+    "share_is": "computed from stated figures",
+    "evidence": "Gaming revenue was $5.52 billion, down 12% from a year ago, reflecting lower sales of GeForce desktop GPUs"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Professional Visualization revenue (Quadro GPUs for workstations)",
+    "share_of_revenue_pct": 11.1,
+    "share_is": "computed from stated figures",
+    "evidence": "Professional Visualization revenue was $1.21 billion, up 7% from a year ago, reflecting strength in desktop and notebook workstations"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "product_in_report": "Data Center revenue (Tesla, GRID and DGX for AI and accelerated computing)",
+    "share_of_revenue_pct": 27.3,
+    "share_is": "computed from stated figures",
+    "evidence": "Data Center revenue, which includes Tesla, GRID and DGX, increased by 2%, driven by vertical industry growth"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive revenue (AI cockpit solutions and DRIVE platform)",
+    "share_of_revenue_pct": 6.4,
+    "share_is": "computed from stated figures",
+    "evidence": "Automotive revenue was $700 million, up 9% from a year ago, reflecting growth in AI cockpit solutions"
+   },
+   {
+    "market": "other",
+    "product_in_report": "OEM & Other revenue",
+    "share_of_revenue_pct": 4.6,
+    "share_is": "computed from stated figures",
+    "evidence": "OEM and Other revenue was $505 million, down 34% from a year ago, primarily due to the absence of cryptocurrency-specific product sales"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "semiconductor wafers purchased from TSMC and Samsung Electronics",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "we utilize industry-leading suppliers, such as Taiwan Semiconductor Manufacturing Company Limited and Samsung Electronics Co. Ltd, to produce our semiconductor wafers"
+   },
+   {
+    "market": "DRAM",
+    "what": "memory purchased from Micron, Samsung Semiconductor, and SK Hynix",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "we purchase substrates from... and memory from Micron Technology, Samsung Semiconductor, Inc., and SK Hynix"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Revenue split by market platform is explicit; cost-of-revenue breakdown by input (wafers, memory) is not quantified, so buy-side shares are unavailable; some product lines (Professional Visualization, OEM&Other) don't map cleanly to listed markets."
+ }
+}

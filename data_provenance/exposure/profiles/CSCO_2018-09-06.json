@@ -1,0 +1,57 @@
+{
+ "key": "CSCO_2018-09-06",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2018-07-28",
+  "revenue_usd_millions": 49330,
+  "sells": [
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Infrastructure Platforms (switching, routing, wireless, data center)",
+    "share_of_revenue_pct": 57.3,
+    "share_is": "computed from stated figures",
+    "evidence": "Infrastructure Platforms $28,270 ... core networking offerings related to switching, routing, wireless, and the data center"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Applications (collaboration, IoT, analytics) and Security products",
+    "share_of_revenue_pct": 14.9,
+    "share_is": "computed from stated figures",
+    "evidence": "Applications $5,035 ... Security $2,353 ... collaboration offerings ... IoT and analytics software"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Other Products, including SPVSS (Service Provider Video Software and Solutions)",
+    "share_of_revenue_pct": 2.1,
+    "share_is": "computed from stated figures",
+    "evidence": "Other Products $1,050 ... driven by a decrease in revenue from Service Provider Video Software and Solutions"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Technical support and advanced services",
+    "share_of_revenue_pct": 25.6,
+    "share_is": "stated in the report",
+    "evidence": "Service ... Percentage of revenue 25.6%"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "contract manufacturers and suppliers purchase commitments; component costs",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "increase in the costs of certain components which are currently constrained"
+   },
+   {
+    "market": "other",
+    "what": "memory components",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "adversely impacted by an increase in the cost of certain memory components"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Cisco sells networking/enterprise IT hardware and software, not commodity semiconductor or hardware products matching the given market list well; revenue breakdown uses company-specific product categories (Infrastructure Platforms, Applications, Security, Other), mapped loosely to 'networking and optical parts' and 'other'. No clear match to listed hardware/semiconductor markets for 'buys'."
+ }
+}

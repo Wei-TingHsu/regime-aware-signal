@@ -1,0 +1,35 @@
+{
+ "key": "20130913-7802",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "at least two months",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "WIP reconfiguration and manufacturing delays...will likely impact at least two months\u2019\u2014or roughly 260K\u2019s\u2014worth of wafer production"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 20,
+    "period": "up to this point",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "first statement",
+    "evidence": "the spot prices have up to this point managed to rise by an estimated higher than 20%"
+   }
+  ],
+  "companies_named": [
+   "SK Hynix",
+   "Samsung",
+   "Micron"
+  ],
+  "summary": "Fire at SK Hynix's Wuxi plant cuts DRAM wafer supply for months; spot prices already up over 20%, benefiting Samsung and Micron."
+ }
+}

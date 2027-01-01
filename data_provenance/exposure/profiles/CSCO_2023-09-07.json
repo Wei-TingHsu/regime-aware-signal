@@ -1,0 +1,28 @@
+{
+ "key": "CSCO_2023-09-07",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2023-07-29",
+  "revenue_usd_millions": 56998,
+  "sells": [
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Secure, Agile Networks (switching, enterprise routing, wireless, compute) and Internet for the Future (routed optical networking, 5G, silicon, and optics)",
+    "share_of_revenue_pct": 60.4,
+    "share_is": "computed from stated figures",
+    "evidence": "Secure, Agile Networks $29,105... Internet for the Future $5,306... Total $56,998"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Collaboration, End-to-End Security, Optimized Application Experiences, Other Products, and Services",
+    "share_of_revenue_pct": 39.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Collaboration $4,052... End-to-End Security $3,859... Services $13,856"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Report discloses only internal product-category revenue (networking/security/collaboration/software) and generic 'component' and 'commodity' cost pressures; it gives no breakdown tying purchases to specific semiconductor, memory, or hardware input markets, so buys cannot be populated with confidence."
+ }
+}

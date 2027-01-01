@@ -1,0 +1,50 @@
+{
+ "key": "NVDA_2011-03-16",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2011-01-30",
+  "revenue_usd_millions": 3543.309,
+  "sells": [
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "GeForce discrete and chipset products which support desktop and notebook PCs, plus memory products",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "GeForce discrete and chipset products that support desktop and notebook PCs, plus memory products."
+   },
+   {
+    "market": "other",
+    "product_in_report": "Quadro professional workstation products and Tesla high-performance computing products",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "PSB is comprised of our Quadro professional workstation products ... including our Tesla high-performance computing products."
+   },
+   {
+    "market": "smartphones",
+    "product_in_report": "Tegra mobile products supporting tablets, smartphones, PMPs, internet television, automotive navigation",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Tegra mobile products that support smartphones, smartbooks, tablets, personal media players ... automotive navigation"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "semiconductor wafers purchased from TSMC and UMC",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we utilize industry-leading suppliers, such as ... TSMC, and ... UMC, to produce our semiconductor wafers."
+   },
+   {
+    "market": "other",
+    "what": "substrates purchased from Nanya, Ibiden, and Unimicron",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "We purchase substrates from Nanya Technology Corporation, Ibiden Co., Ltd. and Unimicron Technology Corporation."
+   }
+  ],
+  "priced_by_market": false,
+  "note": "No FY2011 segment revenue split or COGS breakdown by product was found in the provided text; market mappings (e.g., GPU\u2192PCs/notebooks, Tegra\u2192smartphones) are approximate since NVIDIA's own categories don't align exactly with the listed markets."
+ }
+}

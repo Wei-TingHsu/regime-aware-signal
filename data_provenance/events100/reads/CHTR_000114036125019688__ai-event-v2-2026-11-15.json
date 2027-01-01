@@ -1,0 +1,31 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.85,
+ "fcf_outlook": 0.1,
+ "uncertainty": 0.7,
+ "own_stock": -0.2,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "CMCSA",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "larger combined Charter-Cox scale in broadband/cable"
+  },
+  {
+   "company": "AMZN",
+   "relation": "customer",
+   "direction": 0.0,
+   "reason": "potential cloud/IT services overlap with Cox managed IT unit"
+  },
+  {
+   "company": "GOOG",
+   "relation": "peer",
+   "direction": 0.0,
+   "reason": "broadband infrastructure competitor in select markets"
+  }
+ ],
+ "evidence": "Cox Parent will own approximately 23% of the combined entity\u2019s common shares outstanding, on an as-exchanged, as-converted basis. The combined entity will assume Cox\u2019s approximately $12 billion in outstanding debt.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

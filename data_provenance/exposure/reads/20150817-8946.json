@@ -1,0 +1,45 @@
+{
+ "key": "20150817-8946",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 7.7,
+    "period": "Q2 2015 vs Q1 2015",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "global mobile DRAM revenue reached US$3.851 billion in the second quarter, a 7.7% increase versus the prior period"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -15,
+    "period": "July 2015",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "The average contract price fell considerably by 15% in July"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -30,
+    "period": "third quarter 2015",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the decline is forecast to approach 30% in the third quarter"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron"
+  ],
+  "summary": "Mobile DRAM revenue rose 7.7% in Q2 while PC DRAM contract prices fell 15% in July, with a 30% drop forecast for Q3."
+ }
+}

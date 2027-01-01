@@ -1,0 +1,59 @@
+{
+ "key": "20081211-6984",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "PCs and notebooks",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 100,
+    "period": "2009",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Shipment for Low Cost PC in 2009 will double and is estimated to reach 22.7M"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": -60,
+    "period": "1H08 to 2009",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "SSD penetration rate in Low Cost PC market dropped from 70% in 1H08, 18% in 2H08 to roughly 10%"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "Q408",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the NAND flash Q408 demand will be under expectation and slow season effect will last until 1Q09"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2009",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the NAND Flash market will still face oversupply due to weak demand"
+   }
+  ],
+  "companies_named": [
+   "Microsoft",
+   "Lenovo",
+   "Sony",
+   "ASUS",
+   "Acer",
+   "DELL",
+   "HP"
+  ],
+  "summary": "DRAMeXchange sees Low Cost PC shipments doubling in 2009, SSD penetration collapsing, and NAND flash demand weak amid ongoing oversupply."
+ }
+}

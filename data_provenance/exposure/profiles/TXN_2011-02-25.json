@@ -1,0 +1,71 @@
+{
+ "key": "TXN_2011-02-25",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2010-12-31",
+  "revenue_usd_millions": 14000,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "Wireless products (connectivity, OMAP applications processors, baseband), largely sold into cell phones",
+    "share_of_revenue_pct": 21,
+    "share_is": "stated in the report",
+    "evidence": "Sales of Wireless products generated about $3 billion, or 21 percent of our revenue, in 2010"
+   },
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Communications infrastructure equipment applications (phones and infrastructure equipment end market)",
+    "share_of_revenue_pct": 21,
+    "share_is": "estimated from the description",
+    "evidence": "Communications (42% of product revenue)... Phones and infrastructure equipment"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Computing end market: printers, hard disk drives, monitors, notebooks, desktops, servers, tablets",
+    "share_of_revenue_pct": 22,
+    "share_is": "stated in the report",
+    "evidence": "Computing (22% of product revenue)... Notebooks, netbooks, desktop computers and servers"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive end market: body, chassis, powertrain, safety, entertainment systems",
+    "share_of_revenue_pct": 8,
+    "share_is": "stated in the report",
+    "evidence": "Automotive (8% of product revenue)"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Industrial, Consumer Electronics, Education end markets; calculators, DLP, ASICs, royalties",
+    "share_of_revenue_pct": 28,
+    "share_is": "computed from stated figures",
+    "evidence": "Industrial (14%)... Consumer Electronics (11%)... Education (3% of product revenue)"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "Advanced logic wafers sourced from external foundries",
+    "share_of_cost_pct": 25,
+    "share_is": "stated in the report",
+    "evidence": "We source about 25 percent of our wafers from external foundries... vast majority...for advanced logic wafers"
+   },
+   {
+    "market": "semiconductor equipment",
+    "what": "Wafer fabrication facilities and manufacturing equipment purchased/installed",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "purchase and installation of analog wafer manufacturing equipment...at very cost-effective pricing"
+   },
+   {
+    "market": "other",
+    "what": "Assembly/test subcontractor services and general materials, parts and supplies",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we selectively use subcontractors to supplement our assembly/test capacity"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "TI's 2010 business (analog, embedded processing, wireless, calculators) maps poorly to the given memory/foundry/server market list; shares are inferred from TI's own segment/end-market percentages, not from the listed external markets directly."
+ }
+}

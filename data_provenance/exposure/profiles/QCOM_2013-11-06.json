@@ -1,0 +1,43 @@
+{
+ "key": "QCOM_2013-11-06",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2013-09-29",
+  "revenue_usd_millions": 24866,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "QCT integrated circuits and system software (MSM, Snapdragon) sold to manufacturers of mobile phones, tablets, etc.",
+    "share_of_revenue_pct": 67,
+    "share_is": "stated in the report",
+    "evidence": "QCT revenues comprised 67%...of total consolidated revenues in fiscal 2013"
+   },
+   {
+    "market": "other",
+    "product_in_report": "QTL licensing of CDMA/OFDMA patent rights (license fees and royalties)",
+    "share_of_revenue_pct": 30,
+    "share_is": "stated in the report",
+    "evidence": "QTL $7,554 million, As a percent of total 30%"
+   },
+   {
+    "market": "other",
+    "product_in_report": "QWI (Omnitracs, QIS, QGOV, QRS services and hardware)",
+    "share_of_revenue_pct": 2,
+    "share_is": "stated in the report",
+    "evidence": "QWI $613 million, As a percent of total 2%"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "silicon wafers/integrated circuits purchased from foundries under fabless production model",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we do not own or operate foundries for the production of silicon wafers from which our integrated circuits are made"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Segment revenue split (QCT/QTL/QWI) is stated, but QCT revenue mixes smartphones with tablets, laptops, networking and wired devices without further breakdown; no cost-of-goods breakdown by product market is given."
+ }
+}

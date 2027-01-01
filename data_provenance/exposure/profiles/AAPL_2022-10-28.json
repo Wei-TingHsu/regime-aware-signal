@@ -1,0 +1,57 @@
+{
+ "key": "AAPL_2022-10-28",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2022-09-24",
+  "revenue_usd_millions": 394328,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "iPhone",
+    "share_of_revenue_pct": 52.1,
+    "share_is": "computed from stated figures",
+    "evidence": "iPhone $205,489 ... Total net sales $394,328"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "Mac",
+    "share_of_revenue_pct": 10.2,
+    "share_is": "computed from stated figures",
+    "evidence": "Mac is the Company's line of personal computers... $40,177"
+   },
+   {
+    "market": "other",
+    "product_in_report": "iPad (multipurpose tablets)",
+    "share_of_revenue_pct": 7.4,
+    "share_is": "computed from stated figures",
+    "evidence": "iPad is the Company's line of multipurpose tablets... $29,292"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Wearables, Home and Accessories",
+    "share_of_revenue_pct": 10.5,
+    "share_is": "computed from stated figures",
+    "evidence": "Wearables, Home and Accessories net sales $41,241"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Services (advertising, AppleCare, cloud, digital content, payment)",
+    "share_of_revenue_pct": 19.8,
+    "share_is": "computed from stated figures",
+    "evidence": "Services net sales $78,129"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "components (custom and commodity) for smartphones, personal computers, tablets, wearables",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "components... are at times subject to industry-wide shortage and significant commodity pricing fluctuations"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Report discloses revenue only by product category (iPhone, Mac, iPad, Wearables, Services) and geographic segment, not by component input markets like NAND, DRAM, or foundry wafers; no cost breakdown by supplier market given."
+ }
+}

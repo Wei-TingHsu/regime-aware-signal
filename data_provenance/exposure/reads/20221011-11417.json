@@ -1,0 +1,47 @@
+{
+ "key": "20221011-11417",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": null,
+    "period": "year by year (long term)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "average DRAM capacity of whole servers will increase year by year as applications become more diverse"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "coming years",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "in terms of the annual growth rate of DRAM consumption on servers, growth will slow"
+   },
+   {
+    "market": "other",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": null,
+    "period": "future, as CXL adoption rises",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Montage, Marvell, Microchip revenue expected to ascend again due to the rise of CXL"
+   }
+  ],
+  "companies_named": [
+   "Montage",
+   "Marvell",
+   "Microchip",
+   "Intel",
+   "AMD"
+  ],
+  "summary": "TrendForce expects CXL memory expanders to modestly boost server DRAM capacity but slow DRAM demand growth; CXL controller makers\u2019 revenue seen rising."
+ }
+}

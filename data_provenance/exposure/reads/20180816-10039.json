@@ -1,0 +1,55 @@
+{
+ "key": "20180816-10039",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -20,
+    "period": "2019 (YoY)",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "overall DRAM price decline at a rate of 15~25% YoY"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2019",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the bit supply growth in the whole industry will be greater than demand growth"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2019",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "bit supply growth in the whole industry will be greater than demand growth"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 7.5,
+    "period": "4Q18 (QoQ)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "production volume of smartphones in 4Q18 is expected to grow by 5~10% QoQ"
+   }
+  ],
+  "companies_named": [
+   "SK Hynix",
+   "Micron",
+   "Samsung"
+  ],
+  "summary": "TrendForce expects DRAM prices to weaken in 4Q18 and fall 15-25% YoY in 2019 as supply outgrows demand; smartphone output to rise."
+ }
+}

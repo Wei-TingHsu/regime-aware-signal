@@ -1,0 +1,63 @@
+{
+ "key": "AMZN_2024-02-02",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2023-12-31",
+  "revenue_usd_millions": 574785,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Online stores",
+    "share_of_revenue_pct": 40.3,
+    "share_is": "computed from stated figures",
+    "evidence": "Online stores (1) $231,872"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Third-party seller services",
+    "share_of_revenue_pct": 24.4,
+    "share_is": "computed from stated figures",
+    "evidence": "Third-party seller services (3) $140,053"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Advertising services",
+    "share_of_revenue_pct": 8.2,
+    "share_is": "computed from stated figures",
+    "evidence": "Advertising services (4) $46,906"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Subscription services",
+    "share_of_revenue_pct": 7.0,
+    "share_is": "computed from stated figures",
+    "evidence": "Subscription services (5) $40,209"
+   },
+   {
+    "market": "other",
+    "product_in_report": "AWS (compute, storage, database, and other services)",
+    "share_of_revenue_pct": 15.8,
+    "share_is": "computed from stated figures",
+    "evidence": "AWS segment consists of amounts earned from global sales of compute, storage, database, and other services"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Physical stores",
+    "share_of_revenue_pct": 3.5,
+    "share_is": "computed from stated figures",
+    "evidence": "Physical stores (2) $20,030"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Other",
+    "share_of_revenue_pct": 0.9,
+    "share_is": "computed from stated figures",
+    "evidence": "Other (6) $4,958"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Amazon is a diversified retailer/cloud provider, not a semiconductor or hardware manufacturer; none of its disclosed revenue lines map to the listed hardware/chip product markets, so all are classified as 'other'. The report gives no breakdown of purchases of chips, servers, or equipment, so no buys could be supported by the text."
+ }
+}

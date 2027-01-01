@@ -1,0 +1,77 @@
+{
+ "key": "CSCO_2012-09-12",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2012-07-28",
+  "revenue_usd_millions": 46061,
+  "sells": [
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Switching (fixed, modular, storage)",
+    "share_of_revenue_pct": 31.6,
+    "share_is": "computed from stated figures",
+    "evidence": "Switching ... Percentage of net product sales 40.0%"
+   },
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "NGN Routing (high-end, mid/low-end routers, optical)",
+    "share_of_revenue_pct": 18.3,
+    "share_is": "computed from stated figures",
+    "evidence": "NGN Routing ... Percentage of net product sales 23.2%"
+   },
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Wireless (Cisco Unified Wireless Network)",
+    "share_of_revenue_pct": 3.7,
+    "share_is": "computed from stated figures",
+    "evidence": "Wireless ... Percentage of net product sales 4.7%"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "Data Center (Cisco Unified Computing System)",
+    "share_of_revenue_pct": 2.8,
+    "share_is": "computed from stated figures",
+    "evidence": "sales of Data Center products increased by 87% ... Cisco Unified Computing System products"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Collaboration (unified communications, TelePresence)",
+    "share_of_revenue_pct": 9.0,
+    "share_is": "computed from stated figures",
+    "evidence": "Collaboration ... Percentage of net product sales 11.4%"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Service Provider Video (cable, set-top boxes, video systems)",
+    "share_of_revenue_pct": 8.4,
+    "share_is": "computed from stated figures",
+    "evidence": "Service Provider Video ... Percentage of net product sales 10.6%"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Security products",
+    "share_of_revenue_pct": 2.9,
+    "share_is": "computed from stated figures",
+    "evidence": "Security ... Percentage of net product sales 3.7%"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Other Products (Linksys, emerging tech)",
+    "share_of_revenue_pct": 2.2,
+    "share_is": "computed from stated figures",
+    "evidence": "Other ... Percentage of net product sales 2.8%"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Service revenue (technical support, advanced services)",
+    "share_of_revenue_pct": 21.1,
+    "share_is": "stated in the report",
+    "evidence": "Service 9,735 ... Percentage of net sales 21.1%"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Report gives detailed product-category revenue splits but no breakdown of purchased components (e.g., semiconductors, memory) by market; buy-side mapping not supported by text."
+ }
+}

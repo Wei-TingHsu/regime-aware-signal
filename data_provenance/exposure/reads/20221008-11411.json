@@ -1,0 +1,73 @@
+{
+ "key": "20221008-11411",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "future",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "it will all have a negative impact on the future purchase order status of TSMC's 7nm and 5nm processes"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "future",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "This move will greatly restrict or delay the sustainable development of China's DRAM sector"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "flat",
+    "change_pct": 13,
+    "period": "current",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "The factory accounts for approximately 13% of the world's total DRAM production capacity"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "future",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the import of NAND production equipment into China will be further restricted in the future"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "future",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "will greatly limit non-Chinese customers\u2019 adoption and consideration of YMTC"
+   }
+  ],
+  "companies_named": [
+   "SMIC",
+   "HuaHong Group",
+   "TSMC",
+   "TSMC Nanjing",
+   "NVIDIA",
+   "AMD",
+   "CXMT",
+   "SK hynix",
+   "YMTC",
+   "Samsung",
+   "Solidigm"
+  ],
+  "summary": "New U.S. export restrictions extend from logic ICs to DRAM (\u226418nm) and NAND (\u2265128-layer), curbing China's chip supply and foundry demand."
+ }
+}

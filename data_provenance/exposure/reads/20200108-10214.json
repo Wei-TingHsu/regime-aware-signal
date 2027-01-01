@@ -1,0 +1,43 @@
+{
+ "key": "20200108-10214",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 2.5,
+    "period": "1Q20",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "adjusting the 1Q20 DRAM contract price forecast...to \u201cslightly trending upward\u201d"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 13,
+    "period": "2020",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "The YoY growth of the total DRAM bit output in 2020 is still projected to be less than 13%"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "1Q20",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "the recent tightening of supply in the NAND Flash market is helping to prop up prices of eMCP products"
+   }
+  ],
+  "companies_named": [
+   "Samsung"
+  ],
+  "summary": "TrendForce raises 1Q20 DRAM contract price outlook to slightly upward amid tight supply and Samsung power outage; NAND supply also tightening."
+ }
+}

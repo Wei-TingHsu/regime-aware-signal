@@ -1,0 +1,65 @@
+{
+ "key": "20190628-10154",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "3Q19",
+    "kind": "forecast",
+    "against_its_earlier_view": "raised",
+    "evidence": "TrendForce now expects some impetus for suppliers to raise quotes on 2D NAND products in 3Q19"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "3Q19",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "the downswing in prices of 3D NAND products will moderate somewhat in 3Q19"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "4Q19",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "TrendForce predicts that contract prices will trend flat or drop slightly"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": -10,
+    "period": "not specified",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "lowered",
+    "evidence": "Micron's recent decision to make larger cuts to its NAND Flash wafer production capacity (now by 10%"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "3Q19",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "impacted approximately 6 exabytes (EB) of its NAND Flash wafer availability... felt mainly in the third calendar quarter"
+   }
+  ],
+  "companies_named": [
+   "Toshiba Memory Corp.",
+   "Western Digital",
+   "Micron"
+  ],
+  "summary": "Power outage at Toshiba/WD Yokkaichi fab and Micron capacity cuts expected to push 2D NAND prices up, slow 3D NAND price declines in 3Q19."
+ }
+}

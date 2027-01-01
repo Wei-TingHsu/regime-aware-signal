@@ -1,0 +1,50 @@
+{
+ "key": "TSM_2014-04-14",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2013-12-31",
+  "revenue_usd_millions": 20111,
+  "sells": [
+   {
+    "market": "foundry wafers, leading edge",
+    "product_in_report": "28-nanometer wafer revenue (most advanced node for volume production in 2013)",
+    "share_of_revenue_pct": 28.2,
+    "share_is": "computed from stated figures",
+    "evidence": "28-nanometer 30% ... of total wafer revenue; wafer revenue was $560,685.2 million of $597,024.2 million total"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "product_in_report": "40/45-nm, 65-nm, 90-nm, 0.11/0.13, 0.15, 0.18, 0.25, 0.35, \u22650.5 micron wafer revenue",
+    "share_of_revenue_pct": 65.7,
+    "share_is": "computed from stated figures",
+    "evidence": "40/45-nanometer 20%, 65-nanometer 16%, 90-nanometer 8%... of total wafer revenue"
+   },
+   {
+    "market": "other",
+    "product_in_report": "mask making, design, royalty income, and other non-wafer services",
+    "share_of_revenue_pct": 6.1,
+    "share_is": "computed from stated figures",
+    "evidence": "Total wafer revenue excludes revenue associated with mask making, design, royalty income, etc."
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "silicon wafers, chemicals, gases and various types of precious metals",
+    "share_of_cost_pct": 12.5,
+    "share_is": "stated in the report",
+    "evidence": "Raw materials costs constituted 13.6% and 12.5% of our net revenue in 2012 and 2013"
+   },
+   {
+    "market": "semiconductor equipment",
+    "what": "scanners, cleaners and track equipment, etchers, furnaces, implanters, sputterers, CVD equipment, testers and probers",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "principal pieces of equipment used by us to manufacture semiconductors are scanners, cleaners...testers and probers"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "TSMC is a pure-play foundry; revenue split by wafer technology node, not by end-market (smartphones, PCs, etc.), so leading-edge/mature shares are estimated proxies based on node breakdown only."
+ }
+}

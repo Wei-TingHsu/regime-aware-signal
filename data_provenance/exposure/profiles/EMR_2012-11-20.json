@@ -1,0 +1,57 @@
+{
+ "key": "EMR_2012-11-20",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2012-09-30",
+  "revenue_usd_millions": null,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Process Management - measurement, control and diagnostic capabilities for automated industrial processes",
+    "share_of_revenue_pct": 31,
+    "share_is": "stated in the report",
+    "evidence": "Percentage sales by segment in 2012 were Process Management, 31 percent"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Industrial Automation - integrated manufacturing solutions (motors, drives, power transmission, fluid controls)",
+    "share_of_revenue_pct": 21,
+    "share_is": "stated in the report",
+    "evidence": "Industrial Automation, 21 percent"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Network Power - power conditioning, UPS, precision cooling, data center infrastructure management",
+    "share_of_revenue_pct": 25,
+    "share_is": "stated in the report",
+    "evidence": "Network Power, 25 percent"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Climate Technologies - air conditioning and refrigeration technology",
+    "share_of_revenue_pct": 15,
+    "share_is": "stated in the report",
+    "evidence": "Climate Technologies, 15 percent"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Commercial & Residential Solutions - tools, storage, and appliance solutions",
+    "share_of_revenue_pct": 8,
+    "share_is": "stated in the report",
+    "evidence": "Commercial & Residential Solutions, 8 percent"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "steel, copper, cast iron, electronics, rare earth metals, aluminum and brass",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "Emerson's major requirements for basic raw materials include steel, copper, cast iron, electronics, rare earth metals, aluminum and brass"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Emerson is a diversified industrial conglomerate (process automation, industrial motors/drives, data-center power/cooling, HVAC/refrigeration, tools/storage); none of the listed tech/semiconductor product markets apply, so all segments and inputs are categorized as 'other'. No consolidated revenue dollar figure appears in the provided text."
+ }
+}

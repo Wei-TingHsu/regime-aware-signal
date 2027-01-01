@@ -1,0 +1,31 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.6,
+ "fcf_outlook": 0.1,
+ "uncertainty": 0.5,
+ "own_stock": -0.2,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "Aerojet Rocketdyne",
+   "relation": "supplier",
+   "direction": 0.6,
+   "reason": "acquired at premium, $56/share cash"
+  },
+  {
+   "company": "NOC",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "rival propulsion integration could gain edge if antitrust blocks deal"
+  },
+  {
+   "company": "RTX",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "peer missile defense supplier may benefit from regulatory pushback"
+  }
+ ],
+ "evidence": "Lockheed Martin expects to fund the Merger with a combination of cash on hand and new debt issuances.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

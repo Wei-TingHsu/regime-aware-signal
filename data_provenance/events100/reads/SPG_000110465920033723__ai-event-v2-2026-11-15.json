@@ -1,0 +1,25 @@
+{
+ "event_type": "financing or capital return",
+ "material": 0.55,
+ "fcf_outlook": -0.2,
+ "uncertainty": 0.6,
+ "own_stock": -0.3,
+ "market": -0.1,
+ "affected": [
+  {
+   "company": "O",
+   "relation": "peer",
+   "direction": -0.2,
+   "reason": "mall/retail REIT peer facing same COVID liquidity stress"
+  },
+  {
+   "company": "SPG",
+   "relation": "peer",
+   "direction": 0,
+   "reason": "n/a"
+  }
+ ],
+ "evidence": "a $2.0 billion delayed-draw term loan facility ... for a total aggregate size of $7.0 billion for the Facilities",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

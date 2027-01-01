@@ -1,0 +1,21 @@
+{
+ "key": "AMZN_2026-02-06",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2025-12-31",
+  "revenue_usd_millions": 716924,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Online stores, Physical stores, Third-party seller services, Advertising services, Subscription services, AWS compute/storage/database services, Other",
+    "share_of_revenue_pct": 100,
+    "share_is": "computed from stated figures",
+    "evidence": "Net sales: Online stores $269,287; AWS $128,725; Advertising $68,635; Subscription $49,619 (in millions)"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Amazon is a retail/cloud services company; the report's revenue and cost disclosures are organized by business segment and product line (online stores, AWS, advertising, etc.), not by semiconductor/hardware component markets. No text supports allocating revenue or costs to NAND, DRAM, servers, chips, or similar markets, so these cannot be populated from the given text."
+ }
+}

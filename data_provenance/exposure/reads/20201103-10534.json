@@ -1,0 +1,39 @@
+{
+ "key": "20201103-10534",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 18.5,
+    "period": "2021",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "LPDDR5 is expected to reach a penetration rate of 18.5%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -10,
+    "period": "currently",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "price gap between LPDDR5 and LPDDR4X has been narrowed to under 10%"
+   }
+  ],
+  "companies_named": [
+   "Intel",
+   "AMD",
+   "Qualcomm",
+   "MediaTek",
+   "Nvidia",
+   "Microsoft",
+   "Sony"
+  ],
+  "summary": "DRAM market transitions between generations: DDR4 dominant, DDR5 delayed to 2022; LPDDR5 and GDDR6 gaining penetration as price premiums shrink."
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "key": "20100323-7118",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 40,
+    "period": "2011 (40nm migration period)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAM supply bit growth rate will be merely 40% given the limited Capacity expansion"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2010 to 2012",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAM demand will show the strong momentum"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "capital spending",
+    "direction": "up",
+    "change_pct": 93,
+    "period": "2010",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "2010 CAPEX is estimated up 93% to US$8.36B"
+   },
+   {
+    "market": "PCs and notebooks",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 14.5,
+    "period": "next 3 years",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "PC shipment YoY growth is estimated at 12%-17% in next 3 years"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 28.6,
+    "period": "2010",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "2010 smartphone shipment YoY growth rate is expected to be 28.6%"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Hynix",
+   "Elpida",
+   "TSMC",
+   "UMC",
+   "ASML",
+   "Apple",
+   "Microsoft"
+  ],
+  "summary": "DRAMeXchange forecasts DRAM industry profitability through 2012, driven by limited supply growth, rising CAPEX, and strong PC/smartphone demand."
+ }
+}

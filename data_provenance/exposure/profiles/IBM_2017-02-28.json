@@ -1,0 +1,50 @@
+{
+ "key": "IBM_2017-02-28",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2016-12-31",
+  "revenue_usd_millions": null,
+  "sells": [
+   {
+    "market": "general servers",
+    "product_in_report": "Servers: a range of high-performance systems...z Systems...and Power Systems",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "a range of high-performance systems designed to address computing capacity, security and performance needs of businesses"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "product_in_report": "flash storage, disk and tape storage solutions",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "The portfolio consists of a broad range of software-defined storage solutions, flash storage, disk and tape storage solutions"
+   },
+   {
+    "market": "hard disk drives",
+    "product_in_report": "disk storage solutions",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "flash storage, disk and tape storage solutions"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Cognitive Solutions software, Global Business Services consulting, Technology Services & Cloud Platforms, Global Financing",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "five business segments: Cognitive Solutions, Global Business Services, Technology Services & Cloud Platforms, Systems and Global Financing"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "materials and services procured globally through integrated supply chain",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "IBM has an extensive integrated supply chain, procuring materials and services globally"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "This business-description section contains no revenue breakdown by product/segment (referenced separately on pages 150-154, not provided). Most IBM offerings are software/services that do not map to the listed commodity product markets; shares are rough estimates only."
+ }
+}

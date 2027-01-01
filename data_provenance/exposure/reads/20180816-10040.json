@@ -1,0 +1,38 @@
+{
+ "key": "20180816-10040",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "NAND flash",
+    "quantity": "market revenue",
+    "direction": "up",
+    "change_pct": 3.5,
+    "period": "2Q18",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Global NAND Flash Revenue Rose by 3.5% QoQ in 2Q18"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -10,
+    "period": "3Q18",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "average selling prices of NAND Flash products are expected to drop further by nearly 10%"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Toshiba",
+   "Western Digital",
+   "Micron",
+   "Intel"
+  ],
+  "summary": "NAND Flash revenue rose 3.5% QoQ in 2Q18; prices forecast to fall nearly 10% in 3Q18 amid oversupply."
+ }
+}

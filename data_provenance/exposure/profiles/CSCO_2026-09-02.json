@@ -1,0 +1,50 @@
+{
+ "key": "CSCO_2026-09-02",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2026-07-25",
+  "revenue_usd_millions": 63325,
+  "sells": [
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Networking product category: core networking technologies of switching, routing, wireless, and servers, including Cisco Silicon One based systems and optics",
+    "share_of_revenue_pct": 54.75,
+    "share_is": "computed from stated figures",
+    "evidence": "Revenue from the Networking product category increased by 22%... driven by our AI Infrastructure solutions, which include Cisco Silicon One based systems and optics"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "product_in_report": "AI Infrastructure solutions (Cisco Silicon One based systems and optics) within Networking",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "primarily driven by our AI Infrastructure solutions, which include Cisco Silicon One based systems and optics"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Security, Collaboration, Observability product categories and Services (support, professional services)",
+    "share_of_revenue_pct": 45.25,
+    "share_is": "computed from stated figures",
+    "evidence": "Security $8,232... Collaboration $4,300... Observability $1,095... Services $15,030"
+   }
+  ],
+  "buys": [
+   {
+    "market": "DRAM",
+    "what": "memory components used in manufacturing, subject to higher memory prices and purchase commitments",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "reflecting increased demand for our Cisco Silicon One and the impact of higher memory prices"
+   },
+   {
+    "market": "other",
+    "what": "components and manufacturing services from contract manufacturers and suppliers, including purchase commitments for Cisco Silicon One production",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "increased such commitments related to manufacturing Cisco Silicon One and other products to meet demand from hyperscalers"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Revenue is broken out only by broad categories (Networking, Security, Collaboration, Observability, Services); no explicit split for AI servers, optics, or specific memory types purchased, so some shares are estimated or left null."
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "key": "20180517-9994",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -10,
+    "period": "2Q18",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "average contract price of Enterprise PCIe SSD and Enterprise SATA SSD may fall by 10% or more in 2Q18"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2Q18",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "demand for Enterprise SSD from server and data center is expected to rebound significantly compared with 1Q18"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2018",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "shipments of Enterprise SSD are expected to reach 30 million units this year, up from less than 20 million units in 2016"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "2Q18",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "the oversupply will continue in NAND Flash market, where suppliers face the pressure to consume production capacity"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "3Q18",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "the NAND Flash market has a chance to see slight undersupply, driven by the demand for Enterprise SSD, Client SSD and smartphones"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "3Q18",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "prices of Enterprise SSD are very likely to continue decreasing in the third quarter"
+   }
+  ],
+  "companies_named": [
+   "Intel",
+   "Samsung",
+   "Micron",
+   "Toshiba",
+   "SK Hynix"
+  ],
+  "summary": "TrendForce forecasts Enterprise SSD prices to fall ~10% in 2Q18 amid NAND oversupply, with possible 3Q18 undersupply and continued price declines."
+ }
+}

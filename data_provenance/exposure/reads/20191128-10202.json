@@ -1,0 +1,50 @@
+{
+ "key": "20191128-10202",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 9.2,
+    "period": "3Q19 (QoQ)",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "total production volume for smartphone brands in 3Q19 is estimated at 375 million units, a 9.2% growth QoQ"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": null,
+    "period": "4Q19 (QoQ)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "total production volume of 370 million units, a slight decline QoQ"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": -4.5,
+    "period": "2019 full year (YoY)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "total production volume of 2019 is projected to be 1.4 billion units, a 4%-5% decrease YoY"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Huawei",
+   "Apple",
+   "OPPO",
+   "Xiaomi",
+   "Vivo",
+   "Realme",
+   "OnePlus"
+  ],
+  "summary": "TrendForce reports 3Q19 smartphone production grew 9.2% QoQ, forecasts slight 4Q19 decline, and a 4-5% YoY drop for full-year 2019."
+ }
+}

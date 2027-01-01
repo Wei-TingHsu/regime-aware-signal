@@ -1,0 +1,25 @@
+{
+ "event_type": "monthly revenue",
+ "material": 0.3,
+ "fcf_outlook": -0.3,
+ "uncertainty": 0.2,
+ "own_stock": -0.3,
+ "market": -0.1,
+ "affected": [
+  {
+   "company": "HON",
+   "relation": "peer",
+   "direction": -0.2,
+   "reason": "similar industrial demand exposure"
+  },
+  {
+   "company": "GE",
+   "relation": "peer",
+   "direction": -0.1,
+   "reason": "diversified industrial comparator"
+  }
+ ],
+ "evidence": "Total sales for May declined 20 percent year-on-year to $2.2 billion.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

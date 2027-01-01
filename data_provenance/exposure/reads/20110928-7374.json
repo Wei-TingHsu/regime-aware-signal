@@ -1,0 +1,39 @@
+{
+ "key": "20110928-7374",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -4.88,
+    "period": "2HSep.",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "DDR3 4GB contract price has fallen below the US$20 threshold, decreasing by 4.88% to US$19.50"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 5.8,
+    "period": "Q4",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "notebook content per box to gradually increase, arriving at 3.7GB per unit in Q4, a 5.8% QoQ increase"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "Hynix",
+   "Elpida",
+   "Rexchip",
+   "Micron",
+   "Nanya",
+   "Winbond"
+  ],
+  "summary": "DRAM contract prices mixed\u20142Gb flat, 4Gb down; notebook DRAM content to rise 5.8% QoQ in Q4 as 4Gb chips gain share."
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "key": "20100111-7091",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "January",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAM vendors expect DDR3 will have the sustainable upward pricing momentum in January."
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 60,
+    "period": "1Q10",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "PC shipment with DDR3 platform will reach 60% of total PC shipment in 1Q10"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "slow season (January)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Tight DDR3 supply will happen in the slow season."
+   }
+  ],
+  "companies_named": [
+   "Intel"
+  ],
+  "summary": "DRAMeXchange reports rising DDR3 spot and contract prices, tightening supply, and surging demand as PC-OEMs shift to DDR3 platforms in early 2010."
+ }
+}

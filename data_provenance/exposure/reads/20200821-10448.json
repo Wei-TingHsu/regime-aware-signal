@@ -1,0 +1,99 @@
+{
+ "key": "20200821-10448",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "other",
+    "quantity": "market revenue",
+    "direction": "down",
+    "change_pct": -1.5,
+    "period": "2020",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evids_placeholder": ""
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "2020",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "TrendForce maintains its forecast of 190 million units produced by Huawei in 2020"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2021",
+    "kind": "forecast",
+    "against_its_earlier_view": "lowered",
+    "evidence": "revise the forecast of Huawei smartphone production for 2021 down to about 30-50 million units"
+   },
+   {
+    "market": "displays and panels",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "not specified",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "accelerating the decline in AMOLED prices"
+   },
+   {
+    "market": "displays and panels",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "not specified",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "a drop in Huawei\u2019s demand would put pressure on suppliers of LTPS panels"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "not specified",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "there will be no drastic changes to the strength of demand in the global memory market"
+   },
+   {
+    "market": "NAND flash",
+    "quantity": "demand",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "not specified",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "there will be no drastic changes to the strength of demand in the global memory market"
+   }
+  ],
+  "companies_named": [
+   "MediaTek",
+   "Unisoc",
+   "Richwave",
+   "Goodix",
+   "Silead",
+   "Novatek",
+   "FocalTech",
+   "Sony",
+   "TSMC",
+   "SMIC",
+   "Win Semi",
+   "Huawei",
+   "Xiaomi",
+   "OPPO",
+   "Vivo",
+   "Murata",
+   "Sumitomo"
+  ],
+  "summary": "TrendForce assesses Huawei sanction impacts on chips, memory, smartphones, displays, and 5G base stations, citing limited memory demand changes, smartphone forecast cuts, and panel price/demand pressure."
+ }
+}

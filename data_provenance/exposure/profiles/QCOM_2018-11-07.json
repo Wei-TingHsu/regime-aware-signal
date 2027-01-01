@@ -1,0 +1,64 @@
+{
+ "key": "QCOM_2018-11-07",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2018-09-30",
+  "revenue_usd_millions": 22732,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "Mobile Station Modem (MSM) and Snapdragon integrated circuits, plus patent licenses for wireless devices including smartphones, tablets and laptops",
+    "share_of_revenue_pct": 90,
+    "share_is": "estimated from the description",
+    "evidence": "Equipment and services revenues mostly relate to sales of Mobile Station Modem (MSM) and accompanying ... integrated circuits"
+   },
+   {
+    "market": "automotive chips",
+    "product_in_report": "integrated circuits and RFFE products for automotive telematics and infotainment systems",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "automotive telematics and infotainment systems"
+   },
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Wi-Fi, Ethernet and Powerline chips, network processors and software",
+    "share_of_revenue_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Our networking products include Wi-Fi, Ethernet and Powerline chips, network processors and software"
+   },
+   {
+    "market": "other",
+    "product_in_report": "IoT devices, broadband gateway equipment, consumer electronics, QSI strategic investments, nonreportable segments (cyber security, mobile health, small cells)",
+    "share_of_revenue_pct": 10,
+    "share_is": "computed from stated figures",
+    "evidence": "nonreportable segments include our cyber security solutions, mobile health, small cells and other wireless technology"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "silicon wafers/die purchased from third-party foundries for digital, analog/mixed-signal, RF and PM integrated circuits",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "primary foundry suppliers for our various digital, analog/mixed-signal, RF and PM integrated circuits are Global Foundries Inc., Samsung ... TSMC"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "what": "silicon wafers purchased from foundries such as SMIC and UMC for certain chip types",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "Semiconductor Manufacturing International Corporation ... and United Microelectronics Corporation"
+   },
+   {
+    "market": "other",
+    "what": "semiconductor assembly and test services from third-party suppliers",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "primary semiconductor assembly and test suppliers are Advanced Semiconductor Engineering, Amkor Technology, Siliconware Precision Industries and STATSChipPAC"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "QCT revenue mix across smartphones, automotive, IoT, and networking is not separately quantified; allocation to 'smartphones' is a rough estimate. Cost of revenue breakdown by foundry node is not disclosed."
+ }
+}

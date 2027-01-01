@@ -1,0 +1,37 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.7,
+ "fcf_outlook": 0.1,
+ "uncertainty": 0.3,
+ "own_stock": 0.2,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "MSFT",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "Red Hat boosts IBM hybrid cloud vs Azure"
+  },
+  {
+   "company": "AMZN",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "Stronger IBM hybrid/multicloud challenges AWS"
+  },
+  {
+   "company": "GOOG",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "Cloud competition intensifies"
+  },
+  {
+   "company": "ORCL",
+   "relation": "peer",
+   "direction": -0.1,
+   "reason": "Enterprise cloud/software rivalry"
+  }
+ ],
+ "evidence": "we remain on track to deliver at least $13.90 of operating EPS and about $12 billion of free cash flow for the year",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

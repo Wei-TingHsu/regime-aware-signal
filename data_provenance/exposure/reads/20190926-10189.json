@@ -1,0 +1,77 @@
+{
+ "key": "20190926-10189",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": 0,
+    "period": "August 2019",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "average contract price of 8GB PC DRAM modules remained constant at US$25.5 in August"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": 0,
+    "period": "September 2019",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "contract prices of mainstream PC DRAM products will hold steady during the month"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": 0,
+    "period": "third quarter 2019",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "raised",
+    "evidence": "overall trend of contract prices also shifted from decline to stability during the third quarter"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "capital spending",
+    "direction": "down",
+    "change_pct": -10,
+    "period": "2020",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "capital expenditures of the three major suppliers ... are projected to drop by at least 10% YoY"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 12.5,
+    "period": "2020",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "YoY growth of the total DRAM bit output in 2020 ... forecasted to be the lowest in the recent 10 years, at just 12.5%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "middle of 2020",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "curb on the supply growth will set the stage for the general price rally in the middle of next year"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron",
+   "CXMT",
+   "JHICC"
+  ],
+  "summary": "TrendForce reports PC DRAM prices flat in August, steady in September, with 2020 capex cuts, slower bit growth, and a mid-2020 price rally expected."
+ }
+}

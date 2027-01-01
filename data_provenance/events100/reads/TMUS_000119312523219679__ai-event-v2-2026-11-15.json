@@ -1,0 +1,25 @@
+{
+ "event_type": "restructuring",
+ "material": 0.3,
+ "fcf_outlook": 0.2,
+ "uncertainty": 0.2,
+ "own_stock": 0.15,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "VZ",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "TMUS cost-cutting sharpens competitive cost position"
+  },
+  {
+   "company": "CHTR",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "TMUS broadband push intensifies with efficiency gains"
+  }
+ ],
+ "evidence": "T-Mobile estimates that it will incur a pre-tax charge of approximately $450 million in the third quarter of 2023 related to the workforce reduction. The Company reiterates the fiscal year 2023 guidance it previously issued.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

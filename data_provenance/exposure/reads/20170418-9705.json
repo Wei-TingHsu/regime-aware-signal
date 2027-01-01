@@ -1,0 +1,70 @@
+{
+ "key": "20170418-9705",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": 10,
+    "period": "2Q17 vs 1Q17",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "global average sales price (ASP) of server DRAM will increase by more than 10% between the first and second quarter"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "up",
+    "change_pct": null,
+    "period": "3Q17",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "uncertainty of the supply-demand situation will further push up server DRAM prices in the third quarter"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": null,
+    "period": "1Q17",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "demand continues to outpace supply in the server DRAM market"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "1Q17",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "fulfillment rates for orders from Chinese and Taiwanese ODMs fell to the 60% level"
+   },
+   {
+    "market": "general servers",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 20,
+    "period": "2017 vs 2016",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "Together, their server demand for 2017 is expected to grow by 20% in unit volume versus 2016"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Baidu",
+   "Alibaba",
+   "Tencent",
+   "China Telecom",
+   "China Mobile",
+   "China Unicom"
+  ],
+  "summary": "TrendForce forecasts server DRAM prices to climb over 10% in 2Q17 and further in 3Q17, driven by tight supply and rising China server demand."
+ }
+}

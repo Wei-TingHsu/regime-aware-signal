@@ -1,0 +1,55 @@
+{
+ "key": "20151218-9148",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 23,
+    "period": "2016",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "annual demand and supply bit growth rates are projected around 23% and 25% respectively"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 25,
+    "period": "2016",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "annual demand and supply bit growth rates are projected around 23% and 25% respectively"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2016",
+    "kind": "forecast",
+    "against_its_earlier_view": "unchanged",
+    "evidence": "Supply will still outpace demand by bit, and average sales prices will continue to drop"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "capital spending",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "2016",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "the total wafer capacity for the entire 2016 will be the same as that for 2015"
+   }
+  ],
+  "companies_named": [
+   "SK Hynix",
+   "Micron",
+   "Samsung"
+  ],
+  "summary": "TrendForce forecasts DRAM oversupply persists in 2016, prices keep falling, demand +23%/supply +25% bit growth, flat wafer capacity."
+ }
+}

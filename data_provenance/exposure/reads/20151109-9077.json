@@ -1,0 +1,45 @@
+{
+ "key": "20151109-9077",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "market revenue",
+    "direction": "down",
+    "change_pct": -1.2,
+    "period": "Q3 2015",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Quarterly revenue decline was only 1.2% based on the latest analysis from DRAMeXchange"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": null,
+    "period": "near future (Q4 2015)",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAM prices will continue to decline in the near future"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": null,
+    "period": "Q4 2015",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Manufacturers will also increase the bit supply by producing on the 20/21nm processes"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron"
+  ],
+  "summary": "DRAM revenue fell 1.2% in Q3 as mobile share grew; prices expected to keep falling amid rising bit supply and oversupply."
+ }
+}

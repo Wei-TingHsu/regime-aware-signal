@@ -1,0 +1,69 @@
+{
+ "key": "20240404-12108",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "a few days",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "Both are expected to fully recover within a few days"
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 90,
+    "period": "6\u20138 hours post-quake",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "managed to resume more than 90% of their operations within 6\u20138 hours post-quake"
+   },
+   {
+    "market": "foundry wafers, leading edge",
+    "quantity": "capital spending",
+    "direction": "up",
+    "change_pct": null,
+    "period": "short-term",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "potentially necessitating the acquisition of new equipment, thus slightly increasing capital expenditures"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "supply",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "post-earthquake",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "losses were quickly recovered after operations resumed, resulting in only minor impacts on capacity"
+   },
+   {
+    "market": "high-bandwidth memory (HBM)",
+    "quantity": "supply",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "post-earthquake",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "subsequent productions, including HBM, continuing in Taiwan"
+   }
+  ],
+  "companies_named": [
+   "Nanya",
+   "Micron",
+   "PSMC",
+   "Winbond",
+   "TSMC",
+   "UMC",
+   "Vanguard"
+  ],
+  "summary": "TrendForce reports Taiwan earthquake caused only minor, temporary disruptions to DRAM and foundry production, with TSMC's advanced nodes quickly resuming over 90% output."
+ }
+}

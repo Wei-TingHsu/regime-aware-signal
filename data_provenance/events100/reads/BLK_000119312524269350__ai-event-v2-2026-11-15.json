@@ -1,0 +1,31 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.6,
+ "fcf_outlook": 0.3,
+ "uncertainty": 0.2,
+ "own_stock": 0.2,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "Apollo Global Management",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "BlackRock scales private credit platform via HPS"
+  },
+  {
+   "company": "Ares Management",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "Increased competition in private credit"
+  },
+  {
+   "company": "Blue Owl Capital",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "Credit asset management competitor"
+  }
+ ],
+ "evidence": "BlackRock, Inc. entered into a definitive agreement to acquire 100% of the business and assets of HPS Investment Partners, a leading global credit investment manager",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

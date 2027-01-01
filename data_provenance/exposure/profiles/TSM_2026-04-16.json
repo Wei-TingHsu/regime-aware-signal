@@ -1,0 +1,50 @@
+{
+ "key": "TSM_2026-04-16",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2025-12-31",
+  "revenue_usd_millions": 121423.6,
+  "sells": [
+   {
+    "market": "foundry wafers, leading edge",
+    "product_in_report": "Wafer revenue by resolution: 3-nanometer, 5-nanometer, 7-nanometer",
+    "share_of_revenue_pct": 63.9,
+    "share_is": "computed from stated figures",
+    "evidence": "3-nanometer $794,341.4; 5-nanometer $1,179,907.2; 7-nanometer $459,258.1 (NT$ millions, 2025)"
+   },
+   {
+    "market": "foundry wafers, mature nodes",
+    "product_in_report": "Wafer revenue by resolution: 16nm and below legacy nodes (16nm, 28nm, 40/45nm, 65nm, 90nm, 0.11-0.25 micron)",
+    "share_of_revenue_pct": 22.0,
+    "share_is": "computed from stated figures",
+    "evidence": "16-nanometer $215,722.1; 28-nanometer $225,134.2; 65-nanometer $120,399.3 (NT$ millions, 2025)"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Others (non-wafer revenue, e.g. packaging, testing, mask-making, IP)",
+    "share_of_revenue_pct": 14.1,
+    "share_is": "computed from stated figures",
+    "evidence": "Wafer $3,272,553.5 Others 536,500.8 (NT$ millions, 2025)"
+   }
+  ],
+  "buys": [
+   {
+    "market": "semiconductor equipment",
+    "what": "manufacturing equipment obtained from a limited number of suppliers for fabs and capacity expansion",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "we may not be able to obtain in a timely manner and at a reasonable cost equipment that is necessary"
+   },
+   {
+    "market": "other",
+    "what": "raw materials such as silicon wafers, gases, chemicals, and photoresist",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "silicon wafers, gases, chemicals, and photoresist, on a timely basis and at commercially reasonable prices"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "TSMC is a pure-play foundry; revenue is disclosed by process node and by customer end-market platform (HPC, smartphone, IoT, automotive), not by the listed memory/device product markets, limiting direct mapping."
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "key": "AAPL_2017-11-03",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2017-09-30",
+  "revenue_usd_millions": 229234,
+  "sells": [
+   {
+    "market": "smartphones",
+    "product_in_report": "iPhone",
+    "share_of_revenue_pct": 61.66,
+    "share_is": "stated in the report",
+    "evidence": "Net sales $141,319 ... Percentage of total net sales 62%"
+   },
+   {
+    "market": "PCs and notebooks",
+    "product_in_report": "iPad and Mac",
+    "share_of_revenue_pct": 19.65,
+    "share_is": "computed from stated figures",
+    "evidence": "iPad $19,222 (8%) and Mac $25,850 (13%) of total net sales"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Services (Digital Content and Services, AppleCare, Apple Pay, licensing)",
+    "share_of_revenue_pct": 13.08,
+    "share_is": "stated in the report",
+    "evidence": "Services net sales $29,980 million, 23% increase"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Other Products (Apple TV, Apple Watch, Beats, iPod touch, accessories)",
+    "share_of_revenue_pct": 5.61,
+    "share_is": "computed from stated figures",
+    "evidence": "Other Products net sales $12,863 million"
+   }
+  ],
+  "buys": [
+   {
+    "market": "other",
+    "what": "components essential to the Company's business, obtained from single or limited sources; custom components",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "a few components are currently obtained from single or limited sources"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Report discloses revenue by product (iPhone, iPad, Mac, Services, Other) but not by underlying component/commodity markets (e.g., NAND, DRAM, displays). No cost-of-sales breakdown by component category is given, so buy-side shares cannot be quantified."
+ }
+}

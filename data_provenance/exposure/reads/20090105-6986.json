@@ -1,0 +1,42 @@
+{
+ "key": "20090105-6986",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -75,
+    "period": "2008",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "DRAM chip price has dropped nearly 75% in 2008"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": -20,
+    "period": "2008",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "WW DRAM capacity decreased nearly 20%"
+   }
+  ],
+  "companies_named": [
+   "Nanya",
+   "Micron",
+   "Qimonda",
+   "Inotera",
+   "Samsung",
+   "Elpida",
+   "PSC",
+   "Promos",
+   "Hynix",
+   "Infineon"
+  ],
+  "summary": "2008 DRAM prices crashed ~75%, industry lost $8B, and vendors cut capacity ~20% amid oversupply and consolidation."
+ }
+}

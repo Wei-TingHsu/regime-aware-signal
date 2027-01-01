@@ -1,0 +1,58 @@
+{
+ "key": "20121017-7617",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "down",
+    "change_pct": -1.54,
+    "period": "1H October 2012",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "average 4GB price fell by 1.54% to US$16"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "price",
+    "direction": "flat",
+    "change_pct": 0,
+    "period": "1H October 2012",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "2GB module price, on the other hand, stayed the same at US$9.25"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "supply",
+    "direction": "up",
+    "change_pct": 19,
+    "period": "2013",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "next year\u2019s bit supply growth forecast is a mere 19%"
+   },
+   {
+    "market": "DRAM",
+    "quantity": "capital spending",
+    "direction": "down",
+    "change_pct": null,
+    "period": "2013",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "Samsung is highly conservative towards next year\u2019s capex and bit growth figures"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron",
+   "Elpida",
+   "Nanya",
+   "Powerchip"
+  ],
+  "summary": "DRAM contract prices keep falling on weak PC demand; 2013 bit supply growth and capex expected to slow sharply."
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "key": "20210415-10762",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "foundry wafers, mature nodes",
+    "quantity": "market revenue",
+    "direction": "down",
+    "change_pct": -0.1,
+    "period": "following the power outage, relative to TSMC's annual revenue",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "revenue impact of US$10-25 million...represents less than 0.1% of TSMC's annual total revenue"
+   },
+   {
+    "market": "automotive chips",
+    "quantity": "supply",
+    "direction": "down",
+    "change_pct": null,
+    "period": "going forward",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "the power outage incident will likely exacerbate the shortage of automotive MCUs going forward"
+   }
+  ],
+  "companies_named": [
+   "TSMC",
+   "NXP",
+   "Renesas",
+   "Sony"
+  ],
+  "summary": "TrendForce reports TSMC Fab14 power outage causes minor revenue loss but worsens automotive MCU chip shortages going forward."
+ }
+}

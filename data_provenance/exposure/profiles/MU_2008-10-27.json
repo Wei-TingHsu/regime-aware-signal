@@ -1,0 +1,50 @@
+{
+ "key": "MU_2008-10-27",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2008-08-28",
+  "revenue_usd_millions": 5841,
+  "sells": [
+   {
+    "market": "DRAM",
+    "product_in_report": "DRAM products (DDR2, DDR3, DDR, SDRAM, Mobile DRAM, PSRAM)",
+    "share_of_revenue_pct": 54,
+    "share_is": "stated in the report",
+    "evidence": "DRAM products were 54%, 65% and 76% of the Company\u2019s total net sales in 2008"
+   },
+   {
+    "market": "NAND flash",
+    "product_in_report": "NAND Flash memory products",
+    "share_of_revenue_pct": 35,
+    "share_is": "stated in the report",
+    "evidence": "NAND sales were 35%, 23% and 6% of the Company\u2019s total net sales in 2008"
+   },
+   {
+    "market": "other",
+    "product_in_report": "CMOS image sensors (Imaging segment, Aptina brand)",
+    "share_of_revenue_pct": 11,
+    "share_is": "stated in the report",
+    "evidence": "Sales of Imaging products were 11%, 12% and 14% of the Company\u2019s total net sales in 2008"
+   }
+  ],
+  "buys": [
+   {
+    "market": "semiconductor equipment",
+    "what": "sophisticated facilities and equipment; most semiconductor equipment must be replaced every three to five years",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "Most semiconductor equipment must be replaced every three to five years with increasingly advanced equipment"
+   },
+   {
+    "market": "other",
+    "what": "raw materials such as silicon wafers, photomasks, chemicals, gases, lead frames, molding compound",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "raw materials such as silicon wafers, photomasks, chemicals, gases, lead frames, molding compound and other materials"
+   }
+  ],
+  "priced_by_market": true,
+  "note": "CMOS image sensors (Imaging segment) have no matching category and were mapped to 'other'. No cost-of-goods breakdown by input was given; buy shares are unquantified."
+ }
+}

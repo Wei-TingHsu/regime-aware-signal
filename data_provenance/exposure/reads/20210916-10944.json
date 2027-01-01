@@ -1,0 +1,57 @@
+{
+ "key": "20210916-10944",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "DRAM",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 12.5,
+    "period": "by the end of 2022",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "DDR5 is expected to account for about 10-15% of DRAM suppliers\u2019 total bit output by the end of 2022"
+   },
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 10,
+    "period": "2022",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "growth in ODM Direct server shipment is expected to surpass 10% YoY"
+   },
+   {
+    "market": "general servers",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 50,
+    "period": "2022",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "hyperscalers are expected to account for nearly 50% of total demand for servers in 2022"
+   },
+   {
+    "market": "smartphones",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": 4,
+    "period": "2024",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "foldable phones to reach a penetration rate of more than 1% in 2022 and 4% in 2024"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK Hynix",
+   "Micron",
+   "TSMC",
+   "Intel"
+  ],
+  "summary": "TrendForce forecasts 2022 trends: DDR5 share up, server ODM shipments and hyperscaler demand rising, foldable phone penetration growing."
+ }
+}

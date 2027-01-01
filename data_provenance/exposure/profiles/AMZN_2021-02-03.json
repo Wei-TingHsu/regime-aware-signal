@@ -1,0 +1,21 @@
+{
+ "key": "AMZN_2021-02-03",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2020-12-31",
+  "revenue_usd_millions": 386064,
+  "sells": [
+   {
+    "market": "other",
+    "product_in_report": "Online stores, Physical stores, Third-party seller services, Subscription services, AWS, and Other",
+    "share_of_revenue_pct": 100,
+    "share_is": "stated in the report",
+    "evidence": "Online stores $197,346; Physical stores $16,227; Third-party seller services $80,461; Subscription services $25,207; AWS $45,370; Other $21,453"
+   }
+  ],
+  "buys": [],
+  "priced_by_market": false,
+  "note": "Amazon is a retail/cloud-services company; its disclosed revenue categories (online/physical stores, seller services, subscriptions, AWS) do not correspond to any of the listed semiconductor/hardware product markets, so all revenue is classified as 'other'. No purchasing/cost breakdown by these markets is given."
+ }
+}

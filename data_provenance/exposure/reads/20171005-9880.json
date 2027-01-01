@@ -1,0 +1,55 @@
+{
+ "key": "20171005-9880",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "2017",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "96% of all server CPUs shipped worldwide this year will be based on the x86 architecture"
+   },
+   {
+    "market": "general servers",
+    "quantity": "volume",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "2018",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "global shipment share of x86 server processors for 2018 is expected to be maintained at above the 90% level"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "quantity": "volume",
+    "direction": "up",
+    "change_pct": null,
+    "period": "first half of 2017",
+    "kind": "report of what already happened",
+    "against_its_earlier_view": "not said",
+    "evidence": "NVIDIA managed to take nearly 70%"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "quantity": "demand",
+    "direction": "up",
+    "change_pct": 66.7,
+    "period": "2018",
+    "kind": "forecast",
+    "against_its_earlier_view": "not said",
+    "evidence": "penetration rate of GPGPU in the global HPC server market is forecast to go up from 3% in 2017 to 5% in 2018"
+   }
+  ],
+  "companies_named": [
+   "Intel",
+   "AMD",
+   "NVIDIA"
+  ],
+  "summary": "TrendForce reports x86 dominance in server CPUs (96% share, 2018 >90%), NVIDIA leading GPU share (~70%), and GPGPU penetration rising from 3% to 5% by 2018."
+ }
+}

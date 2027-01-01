@@ -1,0 +1,66 @@
+{
+ "key": "20221012-11419",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "statements": [
+   {
+    "market": "general servers",
+    "quantity": "demand",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "short-term",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "short-term impact on global server market shipment performance is relatively low"
+   },
+   {
+    "market": "general servers",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "future",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "future trend of negative growth in Chinese server demand"
+   },
+   {
+    "market": "AI accelerators and AI servers",
+    "quantity": "demand",
+    "direction": "flat",
+    "change_pct": null,
+    "period": "until 1H23",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "no effect on demand is forecast until 1H23"
+   },
+   {
+    "market": "enterprise solid-state drives",
+    "quantity": "demand",
+    "direction": "down",
+    "change_pct": null,
+    "period": "future",
+    "kind": "forecast",
+    "against_its_earlier_view": "first statement",
+    "evidence": "calamitous decline in the market penetration rate of enterprise SSDs from international manufacturers"
+   }
+  ],
+  "companies_named": [
+   "Samsung",
+   "SK hynix",
+   "Sugon",
+   "Huawei",
+   "Inspur",
+   "H3C",
+   "Lenovo",
+   "Intel",
+   "AMD",
+   "NVIDIA",
+   "Alibaba",
+   "Baidu",
+   "ByteDance",
+   "Tencent"
+  ],
+  "summary": "US chip export curbs may hit China's HPC/server demand, GPU/CPU supply, and memory shipments, with long-term risk of negative server growth."
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "key": "CSCO_2017-09-07",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2017-07-29",
+  "revenue_usd_millions": 48005,
+  "sells": [
+   {
+    "market": "networking and optical parts",
+    "product_in_report": "Switching, NGN Routing, Wireless, and Service Provider Video product categories (switches, routers, access points, cable access and optical networking products)",
+    "share_of_revenue_pct": 53.1,
+    "share_is": "computed from stated figures",
+    "evidence": "Switching $13,949M, NGN Routing $7,831M, Wireless $2,766M, Service Provider Video $946M of total revenue $48,005M"
+   },
+   {
+    "market": "general servers",
+    "product_in_report": "Data Center product category (Cisco Unified Computing System products, HyperFlex)",
+    "share_of_revenue_pct": 6.7,
+    "share_is": "computed from stated figures",
+    "evidence": "Data Center $3,228 ... driven by a decrease in sales of our Cisco Unified Computing System products"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Collaboration, Security, Other Products categories, and Service revenue (technical support, advanced services, SaaS)",
+    "share_of_revenue_pct": 40.2,
+    "share_is": "computed from stated figures",
+    "evidence": "Collaboration $4,278M, Security $2,153M, Other $554M, Service revenue $12,300M of total $48,005M"
+   }
+  ],
+  "buys": [
+   {
+    "market": "DRAM",
+    "what": "certain memory components which are currently constrained, increasing cost",
+    "share_of_cost_pct": null,
+    "share_is": "estimated from the description",
+    "evidence": "an increase in the cost of certain memory components which are currently constrained"
+   }
+  ],
+  "priced_by_market": false,
+  "note": "Cisco reports revenue by broad product category (Switching, Routing, Collaboration, Data Center, Wireless, Security, SP Video) and geography, not by the listed commodity markets; mapping to given market list is approximate and aggregated."
+ }
+}

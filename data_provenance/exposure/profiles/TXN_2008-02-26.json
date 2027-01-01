@@ -1,0 +1,43 @@
+{
+ "key": "TXN_2008-02-26",
+ "model": "claude-sonnet-5",
+ "prompt_version": "EX1-v1",
+ "read": {
+  "fiscal_year_end": "2007-12-31",
+  "revenue_usd_millions": null,
+  "sells": [
+   {
+    "market": "automotive chips",
+    "product_in_report": "Automotive end market: microcontrollers, analog, DSP and logic for body, chassis, powertrain, safety systems",
+    "share_of_revenue_pct": 4.8,
+    "share_is": "computed from stated figures",
+    "evidence": "Automotive (5% of Semiconductor revenue)... Semiconductor, which accounted for 96 percent of our revenue"
+   },
+   {
+    "market": "other",
+    "product_in_report": "Analog semiconductors, digital signal processors, DLP products, microcontrollers, standard logic, RISC microprocessors, and Education Technology calculators",
+    "share_of_revenue_pct": 95.2,
+    "share_is": "computed from stated figures",
+    "evidence": "Analog chips generated about 40 percent...DSPs represent about 40 percent...Education Technology...4 percent of our 2007 revenue"
+   }
+  ],
+  "buys": [
+   {
+    "market": "foundry wafers, leading edge",
+    "what": "external foundries supplying wafers for advanced digital products",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "external foundries provide about 25 percent of our total wafers and about 50 percent of the wafers for our advanced digital products"
+   },
+   {
+    "market": "other",
+    "what": "materials, parts and supplies purchased from numerous suppliers, including sole-source suppliers",
+    "share_of_cost_pct": null,
+    "share_is": "stated in the report",
+    "evidence": "We purchase materials, parts and supplies from a number of suppliers... in some cases from sole source suppliers"
+   }
+  ],
+  "priced_by_market": true,
+  "note": "Report gives semiconductor revenue mostly via product-type (analog 40%, DSP 40%, other 20%) and end-market (communications 50%, computing 25%, etc.) splits that don't map cleanly to the fixed product-market list except automotive; totals and revenue figure not stated in excerpt."
+ }
+}
