@@ -141,7 +141,8 @@ def _run(items, sys_prompt, out_dir, max_usd, max_tokens, label):
     """items: (key, user text). One call per item; each answer is saved at once, so a stop loses nothing and a second run continues."""
     from src.news_events2 import _client, _parse, MODEL, FATAL
     from src.short_reports import IN_RATE, OUT_RATE
-    client = _client(); out_dir.mkdir(parents=True, exist_ok=True); tin = tout = n = bad = 0; why = {}; row = 0; cost = lambda: tin / 1e6 * IN_RATE + tout / 1e6 * OUT_RATE; todo = [(k, u) for k, u in items if not (out_dir / f"{k}.json").exists()]
+    _client(); from anthropic import Anthropic
+    client = Anthropic(max_retries=8); out_dir.mkdir(parents=True, exist_ok=True); tin = tout = n = bad = 0; why = {}; row = 0      # 1 Jan 2027: a call that gets no answer is tried again up to 8 times (the run of that evening stopped on 5 connection errors in a row); cost = lambda: tin / 1e6 * IN_RATE + tout / 1e6 * OUT_RATE; todo = [(k, u) for k, u in items if not (out_dir / f"{k}.json").exists()]
     print(f"  {label}: {len(items)} in all, {len(todo)} still to read; limit US${max_usd:.2f}")
     for k, u in todo:
         if cost() >= max_usd: print(f"  stopped at the limit of US${max_usd:.2f}; run again with a higher limit to continue"); break
