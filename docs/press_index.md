@@ -23,7 +23,8 @@ Read with care: 'minutes late' is the index's own clock in steps of 15 minutes; 
 | 2026-12-28 | 37 | 9 | 15 | 13 | 0 | 24% |
 | 2026-12-29 | 423 | 143 | 135 | 144 | 1 | 34% |
 | 2026-12-30 | 641 | 99 | 0 | 541 | 1 | 15% |
-| 2026-12-31 | 135 | 102 | 0 | 33 | 0 | 76% |
+| 2026-12-31 | 155 | 119 | 0 | 36 | 0 | 77% |
+| 2027-01-01 | 27 | 27 | 0 | 0 | 0 | 100% |
 
 ## Stories by the number of publishers reached, by New York day (last 10 days; the watcher on the files only)
 
@@ -31,14 +32,17 @@ Read with care: 'minutes late' is the index's own clock in steps of 15 minutes; 
 |---|---|---|---|---|---|---|
 | 2026-12-29 | 55 | 15 | 6 | 45 | 209 | 2 |
 | 2026-12-30 | 83 | 32 | 21 | 45 | 398 | 3 |
-| 2026-12-31 | 53 | 20 | 11 | 269 | 292 | 5 |
+| 2026-12-31 | 57 | 20 | 12 | 269 | 292 | 5 |
+| 2027-01-01 | 5 | 2 | 1 | 120 | 464 | 2 |
 
-Of the 67 stories that reached 3 publishers in the last 7 days, the listener had 2 and did not have 65.
+Of the 69 stories that reached 3 publishers in the last 7 days, the listener had 2 and did not have 67.
 
 ### The newest 40 stories with 3 or more publishers
 
 | the watcher saw 3 publishers (New York) | company | headline of the first article | the index first saw it | first publishers |
 |---|---|---|---|---|
+| 2027-01-01 01:33 | ANTHROPIC | [Anthropic to overhaul privacy practices, audit vendors after two incidents involving Claude users](http://www.bignewsnetwork.com/news/279536667/anthropic-to-overhaul-privacy-practices-audit-vendors-after-two-incidents-involving-claude-users) | 31 Dec 23:02 | bignewsnetwork.com, thehindubusinessline.com, rappler.com |
+| 2027-01-01 00:03 | MU | [Micron Technology Currently Down Nine Consecutive Days, on Pace for Longest Losing Streak Since November 2015](https://www.morningstar.com/news/dow-jones/202612312597/micron-technology-currently-down-nine-consecutive-days-on-pace-for-longest-losing-streak-since-november-2015-data-talk) | 31 Dec 11:02 | morningstar.com, seekingalpha.com, fool.com |
 | 2026-12-31 17:51 | ANTHROPIC | [How Elon Musk copied Anthropic’s AI and got caught](https://www.bostonglobe.com/2026/12/30/business/musk-spacex-anthropic-ai/) | 30 Dec 14:47 | bostonglobe.com, drudge.com, inquirer.com |
 | 2026-12-31 16:37 | GOOG | [India delays UPI market-share cap, easing path for PhonePe, Google Pay](https://www.933thedrive.com/2026/12/31/india-delays-upi-market-share-cap-easing-path-for-phonepe-google-pay/) | 31 Dec 13:02 | 933thedrive.com, bdnews24.com, indiatimes.com |
 | 2026-12-31 15:21 | GOOG | [Google Maps waterfall joke got 'a bit out of hand'](https://cedarnews.net/newstasks/1381723/google-maps-waterfall-joke-got-bit-out/) | 31 Dec 11:16 | cedarnews.net, bbc.co.uk, bbc.com |
@@ -77,10 +81,8 @@ Of the 67 stories that reached 3 publishers in the last 7 days, the listener had
 | 2026-12-30 14:49 | AAPL | [Apple flagship MacBook Neo  fast and does it all  gets rare cheaper price](https://www.dailyrecord.co.uk/lifestyle/apples-flagship-macbook-neo-fast-38010471) | 29 Dec 07:00 | dailyrecord.co.uk, mlive.com, masslive.com |
 | 2026-12-30 14:49 | GOOG | [Google Fitbit Air Makes Your New Year’s Fitness Resolution Cheaper, With Even the Stephen Curry Special Edition at a Rec](https://gizmodo.com/google-fitbit-air-makes-your-new-years-fitness-resolution-cheaper-with-even-the-stephen-curry-special-edition-at-a-record-low-2000857610) | 29 Dec 10:17 | gizmodo.com, cnet.com, mashable.com |
 | 2026-12-30 14:19 | ANTHROPIC | [SpaceX, Tesla employee cut off from Anthropic AI models over Grok training: report](https://seekingalpha.com/news/4687601-anthropic-cuts-off-spacex-tesla-access-to-ai-models-over-alleged-misuse-report) | 30 Dec 11:46 | seekingalpha.com, econotimes.com, thenews.com.pk |
-| 2026-12-30 13:51 | ANTHROPIC | [NYT: SpaceX secretly used Anthropic’s AI to train Grok, then lost access · Digg](https://digg.com/ai/ztilb851) | 30 Dec 12:46 | digg.com, 933thedrive.com, ibtimes.co.uk |
-| 2026-12-30 13:03 | AAPL | [Apple Rolls Out Age Checks for New Apple Accounts in California](https://www.iclarified.com/104817/apple-rolls-out-age-checks-for-new-apple-accounts-in-california) | 29 Dec 23:31 | iclarified.com, 9to5mac.com, gsmarena.com |
 
 ## The press of the past sessions
 
-Files of 37 whole days on this computer (4.4 GB downloaded). 460 share-days covered; 61,545 headlines that name the company, 3,894 stories with 2 or more publishers.
+Files of 39 whole days on this computer (4.6 GB downloaded). 500 share-days covered; 64,261 headlines that name the company, 4,028 stories with 2 or more publishers.
 
