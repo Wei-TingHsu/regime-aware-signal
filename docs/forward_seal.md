@@ -10,6 +10,7 @@ Made by `python -m src.forward_seal seal` (TRACK 3.157; version 2 in TRACK 3.158
 | 4 | 2026-12-28 16:21 | 9ead5c8544 | 41 | 22 | 118 | `87e06250846a2586` | OpenTimestamps, complete: Bitcoin block 982035 |
 | 5 | 2026-12-29 03:40 | 1ad226a1bf | 43 | 14 | 35 | `37e69bd68ca4d1f5` | OpenTimestamps, complete: Bitcoin block 982104 |
 | 6 | 2026-12-30 04:27 | cf34451236 | 44 | 12 | 191 | `ee78b6d394207a07` | OpenTimestamps, complete: Bitcoin block 982268 |
+| 7 | 2027-01-01 02:16 | 253aa79d58 | 45 | 9 | 145 | `c183c91ee0d9e012` | OpenTimestamps, waiting for its Bitcoin block |
 
 ## The sell-off rules, case by case: when was each case first sealed
 
