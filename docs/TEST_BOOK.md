@@ -299,3 +299,47 @@ cause read, tables, learner), `src/news_events3.py` (official documents: fetch, 
 Part 2 — gold and the Fed (B1). Part 3 — liquidity, stress, equities (B2). Part 4 — named factors (B3). Part 5 — the product's calls, history
 tables, exposure dial (B4). Part 6 — regimes and day-level states (B5). Each card will carry the same headings as C-N1: question, registration,
 code, data, method step by step, pass rule, result, use (QUANT / SUBJECTIVE / CONTEXT / NEITHER), commands.
+
+### B10. News of the press, the readers and the filings (28 Dec 2026 to 2 Jan 2027) — tested the machine way; redone the agile way in Part D
+
+| test | TRACK | what the machine test did | what it found | use |
+|---|---|---|---|---|
+| Press test T1, both sides | 3.176–3.178 | every 'business' story; in 5 minutes after the THIRD publisher (a middle 199 minutes after the first sight); out at the close | -7.6 bp a trade after cost (171 trades) | SUBJECTIVE: redone in Part D; the machine entry is too late to say anything about a trader |
+| Press test T2, one side | 3.178 | the same, up news and down news apart | long: +22.7 bp a trade after cost (about US$159 on US$70,000; 123 trades), no more than the other pool shares made in the same minutes. Short: -19.0 bp alone, +21.7 bp against the pool | SUBJECTIVE lead on the down side; redone in Part D |
+| Press test T3, kind of news | 3.178, 3.181–3.182 | move against the pool in the 60 minutes after the test's entry, fundamental against noise | 39 against 28 or 29 bp; no single kind alone; results and financing had 3 and 5 stories | CONTEXT: the label carries something; the kinds need a results season |
+| Press test T4, size call | 3.178 | the reader's size 2–3 against 0–1 | no difference | NEITHER for now; the size is to come from the valuation work (EX-1, fact base) |
+| Press test T5, the slope (old definition) | 3.177–3.178, 3.181 | straightness of the whole session on days with fundamental news | not shown | WITHDRAWN as a test of the founder's hypothesis; his definition is in Part D |
+| The price exam of the readers | 3.181–3.182 | five readers through the same cells | every reader shows the same down-side picture; the cheap model's label does not separate moving news from noise | CONTEXT for choosing a reader |
+| The student network | 3.180–3.181 | a small network learns the teacher's 13 kinds; exam on the last fifth of the days | reaches the cheap paid model's level; misses the rule by one headline | tool, not a signal |
+| ET-2, filings of about 100 large companies | 3.91–3.92, 3.182–3.183 | in at the next open or close after the SEC stamp, in the reader's direction, one session | +4.4 bp both sides; short side +27.9 bp a trade; the reader's direction was right on the +64 bp that is gone before the open | QUANT: none on daily prices. SUBJECTIVE: the move is in the first minutes; needs minute prices |
+
+Tests of 16 Nov to 27 Dec that have no row here yet (see TRACK): short-report publishers SR-1 (3.84–3.86), company announcements ET-1 (3.89–3.90), the sell-off study (3.92 on), the exposure reading EX-1 (3.107), the pool and its forward log, the listener's and Gemini's catch tests (3.140–3.175).
+
+---
+
+## Part D — the agile way of testing (founder, 2 Jan 2027)
+
+### D1. Why
+
+The tests of Parts B and C are machine tests: one fixed entry, one fixed exit, every case, judged pass or fail. The founder trades by judgement inside the day and earns on it. A machine test that goes in hours late and leaves on the clock says nothing about that. From 2 Jan 2027 every hypothesis meant for the SUBJECTIVE use is tested by a simulated trader who decides the way he does. The machine tests stay for the QUANT use.
+
+### D2. The eight logics (TRACK 3.184; `src/agile_trader.py`)
+
+1. In on the first sight of the news, in the direction it is read. 2. News outside the session: at the open. 3. Stay in for the rest of the session while nothing turns. 4. Out, and in the other way, on news read the other way. 5. Out at a turning point: the price has come back from its best level by more than k times the share's own usual 15-minute move. 6. After a turning point, go with the turn. 7. Out at the close. 8. Cost: his own figure, 2.5 bp a round trip.
+
+### D3. How a result is given
+
+The money first (per trade and on US$200,000 a trade). Then the other settings of the same logics, each found on every other session and shown on the sessions not used. Then what news was on file near each turning point. Then where the money is made and lost, and the form of the rule that did best. No pass or fail. A page of real cases with every trade drawn.
+
+### D4. How each family is redone the agile way
+
+| family | the machine test | redone the agile way |
+|---|---|---|
+| B10 press news (first) | in after the third publisher, out on the clock | `agile_trader run`: in on the first sight, out at the turn or on opposite news, go with the turn |
+| B9 AI-chain results and events; ET-1, ET-2 filings | next open or close, one session | in at the minute of the release or of the SEC stamp, read against what was expected (rule of 23 Dec), out at the turn. Needs minute prices for the companies outside the pool (Databento, quoted first) |
+| SR-1 short reports | daily pieces around the report | in short at the first sight of the report, out at the turn; the fall is mostly over before a daily user can act, so the entry is the whole point |
+| Sell-off rules (founder's definitions of 21 Nov) | next 1 to 10 sessions after the fall | the session after a severe fall: trade the first fundamental news with the eight logics; 'rebound' and 'further slide' are read at the turning points |
+| B1 gold and the Fed; B4 the product's document calls | same-day and next-day closes | in within minutes of the document on the 1-minute futures bars already on file (from 2010), in the direction read against what was expected, out at the turn or at the next document |
+| B6 / N1 news-attributed large moves | what follows a large move at daily closes | after a large move with a named cause, the next news on that asset is traded with the eight logics |
+| B2, B3, B5 liquidity, stress, factors, regimes | daily links | not traded by themselves: they set which news to trade and how large (CONTEXT), and are tried as a ninth logic ('do not trade against the day's stress state') |
+| EX-1 research releases | not yet tested | in on the release for each exposed company, larger where the exposure is larger |
