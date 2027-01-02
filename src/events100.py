@@ -13,6 +13,8 @@ after a filing (where ET-1's near miss sat) cannot be tested this way.
     python -m src.events100 score --max-usd 20 [--press-only]     # Claude reads (reader ai-event-v2, the same prompt as ET-1, without a results baseline)
 The price test is registered in TRACK before it is added. The twelve US companies of the founder's list are left out here: they are ET-1."""
 from __future__ import annotations
+from datetime import datetime, timezone
+from collections import Counter
 import argparse, csv, io, json, os, re, time, urllib.request
 from pathlib import Path
 import pandas as pd
@@ -126,6 +128,102 @@ def cmd_score(max_usd: float, press_only: bool, workers: int = 1):
     print(f"done: {n} read now, {bad} failed now, {left} still unread, about US${cost():.2f} -> processed/events100_scores.csv")
 
 
+# ================================================================ ET-2: the price test on free daily prices (TRACK 3.182)
+TDOC = Path("docs/events100_test.md"); TVERDICT = ROOT / "test_verdict.jsonl"; HORIZONS = (1, 2, 3, 5); T_MAT = 0.2; T_OWN = 0.2; T_MIN = 100; T_MIN_SIDE = 30; T_SEED = 20270102
+
+
+def _place(t, idx):
+    """where a filing's SEC time (New York) falls, and the first price a user can trade at: before the open -> that session's open; during the session -> that session's close;
+    after the close, or on a day without trading -> the next session's open. Returns (position of that session, 'open' or 'close', the words) or None"""
+    i = int(idx.searchsorted(t.normalize())); m = t.hour * 60 + t.minute
+    if i >= len(idx): return None
+    if idx[i] != t.normalize(): return i, "open", "after the close"
+    if m < 570: return i, "open", "before the open"
+    if m < 960: return i, "close", "during the session"
+    return (i + 1, "open", "after the close") if i + 1 < len(idx) else None
+
+
+def _flip(x) -> float:
+    """is the average above 0 by more than luck: each value's sign is tossed 2,000 times; the share of tosses whose average is as large or larger"""
+    import numpy as np
+    x = np.asarray(x, dtype=float)
+    if len(x) < 2: return float("nan")
+    rng = np.random.RandomState(T_SEED); obs = x.mean(); return float(np.mean([(x * rng.choice([-1.0, 1.0], len(x))).mean() >= obs - 1e-12 for _ in range(2000)]))
+
+
+def cmd_test():
+    """ET-2, THE PRICE TEST. Each filing is traded at the first price a user can get after the SEC's time stamp, in the direction the reader gave for the company's own share, and held one session (also 2, 3, 5).
+    Free daily opens and closes (the cache of the sell-off study); the market is SPY over the same stretch. Rules fixed in TRACK 3.182 before the first run"""
+    import numpy as np
+    from src import selloff_study as SS, real_cost as RC
+    S = pd.read_csv(ROOT / "scores.csv"); PXD = SS._px(); L = []
+    def P(x=""): print(x, flush=True); L.append(x)
+    if "SPY" not in PXD: raise SystemExit("The daily prices are not on this computer. Run first (free):  python -m src.selloff_study prices")
+    spy = PXD["SPY"]; S["t"] = pd.to_datetime(S.accepted_ny); rows = []; nopx = set(); late = 0
+    for r in S.itertuples():
+        p = PXD.get(r.ticker)
+        if p is None: nopx.add(r.ticker); continue
+        pl = _place(r.t, p.index)
+        if pl is None or pl[0] < 1 or pl[0] + max(HORIZONS) >= len(p.index): late += 1; continue
+        i, side, where = pl; d0 = p.index[i]
+        if d0 not in spy.index or p.index[i - 1] not in spy.index: continue
+        pin = float(p.open.iloc[i] if side == "open" else p.close.iloc[i]); sin = float(spy.open.loc[d0] if side == "open" else spy.close.loc[d0]); out = {}
+        for h in HORIZONS:
+            k = i + h - 1 if side == "open" else i + h; dk = p.index[k]
+            if dk in spy.index: out[h] = (float(p.close.iloc[k]), (float(p.close.iloc[k]) / pin - 1.0) * 1e4, (float(spy.close.loc[dk]) / sin - 1.0) * 1e4)
+        gap = ((pin / float(p.close.iloc[i - 1]) - 1.0) - (sin / float(spy.close.loc[p.index[i - 1]]) - 1.0)) * 1e4 if side == "open" else float("nan")
+        rows.append(dict(tk=r.ticker, day=str(d0)[:10], year=int(d0.year), where=where, press=int(r.press), type=str(r.event_type), mat=float(r.material), own=float(r.own_stock), pin=pin, out=out, gap=gap))
+    def cell(h=1, own=T_OWN, mat=T_MAT, side=0, press=1, where=None, typ=None):
+        """one trade a company and entry session: the sum of the reader's directions for that company's filings there"""
+        G = {}
+        for r in rows:
+            if (press is not None and r["press"] != press) or r["mat"] < mat or abs(r["own"]) < own or (where and r["where"] != where) or (typ and r["type"] != typ) or h not in r["out"]: continue
+            G.setdefault((r["tk"], r["day"]), []).append(r)
+        T = []
+        for (tk, day), g in sorted(G.items()):
+            dr = int(np.sign(sum(x["own"] for x in g)))
+            if dr == 0 or (side and dr != side): continue
+            pout, ret, mk = g[0]["out"][h]; pin = g[0]["pin"]; size = RC.ACCOUNT if dr > 0 else RC.ACCOUNT / 2; fee, amt = RC.round_trip(pin, pout, size, short=(dr < 0))
+            if amt <= 0: continue
+            cbp = (fee + 2 * RC.SPREAD_BP["stock"] / 1e4 * amt) / amt * 1e4; T.append(dict(year=g[0]["year"], alone=dr * ret - cbp, abn=dr * (ret - mk), cbp=cbp))
+        if not T: return dict(n=0)
+        a = np.array([t["abn"] - t["cbp"] for t in T]); y = np.array([t["year"] for t in T]); e = a[y <= 2022]; l = a[y >= 2023]
+        return dict(n=len(T), alone=float(np.mean([t["alone"] for t in T])), mkt=float(a.mean()), chance=_flip([t["abn"] for t in T]), early=float(e.mean()) if len(e) else float("nan"), late=float(l.mean()) if len(l) else float("nan"), won=float(100.0 * (a > 0).mean()))
+    f = lambda c, k, fmt="+.1f": (format(c[k], fmt) if c.get("n") and c[k] == c[k] else "")
+    old = None
+    try: old = json.loads(TVERDICT.read_text().splitlines()[0])
+    except Exception: pass
+    P(f"ET-2, THE PRICE TEST ON DAILY PRICES, {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC" + (f" (first read on {old.get('at', '?')}; this is a repeat run)" if old else " (first reading)") + f". Filings read: {len(S):,} ({int((S.press == 1).sum()):,} with a press release, all of them; {int((S.press == 0).sum()):,} without, the newest). With prices: {len(rows):,}" + (f"; no daily prices for {', '.join(sorted(nopx))}" if nopx else "") + (f"; {late} too close to the end of the price file" if late else "") + ".")
+    P(f"A trade: the reader's direction for the company's own share (its number 'own_stock' at {T_OWN} or beyond, either way) on a filing it rated material at {T_MAT} or more; in at the first price after the SEC's time (the open, or the close for a filing during the session); long US$70,000, short US$35,000; after fees and spread. 'against the market' = less SPY over the same stretch. bp = hundredths of a percent.")
+    M = {sd: cell(side=sd) for sd in (0, 1, -1)}
+    P(""); P("1. THE MAIN CELL: filings with a press release, held one session"); P("| trades | number | average after cost, the share alone, bp | against the market, after cost, bp | years to 2022 | years from 2023 | won | reached by a coin toss on the direction |"); P("|---|---|---|---|---|---|---|---|")
+    for sd, nm in ((0, "both sides (MAIN)"), (1, "UP only (the reader expects the share to rise)"), (-1, "DOWN only (it expects a fall)")): c = M[sd]; P(f"| {nm} | {c['n']} | {f(c, 'alone')} | {f(c, 'mkt')} | {f(c, 'early')} | {f(c, 'late')} | {f(c, 'won', '.0f')}% | {f(c, 'chance', '.1%')} |")
+    P(""); P("2. OTHER VALUES (shown; they decide nothing). Each cell: trades, bp against the market after cost, by a coin toss."); cc = lambda c: f"{c['n']}, {f(c, 'mkt')}, {f(c, 'chance', '.1%')}" if c.get("n") else "0"
+    P("| held, sessions | both sides | UP only | DOWN only |"); P("|---|---|---|---|")
+    for h in HORIZONS: P(f"| {h}{' (MAIN)' if h == 1 else ''} | " + " | ".join(cc(cell(h=h, side=sd)) for sd in (0, 1, -1)) + " |")
+    P("| the SEC's time | both sides | UP only | DOWN only |"); P("|---|---|---|---|")
+    for w in ("before the open", "during the session", "after the close"): P(f"| {w} | " + " | ".join(cc(cell(where=w, side=sd)) for sd in (0, 1, -1)) + " |")
+    P("| the reader's direction at or beyond | material 0 or more | material 0.2 or more | material 0.4 or more |"); P("|---|---|---|---|")
+    for o in (0.1, 0.2, 0.3, 0.5): P(f"| {o} | " + " | ".join(cc(cell(own=o, mat=m)) for m in (0.0, 0.2, 0.4)) + " |")
+    P(f"| filings WITHOUT a press release (the newest {int((S.press == 0).sum()):,}), the MAIN values | " + " | ".join(cc(cell(press=0, side=sd)) for sd in (0, 1, -1)) + " |")
+    types = [t for t, n in Counter(r["type"] for r in rows if r["press"] == 1).most_common() if cell(typ=t).get("n", 0) >= T_MIN_SIDE]; bar = 0.05 / max(len(types), 1); TY = {}
+    P(""); P(f"3. BY KIND OF ANNOUNCEMENT (the reader's kind; {T_MIN_SIDE} trades or more; {len(types)} kinds, so a kind passes under {bar:.2%})"); P("| kind | trades | against the market, after cost, bp | years to 2022 | from 2023 | by a coin toss | passes |"); P("|---|---|---|---|---|---|---|")
+    for t in types:
+        c = cell(typ=t); ok = bool(c["mkt"] > 0 and c["chance"] < bar and c["early"] > 0 and c["late"] > 0); TY[t] = dict(n=c["n"], mkt=c["mkt"], chance=c["chance"], yes=ok); P(f"| {t} | {c['n']} | {f(c, 'mkt')} | {f(c, 'early')} | {f(c, 'late')} | {f(c, 'chance', '.1%')} | {'YES' if ok else 'no'} |")
+    g = [(np.sign(r["own"]) * r["gap"]) for r in rows if r["press"] == 1 and r["mat"] >= T_MAT and abs(r["own"]) >= T_OWN and r["gap"] == r["gap"]]; gone = dict(n=len(g), mean=float(np.mean(g)) if g else float("nan"), way=float(100.0 * np.mean(np.array(g) > 0)) if g else float("nan"), chance=_flip(g))
+    P(""); P(f"4. WHAT WAS GONE BEFORE A USER COULD TRADE. Filings before the open or after the close ({gone['n']}): the move from the close before to the open at which the trade goes in, against the market, in the reader's direction: {gone['mean']:+.1f} bp on average; it went the reader's way on {gone['way']:.0f}%; by a coin toss {gone['chance']:.1%}. The move inside the session of a filing made during the session cannot be seen on daily prices.")
+    b = M[0]; ok1 = bool(b.get("n", 0) >= T_MIN and b["alone"] > 0 and b["mkt"] > 0 and b["chance"] < 0.05 and b["early"] > 0 and b["late"] > 0); side_ok = {sd: bool(M[sd].get("n", 0) >= T_MIN_SIDE and M[sd]["mkt"] > 0 and M[sd]["chance"] < 0.05) for sd in (1, -1)}; yes = [t for t, v in TY.items() if v["yes"]]
+    P(""); P("THE ANSWERS, by the rules fixed before the run (TRACK 3.182):")
+    P(f"  1. Trading every material announcement in the reader's direction: {'PAYS' if ok1 else 'DOES NOT PAY'} ({b.get('n', 0)} trades; {f(b, 'alone')} bp the share alone, {f(b, 'mkt')} bp against the market, after cost; a coin toss does as well in {f(b, 'chance', '.1%')}; needed: {T_MIN} trades, above 0 both ways, under 5%, above 0 in both halves of the years).")
+    P(f"  2. UP only: {'GAINS' if side_ok[1] else 'DOES NOT GAIN'} against the market ({M[1].get('n', 0)} trades, {f(M[1], 'mkt')} bp, {f(M[1], 'chance', '.1%')}). DOWN only: {'GAINS' if side_ok[-1] else 'DOES NOT GAIN'} ({M[-1].get('n', 0)} trades, {f(M[-1], 'mkt')} bp, {f(M[-1], 'chance', '.1%')}). Needed: {T_MIN_SIDE} trades, above 0, under 5%.")
+    P(f"  3. Kinds of announcement that pass alone: {', '.join(yes) if yes else 'NONE'}.")
+    P(f"  4. The reader's direction {'WAS' if gone['n'] >= T_MIN_SIDE and gone['mean'] > 0 and gone['chance'] < 0.05 else 'WAS NOT'} right on the move that is gone before the open ({gone['mean']:+.1f} bp, {gone['chance']:.1%}).")
+    P("Limits: daily opens and closes only, so the first minutes after a filing are not tested; today's list of large companies applied to past years; prices adjusted for dividends and splits, so the fee per share is approximate; on the few half days a filing after 13:00 is treated as inside the session; the reader had no results baseline for these companies (3.91).")
+    TDOC.parent.mkdir(exist_ok=True); TDOC.write_text("# ET-2: company announcements of about 100 large US companies, the price test\n\nFixed in TRACK 3.182 before its run.\n\n" + "\n".join(("\n" if x.startswith("| ") and i and not L[i - 1].startswith("|") else "") + x for i, x in enumerate(L)) + "\n", encoding="utf-8")
+    if old is None: TVERDICT.write_text(json.dumps(dict(at=datetime.now(timezone.utc).isoformat(timespec="seconds"), filings=len(rows), main=M[0], up=M[1], down=M[-1], types=TY, gone=gone, pays=ok1, up_gains=side_ok[1], down_gains=side_ok[-1], kinds=yes)) + "\n")
+    print(f"-> {TDOC}" + ("" if old else f", {TVERDICT} (the first reading, kept)"))
+
+
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["universe", "filings", "texts", "cost", "score"]); ap.add_argument("--since", default=SINCE); ap.add_argument("--limit", type=int); ap.add_argument("--max-usd", type=float, default=20.0); ap.add_argument("--press-only", action="store_true"); ap.add_argument("--workers", type=int, default=1); a = ap.parse_args()
-    {"universe": cmd_universe, "filings": lambda: cmd_filings(a.since), "texts": lambda: cmd_texts(a.limit), "cost": cmd_cost, "score": lambda: cmd_score(a.max_usd, a.press_only, a.workers)}[a.cmd]()
+    ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["universe", "filings", "texts", "cost", "score", "test"]); ap.add_argument("--since", default=SINCE); ap.add_argument("--limit", type=int); ap.add_argument("--max-usd", type=float, default=20.0); ap.add_argument("--press-only", action="store_true"); ap.add_argument("--workers", type=int, default=1); a = ap.parse_args()
+    {"universe": cmd_universe, "filings": lambda: cmd_filings(a.since), "texts": lambda: cmd_texts(a.limit), "cost": cmd_cost, "score": lambda: cmd_score(a.max_usd, a.press_only, a.workers), "test": cmd_test}[a.cmd]()
