@@ -356,3 +356,12 @@ The money first (per trade and on US$200,000 a trade). Then the other settings o
 | News about the surroundings (law, management, economy), with the reading | press month | lost on both halves; frozen as R4, the control | NEITHER in this form; to be re-read against what was expected (rule of 23 Dec) |
 
 How to rebuild: `python -m src.agile_trader run`, then `python -m src.agile_study run`. Rules and dates: `docs/agile_forward_rules.md`.
+
+### D6. The connected version (2 Jan 2027, late; TRACK 3.187)
+
+| test | data | result (after the founder's fee board, US$200,000 a trade) | use |
+|---|---|---|---|
+| Agile trader, third version: a come-back of the price is a turning point only when fundamental news against the trade was first seen after the trade went in and within the 45 minutes before; otherwise stay in | press month, 25 sessions, 20 shares | see docs/agile_trader.md after the run of 2 Jan (late); every come-back with no news is listed in data_provenance/press_index/agile_holes.jsonl | SUBJECTIVE and QUANT, candidate; waits for the search layer on the holes and for the value of each story |
+| A story whose first publisher is read as not fundamental in 80% or more of its stories is treated as opinion | the teacher's 43,115 labels | fool.com (86% of 509), techradar.com (84% of 25) | input rule for every news test |
+
+How to rebuild: `python -m src.agile_trader run`.
