@@ -1,0 +1,25 @@
+{
+ "event_type": "financing or capital return",
+ "material": 0.55,
+ "fcf_outlook": 0.25,
+ "uncertainty": -0.15,
+ "own_stock": 0.4,
+ "market": 0.05,
+ "affected": [
+  {
+   "company": "T-Mobile US",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "VZ capital return signals confidence, competitive pressure persists"
+  },
+  {
+   "company": "AT&T",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "sector read-through on capital discipline and dividend sustainability"
+  }
+ ],
+ "evidence": "capacity to return approximately $55 billion of value to our stockholders in the form of dividend payments and share repurchases through the end of 2028",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

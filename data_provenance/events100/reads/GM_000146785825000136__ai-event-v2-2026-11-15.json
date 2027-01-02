@@ -1,0 +1,37 @@
+{
+ "event_type": "restructuring",
+ "material": 0.6,
+ "fcf_outlook": -0.4,
+ "uncertainty": 0.5,
+ "own_stock": -0.3,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "TSLA",
+   "relation": "competitor",
+   "direction": 0.2,
+   "reason": "GM pulling back EV capacity reduces EV competition"
+  },
+  {
+   "company": "MU",
+   "relation": "supplier",
+   "direction": -0.2,
+   "reason": "reduced battery/component demand from GM EV scale-back"
+  },
+  {
+   "company": "SNDK",
+   "relation": "supplier",
+   "direction": -0.1,
+   "reason": "reduced EV-related component demand"
+  },
+  {
+   "company": "LG Energy/Panasonic",
+   "relation": "supplier",
+   "direction": -0.2,
+   "reason": "battery joint venture investments impaired"
+  }
+ ],
+ "evidence": "it is reasonably possible that we will recognize additional future material cash and non-cash charges that may adversely affect our results of operations and cash flows",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

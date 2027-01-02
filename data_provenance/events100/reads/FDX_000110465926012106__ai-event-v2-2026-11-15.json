@@ -1,0 +1,31 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.3,
+ "fcf_outlook": -0.2,
+ "uncertainty": 0.3,
+ "own_stock": -0.1,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "UPS",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "FedEx gains European last-mile/parcel locker exposure via InPost stake"
+  },
+  {
+   "company": "DHL",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "Consortium strengthens FedEx's European delivery network"
+  },
+  {
+   "company": "InPost",
+   "relation": "peer",
+   "direction": 0.3,
+   "reason": "Take-private offer at premium price"
+  }
+ ],
+ "evidence": "FedEx intends to fund its portion of the Offer by utilizing available cash balances, existing or new liquidity sources, or a combination thereof.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

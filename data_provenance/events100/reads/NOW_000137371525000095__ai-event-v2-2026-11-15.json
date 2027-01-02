@@ -1,0 +1,31 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.35,
+ "fcf_outlook": 0.1,
+ "uncertainty": 0.3,
+ "own_stock": 0.15,
+ "market": 0.05,
+ "affected": [
+  {
+   "company": "MSFT",
+   "relation": "competitor",
+   "direction": -0.1,
+   "reason": "AI assistant/copilot competitive overlap"
+  },
+  {
+   "company": "GOOG",
+   "relation": "competitor",
+   "direction": -0.05,
+   "reason": "enterprise AI assistant competition"
+  },
+  {
+   "company": "CRWD",
+   "relation": "peer",
+   "direction": 0.0,
+   "reason": "enterprise software AI M&A read-through"
+  }
+ ],
+ "evidence": "ServiceNow will acquire all of the outstanding shares of Moveworks",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

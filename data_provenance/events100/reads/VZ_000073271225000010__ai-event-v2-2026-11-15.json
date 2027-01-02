@@ -1,0 +1,25 @@
+{
+ "event_type": "guidance update",
+ "material": 0.35,
+ "fcf_outlook": -0.15,
+ "uncertainty": 0.3,
+ "own_stock": -0.3,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "T-Mobile US",
+   "relation": "competitor",
+   "direction": 0.2,
+   "reason": "Verizon churn increase from pricing actions could benefit rival subscriber gains"
+  },
+  {
+   "company": "AT&T",
+   "relation": "competitor",
+   "direction": 0.2,
+   "reason": "Potential beneficiary of Verizon postpaid churn/weaker gross adds"
+  }
+ ],
+ "evidence": "postpaid phone net additions for the first quarter of 2025 would be affected by (i) 3-5 basis points of churn incremental to the prior year period attributable to recent pricing actions and (ii) postpaid phone gross additions that are flat to slightly down",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

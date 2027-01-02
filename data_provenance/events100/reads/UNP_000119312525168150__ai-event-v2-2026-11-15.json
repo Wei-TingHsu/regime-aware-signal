@@ -1,0 +1,31 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.95,
+ "fcf_outlook": 0.2,
+ "uncertainty": 0.85,
+ "own_stock": -0.3,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "Norfolk Southern (NSC)",
+   "relation": "peer",
+   "direction": 0.6,
+   "reason": "acquisition target, receives cash+stock premium"
+  },
+  {
+   "company": "CSX",
+   "relation": "competitor",
+   "direction": 0.3,
+   "reason": "rival eastern railroad faces new transcontinental combined competitor, may seek own merger"
+  },
+  {
+   "company": "BNSF (Berkshire)",
+   "relation": "competitor",
+   "direction": -0.2,
+   "reason": "loses relative scale advantage if UNP-NSC combine networks"
+  }
+ ],
+ "evidence": "each share of common stock... of Norfolk Southern Common Stock... will be converted automatically into the right to receive (i) one (1) share of common stock... of Union Pacific... and (ii) $88.82 in cash",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

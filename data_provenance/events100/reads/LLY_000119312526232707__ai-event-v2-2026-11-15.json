@@ -1,0 +1,19 @@
+{
+ "event_type": "financing or capital return",
+ "material": 0.25,
+ "fcf_outlook": -0.15,
+ "uncertainty": 0.15,
+ "own_stock": -0.05,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "Centessa Pharmaceuticals",
+   "relation": "customer",
+   "direction": 0.3,
+   "reason": "financing tied to pending Centessa acquisition"
+  }
+ ],
+ "evidence": "net proceeds from the offering to the Company were approximately $8.94 billion",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

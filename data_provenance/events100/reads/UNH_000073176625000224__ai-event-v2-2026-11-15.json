@@ -1,0 +1,31 @@
+{
+ "event_type": "legal or regulatory",
+ "material": 0.7,
+ "fcf_outlook": -0.2,
+ "uncertainty": 0.8,
+ "own_stock": -0.6,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "CVS Health",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "Medicare Advantage peer, relative benefit from UNH scrutiny"
+  },
+  {
+   "company": "Humana",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "Medicare Advantage competitor could gain relative positioning"
+  },
+  {
+   "company": "Cigna",
+   "relation": "peer",
+   "direction": 0.05,
+   "reason": "health insurer peer exposed to similar regulatory risk"
+  }
+ ],
+ "evidence": "The Company has now begun complying with formal criminal and civil requests from the Department.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

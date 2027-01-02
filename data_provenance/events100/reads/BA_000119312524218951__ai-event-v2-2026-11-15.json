@@ -1,0 +1,31 @@
+{
+ "event_type": "restructuring",
+ "material": 0.85,
+ "fcf_outlook": -0.7,
+ "uncertainty": 0.8,
+ "own_stock": -0.7,
+ "market": -0.05,
+ "affected": [
+  {
+   "company": "Airbus",
+   "relation": "competitor",
+   "direction": 0.4,
+   "reason": "production halt shifts orders/delivery share"
+  },
+  {
+   "company": "General Electric",
+   "relation": "supplier",
+   "direction": -0.2,
+   "reason": "engine deliveries disrupted by strike"
+  },
+  {
+   "company": "Spirit AeroSystems",
+   "relation": "supplier",
+   "direction": -0.3,
+   "reason": "fuselage production tied to Boeing output"
+  }
+ ],
+ "evidence": "voted to initiate a labor strike affecting more than 30,000 Boeing manufacturing employees",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

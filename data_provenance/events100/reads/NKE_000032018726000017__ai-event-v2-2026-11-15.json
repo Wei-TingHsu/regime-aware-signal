@@ -1,0 +1,25 @@
+{
+ "event_type": "restructuring",
+ "material": 0.35,
+ "fcf_outlook": -0.15,
+ "uncertainty": 0.4,
+ "own_stock": -0.2,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "Adidas",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "Nike restructuring signals weakness, potential share gain opportunity"
+  },
+  {
+   "company": "Lululemon",
+   "relation": "competitor",
+   "direction": 0.1,
+   "reason": "competitor may gain relative ground amid Nike turnaround costs"
+  }
+ ],
+ "evidence": "expected to result in pre-tax charges of approximately $300 million... and may take additional actions which could lead to additional charges in future quarters",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

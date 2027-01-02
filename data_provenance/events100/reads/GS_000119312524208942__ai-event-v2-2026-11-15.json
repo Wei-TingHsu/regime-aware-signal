@@ -1,0 +1,25 @@
+{
+ "event_type": "regulatory",
+ "material": 0.3,
+ "fcf_outlook": 0.3,
+ "uncertainty": -0.3,
+ "own_stock": 0.4,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "MS",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "sector-wide capital buffer read-through"
+  },
+  {
+   "company": "JPM",
+   "relation": "peer",
+   "direction": 0.1,
+   "reason": "stress test capital relief signal for large banks"
+  }
+ ],
+ "evidence": "The Federal Reserve has adjusted down the Goldman Sachs stress capital buffer requirement to 6.2%, resulting in a Standardized Common Equity Tier 1 (\u201cCET1\u201d) ratio of 13.7%",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

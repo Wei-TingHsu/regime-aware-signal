@@ -1,0 +1,25 @@
+{
+ "event_type": "routine or administrative",
+ "material": 0.1,
+ "fcf_outlook": 0.1,
+ "uncertainty": -0.05,
+ "own_stock": 0.1,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "MA",
+   "relation": "peer",
+   "direction": 0.05,
+   "reason": "credit trends read-across"
+  },
+  {
+   "company": "COF",
+   "relation": "peer",
+   "direction": 0.05,
+   "reason": "consumer credit quality comparison"
+  }
+ ],
+ "evidence": "Net write-off rate \u2013 principal only 2.1% (July) vs 2.3% (June), 2.4% (May), improving trend",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

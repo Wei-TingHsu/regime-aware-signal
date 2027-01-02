@@ -1,0 +1,19 @@
+{
+ "event_type": "financing or capital return",
+ "material": 0.25,
+ "fcf_outlook": -0.1,
+ "uncertainty": 0.2,
+ "own_stock": -0.1,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "Other auto suppliers",
+   "relation": "supplier",
+   "direction": 0.2,
+   "reason": "Suppliers get advance funding for inventory, improving their working capital"
+  }
+ ],
+ "evidence": "The payment made by the Paying Agent will be excluded from Adjusted Automotive Free Cash Flow until the Inventory is purchased by the Company.",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

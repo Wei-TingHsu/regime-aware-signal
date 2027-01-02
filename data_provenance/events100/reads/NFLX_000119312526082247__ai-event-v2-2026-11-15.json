@@ -1,0 +1,25 @@
+{
+ "event_type": "acquisition or disposal",
+ "material": 0.6,
+ "fcf_outlook": 0.3,
+ "uncertainty": -0.4,
+ "own_stock": 0.3,
+ "market": 0.0,
+ "affected": [
+  {
+   "company": "PSKY",
+   "relation": "competitor",
+   "direction": -0.3,
+   "reason": "now burdened with WBD acquisition debt/integration risk"
+  },
+  {
+   "company": "WBD",
+   "relation": "peer",
+   "direction": 0.2,
+   "reason": "received superior proposal, deal proceeds with PSKY instead"
+  }
+ ],
+ "evidence": "PSKY, on behalf of WBD, paid the $2,800,000,000 termination fee owed to Netflix",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}

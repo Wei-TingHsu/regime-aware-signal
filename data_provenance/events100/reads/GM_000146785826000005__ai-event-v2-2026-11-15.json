@@ -1,0 +1,31 @@
+{
+ "event_type": "restructuring",
+ "material": 0.8,
+ "fcf_outlook": -0.6,
+ "uncertainty": 0.6,
+ "own_stock": -0.6,
+ "market": -0.1,
+ "affected": [
+  {
+   "company": "LG Energy Solution",
+   "relation": "supplier",
+   "direction": -0.2,
+   "reason": "battery JV divestiture, reduced cell demand"
+  },
+  {
+   "company": "TSM",
+   "relation": "supplier",
+   "direction": -0.1,
+   "reason": "lower EV chip/component demand"
+  },
+  {
+   "company": "MU",
+   "relation": "supplier",
+   "direction": -0.1,
+   "reason": "reduced EV-related component demand"
+  }
+ ],
+ "evidence": "we expect to record charges of approximately $6.0 billion in the three months ended December 31, 2025, primarily in GMNA",
+ "_model": "claude-sonnet-5",
+ "_prompt_version": "ai-event-v2-2026-11-15"
+}
