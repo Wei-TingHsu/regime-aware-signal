@@ -25,6 +25,7 @@ TRADE     the first list of the day that holds a story with a direction: in at t
     python -m src.news_backtest press                   # free: the press of the past from the index's files: what is on file, what is missing; no result
     python -m src.news_backtest press --read --max-usd 6   # Claude reads the stories' headlines once, blind (Anthropic credit; about 0.12 cent a headline)
     python -m src.news_backtest press --verdict         # free: THE TEST THAT IS READ ONCE (direction, long only, kind of news, size of the effect)
+    python -m src.news_backtest readers                 # free: THE PRICE EXAM of the readers (which model's 'fundamental' marks news that moves a share) and of the 13 kinds
 """
 from __future__ import annotations
 import argparse, json, math, os, random, re, time
@@ -901,10 +902,98 @@ def cmd_press(verdict: bool, as_is: bool = False):
     print(f"-> {PDOC}" + ("" if old else f", {PVERDICT} (the first reading, kept)"))
 
 
+# ================================================================ the price exam of the readers and of the kinds (TRACK 3.181)
+KOUT = G / "kind_reads.jsonl"; KEXAM = G / "kind_reads_exam.jsonl"; KPROMPT = "kinds-v3-2027-01-01"; RDOC = Path("docs/news_readers_test.md"); RVERDICT = PRESS / "readers_verdict.jsonl"
+FUND = {"FIN": "financing and credit", "RES": "results and guidance", "PRD": "products and services", "CUS": "customers, orders, contracts", "SUP": "supply, capacity, costs", "LAW": "law and regulation", "MGT": "management and staff", "DEAL": "deals and capital", "ECO": "economy and sector"}
+
+
+def _kind_R(H: list, rows: list, only: str = "") -> dict:
+    """a reader's 13 kinds, put in the form the press test uses: fundamental kinds -> 'business' (with `only`: that one kind alone, the other fundamental kinds left out), opinion -> 'analyst', noise -> 'other', a recap is marked, 'not the company' is left out"""
+    import hashlib
+    fp = lambda tk, t: hashlib.sha1(f"{tk}|{t[:150]}".encode("utf-8")).hexdigest()[:16]; by = {r["k"]: r for r in rows}; R = {}
+    for h in H:
+        r = by.get(fp(h["tk"], h["head"]))
+        if r is None: continue
+        k = r.get("kind"); fund = k in FUND; use = (k == only) if only else fund
+        R[(h["tk"], h["head"][:150])] = dict(about=k != "NOT" and not (fund and not use), cls="business" if use else "analyst" if k == "OPN" else "other", dir={"u": "up", "d": "down"}.get(r.get("d"), "none"), size=r.get("s", 0), conf=(r.get("c") or 0) / 9.0, recap=k == "RCP", kind=k)
+    return R
+
+
+def _t3(H: list, R: dict) -> tuple:
+    """the MAIN cell of T3 for one reader: stories that reached 3 publishers inside the session, the first of its kind on a share-day; the move against the pool over the next 60 minutes, fundamental against other"""
+    S = {}
+    for d in sorted(_press_D(H, R, MAIN_LEVEL), key=lambda d: d["t"]):
+        if d["recap"] or not len(bars(d["tk"])): continue
+        e = (d["t"] + pd.Timedelta(minutes=1)).floor("min"); day = e.strftime("%Y-%m-%d")
+        if day not in tdays(d["tk"]): continue
+        v = _react(d["tk"], e)
+        if v == v: S.setdefault((d["tk"], day, d["cls"]), v)
+    bz = [v for (a, b, c), v in S.items() if c == "business"]; ot = [v for (a, b, c), v in S.items() if c == "other"]; return bz, ot, _perm(bz, ot)
+
+
+def _t5(H: list, R: dict, cov: set) -> tuple:
+    """the MAIN cell of T5 for one reader: straightness on the days with fundamental news in one direction against the same share's days without any (steps of 15 minutes, against the pool, the two short sessions left out)"""
+    F = _fund_days(H, R, MAIN_LEVEL); rows = []
+    for tk, d in sorted(cov):
+        if d in EARLY: continue
+        s = _shape(tk, d, 15, True); f = F.get((tk, d))
+        if s is None or (f is not None and {"up", "down"} <= f["dirs"]): continue
+        rows.append((tk, f is not None, s["straight"]))
+    return _perm_in(rows)
+
+
+def cmd_readers():
+    """THE PRICE EXAM. Which reader's 'fundamental' marks the news that moves a share, and which of the 13 kinds do. Uses the stories, the minute prices and the sessions of the press test (25 Nov to 31 Dec 2026); free. Rules fixed in TRACK 3.181 before the first run"""
+    from src import gemini_watch as W
+    H, R2 = _press_load(); L = []
+    def P(x=""): print(x, flush=True); L.append(x)
+    if not H: raise SystemExit("No story on file. Run first:  python -m src.press_index stories")
+    print("Listing the sessions with stored minute prices (free; Yahoo) ...", flush=True); want = {(tk, d) for tk in W.POOL for d, _a, _b in _windows(tk) if d <= PRESS_LAST}; cov = want & {(r.get("tk"), r.get("day")) for r in _jl(PDONE)}
+    T = [r for r in _jl(KOUT) if r.get("p") == KPROMPT]; E = [r for r in _jl(KEXAM) if r.get("p") == KPROMPT]
+    if not T: raise SystemExit(f"The teacher's reading is not on file ({KOUT}).")
+    print("   reading the minute prices of all pool shares ...", flush=True); pool_px(); RT = _kind_R(H, T); old = None
+    try: old = json.loads(RVERDICT.read_text().splitlines()[0])
+    except Exception: pass
+    P(""); P(f"THE PRICE EXAM OF THE READERS AND OF THE KINDS, {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC" + (f" (first read on {old.get('at', '?')}; this is a repeat run)" if old else " (first reading)") + f". {len(cov)} share-days (sessions to {PRESS_LAST}); {len(H):,} stories with 2 or more publishers.")
+    P("Every cell is the MAIN cell of the press test (3 publishers, 60 minutes, the session's last price). 'fundamental' = what that reader calls business (first prompt) or one of the nine fundamental kinds (13-kind prompt). bp = hundredths of a percent.")
+    readers = [("Claude Sonnet 5, first prompt ('business'; the reading of 3.178)", R2, H), ("Claude Sonnet 5, 13 kinds (THE TEACHER)", RT, H)]
+    for mo in sorted({r["m"] for r in E}):
+        Rm = _kind_R(H, [r for r in E if r["m"] == mo]); Hm = [h for h in H if (h["tk"], h["head"][:150]) in Rm]
+        readers.append((f"{mo}, 13 kinds", Rm, Hm))
+        if len(Hm) < 0.9 * len(H): readers.append((f"   the teacher on the same {len(Hm):,} stories", {k: v for k, v in RT.items() if k in Rm}, Hm))
+    P(""); P("1. THE READERS"); P("| reader | stories read | called fundamental | T3: fundamental stories | middle move, bp | other stories | middle move, bp | by luck | DOWN only: trades | against the pool, bp | by chance | UP only: trades | against the pool, bp | by chance | T5: days with / without | straighter by | by luck |"); P("|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|")
+    res = {}
+    for nm, Rr, Hr in readers:
+        bz, ot, p3 = _t3(Hr, Rr); cells = []
+        for sd in (-1, 1):
+            Tt = trades(_press_D(Hr, Rr, MAIN_LEVEL), 0, "claude", ("business",), "first", side=sd, pool=True); xb = [t["xbp"] for t in Tt if t.get("xbp") == t.get("xbp")]; cells.append((len(Tt), float(np.mean(xb)) if xb else float("nan"), flips(Tt) if Tt else float("nan")))
+        dif, p5, nf, nn = _t5(Hr, Rr, cov); nfund = sum(1 for h in Hr if Rr.get((h["tk"], h["head"][:150]), {}).get("cls") == "business" and Rr[(h["tk"], h["head"][:150])].get("about"))
+        md = lambda v: (format(np.median(v), ".0f") if v else ""); res[nm.strip()] = dict(stories=len(Hr), fundamental=nfund, t3=(len(bz), float(np.median(bz)) if bz else None, len(ot), float(np.median(ot)) if ot else None, p3), down=cells[0], up=cells[1], t5=(nf, nn, dif, p5))
+        P(f"| {nm} | {len(Hr):,} | {nfund:,} ({100.0 * nfund / max(len(Hr), 1):.0f}%) | {len(bz)} | {md(bz)} | {len(ot)} | {md(ot)} | {p3:.1%} | {cells[0][0]} | {cells[0][1]:+.1f} | {cells[0][2]:.1%} | {cells[1][0]} | {cells[1][1]:+.1f} | {cells[1][2]:.1%} | {nf} / {nn} | {dif:+.3f} | {p5:.1%} |")
+    # ---- the kinds, by the teacher
+    P(""); P("2. THE KINDS (the teacher's label). Stories of that kind that reached 3 publishers inside the session, the first of the kind on a share-day: the move against the pool in the next 60 minutes, against the stories the teacher calls noise."); P("| kind | stories | middle move, bp | average, bp | against noise: by luck | moves more than noise (20 stories or more, and under 0.56%) |"); P("|---|---|---|---|---|---|"); kinds = {}; noise = None
+    for k, nm in FUND.items():
+        bz, ot, p = _t3(H, _kind_R(H, T, only=k)); noise = ot; ok = bool(len(bz) >= 20 and ot and np.median(bz) > np.median(ot) and p < 0.05 / len(FUND)); kinds[k] = dict(n=len(bz), median=float(np.median(bz)) if bz else None, chance=p, yes=ok)
+        P(f"| {k}: {nm} | {len(bz)} | {(format(np.median(bz), '.0f') if bz else '')} | {(format(np.mean(bz), '.0f') if bz else '')} | {(format(p, '.1%') if p == p else '')} | {'YES' if ok else 'no' if len(bz) >= 20 else 'too few'} |")
+    if noise: P(f"| noise (what each kind is compared with) | {len(noise)} | {np.median(noise):.0f} | {np.mean(noise):.0f} | | |")
+    # ---- the answers
+    a = res["Claude Sonnet 5, 13 kinds (THE TEACHER)"]; ok3 = bool(a["t3"][0] >= MIN_DAYS and a["t3"][2] >= MIN_DAYS and a["t3"][1] > a["t3"][3] and a["t3"][4] < 0.05); ok5 = bool(a["t5"][0] >= MIN_DAYS and a["t5"][1] >= MIN_DAYS and a["t5"][2] > 0 and a["t5"][3] < 0.05); yes = [k for k, v in kinds.items() if v["yes"]]
+    P(""); P("THE ANSWERS, by the rules fixed before the run (TRACK 3.181):")
+    P(f"  A. The teacher's nine fundamental kinds, taken together, {'DO' if ok3 else 'DO NOT'} mark the news that moves a share more than noise ({a['t3'][0]} stories against {a['t3'][2]}; by luck {a['t3'][4]:.1%}; needed: 30 of each, a larger middle move, under 5%).")
+    P(f"  B. Kinds that move a share more than noise, each tested alone (nine tests, so under 0.56% each): {', '.join(yes) if yes else 'NONE'}.")
+    P(f"  C. The shape of the day with the teacher's label: fundamental news {'DOES' if ok5 else 'DOES NOT'} go with a straighter session ({a['t5'][0]} days with it, {a['t5'][1]} without, inside the same shares; {a['t5'][2]:+.3f}, by luck {a['t5'][3]:.1%}).")
+    P("  D. No reader is put in use or taken out of use on this table: it is one month, and the readers were compared on the same stories only. It says where to look when the next month is read.")
+    P("Limits: the same five weeks as the press test of 3.178, so the rows are not new evidence for what that test already showed (the down side against the pool); 14 readers and kinds are looked at, so one or two good-looking rows are expected by luck alone; a headline, not the article.")
+    RDOC.parent.mkdir(exist_ok=True); RDOC.write_text("# The price exam of the readers and of the kinds\n\nFixed in TRACK 3.181 before its run. Headlines belong to their publishers; none is printed here.\n\n" + "\n".join(("\n" if x.startswith("| ") and i and not L[i - 1].startswith("|") else "") + x for i, x in enumerate(L)) + "\n", encoding="utf-8")
+    if old is None: RVERDICT.write_text(json.dumps(dict(at=datetime.now(timezone.utc).isoformat(timespec="seconds"), share_days=len(cov), readers=res, kinds=kinds, A=ok3, B=yes, C=ok5)) + "\n")
+    print(f"-> {RDOC}" + ("" if old else f", {RVERDICT} (the first reading, kept)"))
+
+
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["run", "read", "backfill", "fresh", "group", "press"]); ap.add_argument("--read", action="store_true"); ap.add_argument("--verdict", action="store_true"); ap.add_argument("--as-is", action="store_true"); ap.add_argument("--max-usd", type=float, default=None); ap.add_argument("--keep", type=int, default=KEEP); ap.add_argument("--names", default=FRESH_NAMES); ap.add_argument("--every", type=int, default=60); ap.add_argument("--check", action="store_true"); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["run", "read", "backfill", "fresh", "group", "press", "readers"]); ap.add_argument("--read", action="store_true"); ap.add_argument("--verdict", action="store_true"); ap.add_argument("--as-is", action="store_true"); ap.add_argument("--max-usd", type=float, default=None); ap.add_argument("--keep", type=int, default=KEEP); ap.add_argument("--names", default=FRESH_NAMES); ap.add_argument("--every", type=int, default=60); ap.add_argument("--check", action="store_true"); a = ap.parse_args()
     mx = a.max_usd
-    if a.cmd == "press": cmd_press_read(6.0 if mx is None else mx) if a.read else cmd_press(a.verdict, a.as_is)
+    if a.cmd == "readers": cmd_readers()
+    elif a.cmd == "press": cmd_press_read(6.0 if mx is None else mx) if a.read else cmd_press(a.verdict, a.as_is)
     elif a.cmd == "run": cmd_run()
     elif a.cmd == "read": cmd_read(1.0 if mx is None else mx)
     elif a.cmd == "backfill": cmd_backfill(0.0 if mx is None else mx, a.keep)
