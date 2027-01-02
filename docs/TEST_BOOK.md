@@ -343,3 +343,16 @@ The money first (per trade and on US$200,000 a trade). Then the other settings o
 | B6 / N1 news-attributed large moves | what follows a large move at daily closes | after a large move with a named cause, the next news on that asset is traded with the eight logics |
 | B2, B3, B5 liquidity, stress, factors, regimes | daily links | not traded by themselves: they set which news to trade and how large (CONTEXT), and are tried as a ninth logic ('do not trade against the day's stress state') |
 | EX-1 research releases | not yet tested | in on the release for each exposed company, larger where the exposure is larger |
+
+### D5. The agile way, first results (2 Jan 2027; TRACK 3.184 to 3.186)
+
+| test | data | result (after the founder's fee board, US$200,000 a trade) | use |
+|---|---|---|---|
+| Agile trader, first version (turn = 2 usual moves, every minute, up to 3 changes of side) | press month, 25 sessions, 20 shares | 1,171 trades, -US$60,501 at 2.5 bp; on the fee board with one change of side 694 trades, +US$7,300 | NEITHER: about nothing |
+| Agile trader, second version (turn = 4 usual moves and a third of the gain, every 5 minutes, not in the first 15) | the same | 605 trades, +US$58,942; but plain holding of the same shares on the same days made +US$188,868, and the gain came in the half of the sessions where everything rose | not kept as it stands |
+| News of the night about the business itself, with the reading, in at the open | the same | see docs/agile_study.md part 1; frozen as R3 | QUANT and SUBJECTIVE, candidate |
+| The morning after results: against the reading, out at 10:30 | 395 results mornings, 13 AI-chain shares, May 2018 to Nov 2026, Databento 1-minute prices | see docs/agile_study.md part 2, table B; frozen as R1 | QUANT |
+| The morning after results: in with the turn after the first turning point | the same | table C; frozen as R2 | SUBJECTIVE and QUANT |
+| News about the surroundings (law, management, economy), with the reading | press month | lost on both halves; frozen as R4, the control | NEITHER in this form; to be re-read against what was expected (rule of 23 Dec) |
+
+How to rebuild: `python -m src.agile_trader run`, then `python -m src.agile_study run`. Rules and dates: `docs/agile_forward_rules.md`.
