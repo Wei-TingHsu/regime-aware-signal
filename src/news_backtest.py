@@ -989,10 +989,99 @@ def cmd_readers():
     print(f"-> {RDOC}" + ("" if old else f", {RVERDICT} (the first reading, kept)"))
 
 
+# ================================================================ the tests shown on real cases: a page of charts on this computer (TRACK 3.183)
+EXDOC = Path("processed/news_examples.html")
+
+
+def _svg(series: list, marks: list, lo: int = 570, hi: int = 960, unit: str = "%") -> str:
+    """a small line chart. series: (name, colour, [(minute of the day, value)]); marks: (minute of the day, words, colour)"""
+    W, Hh, L, R, T, B = 640, 230, 46, 26, 14, 26; vals = [v for _n, _c, pts in series for _m, v in pts if v == v] or [0.0]; y0 = min(vals + [0.0]); y1 = max(vals + [0.0]); pad = (y1 - y0) * 0.12 or 0.1; y0 -= pad; y1 += pad
+    X = lambda m: L + (m - lo) / max(hi - lo, 1) * (W - L - R); Y = lambda v: T + (y1 - v) / (y1 - y0) * (Hh - T - B); o = [f'<svg viewBox="0 0 {W} {Hh}" width="{W}" height="{Hh}" xmlns="http://www.w3.org/2000/svg" style="background:#fff;border:1px solid #ddd">']
+    o.append(f'<line x1="{L}" y1="{Y(0):.1f}" x2="{W - R}" y2="{Y(0):.1f}" stroke="#bbb"/>')
+    for v in (y0 + pad, y1 - pad): o.append(f'<text x="{L - 4}" y="{Y(v) + 4:.1f}" font-size="10" text-anchor="end" fill="#555">{v:+.2f}{unit}</text>')
+    for m in range(600, hi + 1, 60): o.append(f'<text x="{X(m):.1f}" y="{Hh - 8}" font-size="10" text-anchor="middle" fill="#555">{m // 60}:00</text><line x1="{X(m):.1f}" y1="{Hh - B}" x2="{X(m):.1f}" y2="{Hh - B + 4}" stroke="#999"/>')
+    for i, (m, words, col) in enumerate(marks):
+        if lo <= m <= hi: o.append(f'<line x1="{X(m):.1f}" y1="{T}" x2="{X(m):.1f}" y2="{Hh - B}" stroke="{col}" stroke-dasharray="4 3"/><text x="{X(m) + 3:.1f}" y="{T + 10 + 11 * (i % 4)}" font-size="10" fill="{col}">{words}</text>')
+    for name, col, pts in series:
+        p = " ".join(f"{X(m):.1f},{Y(v):.1f}" for m, v in pts if v == v)
+        if p: o.append(f'<polyline points="{p}" fill="none" stroke="{col}" stroke-width="1.6"/>')
+    o.append(f'<text x="{L + 4}" y="{Hh - B - 4}" font-size="10" fill="#333">' + " &#160; ".join(f'<tspan fill="{c}">&#9632; {n}</tspan>' for n, c, _p in series) + "</text></svg>"); return "".join(o)
+
+
+def cmd_examples(n: int = 6):
+    """THE TESTS SHOWN ON REAL CASES. For the three questions of the price exam: what the test did with one real story or one real day, drawn with the real minute prices. A page on this computer only (the headlines belong to their publishers)"""
+    import html, random
+    from src import gemini_watch as W
+    H, _R2 = _press_load(); T = [r for r in _jl(KOUT) if r.get("p") == KPROMPT]
+    if not H or not T: raise SystemExit("The stories or the teacher's reading are not on file.")
+    print("Listing the sessions with stored minute prices (free; Yahoo) ...", flush=True); cov = {(tk, d) for tk in W.POOL for d, _a, _b in _windows(tk) if d <= PRESS_LAST} & {(r.get("tk"), r.get("day")) for r in _jl(PDONE)}
+    print("   reading the minute prices of all pool shares ...", flush=True); px = pool_px(); RT = _kind_R(H, T); HB = {(h["tk"], h["head"]): h for h in H}; rnd = random.Random(SEED); mod = lambda t: t.hour * 60 + t.minute; esc = html.escape; ny = lambda s: pd.Timestamp(s).tz_convert(NY) if s else None
+    def paths(tk, day):
+        t0 = pd.Timestamp(f"{day} 09:30", tz=NY); cl = pd.Timestamp(f"{day} 00:00", tz=NY) + pd.Timedelta(minutes=close_min(day) - 1); w = px.loc[t0:cl].ffill().bfill()
+        if tk not in w.columns or not len(w): return None
+        o = w.drop(columns=[tk]); return (w[tk] / w[tk].iloc[0] - 1.0) * 100.0, ((o / o.iloc[0]) - 1.0).mean(axis=1) * 100.0
+    def between(s, a, b):
+        x = s.loc[a:b]; return float(x.iloc[-1] - x.iloc[0]) if len(x) > 1 else float("nan")
+    # ---- 1 and 2: the stories the test used (the first of its kind on a share-day, 3 publishers reached inside the session)
+    S = {}
+    for d in sorted(_press_D(H, RT, MAIN_LEVEL), key=lambda d: d["t"]):
+        if d["recap"] or not len(bars(d["tk"])): continue
+        e = (d["t"] + pd.Timedelta(minutes=1)).floor("min"); day = e.strftime("%Y-%m-%d")
+        if day not in tdays(d["tk"]): continue
+        v = _react(d["tk"], e)
+        if v == v and (d["tk"], day, d["cls"]) not in S: S[(d["tk"], day, d["cls"])] = dict(tk=d["tk"], day=day, e=e, v=v, head=d["head"], cls=d["cls"], kind=RT.get((d["tk"], d["head"][:150]), {}).get("kind", ""), dr=d["cdir"])
+    def story_card(x):
+        p = paths(x["tk"], x["day"]); h = HB.get((x["tk"], x["head"]), {}); t1 = ny(h.get("t1")); t3 = ny(h.get("t3")); e = x["e"]; e2 = e + pd.Timedelta(minutes=60)
+        if p is None: return ""
+        s, o = p; ser = [(x["tk"], "#c0392b", [(mod(t), v) for t, v in s.items()]), ("the other pool shares", "#7f8c8d", [(mod(t), v) for t, v in o.items()])]; same = t1 is not None and t1.strftime("%Y-%m-%d") == x["day"]
+        marks = ([(mod(t1), "first seen", "#2980b9")] if same and mod(t1) >= 570 else []) + [(mod(e), "the test goes in", "#27ae60"), (mod(e2), "the test measures", "#8e44ad")]
+        a = between(s, e, e2); b = between(o, e, e2); start = t1 if same and mod(t1) >= 570 else s.index[0]; g = between(s, start, e); gp = between(o, start, e); late = (e - t1).total_seconds() / 60 if t1 is not None else float("nan")
+        txt = (f"<b>{esc(x['tk'])}, {x['day']}. {esc(x['head'])}</b><br>The teacher's kind: <b>{x['kind']}</b> ({'fundamental' if x['cls'] == 'business' else 'noise'}); direction read: {'up' if x['dr'] > 0 else 'down' if x['dr'] < 0 else 'none'}. "
+               f"The index first saw it at {t1:%d %b %H:%M} New York; the third publisher came at {t3:%H:%M}; the test goes in 5 minutes later, at {e:%H:%M}: <b>{late:.0f} minutes after the first sight</b>.<br>"
+               f"In the 60 minutes after the test went in, the share moved {a:+.2f}% and the other pool shares {b:+.2f}%. <b>The test wrote down the difference without its sign: {x['v']:.0f} bp.</b> "
+               f"From {'the first sight' if same and mod(t1) >= 570 else 'the open'} to the moment the test went in, the share had already moved {g:+.2f}% (the others {gp:+.2f}%): that part the test does not count.")
+        return f'<div class="card">{txt}<br>{_svg(ser, marks, 570, close_min(x["day"]))}</div>'
+    def pick(rows, k):
+        rows = sorted(rows, key=lambda x: (x["day"], x["tk"])); top = sorted(rows, key=lambda x: -x["v"])[:2]; rest = [x for x in rows if x not in top]; rnd.shuffle(rest); return top, rest[:k]
+    out = ['<html><head><meta charset="utf-8"><title>The tests shown on real cases</title><style>body{font-family:-apple-system,Helvetica,Arial,sans-serif;max-width:900px;margin:24px auto;line-height:1.45;color:#222}.card{border:1px solid #ccc;border-radius:10px;padding:12px 14px;margin:14px 0;background:#fafafa}h2{margin-top:36px}.def{background:#eef6ff;border-radius:10px;padding:10px 14px}</style></head><body>',
+           f"<h1>The tests shown on real cases</h1><p>Made {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC from the stories, the teacher's reading and the minute prices on this computer. This page stays on this computer. In every chart the red line is the share and the grey line is the average of the other pool shares, both in % since 09:30 New York.</p>"]
+    fz = [x for x in S.values() if x["cls"] == "business"]; nz = [x for x in S.values() if x["cls"] == "other"]
+    out.append(f'<h2>Question 1. Do the nine fundamental kinds together mark news that moves a share more than noise?</h2><div class="def"><b>What the test did, step by step.</b> (1) It took every story whose first headline the teacher put in one of the nine fundamental kinds, and every story it called noise. (2) It kept a story only if its THIRD publisher appeared while the market was open. (3) It "went in" 5 minutes after that third publisher. (4) It looked 60 minutes ahead and wrote down how far the share had moved away from the other pool shares, up or down, without the sign. (5) One story of each sort a share a day: the first. (6) It compared the middle number of the {len(fz)} fundamental stories with the middle number of the {len(nz)} noise stories. Nothing else. No entry by a person, no stop, no choice of the strong stories.</div>')
+    for nm, rows in (("FUNDAMENTAL stories", fz), ("NOISE stories", nz)):
+        top, some = pick(rows, n); out.append(f"<h3>{nm}: the 2 largest moves the test recorded, then {len(some)} drawn by lot</h3>" + "".join(story_card(x) for x in top + some))
+    out.append('<h2>Question 2. Does any single kind pass alone?</h2><div class="def"><b>What the test did.</b> The same five steps as question 1, but for one kind at a time (law and regulation, management, products, customers ...) against the same noise stories. The kinds with few stories inside the session (results, financing, deals) could not be judged at all.</div>')
+    for k, nm in FUND.items():
+        rows = [x for x in fz if x["kind"] == k]
+        if rows: top, some = pick(rows, 2); out.append(f"<h3>{k}: {nm} &mdash; {len(rows)} stories in the test; the largest and {len(some)} by lot</h3>" + "".join(story_card(x) for x in top[:1] + some))
+    # ---- 3: the shape of the day
+    F = _fund_days(H, RT, MAIN_LEVEL); D = []
+    for tk, day in sorted(cov):
+        if day in EARLY: continue
+        s = _shape(tk, day, 15, True); f = F.get((tk, day)); L = _day_logs(day)
+        if s is None or L is None or (f is not None and {"up", "down"} <= f["dirs"]): continue
+        D.append(dict(tk=tk, day=day, news=f is not None, dirs=sorted(f["dirs"]) if f else [], **s))
+    def day_card(x):
+        L = _day_logs(x["day"]); ix = list(range(0, len(L), 15)); ix = ix + ([len(L) - 1] if ix[-1] != len(L) - 1 else []); g = L.iloc[ix].diff().iloc[1:]; d = (g[x["tk"]].values - g.drop(columns=[x["tk"]]).mean(axis=1).values) * 1e4; path = np.concatenate([[0.0], np.cumsum(d)])
+        heads = [h["head"] for h in H if h["tk"] == x["tk"] and h["day"] == x["day"] and h.get("n_pub", 0) >= MAIN_LEVEL and RT.get((h["tk"], h["head"][:150]), {}).get("cls") == "business" and RT[(h["tk"], h["head"][:150])].get("about")][:3]
+        txt = (f"<b>{esc(x['tk'])}, {x['day']}: " + ("a day WITH fundamental news" + (f" (read as {' and '.join(x['dirs'])})" if x["dirs"] else "") if x["news"] else "a day WITHOUT fundamental news") + "</b><br>" + ("".join(f"&bull; {esc(h)}<br>" for h in heads))
+               + f"The session in {len(d)} steps of 15 minutes, the share less the other pool shares. Net move: {abs(d.sum()):.0f} bp. All the moves up and down added: {np.abs(d).sum():.0f} bp. <b>Straightness = {abs(d.sum()):.0f} / {np.abs(d).sum():.0f} = {x['straight']:.2f}</b> (1.00 = a straight slope).")
+        return f'<div class="card">{txt}<br>{_svg([(x["tk"] + " less the other pool shares, bp since 09:30", "#c0392b", [(570 + i, v) for i, v in zip(ix, path)])], [], 570, close_min(x["day"]), " bp")}</div>'
+    wn = [x for x in D if x["news"]]; nn = [x for x in D if not x["news"]]
+    out.append(f'<h2>Question 3. Your slope hypothesis</h2><div class="def"><b>What the test did.</b> (1) A share-day counts as "with fundamental news" when a story of a fundamental kind with 3 publishers or more was first seen between the close before and this close, and the day&#39;s stories do not point both up and down. (2) The session is cut into steps of 15 minutes; in each step the share&#39;s move less the other pool shares&#39; move. (3) Straightness = the net move of the day divided by all the moves up and down added. (4) It compared the {len(wn)} days with news with the {len(nn)} days without, inside the same share. The test looks at the WHOLE session from 09:30, not from the moment of the news, and it takes every such day, not the ones a trader would pick.</div>')
+    for nm, rows in (("Days WITH fundamental news", wn), ("Days WITHOUT fundamental news", nn)):
+        rows = sorted(rows, key=lambda x: (x["day"], x["tk"])); top = sorted(rows, key=lambda x: -x["straight"])[:2]; low = sorted(rows, key=lambda x: x["straight"])[:1]; rest = [x for x in rows if x not in top and x not in low]; rnd.shuffle(rest)
+        out.append(f"<h3>{nm}: the 2 straightest, the least straight, then {min(n, len(rest))} drawn by lot</h3>" + "".join(day_card(x) for x in top + low + rest[:n]))
+    out.append("</body></html>"); EXDOC.parent.mkdir(exist_ok=True); EXDOC.write_text("\n".join(out), encoding="utf-8")
+    late = sorted((x["e"] - ny(HB[(x["tk"], x["head"])]["t1"])).total_seconds() / 60 for x in fz if (x["tk"], x["head"]) in HB and HB[(x["tk"], x["head"])].get("t1"))
+    print(f"{len(fz)} fundamental and {len(nz)} noise stories, {len(wn)} days with news and {len(nn)} without. The test went in a middle {late[len(late) // 2]:.0f} minutes after the index first saw a fundamental story." if late else "")
+    print(f"-> {EXDOC}   Open it with:  open {EXDOC}")
+
+
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["run", "read", "backfill", "fresh", "group", "press", "readers"]); ap.add_argument("--read", action="store_true"); ap.add_argument("--verdict", action="store_true"); ap.add_argument("--as-is", action="store_true"); ap.add_argument("--max-usd", type=float, default=None); ap.add_argument("--keep", type=int, default=KEEP); ap.add_argument("--names", default=FRESH_NAMES); ap.add_argument("--every", type=int, default=60); ap.add_argument("--check", action="store_true"); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument("cmd", choices=["run", "read", "backfill", "fresh", "group", "press", "readers", "examples"]); ap.add_argument("--read", action="store_true"); ap.add_argument("--verdict", action="store_true"); ap.add_argument("--as-is", action="store_true"); ap.add_argument("--max-usd", type=float, default=None); ap.add_argument("--keep", type=int, default=KEEP); ap.add_argument("--names", default=FRESH_NAMES); ap.add_argument("--every", type=int, default=60); ap.add_argument("--check", action="store_true"); a = ap.parse_args()
     mx = a.max_usd
-    if a.cmd == "readers": cmd_readers()
+    if a.cmd == "examples": cmd_examples()
+    elif a.cmd == "readers": cmd_readers()
     elif a.cmd == "press": cmd_press_read(6.0 if mx is None else mx) if a.read else cmd_press(a.verdict, a.as_is)
     elif a.cmd == "run": cmd_run()
     elif a.cmd == "read": cmd_read(1.0 if mx is None else mx)
